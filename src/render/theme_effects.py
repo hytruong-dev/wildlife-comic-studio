@@ -76,6 +76,12 @@ THEME_PALETTES = {
         (144, 224, 239),  # Frost Crystal Blue
         (255, 183, 3),    # Solar Flare Gold
     ],
+    "news24h": [
+        (220, 38, 38),    # Breaking Broadcast Red
+        (255, 183, 3),    # Live Ticker Gold
+        (16, 185, 129),   # Night Vision Jungle Emerald
+        (56, 189, 248),   # Radar Telemetry Blue
+    ],
     "syndicate": [
         (255, 215, 0),    # Royal Gold
         (255, 77, 109),   # Ruby Crest
@@ -340,6 +346,24 @@ def render_themed_sticker(value: str, label: str, color_rgb: tuple, max_w: int =
         d.text((cx, y0 + 60 * S), value, font=fv, fill=accent, anchor="mm", stroke_width=5 * S, stroke_fill=ink)
         d.rounded_rectangle([x0 + 18 * S, y1 - 44 * S, x1 - 18 * S, y1 - 12 * S], 12 * S, fill=(6, 18, 38, 235), outline=accent, width=2 * S)
         d.text((cx, y1 - 28 * S), label.upper(), font=fl, fill=(240, 252, 255, 255), anchor="mm")
+
+    elif theme == "news24h":
+        # Field Broadcast 24h Live Breaking News Telemetry Card
+        bg = (16, 22, 34, 248)
+        live_red = (220, 38, 38, 255)
+        accent = color_rgb + (255,)
+        ink = (8, 10, 16, 255)
+        d.rounded_rectangle([x0 + 6 * S, y0 + 8 * S, x1 + 6 * S, y1 + 8 * S], 14 * S, fill=(0, 0, 0, 130))
+        d.rounded_rectangle([x0, y0, x1, y1], 14 * S, fill=bg, outline=ink, width=5 * S)
+        d.rounded_rectangle([x0 + 5 * S, y0 + 5 * S, x1 - 5 * S, y1 - 5 * S], 10 * S, outline=accent, width=3 * S)
+        # Top LIVE broadcast pill on left
+        d.rounded_rectangle([x0 + 16 * S, y0 + 12 * S, x0 + 82 * S, y0 + 30 * S], 6 * S, fill=live_red)
+        d.ellipse([x0 + 23 * S, y0 + 17 * S, x0 + 31 * S, y0 + 25 * S], fill=(255, 255, 255, 255))
+        flive = _font(FONT_BOLD, 13 * S)
+        d.text((x0 + 54 * S, y0 + 21 * S), "LIVE 24H", font=flive, fill=(255, 255, 255, 255), anchor="mm")
+        d.text((cx, y0 + 64 * S), value, font=fv, fill=(255, 214, 10, 255), anchor="mm", stroke_width=5 * S, stroke_fill=ink)
+        d.rounded_rectangle([x0 + 16 * S, y1 - 44 * S, x1 - 16 * S, y1 - 12 * S], 8 * S, fill=live_red, outline=ink, width=2 * S)
+        d.text((cx, y1 - 28 * S), label.upper(), font=fl, fill=(255, 255, 255, 255), anchor="mm")
 
     elif theme == "syndicate":
         # Royal Baroque Mafia Syndicate Crest

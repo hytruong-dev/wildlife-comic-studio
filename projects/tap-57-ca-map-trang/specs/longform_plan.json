@@ -1,0 +1,480 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "CÚ CHẠY MẤT TĂM",
+   "hook": "SÁT THỦ 2 TẤN RỜI SÂN CHỈ SAU VÀI GIỜ",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ở góc khán",
+     "image": "assets/long/L02.png",
+     "stickers": [
+      {
+       "at": "2 tấn",
+       "side": "L",
+       "y": 320,
+       "value": "6M - 2 TẤN",
+       "label": "300 răng tam giác bén",
+       "target": [
+        0.42,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "chiếc răng tam",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã anh",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi quá",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng bảng",
+     "image": "assets/long/L05.png",
+     "stickers": [
+      {
+       "at": "năm 2009",
+       "side": "R",
+       "y": 330,
+       "value": "NĂM 2009",
+       "label": "dữ liệu chip Farallon",
+       "target": [
+        0.58,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Hãy thắt chặt",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "trang bị tối",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Để quý vị dễ",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "như chân vịt",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "KHAI MẠC ĐẤU TRƯỜNG"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "KIỂM TRA CHỈ SỐ VUA BIỂN",
+   "hook": "CẢM BIẾN ĐỌC NHỊP TIM DƯỚI CÁT",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhìn vào khoang",
+     "image": "assets/long/L09.png",
+     "stickers": [
+      {
+       "at": "7cm",
+       "side": "R",
+       "y": 330,
+       "value": "300 RĂNG",
+       "label": "dài 7cm thay liên tục",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "chiếc mõm nhọn",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "con cá đang",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và cú bứt",
+     "image": "assets/long/L11.png",
+     "stickers": [
+      {
+       "at": "56km/h",
+       "side": "L",
+       "y": 340,
+       "value": "56 KM/H",
+       "label": "cơ lõi ấm hơn 14°C",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Với đà lao",
+     "image": "assets/long/L12.png",
+     "stickers": [
+      {
+       "at": "3m",
+       "side": "R",
+       "y": 330,
+       "value": "BẬT CAO 3M",
+       "label": "tung cú đớp trên không",
+       "target": [
+        0.6,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí các nhà",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Lớp sụn nhẹ",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không dừng lại ở khứu",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HIỆP 1 · CHỈ SỐ VŨ KHÍ"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "HỒ SƠ ĐỊNH VỊ ĐẢO FARALLON 2009",
+   "hook": "BIỆT TĂM GẦN CẢ NĂM CHỈ VÌ MỘT ĐỘI KHÁCH",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mọi ngày khu",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đoán xem phản",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ trong vòng",
+     "image": "assets/long/L18.png",
+     "stickers": [
+      {
+       "at": "vài giờ",
+       "side": "L",
+       "y": 330,
+       "value": "RÚT CẢ NĂM",
+       "label": "chạy sau đúng vài giờ",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Ủa bình luận",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bởi vì trong",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "thông minh nhất",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Điều khiến giới",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "hương và sóng",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HIỆP 2 · SỰ KIỆN FARALLON"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "BÍ KÍP LẬT NGỬA TẠI NAM PHI",
+   "hook": "TRẠNG THÁI TÊ LIỆT BẤT ĐỘNG TRƯƠNG LỰC",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hai chú Cá",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy nhìn cách",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đòn lật ngửa",
+     "image": "assets/long/L25.png",
+     "stickers": [
+      {
+       "at": "15 phút",
+       "side": "R",
+       "y": 330,
+       "value": "ĐƠ 15 PHÚT",
+       "label": "bất động khi lật ngửa",
+       "target": [
+        0.58,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và hành động",
+     "image": "assets/long/L26.png",
+     "stickers": [
+      {
+       "at": "1/3",
+       "side": "L",
+       "y": 340,
+       "value": "GAN 1/3",
+       "label": "giàu dầu năng lượng",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Khán giả ngoài",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vì sao cặp",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí các",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "thế nữa, chính",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HIỆP 3 · CẶP BÀI TRÙNG NAM PHI"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "100 TRIỆU CÁ MẬP VS 10 NGƯỜI",
+   "hook": "SỰ THẬT PHÍA SAU CHIẾC LỒNG THÉP",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Này bình luận",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cụ ơi, thống",
+     "image": "assets/long/L32.png",
+     "stickers": [
+      {
+       "at": "10 ca",
+       "side": "L",
+       "y": 330,
+       "value": "<10 CA/NĂM",
+       "label": "ít hơn tai nạn rơi dừa",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Phần lớn các",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi ngược",
+     "image": "assets/long/L34.png",
+     "stickers": [
+      {
+       "at": "100 triệu",
+       "side": "R",
+       "y": 340,
+       "value": "100 TRIỆU",
+       "label": "cá mập bị bắt mỗi năm",
+       "target": [
+        0.62,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí các",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài ra, tuổi",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi cú sinh",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HIỆP PHỤ · BÓC PHỐT HOLLYWOOD"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "KHÉP LẠI TRẬN ĐẤU & BÓNG ĐEN AMAZON TẬP 58",
+   "hook": "VUỐT DÀI BẰNG GẤU XÁM TRÊN TÁN RỪNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Theo bạn",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHOAN ĐÃ! Bộ",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bóng đen bí",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "để bóp nát",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẾ MẠC · TỔNG KẾT TỶ SỐ"
+  }
+ }
+}

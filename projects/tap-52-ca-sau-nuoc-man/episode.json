@@ -1,0 +1,370 @@
+{
+ "episode_no": 52,
+ "animal": "Cá Sấu Nước Mặn",
+ "slug": "tap-52-ca-sau-nuoc-man",
+ "format": "F2",
+ "persona": "ky_su_vu_khi",
+ "_angle_from_roadmap": "Giải mã cú cắn mạnh nhất từng đo được (≈3.700 PSI, Erickson 2012) — nhưng cơ MỞ hàm yếu tới mức một cuộn băng keo giữ được; cuộn tử thần xoay 360°, nín thở hàng giờ, bò sát lớn nhất còn sống.",
+ "_shorts_idea_from_roadmap": "Cú cắn mạnh nhất hành tinh... nhưng một cuộn băng keo đã đủ khóa miệng nó!",
+ "nickname": "Cỗ Máy Hàm Sắt",
+ "sources": [
+  "Erickson et al. (2012), PLoS ONE — Đo lực cắn trực tiếp của toàn bộ 23 loài cá sấu: Cá sấu nước mặn Crocodylus porosus đạt kỷ lục 3.700 PSI (16.460 Newton) và áp lực đầu răng tới 350.000 PSI",
+  "Fish et al. (2007), Journal of Experimental Biology — Phân tích động lực học cú xoay tử thần (death roll) 360 độ của cá sấu để xé con mồi lớn vì hàm răng hình nón không biết nhai",
+  "Soares (2002), Nature — Hệ thống thụ thể cảm giác áp suất da mặt ISO (Integumentary Sensory Organs) phát hiện gợn sóng nhỏ li ti trong nước tối",
+  "Grigg & Kirshner (2015), Biology and Evolution of Crocodylians — Cấu tạo van tim đặc biệt giúp cá sấu nín thở lặn sâu hàng giờ và giữ thăng bằng thủy tĩnh"
+ ],
+ "whisper_prompt": "Cá Sấu Nước Mặn, Crocodylus porosus, Cỗ Máy Hàm Sắt, Erickson, PSI, Newton, death roll, ISO, một cuộn băng keo, Hà Mã, một trăm tám mươi ki-lô-gam",
+ "display_fix": {
+  "Tập năm mươi hai": "Tập 52",
+  "năm mươi ba": "53",
+  "Năm hai ngàn không trăm mười hai": "Năm 2012",
+  "năm hai ngàn không trăm mười hai": "năm 2012",
+  "hai ngàn không trăm mười hai": "2012",
+  "ba ngàn bảy trăm PSI": "3.700 PSI",
+  "Ba ngàn bảy trăm PSI": "3.700 PSI",
+  "mười sáu ngàn bốn trăm sáu mươi Newton": "16.460 N",
+  "ba trăm năm mươi ngàn PSI": "350.000 PSI",
+  "một trăm năm mươi đến hai trăm PSI": "150-200 PSI",
+  "một trăm năm mươi": "150",
+  "hai trăm PSI": "200 PSI",
+  "một ngàn PSI": "1.000 PSI",
+  "một ngàn tám trăm PSI": "1.800 PSI",
+  "hai mươi ba loài": "23 loài",
+  "sáu mét": "6m",
+  "Sáu mét": "6m",
+  "bảy mét": "7m",
+  "năm phẩy hai mét": "5,2m",
+  "ba mươi mét": "30m",
+  "năm mét": "5m",
+  "một tấn": "1 tấn",
+  "ba trăm sáu mươi độ": "360°",
+  "Ba trăm sáu mươi độ": "360°",
+  "Tám mươi phần trăm": "80%",
+  "tám mươi phần trăm": "80%",
+  "chín mươi phần trăm": "90%",
+  "hai mươi lần": "20 lần",
+  "mười lần": "10 lần",
+  "một trăm năm mươi tấn": "150 tấn",
+  "hàng trăm cây số": "hàng trăm km",
+  "ba mươi hai độ C": "32°C",
+  "một trăm tám mươi ki-lô-gam": "180kg",
+  "hai giờ": "2 giờ",
+  "hai tiếng": "2 tiếng",
+  "mười lăm phút": "15 phút",
+  "bốn ngàn": "4.000",
+  "hai mươi năm": "20 năm",
+  "hàng triệu năm": "hàng triệu năm",
+  "triệu năm": "triệu năm",
+  "hai trăm triệu năm": "200 triệu năm",
+  "một cuộn băng keo": "1 cuộn băng keo",
+  "Một cuộn băng keo": "1 cuộn băng keo",
+  "Tập mười hai": "Tập 12",
+  "khí các-bô-níc": "CO2",
+  "Ê-ríc-sơn": "Erickson"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Bản Vẽ Cơ Khí Đầm Lầy Đen-Vàng & Khung Giáp Thủy Lực Bọc Thép (Armored Hydraulic Swamp Blueprint): nét mực kỹ thuật sắc nét kết hợp lớp vảy giáp xanh rêu đậm, các chỉ số áp lực màu vàng cam công nghiệp, lò xo thủy lực và bu-lông thép; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Bản Vẽ Cơ Khí Đầm Lầy Giáp Thép Đen-Vàng (Armored Swamp Blueprint)",
+  "decor": "riveted steel armor plates, brass pressure gauges, caliper rulers, tiny roll of silver duct tape",
+  "banner_bar_style": "on the left is a riveted olive-green armored steel plate badge with bolted corners and a yellow pressure gauge icon containing bold white stencil uppercase Vietnamese text \"{badge}\"; immediately to the right is a technical CAD swamp blueprint horizontal bar with millimeter scale ticks and crocodile armor ridge frame containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Armored Swamp Blueprint dossier board isolated on a pure solid white background: a dark cobalt and steel engineering plate with rotating brass pressure gears, crocodile scale steel rivets and a warning gauge, a top riveted olive stencil tag containing bold white uppercase Vietnamese text \"{badge}\", center large bright yellow uppercase Vietnamese headline \"{title}\", and a bottom caliper measurement strip containing bold cyan-white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Armored Swamp Blueprint title plaque isolated on a pure solid white background: a riveted dark steel engineering frame with yellow-and-black industrial hazard stripes, a brass 3700 PSI pressure dial on the left, and a roll of silver duct tape on the corner",
+  "shorts_mascot": "a chunky tough cartoon saltwater crocodile wearing engineer welding goggles and a hard hat flexing next to a giant pressure gauge",
+  "thumb_bg": "Dark misty brackish river surface split underwater with glowing industrial yellow CAD target lines and high-pressure warning sparks",
+  "thumb_title": [
+   "LỰC CẮN 3.700 PSI",
+   "THUA BĂNG KEO?!"
+  ],
+  "thumb_scene": "Massive cartoon saltwater crocodile wearing engineer goggles snapping steel jaws on the right with a glowing 3700 PSI meter, while its long snout is hilariously taped shut by one strip of silver duct tape",
+  "thumb_gag": "A tiny cartoon engineer frog holding a silver roll of duct tape giving a cheeky thumbs-up at the bottom right corner",
+  "thumb_prop": "đồng hồ áp suất 3.700 PSI và cuộn băng keo bạc"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "HỒ SƠ VŨ KHÍ",
+    "banner_title": "BỘ HÀM 3.700 PSI MẠNH NHẤT",
+    "chapter_title": "Quái thú đầm lầy dài 6 mét",
+    "hook": "ÁP LỰC RĂNG TẬP TRUNG 350.000 PSI",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Chào mừng cả đội kỹ thuật quay lại phòng giải mã vũ khí sinh học cấp độ tối mật! [surprise-oh] Hôm nay trên bàn thử nghiệm chịu lực của chúng ta không phải cỗ máy thủy lực bằng thép đúc, mà là một bản thiết kế cổ đại đã tồn tại suốt hai trăm triệu năm mà chẳng cần nâng cấp lấy một con ốc vít nào!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Hãy nhìn ra đầm lầy nước lợ mù sương đằng kia: loài bò sát lớn nhất còn sống trên Trái Đất đang từ từ trồi lên mặt nước. Kỹ sư chúng tôi gọi nó là Cỗ Máy Hàm Sắt, còn dân gian gọi bằng cái tên nghe đã thấy lạnh sống lưng: Cá Sấu Nước Mặn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Các đồng nghiệp có tin một sinh vật nặng hơn một tấn và dài tới sáu mét, cá biệt có con chạm ngưỡng bảy mét, lại chỉ dùng đúng hai khối cơ sau gáy để tạo ra cú ép mạnh nhất từng đo được trong toàn bộ giới động vật còn sống?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Năm hai ngàn không trăm mười hai, tiến sĩ Ê-ríc-sơn cùng đội ngũ kỹ sư sinh cơ học đã thực hiện một bài kiểm tra cực kỳ thót tim: đặt máy đo lực bọc thép thẳng vào miệng toàn bộ hai mươi ba loài cá sấu trên hành tinh!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Tin khẩn từ phòng đo áp lực: kim đồng hồ vừa vọt kịch trần phá vỡ mọi kỷ lục lịch sử loài bò sát còn sống!",
+      "cast": "phat_thanh_vien"
+     },
+     {
+      "text": "[surprise-wa] Kết quả khiến cả đội kỹ thuật muốn đánh rơi luôn kẹp hồ sơ xuống sàn! Một con Cá Sấu Nước Mặn dài năm phẩy hai mét đã tạo ra lực đóng hàm đạt mức kinh hoàng: ba ngàn bảy trăm PSI, tương đương mười sáu ngàn bốn trăm sáu mươi Newton!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Để dễ hình dung con số điên rồ này: lực cắn của con người chúng ta chỉ quanh quẩn một trăm năm mươi đến hai trăm PSI, sư tử và hổ dũng mãnh đạt khoảng một ngàn PSI, còn gã cục súc Hà Mã ở Tập mười hai cũng mới nhích tới một ngàn tám trăm PSI. Nghĩa là Cỗ Máy Hàm Sắt ép mạnh gấp đôi sư tử và gần hai mươi lần lực nhai của bạn!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Đỉnh cao hơn nữa là tại ngay mũi nhọn của từng chiếc răng nanh hình nón, áp lực tập trung vọt lên tới ba trăm năm mươi ngàn PSI, đủ sức đâm thủng cả mai rùa đá dày cộp hay bẻ gập vỏ thùng phuy sắt như bẻ bánh tráng!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "CƠ CHẾ NẠP ĐẠN",
+    "banner_title": "ĐỘNG CƠ ĐÓNG HÀM VS CƠ MỞ",
+    "chapter_title": "Điểm yếu từ một cuộn băng keo",
+    "hook": "MẠNH NHẤT KHI CẮN NHƯNG YẾU KHI HÁ",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Nghe xong thông số ba ngàn bảy trăm PSI chắc ai cũng nghĩ bộ hàm của Cỗ Máy Hàm Sắt là thứ vũ khí hoàn hảo không tì vết, hễ gặp ngoài thực địa là hết đường chạy đúng không? Khoan đã đội kỹ thuật ơi! Bây giờ hãy mở nắp ca-pô hộp sọ của nó ra để soi kỹ sơ đồ phân bố dây cáp cơ bắp bên trong!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Đây chính là cú lỗi thiết kế buồn cười nhất lịch sử chế tạo vũ khí của tự nhiên! Nếu chỉ nhìn vẻ ngoài hầm hố với lớp vảy sừng dày đặc như thép tấm trên lưng, chẳng ai ngờ một chi tiết cơ học đơn giản bên dưới cổ họng lại là điểm yếu chí mạng khiến cả đội kỹ sư bật cười!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Để đạt được lực ép hủy diệt kia, nhà thiết kế tạo hóa đã dồn tới tám mươi phần trăm đến chín mươi phần trăm ngân sách cơ bắp vào nhóm cơ khép hàm khổng lồ phình to hai bên mang tai! Nhìn từ trên xuống, đầu con cá sấu giống hệt hai khối động cơ tăng áp kẹp sát cạnh nhau chỉ có đúng một nhiệm vụ duy nhất: SẬP XUỐNG thật mạnh! Vậy còn phần cơ để...",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "MỞ HÀM LÊN thì sao? [laughter] Trời đất ơi, tạo hóa dường như quên lắp luôn bộ kích nâng! Nhóm cơ mở hàm của con quái vật sáu mét này mỏng dính, bé xíu và yếu xìu một cách thảm hại!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ủa anh kỹ sư ơi, yếu tới mức nào ạ? Chẳng lẽ một người tay không cũng đè được mồm con cá sấu nặng cả tấn à?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Đúng chuẩn không sai một ly nào luôn anh bạn ngơ ngác ơi! Chính vì động cơ mở hàm quá yếu ớt, một người trưởng thành hoàn toàn có thể dùng hai bàn tay giữ chặt mõm của Cỗ Máy Hàm Sắt không cho nó há miệng ra được nữa!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thậm chí, các nhân viên cứu hộ bò sát chuyên nghiệp trên thực tế chỉ cần quấn quanh đầu mõm nó bằng đúng một cuộn băng keo bạc loại bán ngoài tiệm tạp hóa, hoặc vài sợi dây thun bản to! Vậy là cỗ máy sở hữu lực cắn mạnh nhất hành tinh lập tức biến thành... một khúc gỗ có vảy nằm chớp mắt ngoan ngoãn chờ đưa đi khám bệnh!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "[sigh] Đúng là nghịch lý trớ trêu bậc nhất kỹ thuật cơ khí: đóng cửa sắt bằng búa tạ ba ngàn bảy trăm PSI, nhưng khóa chốt bên ngoài chỉ cần một mẩu băng dính!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Không chỉ có lỗi thiết kế ở khớp hàm, lớp vỏ giáp sần sùi trên lưng của Cỗ Máy Hàm Sắt cũng ẩn chứa một công nghệ tản nhiệt mặt trời cực kỳ độc đáo! Hàng trăm tấm xương cứng dưới da lưng đóng vai trò như những tấm pin năng lượng mặt trời mini hấp thụ ánh nắng sáng sớm, bơm thẳng nhiệt lượng vào dòng máu để khởi động động cơ máu lạnh đang ngủ đông!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí ngay cả chuyện sinh nở của bầy con cũng được quyết định hoàn toàn bằng... nhiệt kế trong tổ bùn: nếu nhiệt độ ổ trứng quanh mức ba mươi hai độ C sẽ nở ra toàn chiến binh đực, còn ấm hơn hay mát hơn một chút lại cho ra toàn tiểu thư cái!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "THỰC CHIẾN 360",
+    "banner_title": "CÚ XOAY TỬ THẦN XÉ THỊT",
+    "chapter_title": "Xoay tròn 360° vì răng không biết nhai",
+    "hook": "ĐỘNG LỰC HỌC XOAY TRÒN TRONG NƯỚC",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Giờ đội kỹ thuật hãy kiểm tra sang hệ thống răng miệng của Cỗ Máy Hàm Sắt xem tại sao nó cắn mạnh như máy ép thủy lực mà lại... không bao giờ biết nhai cơm!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nếu bạn soi đèn pin vào hàng răng lởm chởm của cá sấu, bạn sẽ phát hiện một sự thật ngỡ ngàng: toàn bộ hàng chục chiếc răng của nó đều có hình nón tròn nhọn hoắt giống y hệt những chiếc đinh sắt đóng cọc, hoàn toàn không có răng hàm phẳng để nghiền nát thức ăn như bò, cũng chẳng có răng sắc dẹt kiểu lưỡi cưa để cắt thịt như cá mập!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Hàm răng hình nón chỉ giỏi đúng một việc: ghim chặt con mồi không cho trượt thoát! Vậy khi tóm được con mồi to nặng hàng trăm ký ngoài bờ sông, không nhai được thì nó nuốt kiểu gì? Hãy lùi ra xa năm mét để chứng kiến chế độ thực chiến đáng sợ nhất mang tên: Cú Xoay Tử Thần ba trăm sáu mươi độ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Gừ... Mồi to quá nuốt không trôi thì ta biến cả cái thân một tấn này thành mũi khoan máy giặt quay tay luôn cho nhanh!",
+      "cast": "ga_khong_lo"
+     },
+     {
+      "text": "[surprise-oh] Chuẩn xác từng mi-li-mét vật lý luôn đấy gã khổng lồ ơi! Khi hàm răng đã khóa chặt vào mục tiêu, Cỗ Máy Hàm Sắt thu bốn chân sát vào sườn, quất mạnh chiếc đuôi dài đầy cơ bắp để làm trục xoay và bắt đầu cuộn tròn toàn bộ cơ thể sáu mét quanh trục dọc với tốc độ chóng mặt!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Nhờ lực mô-men xoắn cực đại tạo ra từ khối lượng thân thể khổng lồ cộng với lực đẩy thủy động lực dưới nước, cú xoay ba trăm sáu mươi độ biến con cá sấu thành một chiếc máy vặn đinh khổng lồ dễ dàng tách từng phần thức ăn vừa miệng để ngửa cổ nuốt chửng!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Trong thí nghiệm đo lực năm hai ngàn không trăm mười hai, nhóm kỹ sư phải chèn chặt giữ đầu con vật không cho xoay, bởi chỉ cần nó kích hoạt động cơ xoay tròn là vỡ nát ngay toàn bộ cảm biến phòng thí nghiệm!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "BỌC GIÁP TÀNG HÌNH",
+    "banner_title": "TÀU NGẦM NÍN THỞ HAI GIỜ",
+    "chapter_title": "Van tim đặc biệt & cảm biến da mặt",
+    "hook": "CẢM BIẾN SÓNG NƯỚC ISO TRÊN HÀM",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Nếu vũ khí hạng nặng đã khủng khiếp như thế thì hệ thống dẫn đường và tàng hình dưới đáy nước của Cỗ Máy Hàm Sắt hoạt động ra sao? Hãy tắt hết đèn pha trong phòng lab và chuyển sang chế độ quan sát ban đêm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Dưới mặt nước đục ngầu không nhìn thấy bàn tay, con cá sấu dài sáu mét nằm im phăng phắc như một khúc gỗ mục trôi sông, nhưng thực chất toàn bộ bề mặt mõm của nó đang bật radar dò tìm siêu nhạy!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Báo cáo chỉ huy trưởng, kính hiển vi quét vừa phát hiện hàng ngàn chấm đen nhỏ li ti phủ kín quanh hai viền hàm của mẫu vật ạ!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[surprise-ah] Chính xác cô trợ lý ơi! Hàng bốn ngàn chấm đen tí hon nằm dọc theo hàm trên và hàm dưới chính là hệ thống cảm biến áp suất thủy tĩnh tối tân mang tên cơ quan ISO! Những chấm cảm biến này nhạy gấp nhiều lần đầu ngón tay con người!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chỉ cần một giọt mưa nhẹ chạm mặt nước cách đó vài mét hay bàn chân con mồi khẽ khuấy nhẹ gợn sóng lăn tăn giữa đêm tối, mạng lưới bốn ngàn cảm biến lập tức vẽ ra bản đồ tọa độ ba chiều chính xác đến từng phân trong bộ não cá sấu!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa hết đâu nhé: để phục kích kiên nhẫn suốt nhiều tiếng dưới nước mà không phải nổi lên thở làm lộ vị trí, bộ tim của Cỗ Máy Hàm Sắt được trang bị hẳn một chiếc van điều hướng mạch máu thông minh!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thông thường một cú lặn săn mồi chỉ kéo dài khoảng mười lăm phút, nhưng khi cần nằm ẩn mình trốn bão hay rình rập lâu dài, chiếc van đặc biệt này tự động chuyển hướng dòng máu giàu khí các-bô-níc đi tắt khỏi phổi sang dạ dày, giúp nó tiết kiệm tối đa oxy và... giúp dạ dày tiết ra lượng axit đậm đặc gấp mười lần để tiêu hóa luôn cả xương cứng và sừng!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nhờ công nghệ chuyển mạch van tim kỳ diệu ấy, cá sấu có thể nín thở nằm im dưới đáy sông lên tới gần hai giờ đồng hồ liền!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thêm một chi tiết kỹ thuật khiến giới kỹ sư hàng hải phải trầm trồ: trong khi bạn đang lo lắng làm sao Cỗ Máy Hàm Sắt xoay sở giữa biển khơi nước mặn mà không bị mất nước hay ngộ độc muối, nó đã âm thầm lắp đặt sẵn bộ lọc nước muối ngay trên... đầu lưỡi!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Dọc bề mặt lưỡi cá sấu nước mặn có hàng chục tuyến tiết muối chuyên dụng, liên tục bơm muối thừa từ máu ra ngoài để giúp nó bơi vượt đại dương hàng trăm cây số từ hòn đảo này sang lục địa khác mà chẳng cần mang theo lấy một chai nước ngọt!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Và đôi mắt của nó cũng tích hợp hẳn một chiếc kính lặn tự động trong suốt gọi là màng nháy mắt thứ ba! Mỗi khi lặn sâu xuống bùn đục, tấm kính chắn gió sinh học này trượt ngang qua nhãn cầu, vừa bảo vệ mắt khỏi cành cây va đập vừa giữ tầm nhìn rõ nét dưới đáy sông giống hệt kính bơi của vận động viên chuyên nghiệp!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khi bơi nổi trên mặt nước, cặp lỗ mũi và hai mắt nhô cao trên đỉnh đầu tạo thành kính tiềm vọng tàu ngầm hoàn hảo, giúp toàn bộ thân hình nặng một tấn tàng hình tuyệt đối dưới làn nước tối!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "HỒ SƠ BẢO TRÌ",
+    "banner_title": "CỖ MÁY HAI TRĂM TRIỆU NĂM",
+    "chapter_title": "So kè với Hà Mã và bóng đen 180kg",
+    "hook": "BÀI HỌC KỸ THUẬT & BÓNG ĐEN TẬP 53",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Khép lại bản vẽ kỹ thuật của Cỗ Máy Hàm Sắt, cả đội kỹ thuật đều phải ngả mũ thán phục trước sự thực dụng đỉnh cao của tạo hóa: bỏ qua bộ răng nhai rườm rà, dồn hết công suất vào lực đóng ba ngàn bảy trăm PSI, lắp thêm van tim nín thở hai tiếng và bốn ngàn cảm biến gợn sóng quanh mõm!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thậm chí suốt hàng triệu năm, hệ thống răng thay thế của nó hoạt động như băng chuyền tự động: cứ chiếc răng nanh nào mòn hay gãy trong lúc xoay tròn xé mồi là chiếc răng mới bên dưới lập tức đẩy lên thay chỗ, giúp một con cá sấu có thể thay hàng ngàn chiếc răng suốt cuộc đời!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Và đó cũng là lời giải đáp cho cuộc tranh luận kinh điển giữa các khán giả: dù Hà Mã có lực cắn một ngàn tám trăm PSI rất đáng gờm trên sông cạn châu Phi, nhưng xét riêng về chỉ số áp lực khóa hàm và cảm biến săn mồi dưới nước mặn, Cá Sấu Nước Mặn vẫn giữ vững chiếc cúp vàng cơ học không đối thủ!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nhưng nhớ nhé: đừng bao giờ thử thách chiếc mõm bọc thép ấy ngoài tự nhiên, bởi ngoài cuộn băng keo trong phòng cứu hộ chuyên nghiệp ra thì chẳng ai muốn lại gần nơi có lực ép ba trăm năm mươi ngàn PSI trên từng đầu răng đâu! Câu hỏi dành cho đội kỹ thuật hôm nay: bạn ấn tượng với con số ba ngàn bảy trăm PSI hay cú lật kèo bị cuộn băng keo khóa miệng hơn?",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã! Cả đội kỹ thuật hãy tắt máy đo đầm lầy ngay lập tức và hướng màn hình sonar ra ngoài đại dương sâu thẳm! Một BÓNG ĐEN KHỔNG LỒ dài ba mươi mét nặng tới một trăm năm mươi tấn vừa lướt qua đáy biển khiến cả chiếc tàu ngầm nghiên cứu trông nhỏ như hạt đậu!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bên trong lồng ngực vĩ đại của gã khổng lồ tập năm mươi ba chứa một trái tim nặng tới một trăm tám mươi ki-lô-gam — nặng ngang một chiếc xe máy phân khối lớn — nhưng mỗi khi lặn sâu kiếm ăn, trái tim ấy bỗng giảm nhịp xuống chỉ còn đập hai lần mỗi phút!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Vậy nhưng sinh vật to lớn nhất lịch sử Trái Đất ấy lại sống bằng cách nuốt những con mồi bé xíu chỉ bằng đốt ngón tay! Bạn đoán được bóng đen đại dương bí ẩn tập sau là ai chưa? Hãy bình luận đáp án ngay bên dưới nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Cá Sấu Nước Mặn sở hữu lực cắn mạnh nhất từng đo được trên hành tinh: ba ngàn bảy trăm PSI, mạnh gấp đôi sư tử và gần hai mươi lần lực cắn của con người! Với thân hình bọc giáp dài tới sáu mét nặng hơn một tấn, nó chỉ cần ngoạm hàm răng hình nón rồi xoay tròn ba trăm sáu mươi độ là xé toạc con mồi ngay trong nước! Ấy vậy mà... tạo hóa lại tặng cho cỗ máy hủy diệt này một cú lỗi thiết kế cực kỳ hài hước! [laughter] Tám mươi phần trăm cơ bắp được dồn sạch cho động cơ ĐÓNG hàm, còn nhóm cơ MỞ hàm lên lại yếu xìu đến đáng thương! Yếu tới mức chỉ một cuộn băng keo bạc loại bán ngoài tiệm tạp hóa quấn một vòng quanh mõm cũng đủ khóa chặt bộ hàm mạnh nhất hành tinh khiến nó không há miệng nổi! Đúng là nghịch lý kỹ thuật trớ trêu: đóng cửa bằng búa tạ, nhưng chốt khóa ngoài lại thua đúng một mẩu băng keo!"
+ },
+ "seo": {
+  "title": "Cá Sấu Nước Mặn: Cắn 3.700 PSI Nhưng Thua Cuộn Băng Keo?! | Tập 52",
+  "title_alternatives": [
+   "Vũ Khí Chết Chóc Của Cá Sấu Nước Mặn & Điểm Yếu Không Ngờ! | Tập 52",
+   "Tại Sao Cá Sấu Nước Mặn Thống Trị Đầm Lầy Với Cú Xoay 360°?! | Tập 52"
+  ],
+  "en_title": "Saltwater Crocodile: 3,700 PSI Bite Force Defeated By One Roll of Duct Tape?! | Ep 52",
+  "en_hook": "Inspecting nature's armored swamp tank: packing a record-shattering 3,700 PSI bite and a 360-degree death roll, yet having jaw-opening muscles weak enough to be locked shut with duct tape!",
+  "en_chapters": [
+   "Weapon Dossier: Record 3,700 PSI Jaw",
+   "Mechanical Flaw: Duct Tape Beats 1-Ton Beast",
+   "Combat Mode: The 360-Degree Death Roll",
+   "Stealth Submarine: 4,000 Water Sensors & 2-Hour Dive",
+   "200-Million-Year Tank & Mystery Silhouette Ep 53"
+  ],
+  "en_shorts_title": "Strongest Bite On Earth (3,700 PSI)... Stopped By Duct Tape?! #Crocodile",
+  "hook_paragraph": "Cá Sấu Nước Mặn sở hữu lực cắn mạnh nhất giới động vật còn sống (3.700 PSI — gấp 20 lần người và gấp đôi sư tử) cùng cú xoay tử thần 360°! Nhưng đằng sau bộ giáp 200 triệu năm lại là một 'lỗi thiết kế' cực hài: nhóm cơ MỞ hàm yếu đến mức chỉ một cuộn băng keo cũng đủ khóa miệng nó lại!",
+  "bullets": [
+   "Đo lực thực tế bởi Erickson (2012): kỷ lục 3.700 PSI (16.460 Newton) và 350.000 PSI đầu răng",
+   "80-90% cơ bắp dồn cho động cơ đóng hàm, cơ mở hàm yếu đến mức thua 1 cuộn băng keo",
+   "Cơ chế Cú Xoay Tử Thần 360° bù cho bộ răng nón không thể nhai thịt",
+   "Mạng lưới 4.000 cảm biến ISO dò gợn sóng và van tim đặc biệt nín thở tới 2 giờ",
+   "Bóng đen bí ẩn Tập 53: trái tim 180kg đập chỉ 2 nhịp/phút"
+  ],
+  "question": "Bạn ấn tượng hơn với lực cắn kỷ lục 3.700 PSI hay sự thật một cuộn băng keo có thể khóa miệng Cá Sấu Nước Mặn? Và bạn đoán bóng đen dài 30m tim 180kg ở Tập 53 là loài nào?",
+  "next_teaser": "Tập 53: Sinh vật lớn nhất lịch sử Trái Đất với trái tim 180kg... nhưng khi lặn sâu chỉ đập vỏn vẹn 2 lần mỗi phút!",
+  "tags": [
+   "cá sấu nước mặn",
+   "ca sau nuoc man",
+   "saltwater crocodile",
+   "lực cắn cá sấu",
+   "vũ khí cá sấu",
+   "động vật săn mồi",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "khoa học động vật",
+   "tập 52"
+  ],
+  "shorts_title": "Lực cắn 3.700 PSI mạnh nhất... nhưng thua 1 cuộn băng keo?! 🐊🔧 #độngvật #cásấunướcmặn",
+  "shorts_desc": "Cá Sấu Nước Mặn có lực cắn kỷ lục 3.700 PSI và cú xoay 360°, nhưng vì 80-90% cơ dồn để đóng hàm nên chỉ một cuộn băng keo cũng đủ khóa chặt miệng gã khổng lồ này!",
+  "shorts_tags": [
+   "cá sấu nước mặn",
+   "lực cắn cá sấu",
+   "saltwater crocodile",
+   "động vật săn mồi",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

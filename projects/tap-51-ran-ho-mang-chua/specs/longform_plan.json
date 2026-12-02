@@ -1,0 +1,603 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "VUA CỦA CÁC LOÀI RẮN",
+   "hook": "DỰNG THÂN NHÌN THẲNG MẮT NGƯỜI",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy kéo rèm",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bên trong là",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thưa các quý",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Giới giang hồ",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "5,5m",
+     "image": "assets/long/L06.png",
+     "stickers": [
+      {
+       "at": "5,5m",
+       "side": "L",
+       "y": 320,
+       "value": "5,5 - 5,8M",
+       "label": "rắn độc dài nhất",
+       "target": [
+        0.35,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tức là nó",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chú ơi, con",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cháu ơi, suy",
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "1/3 cơ thể",
+     "image": "assets/long/L10.png",
+     "stickers": [
+      {
+       "at": "1/3",
+       "side": "R",
+       "y": 360,
+       "value": "1/3 THÂN",
+       "label": "dựng thẳng đứng",
+       "target": [
+        0.5,
+        0.42
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "1,8m, ngang tầm",
+     "image": "assets/long/L11.png",
+     "stickers": [
+      {
+       "at": "1,8m",
+       "side": "L",
+       "y": 320,
+       "value": "CAO 1,8M",
+       "label": "ngang tầm mắt người",
+       "target": [
+        0.52,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Hãy tưởng tượng",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không phải để",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ ĐẾ CHẾ"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "CÁC BĂNG ĐẢNG RẮN KHÁC",
+   "hook": "TÊN KHOA HỌC NGHĨA LÀ KẺ ĂN RẮN",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy lật sang",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "từ Ophiophagus có",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Rắn thông thường",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Còn Bố Già",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Từ rắn nước",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ cần chạm",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": [
+      "ngoạm chặt"
+     ]
+    },
+    {
+     "at": "Đúng chuẩn phong",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã, thế",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hỏi rất hay",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "cơ thể của",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tuy vậy, đừng",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỰC ĐƠN ĐẾ CHẾ"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "SỰ THẬT ĐẰNG SAU LIỀU NỌC 500MG",
+   "hook": "BẺ LÁI KHOA HỌC VỀ HUYỀN THOẠI HẠ VOI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Có bao giờ",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy kiểm chứng",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "nếu xét từng",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng thứ khiến",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "200-500mg",
+     "image": "assets/long/L30.png",
+     "stickers": [
+      {
+       "at": "200-500mg",
+       "side": "L",
+       "y": 330,
+       "value": "500-1000MG",
+       "label": "lượng nọc mỗi cú táp",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Lượng nọc khổng",
+     "image": "assets/long/L31.png",
+     "stickers": [
+      {
+       "at": "20 người",
+       "side": "R",
+       "y": 360,
+       "value": "20 NGƯỜI",
+       "label": "cảnh báo liều 1 cú cắn",
+       "target": [
+        0.7,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Báo cáo tổng",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà độc",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trừ khi con",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một vết cắn",
+     "image": "assets/long/L35.png",
+     "stickers": [
+      {
+       "at": "30 phút",
+       "side": "R",
+       "y": 350,
+       "value": "30 PHÚT",
+       "label": "tốc độ khóa hô hấp",
+       "target": [
+        0.72,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài ra, trong",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "VŨ KHÍ NỌC ĐỘC"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "KIẾN TRÚC SƯ TỔ LÁ 2 TẦNG GIỮ NHIỆT",
+   "hook": "BỎ TỔ TRƯỚC KHI NỞ ĐỂ KHỎI ĂN CON",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bạn có biết",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Riêng Hoàng hậu",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cô rắn mẹ",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tầng dưới là",
+     "image": "assets/long/L41.png",
+     "stickers": [
+      {
+       "at": "20-40 quả",
+       "side": "L",
+       "y": 330,
+       "value": "40 TRỨNG",
+       "label": "trong tổ lá 2 tầng",
+       "target": [
+        0.5,
+        0.65
+       ]
+      },
+      {
+       "at": "60-90 ngày",
+       "side": "R",
+       "y": 420,
+       "value": "60-90 NGÀY",
+       "label": "nhịn ăn gác tổ",
+       "target": [
+        0.5,
+        0.35
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Còn tầng trên",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Này cháu ơi",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ông cụ hỏi",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tại sao lại",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu ở lại",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BÀ CHỦ XÂY TỔ"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "CUỘC CHẠM TRÁN VỚI LỬNG MẬT TẬP 1",
+   "hook": "KHÁNG NỌC VÀ BỎ CHẠY KHI THẤY NGƯỜI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L47.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bố Già Rừng",
+     "image": "assets/long/L48.png",
+     "stickers": [],
+     "impacts": [
+      "cú mổ"
+     ]
+    },
+    {
+     "at": "Hãy tưởng tượng",
+     "image": "assets/long/L49.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng trớ trêu",
+     "image": "assets/long/L50.png",
+     "stickers": [
+      {
+       "at": "6mm",
+       "side": "R",
+       "y": 350,
+       "value": "DA 6MM",
+       "label": "giáp cao su Lửng Mật",
+       "target": [
+        0.68,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Kể cả khi",
+     "image": "assets/long/L51.png",
+     "stickers": [
+      {
+       "at": "2 tiếng",
+       "side": "L",
+       "y": 340,
+       "value": "NGỦ 2H",
+       "label": "giải độc dậy ăn tiếp",
+       "target": [
+        0.3,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Gặp phải khách",
+     "image": "assets/long/L52.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa thế bình",
+     "image": "assets/long/L53.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thêm một hiểu",
+     "image": "assets/long/L54.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi cảm nhận",
+     "image": "assets/long/L55.png",
+     "stickers": [
+      {
+       "at": "90%",
+       "side": "R",
+       "y": 350,
+       "value": "90% TRỐN",
+       "label": "lùi lại khi gặp người",
+       "target": [
+        0.7,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Ngài chỉ dựng",
+     "image": "assets/long/L56.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "KHẮC TINH BÁO ĐỜI"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "VÌ SAO RỪNG GIÀ CẦN ÔNG TRÙM NÀY",
+   "hook": "BÀI HỌC SINH THÁI & BÓNG ĐEN TẬP 52",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L57.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sự thật sinh",
+     "image": "assets/long/L58.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "điều tiết số",
+     "image": "assets/long/L59.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết, hoạt",
+     "image": "assets/long/L60.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vậy là hồ",
+     "image": "assets/long/L61.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu vô tình",
+     "image": "assets/long/L62.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và bạn nghĩ",
+     "image": "assets/long/L63.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã, trước",
+     "image": "assets/long/L64.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một bóng đen",
+     "image": "assets/long/L65.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng điểm",
+     "image": "assets/long/L66.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bạn đoán xem",
+     "image": "assets/long/L67.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "TRẬT TỰ ĐẾ CHẾ"
+  }
+ }
+}

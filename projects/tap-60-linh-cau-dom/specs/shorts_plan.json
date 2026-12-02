@@ -1,0 +1,98 @@
+{
+ "title_lines": [
+  "BÀ TRÙM ĐỒNG CỎ:",
+  "CON ĐỰC XẾP DƯỚI CON NON?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": []
+  },
+  {
+   "at": "vệ lại có",
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Chào mừng đến",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": []
+  },
+  {
+   "at": "Ở đây, mọi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "— ngay cả",
+   "image": "assets/shorts/S03b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Khi con đực",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "cuối bảng xếp",
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Và quên định",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "R",
+     "y": 600,
+     "value": "TỰ SĂN 80%",
+     "label": "chạy 60km/h săn mồi",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "đi săn tới",
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "còn hàm răng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "1.100 PSI",
+     "side": "L",
+     "y": 620,
+     "value": "1.100 PSI",
+     "label": "nghiền nát xương trắng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "xương trắng canxi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  }
+ ]
+}

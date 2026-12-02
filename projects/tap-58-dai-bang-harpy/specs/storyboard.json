@@ -1,0 +1,508 @@
+{
+ "_doc": "Storyboard cho Tập 58: Đại Bàng Harpy — Phi Cơ Săn Khỉ (F2 Kỹ Sư Vũ Khí Amazon). Phong cách: Rainforest Bio-Aviation Blueprint.",
+ "visual_style": "tỉ lệ {AR}; phong cách Xưởng Kỹ Thuật Hàng Không Sinh Học & Thiết Kế Vũ Khí Tán Rừng Amazon (Rainforest Bio-Aviation Blueprint & Tactical Wing Ink): nét vẽ kỹ thuật sắc nét phối vàng đất đồng thau, xanh lục tán rừng nhiệt đới Amazon, sơ đồ khí động học cánh và bản vẽ cắt lớp khớp khóa vuốt; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Thiết Kế Hàng Không Sinh Học Tán Rừng Amazon (Bio-Aviation Blueprint)",
+ "characters": {
+  "HERO": "chú đại bàng Harpy hoạt hình oai vệ màu xám trắng đen với chùm mào lông vương miện dựng đứng, đeo kính phi công đồng thau trên trán và tấm thẻ thông số kỹ thuật cánh cài ở áo giáp ngực",
+  "HERO_S": "chú đại bàng Harpy hoạt hình đeo kính phi công đồng thau",
+  "NO_HERO": "KHÔNG có chú đại bàng Harpy đeo kính phi công trong cảnh này",
+  "ASSISTANT": "cô trợ lý kỹ sư hàng không sinh học đội mũ bảo hộ cầm thước kẹp đồng thau",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác cầm mô hình cánh máy bay gãi đầu hỏi",
+  "ELDER": "cụ già kiểm lâm Amazon râu trắng đeo kính tròn chỉ lên ngọn cây Kapok cao"
+ },
+ "side_characters": [
+  "ASSISTANT",
+  "NAIVE",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "MÓNG VUỐT TO HƠN",
+  "GẤU XÁM BẮC MỸ?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Xưởng thiết kế hàng không sinh học trên ngọn cây cao Amazon: bàn kỹ thuật đồng thau đặt mô hình tán rừng nhiệt đới xanh thẫm kèm bảng bản vẽ chiến đấu cơ đang mở. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Xin trân trọng",
+   "layout": "{HERO} bước ra giữa bản vẽ kỹ thuật khí động học phát sáng vàng đồng trên nền trắng tinh với mào lông dựng đứng oai phong.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đừng nhìn cái",
+   "layout": "Bàn cân hàng không: TRÁI là {HERO} chim mái khổng lồ nặng 9kg đứng cao vượt trội; PHẢI là anh chồng chim trống nhỏ nhắn chỉ nặng 4-5kg.",
+   "stickers": [
+    {
+     "at": "9kg",
+     "side": "L",
+     "y": 320,
+     "value": "MÁI 9 KG",
+     "label": "gấp đôi chim trống",
+     "target": [
+      0.38,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Cô trợ lý",
+   "layout": "BÊN TRÁI là {ASSISTANT} cầm thước kẹp tò mò; BÊN PHẢI là sơ đồ chia vai: anh chồng nhẹ bay nhanh còn chị vợ khổng lồ trấn giữ tổ cao. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thiết kế chuẩn",
+   "layout": "{HERO} chim mái nâng gọn chú con lười và chú khỉ nhện giả lập như pháo đài tải trọng nặng trong khi chim trống tiếp tế mồi nhỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và trong bản",
+   "layout": "Bảng bản vẽ 3 hệ thống vũ khí tỏa sáng xung quanh {HERO}: càng vuốt thép, đôi cánh tiêm kích và radar khuôn mặt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thậm chí cái",
+   "layout": "Bức tượng thần thoại Hy Lạp gắn đôi cánh oai nghiêm bên cạnh bản vẽ sinh học {HERO} trên ngọn cây cao.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Phóng to bộ càng đáp thủy lực: đôi chân vàng chắc nịch của {HERO} to ngang cổ tay người trưởng thành kẹp chặt thước đo kỹ thuật.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hãy đặt thước",
+   "layout": "So sánh kích thước lịch sử: TRÁI chiếc móng vuốt sau dài 13cm của {HERO} đo bằng thước kẹp; PHẢI bàn chân gấu xám Bắc Mỹ có móng ngắn hơn.",
+   "stickers": [
+    {
+     "at": "13cm",
+     "side": "L",
+     "y": 330,
+     "value": "VUỐT 13CM",
+     "label": "lớn hơn móng gấu xám",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chỉ riêng bộ",
+   "layout": "{HERO} đứng giơ đôi vuốt kỷ lục lớn nhất thế giới loài chim giữa hàng huy hiệu chứng nhận vũ khí tự nhiên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khi đặt vào",
+   "layout": "Máy đo áp lực thủy lực nổ đèn vàng rực khi cặp chân {HERO} bóp đạt mức 530 PSI tương đương hơn 50kg lực ép bẻ gãy xương.",
+   "stickers": [
+    {
+     "at": "530 PSI",
+     "side": "R",
+     "y": 330,
+     "value": "530 PSI",
+     "label": "lực bóp >50kg bẻ xương",
+     "target": [
+      0.62,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chưa hết đâu",
+   "layout": "Sơ đồ cắt lớp cơ khí ngón chân {HERO}: hệ thống gân bánh cóc khóa cứng hệt còng số tám một chiều giúp nhấc bổng vật nặng 7kg không tốn sức.",
+   "stickers": [
+    {
+     "at": "7kg",
+     "side": "L",
+     "y": 340,
+     "value": "TẢI 7 KG",
+     "label": "cơ chế khóa bánh cóc",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thật sự đáng",
+   "layout": "Bản vẽ cổ phong thổ dân Amazon tôn vinh bóng dáng uy nghi của {HERO} đậu trên vương miện tán rừng già.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và điểm an",
+   "layout": "Lớp vảy da sừng dày cộp bọc quanh ống chân {HERO} như tấm khiên chống đạn chặn đứng móng vuốt con lười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Các kỹ sư giải",
+   "layout": "Mô phỏng kìm cộng lực thủy lực giữ chặt khúc gỗ khi bay qua luồng gió giật mạnh giữa hai đỉnh cây.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "BÊN TRÁI là {NAIVE} cầm mô hình máy bay thắc mắc; BÊN PHẢI thước đo sải cánh 2m của {HERO} kèm chữ 'NGẮN' khiến anh bạn ngơ ngác.",
+   "stickers": [
+    {
+     "at": "2m",
+     "side": "R",
+     "y": 320,
+     "value": "CÁNH 2M",
+     "label": "gọn để lạng giữa cây",
+     "target": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Câu hỏi chuẩn",
+   "layout": "Bảng so sánh khí động học: chim biển cánh dài 3-4m trượt nhẹ trên sóng, đối lập với thân hình 9kg nặng của {HERO} cần sải cánh cơ động.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhưng giữa khu",
+   "layout": "Ẩn dụ hài hước: chiếc xe buýt cánh dài bị kẹt cứng và gạch dấu X đỏ giữa các thân cây cổ thụ Amazon chằng chịt dây leo. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Vì thế kỹ",
+   "layout": "Bản thiết kế đôi cánh 2m bản RỘNG và chiếc đuôi dài của {HERO} vẽ đầy các đường luồng gió điều hướng phản lực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhờ cấu trúc",
+   "layout": "{HERO} đeo kính phi công lao slalom cực gắt lượn qua khe hẹp giữa các thân cây với đồng hồ đo tốc độ 80km/h sáng rực.",
+   "stickers": [
+    {
+     "at": "80km/h",
+     "side": "L",
+     "y": 330,
+     "value": "80 KM/H",
+     "label": "tiêm kích luồn tán cây",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thậm chí nó",
+   "layout": "{HERO} phanh gấp giữa không trung xoay 90 độ vồ lấy chú con lười hoạt hình bám thân cây theo phương thẳng đứng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chưa dừng lại",
+   "layout": "Bộ lông đuôi sọc đen trắng của {HERO} bẻ góc như cánh lái phản lực tránh sát thân cây cổ thụ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Không phải ngẫu",
+   "layout": "Chia đôi: đồng cỏ lượn thẳng bị gạch dấu X, tán rừng rậm đánh dấu tích xanh dành cho chiến đấu cơ {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Kính lúp kỹ thuật soi thẳng lên phần đầu của {HERO} phát tín hiệu radar bí mật giữa nền trắng xưởng thiết kế.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khi quan sát",
+   "layout": "Cận cảnh chính diện khuôn mặt {HERO}: hai vòng lông má xòe tròn đều đặn có thể cụp mở giống hệt chiếc đĩa mặt loài cú mèo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Đó thực chất",
+   "layout": "Sơ đồ sóng âm thanh vẽ vòng cung từ tiếng sột soạt lá cây hội tụ thẳng vào chảo ăng-ten mặt lông dẫn tới hai lỗ tai {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Kết hợp cùng",
+   "layout": "{HERO} đậu im như tượng đồng trên cành cao chờ đợi trước khi tung cú bổ nhào lặng thinh không tạo tiếng rít gió.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa kể chiếc",
+   "layout": "Cận cảnh mào lông đỉnh đầu của {HERO} dựng xòe rực rỡ biểu cảm cảnh giới lãnh thổ đối lập với trạng thái cụp gọn khi rình mồi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trong hồ sơ",
+   "layout": "Bảng thực đơn Amazon của {HERO}: hình minh họa chú lười ba ngón, khỉ nhện đuôi dài và chú nhím cây đầy gai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thú vị hơn nữa",
+   "layout": "Cặp bài trùng radar âm thanh tai thính và mắt sắc nét hoạt động song song dưới tầng tán lá rừng rậm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Những chú con",
+   "layout": "Chú con lười mặc áo rêu xanh cố nấp sau cành cây nhưng làm gãy cành khô bị chảo ăng-ten {HERO} tóm tọa độ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "BÊN TRÁI là {ELDER} chỉ tay lên ngọn cây Kapok cao ngất trời; BÊN PHẢI biểu tượng gia đình chim nhỏ đang đếm lịch năm. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Dạ hoàn toàn",
+   "layout": "Phòng kỹ thuật hiện thẻ báo bảo trì đặc biệt của {HERO}: cần đầu tư nguồn lực khổng lồ để hoàn thiện một phi công trẻ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thay vì đẻ",
+   "layout": "Cảnh chiếc tổ rộng 2m dệt bằng hàng trăm cành khô đặt chót vót trên ngọn cây Kapok cổ thụ cao vượt tán rừng Amazon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Dù có khi",
+   "layout": "Tổ ấm của {HERO} mẹ ân cần che chở DUY NHẤT 1 chú chim non bông xù trắng cùng tờ lịch chu kỳ 2-3 năm.",
+   "stickers": [
+    {
+     "at": "2-3 năm",
+     "side": "R",
+     "y": 330,
+     "value": "2-3 NĂM",
+     "label": "chỉ nuôi 1 con non",
+     "target": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngay cả khi",
+   "layout": "Chú phi công nhí đã mọc đủ lông bay vẫn được {HERO} bố mẹ mớm thức ăn suốt 10-12 tháng tập bay qua các tán cây.",
+   "stickers": [
+    {
+     "at": "12 tháng",
+     "side": "L",
+     "y": 340,
+     "value": "12 THÁNG",
+     "label": "tiếp tế tập bay",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chính vì chu",
+   "layout": "Thông điệp bảo tồn cây cổ thụ Amazon: bảo vệ cây Kapok vững chãi giúp gia đình {HERO} giữ trọn bệ phóng cho thế hệ mai sau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Không dừng lại",
+   "layout": "{HERO} bố mẹ cùng tha những nhành lá tươi có mùi thơm đặt lên chiếc tổ cổ thụ chung thủy qua hàng thập kỷ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hiện nay nhiều",
+   "layout": "Các nhà khoa học gắn chíp GPS nhẹ và đặt máy quay năng lượng mặt trời bảo vệ cây tổ của {HERO} ở Amazon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Tổng kết bản vẽ kỹ thuật hoàn mỹ của {HERO} tỏa hào quang giữa bốn huy hiệu: vuốt 13cm, lực 530 PSI, cánh 80km/h và chảo radar.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Theo bạn",
+   "layout": "Đấu trường giả tưởng trong tán rừng rậm Amazon giữa {HERO} và đại bàng đầu trắng cùng dấu hỏi bình luận lơ lửng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "KHOAN ĐÃ! Búa",
+   "layout": "Cảnh teaser Tập 59 cực kỳ bí ẩn: giữa bục vành móng ngựa tòa án hiện lên BÓNG ĐEN sặc sỡ có đôi mắt lồi như tháp pháo xoay và đuôi cuộn tròn trên cành cây kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bị cáo bí",
+   "layout": "Cảnh teaser Tập 59: BÓNG ĐEN phóng chiếc lưỡi lò xo siêu dài trong 1/100 giây và dưới lớp da hiện các chấm tinh thể nano đổi màu nói chuyện kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "Cận cảnh đôi móng vuốt sau dài tới 13cm của {HERO} đo kẹp cạnh chân gấu xám Bắc Mỹ khiến ai nấy kinh ngạc.",
+   "stickers": [
+    {
+     "at": "13cm",
+     "side": "L",
+     "y": 580,
+     "value": "VUỐT 13CM",
+     "label": "to hơn móng gấu xám",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "và nó dùng",
+   "layout": "{HERO} xòe đôi vuốt thép giơ lên trên ngọn cây cao nơi chú khỉ và con lười đang bám cành lo lắng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Quái kiệt bầu",
+   "layout": "{HERO} chim cái nặng 9kg đeo kính phi công oai vệ sải cánh trên bản vẽ kỹ thuật tán rừng rậm Amazon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Lực bóp từ",
+   "layout": "Máy đo áp lực chớp sáng chỉ số 530 PSI với khóa bánh cóc gân chân bóp nát xương con mồi.",
+   "stickers": [
+    {
+     "at": "530 PSI",
+     "side": "R",
+     "y": 600,
+     "value": "530 PSI",
+     "label": "lực bóp khóa bánh cóc",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "bay xuyên rừng",
+   "layout": "{HERO} kẹp gọn con mồi dưới càng khóa tự động bay lướt êm ru qua ngọn cây cao Amazon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Đặc biệt, đôi",
+   "layout": "{HERO} lạng lách slalom cực nhanh ở tốc độ 80km/h với đôi cánh 2m bản rộng giữa các thân cây chằng chịt.",
+   "stickers": [
+    {
+     "at": "80km/h",
+     "side": "L",
+     "y": 620,
+     "value": "80 KM/H",
+     "label": "cánh 2m luồn tán rừng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "cùng vòng lông",
+   "layout": "Sơ đồ khuôn mặt đĩa lông của {HERO} thu sóng âm thanh như chảo ăng-ten định vị tiếng động giữa tán lá.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là phi",
+   "layout": "{HERO} giơ ngón cánh chào đầy tự hào trên bản thiết kế chiến đấu cơ hoàn chỉnh, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

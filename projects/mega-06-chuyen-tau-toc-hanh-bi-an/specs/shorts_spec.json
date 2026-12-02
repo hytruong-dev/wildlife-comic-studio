@@ -1,0 +1,451 @@
+{
+ "episode": "mega-06-chuyen-tau-toc-hanh-bi-an",
+ "title_lines": [
+  "CHUYẾN TÀU XUYÊN ĐÊM",
+  "10 TOA BÍ ẨN TẬP 51-60"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 52.94,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/mega-06-chuyen-tau-toc-hanh-bi-an_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  8.13,
+  10.83,
+  15.45,
+  20.67,
+  26.41,
+  30.49,
+  33.81,
+  39.17,
+  42.53,
+  46.91,
+  50.31
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.0,
+     "text": "Nửa đêm trên"
+    },
+    {
+     "t": 0.84,
+     "text": "chuyến tàu Hoang"
+    },
+    {
+     "t": 1.48,
+     "text": "Dã Express!"
+    },
+    {
+     "t": 2.44,
+     "text": "Đèn vụt tắt"
+    },
+    {
+     "t": 2.94,
+     "text": "trong đường hầm"
+    },
+    {
+     "t": 3.56,
+     "text": "và Viên Ngọc"
+    },
+    {
+     "t": 4.18,
+     "text": "Tiến Hóa"
+    },
+    {
+     "t": 4.88,
+     "text": "bỗng dưng biến"
+    },
+    {
+     "t": 5.3,
+     "text": "mất không dấu vết!"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 6.33,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 6.58,
+     "text": "Trên tàu nhốt"
+    },
+    {
+     "t": 7.2,
+     "text": "chung 10 hành"
+    },
+    {
+     "t": 7.8,
+     "text": "khách nguy hiểm"
+    },
+    {
+     "t": 8.3,
+     "text": "nhất hành tinh!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 9.03,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 9.28,
+     "text": "Ngài Rắn Hổ"
+    },
+    {
+     "t": 9.86,
+     "text": "Mang Chúa gầm"
+    },
+    {
+     "t": 10.54,
+     "text": "gừ tần số"
+    },
+    {
+     "t": 11.1,
+     "text": "thấp dưới 2.500"
+    },
+    {
+     "t": 12.147,
+     "text": "Hz bằng túi"
+    },
+    {
+     "t": 13.06,
+     "text": "khí phổi!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 13.65,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 13.9,
+     "text": "Cá Sấu Nước"
+    },
+    {
+     "t": 14.28,
+     "text": "Mặn nằm ngủ"
+    },
+    {
+     "t": 14.88,
+     "text": "1/2 bộ não,"
+    },
+    {
+     "t": 16.0,
+     "text": "mắt trái mở"
+    },
+    {
+     "t": 16.58,
+     "text": "trừng trừng canh"
+    },
+    {
+     "t": 17.26,
+     "text": "cửa với dòng"
+    },
+    {
+     "t": 17.86,
+     "text": "máu kháng khuẩn"
+    },
+    {
+     "t": 18.58,
+     "text": "siêu hạng!"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 18.87,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 19.12,
+     "text": "Cá Voi Xanh"
+    },
+    {
+     "t": 19.98,
+     "text": "nặng trăm tấn"
+    },
+    {
+     "t": 20.46,
+     "text": "giấu cuốn nhật"
+    },
+    {
+     "t": 21.04,
+     "text": "ký stress lịch"
+    },
+    {
+     "t": 21.66,
+     "text": "sử ngay trong"
+    },
+    {
+     "t": 22.18,
+     "text": "nút sáp tai"
+    },
+    {
+     "t": 22.76,
+     "text": "và bơm oxy"
+    },
+    {
+     "t": 23.66,
+     "text": "nuôi cả đại dương!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 24.61,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 24.86,
+     "text": "Rồng Komodo mặc"
+    },
+    {
+     "t": 25.78,
+     "text": "sẵn áo giáp"
+    },
+    {
+     "t": 26.46,
+     "text": "xích xương dưới"
+    },
+    {
+     "t": 27.06,
+     "text": "da chỉ ăn"
+    },
+    {
+     "t": 27.58,
+     "text": "12 bữa mỗi 5,"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 28.69,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 28.94,
+     "text": "còn Megalodon sống"
+    },
+    {
+     "t": 29.9,
+     "text": "thọ tới 100"
+    },
+    {
+     "t": 30.5,
+     "text": "5 từ cuộc"
+    },
+    {
+     "t": 31.06,
+     "text": "chiến trong bụng mẹ!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 32.01,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 32.26,
+     "text": "Cá Mập Trắng"
+    },
+    {
+     "t": 32.74,
+     "text": "dò nhịp tim"
+    },
+    {
+     "t": 33.3,
+     "text": "con mồi ở"
+    },
+    {
+     "t": 33.9,
+     "text": "ngưỡng 1 phần"
+    },
+    {
+     "t": 34.38,
+     "text": "tỷ vôn,"
+    },
+    {
+     "t": 34.98,
+     "text": "Đại Bàng Harpy"
+    },
+    {
+     "t": 35.54,
+     "text": "sở hữu cơ"
+    },
+    {
+     "t": 36.14,
+     "text": "ngực 30%"
+    },
+    {
+     "t": 37.06,
+     "text": "bay thẳng"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 37.37,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 37.42,
+     "text": "đứng! Tắc Kè"
+    },
+    {
+     "t": 38.4,
+     "text": "Hoa phát sáng"
+    },
+    {
+     "t": 38.96,
+     "text": "huỳnh quang xanh"
+    },
+    {
+     "t": 39.52,
+     "text": "lam dưới tia"
+    },
+    {
+     "t": 40.16,
+     "text": "cực tím,"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 40.73,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S10.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 40.98,
+     "text": "Linh Cẩu Đốm"
+    },
+    {
+     "t": 41.48,
+     "text": "giải đố đồng"
+    },
+    {
+     "t": 42.02,
+     "text": "đội nhanh hơn"
+    },
+    {
+     "t": 42.62,
+     "text": "cả tinh tinh,"
+    },
+    {
+     "t": 43.56,
+     "text": "còn Tê Tê"
+    },
+    {
+     "t": 44.16,
+     "text": "giấu lưỡi tận"
+    },
+    {
+     "t": 44.76,
+     "text": "xương ức!"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start_s": 45.11,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S11.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 45.36,
+     "text": "Ai là kẻ"
+    },
+    {
+     "t": 45.8,
+     "text": "đã đập vỡ"
+    },
+    {
+     "t": 46.3,
+     "text": "tủ kính trong"
+    },
+    {
+     "t": 46.88,
+     "text": "30 giây bóng"
+    },
+    {
+     "t": 47.6,
+     "text": "tối kinh hoàng đó?!"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start_s": 48.51,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S12.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 48.76,
+     "text": "Bấm ngay vào"
+    },
+    {
+     "t": 49.4,
+     "text": "video dài để"
+    },
+    {
+     "t": 50.1,
+     "text": "cùng Thám Tử"
+    },
+    {
+     "t": 50.64,
+     "text": "Cổ Điển phá"
+    },
+    {
+     "t": 51.22,
+     "text": "án trên chuyến"
+    },
+    {
+     "t": 51.82,
+     "text": "tàu xuyên đêm"
+    },
+    {
+     "t": 52.4,
+     "text": "này nhé!"
+    }
+   ]
+  }
+ ]
+}

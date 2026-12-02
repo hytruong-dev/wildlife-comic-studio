@@ -1,0 +1,692 @@
+{
+ "episode": "tap-55-ca-map-megalodon",
+ "words": "audio/long_words_fixed.json",
+ "n_chapters": 6,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "intro": "assets/branding/intro_ve_chuyen_hoang_da.mp4",
+ "outro": "assets/branding/outro_ve_chuyen_hoang_da.mp4",
+ "intro_mode": "full_first",
+ "output": "renders/tap-55-ca-map-megalodon_long.mp4",
+ "scenes": [
+  {
+   "id": "scene01",
+   "voice": "audio/scene01.wav",
+   "duration_s": 72.407,
+   "chapter_no": 1,
+   "badge": "PHÁP Y HÓA THẠCH",
+   "header_image": "assets/banners/chapter_01.png",
+   "title": "MỞ HỒ SƠ PHÁP Y ĐẠI DƯƠNG CỔ ĐẠI",
+   "card_hook": "CHIẾC RĂNG TO BẰNG CẢ BÀN TAY",
+   "chapter_card": false,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene01_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L01.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b02",
+     "start_s": 8.62,
+     "image": "assets/long/L02.png",
+     "entrance": "draw_fast",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b03",
+     "start_s": 13.49,
+     "image": "assets/long/L03.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b04",
+     "start_s": 21.35,
+     "image": "assets/long/L04.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b05",
+     "start_s": 28.75,
+     "image": "assets/long/L05.png",
+     "entrance": "draw_fast",
+     "stickers": [
+      {
+       "t": 29.37,
+       "side": "L",
+       "y": 320,
+       "value": "50-60 TẤN",
+       "label": "bằng 10 con voi",
+       "target": [
+        0.35,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b06",
+     "start_s": 33.41,
+     "image": "assets/long/L06.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 38.87,
+       "side": "R",
+       "y": 340,
+       "value": "180.000 N",
+       "label": "cắn đứt đôi cá voi",
+       "target": [
+        0.62,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b07",
+     "start_s": 43.03,
+     "image": "assets/long/L07.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 47.1,
+       "side": "R",
+       "y": 330,
+       "value": "3,6 TRIỆU",
+       "label": "biến mất bí ẩn",
+       "target": [
+        0.68,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b08",
+     "start_s": 51.71,
+     "image": "assets/long/L08.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b09",
+     "start_s": 61.18,
+     "image": "assets/long/L09.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene02",
+   "voice": "audio/scene02.wav",
+   "duration_s": 100.068,
+   "chapter_no": 2,
+   "badge": "THỬ THÁCH CẤP 1",
+   "header_image": "assets/banners/chapter_02.png",
+   "title": "GIẢI MÃ HÀM RĂNG 18CM",
+   "card_hook": "SO SÁNH RĂNG MEGALODON VS CÁ MẬP TRẮNG",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene02_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L10.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 14.42,
+       "side": "R",
+       "y": 330,
+       "value": "DÀI 18CM",
+       "label": "gấp 3 cá mập trắng",
+       "target": [
+        0.65,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b02",
+     "start_s": 8.42,
+     "image": "assets/long/L10.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b03",
+     "start_s": 17.59,
+     "image": "assets/long/L11.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b04",
+     "start_s": 26.18,
+     "image": "assets/long/L12.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b05",
+     "start_s": 38.35,
+     "image": "assets/long/L13.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b06",
+     "start_s": 50.77,
+     "image": "assets/long/L14.png",
+     "entrance": "draw_fast",
+     "stickers": [
+      {
+       "t": 51.07,
+       "side": "L",
+       "y": 330,
+       "value": "40K RĂNG",
+       "label": "thay mới suốt cuộc đời",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b07",
+     "start_s": 52.89,
+     "image": "assets/long/L15.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 59.39,
+       "side": "L",
+       "y": 350,
+       "value": "100K CALO",
+       "label": "nửa tấn thịt mỗi ngày",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b08",
+     "start_s": 63.81,
+     "image": "assets/long/L16.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b09",
+     "start_s": 77.5,
+     "image": "assets/long/L17.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b10",
+     "start_s": 88.56,
+     "image": "assets/long/L17.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene03",
+   "voice": "audio/scene03.wav",
+   "duration_s": 103.244,
+   "chapter_no": 3,
+   "badge": "THỬ THÁCH CẤP 2",
+   "header_image": "assets/banners/chapter_03.png",
+   "title": "BÍ MẬT CƠ THỂ ẤM HƠN NƯỚC BIỂN",
+   "card_hook": "ĐIỂM YẾU TỪ CHÍNH CỖ MÁY SƯỞI ẤM",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene03_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L18.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 3.42,
+       "side": "L",
+       "y": 330,
+       "value": "NĂM 2023",
+       "label": "đo đồng vị men răng",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b02",
+     "start_s": 11.06,
+     "image": "assets/long/L19.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b03",
+     "start_s": 20.83,
+     "image": "assets/long/L20.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 24.07,
+       "side": "R",
+       "y": 330,
+       "value": "ẤM +7°C",
+       "label": "sinh vật máu ấm vùng",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b04",
+     "start_s": 33.37,
+     "image": "assets/long/L21.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b05",
+     "start_s": 39.99,
+     "image": "assets/long/L22.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b06",
+     "start_s": 49.4,
+     "image": "assets/long/L23.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b07",
+     "start_s": 60.57,
+     "image": "assets/long/L24.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 69.73,
+       "side": "R",
+       "y": 330,
+       "value": "CON NON 2M",
+       "label": "bằng cả người lớn",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b08",
+     "start_s": 71.98,
+     "image": "assets/long/L25.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b09",
+     "start_s": 79.58,
+     "image": "assets/long/L25.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b10",
+     "start_s": 87.08,
+     "image": "assets/long/L26.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b11",
+     "start_s": 96.02,
+     "image": "assets/long/L27.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene04",
+   "voice": "audio/scene04.wav",
+   "duration_s": 94.151,
+   "chapter_no": 4,
+   "badge": "THỬ THÁCH CẤP 3",
+   "header_image": "assets/banners/chapter_04.png",
+   "title": "ĐẤU TAY ĐÔI TỔ TIÊN CÁ MẬP TRẮNG",
+   "card_hook": "PHÁT HIỆN ĐỒNG VỊ KẼM NĂM 2022",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene04_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L28.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 3.02,
+       "side": "L",
+       "y": 330,
+       "value": "KẼM 2022",
+       "label": "soi bậc dinh dưỡng",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b02",
+     "start_s": 8.77,
+     "image": "assets/long/L29.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b03",
+     "start_s": 17.1,
+     "image": "assets/long/L30.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b04",
+     "start_s": 24.5,
+     "image": "assets/long/L31.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 26.5,
+       "side": "R",
+       "y": 340,
+       "value": "2T VS 60T",
+       "label": "tranh cùng nguồn mồi",
+       "target": [
+        0.68,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b05",
+     "start_s": 34.68,
+     "image": "assets/long/L32.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b06",
+     "start_s": 47.03,
+     "image": "assets/long/L33.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b07",
+     "start_s": 55.83,
+     "image": "assets/long/L34.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b08",
+     "start_s": 63.23,
+     "image": "assets/long/L34.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b09",
+     "start_s": 71.23,
+     "image": "assets/long/L35.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b10",
+     "start_s": 82.36,
+     "image": "assets/long/L35.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene05",
+   "voice": "audio/scene05.wav",
+   "duration_s": 88.716,
+   "chapter_no": 5,
+   "badge": "THỬ THÁCH CẤP 4",
+   "header_image": "assets/banners/chapter_05.png",
+   "title": "SỰ THẬT RÃNH MARIANA & LIVYATAN",
+   "card_hook": "VÌ SAO KHÔNG THỂ TRỐN DƯỚI BIỂN SÂU",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene05_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L36.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b02",
+     "start_s": 7.92,
+     "image": "assets/long/L37.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b03",
+     "start_s": 14.72,
+     "image": "assets/long/L37.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b04",
+     "start_s": 22.13,
+     "image": "assets/long/L38.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b05",
+     "start_s": 29.01,
+     "image": "assets/long/L38.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b06",
+     "start_s": 36.43,
+     "image": "assets/long/L39.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 46.98,
+       "side": "R",
+       "y": 340,
+       "value": "RĂNG 36CM",
+       "label": "địch thủ Livyatan",
+       "target": [
+        0.68,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b07",
+     "start_s": 50.58,
+     "image": "assets/long/L40.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b08",
+     "start_s": 63.26,
+     "image": "assets/long/L41.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 71.56,
+       "side": "L",
+       "y": 330,
+       "value": "VÂY ~2M",
+       "label": "cao ngang người lớn",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b09",
+     "start_s": 76.86,
+     "image": "assets/long/L42.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene06",
+   "voice": "audio/scene06.wav",
+   "duration_s": 58.685,
+   "chapter_no": 6,
+   "badge": "CẤP ĐỘ TỐI THƯỢNG",
+   "header_image": "assets/banners/chapter_06.png",
+   "title": "BÀI HỌC TUYỆT CHỦNG & BÓNG ĐEN TẬP 56",
+   "card_hook": "BÓNG ĐEN VẢY MÓNG TAY TẬP 56",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene06_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L43.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b02",
+     "start_s": 9.04,
+     "image": "assets/long/L43.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b03",
+     "start_s": 18.95,
+     "image": "assets/long/L44.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b04",
+     "start_s": 25.47,
+     "image": "assets/long/L45.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b05",
+     "start_s": 34.95,
+     "image": "assets/long/L45.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b06",
+     "start_s": 45.18,
+     "image": "assets/long/L46.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  }
+ ]
+}

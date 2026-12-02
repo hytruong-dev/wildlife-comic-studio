@@ -1,0 +1,477 @@
+{
+ "_doc": "Storyboard cho Tập 56: Tê Tê — Đặc Vụ Giáp Vảy (F4 Phóng Viên 24h Cúc Phương). Phong cách: Nocturnal 24h Field Report.",
+ "visual_style": "tỉ lệ {AR}; phong cách Bản Tin Hiện Trường Đêm Rừng Cúc Phương & Kính Hồng Ngoại 24h (Nocturnal Wildlife 24h Field Report & Keratin Armor Ink): nét vẽ minh họa báo chí điều tra sắc bén kết hợp tông xanh rêu đêm rừng Cúc Phương, ánh đèn pin hổ phách, ống kính máy quay 24h và hiển thị kính hồng ngoại xanh lá; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Bản Tin Đêm Hiện Trường 24h & Kính Hồng Ngoại Cúc Phương (Nocturnal 24h Report)",
+ "characters": {
+  "HERO": "chú tê tê hoạt hình dễ thương mặc áo gile phóng viên rừng xanh và đeo chiếc đèn pin vàng nhỏ trên trán, lớp giáp vảy nâu bóng xếp lớp khít nhau, chiếc đuôi dày cân bằng",
+  "HERO_S": "chú tê tê mặc gile phóng viên rừng và đèn pin vàng trên trán",
+  "NO_HERO": "KHÔNG có chú tê tê mặc gile phóng viên trong cảnh này",
+  "REPORTER": "anh phóng viên hiện trường đội nón tai bèo đeo ba lô cầm micro và máy quay đêm 24h",
+  "KID": "bé con hoạt hình đội mũ thám hiểm cầm ống nhòm tròn mắt tò mò",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội đèn pin soi kính lúp lên tổ kiến hỏi",
+  "ASSISTANT": "cô trợ lý phòng xét nghiệm hóa sinh mặc áo blouse cầm giũa móng tay và bảng phân tích keratin",
+  "ELDER": "cụ già kiểm lâm râu trắng đội mũ bảo hộ rừng xanh kể chuyện bảo tồn"
+ },
+ "side_characters": [
+  "REPORTER",
+  "KID",
+  "NAIVE",
+  "ASSISTANT",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "VẢY TRIỆU ĐÔ GIỐNG HỆT",
+  "MÓNG TAY BẠN?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Khung cảnh bản tin đêm 0 giờ tại cổng Vườn Quốc gia Cúc Phương Việt Nam: {REPORTER} cầm micro phỏng vấn cạnh đèn pin hồng ngoại và camera phát sáng xanh ngọc. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "24 giờ",
+     "side": "L",
+     "y": 320,
+     "value": "LIVE 00:00",
+     "label": "bản tin đêm Cúc Phương",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nhìn qua màn",
+   "layout": "Qua khung kính ngắm hồng ngoại xanh lục: {HERO} xuất hiện với dáng đi bằng hai chân sau lắc lư giống hệt một chú khủng long bạo chúa tí hon đáng yêu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Xin trân trọng",
+   "layout": "{HERO} đứng thẳng oai vệ trên thảm lá rừng giữa ánh đèn rọi sân khấu, giơ ngón tay chào máy quay 24h.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nếu nhìn lướt",
+   "layout": "Bảng phân loại sinh học so sánh: thằn lằn và cá sấu bị gạch X đỏ, khẳng định {HERO} thuộc lớp ĐỘNG VẬT CÓ VÚ duy nhất mặc áo giáp vảy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trên thế giới",
+   "layout": "Bản đồ phân bố 8 loài tê tê châu Á - châu Phi làm nổi bật 2 loài quý ở Việt Nam kèm cân đo bộ giáp nặng 20% cơ thể {HERO}.",
+   "stickers": [
+    {
+     "at": "20%",
+     "side": "R",
+     "y": 330,
+     "value": "GIÁP 20%",
+     "label": "8 loài tê tê thế giới",
+     "target": [
+      0.62,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Anh phóng viên",
+   "layout": "BÊN TRÁI {KID} tò mò chỉ tay; BÊN PHẢI {HERO} bước bằng hai chân sau tay chắp trước ngực như chú khủng long mi-ni ngộ nghĩnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Bé con tinh",
+   "layout": "Sơ đồ trọng tâm cơ thể của {HERO}: chiếc đuôi dày nâng đối trọng giữ cân bằng trong khi hai chân trước co lên giữ bộ móng đào bới sắc bén.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nhưng xót xa",
+   "layout": "Cảnh xót xa trong ánh đèn pin buồn: hình bóng {HERO} đứng cạnh biểu đồ cảnh báo đỏ loài thú bị buôn lậu số 1 hành tinh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Đồng hồ chỉ 2 giờ sáng: {HERO} vung cặp móng vuốt trước sắc như xà beng đào tung ụ đất tổ mối khổng lồ trong ánh đèn pin hổ phách.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khi khoang tổ",
+   "layout": "Khoang tổ mối nứt toác phun ra hàng vạn chú kiến mối hoạt hình tí hon nhốn nháo tràn lên mặt đất trước ống kính camera đêm. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hãy nhìn chiếc",
+   "layout": "Cận cảnh chiếc LƯỠI dính dài tới 40cm của {HERO} phóng vọt ra khỏi khuôn miệng hoàn toàn KHÔNG có răng như dây thun siêu dài.",
+   "stickers": [
+    {
+     "at": "40cm",
+     "side": "L",
+     "y": 330,
+     "value": "LƯỠI 40CM",
+     "label": "dài hơn cả thân mình",
+     "target": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khoan đã! Cả",
+   "layout": "Hình chụp X-quang giải phẫu trong suốt của {HERO}: đường ống gốc lưỡi chạy ngược xuyên qua khoang ngực xuống neo tận gần xương ức và xương chậu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Bọc đầy chất",
+   "layout": "Thống kê bữa tiệc khổng lồ của {HERO}: chiếc lưỡi nhầy thò thụt cuốn sạch đĩa 200.000 kiến mối mỗi đêm và 70 triệu con mỗi năm.",
+   "stickers": [
+    {
+     "at": "70 triệu",
+     "side": "R",
+     "y": 340,
+     "value": "70 TRIỆU",
+     "label": "kiến mối ăn mỗi năm",
+     "target": [
+      0.65,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ủa anh phóng",
+   "layout": "BÊN TRÁI {NAIVE} soi kính lúp lên bầy kiến bò; BÊN PHẢI mô hình cái đầu {HERO} giơ dấu hỏi chấm khi bầy kiến tiến sát mắt tai mũi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Câu hỏi cực",
+   "layout": "Chế độ khóa van sinh học của {HERO}: đôi mí mắt dày như da sập xuống và hai van cơ ở lỗ tai lỗ mũi khép chặt kín mít chặn đứng kiến bò.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Còn nếu vài",
+   "layout": "{HERO} ép sát từng lớp vảy cứng khít lại rồi lắc nhẹ người đánh bật mấy chú kiến lì lợm bay văng xuống đất.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và bí mật",
+   "layout": "Phim X-quang dạ dày nghiền cơ học của {HERO}: bên trong bụng có lớp gai sừng cứng cùng những viên sỏi nhỏ đang nghiền nát xác côn trùng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Báo động 6 giờ sáng: bóng đen một chú sư tử hoặc báo rừng to lớn rình mò áp sát phía sau {HERO} dưới rặng cây tối.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Không chạy trốn",
+   "layout": "{HERO} lập tức thu đầu rụt đuôi cuộn tròn thành một QUẢ BÓNG GIÁP THÉP kín bưng hoàn hảo nằm giữa đất rừng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Tin nổi không",
+   "layout": "Cảnh hài hước: chú sư tử hoạt hình hả miệng cắn thử quả bóng giáp {HERO} nhưng hàm răng bị trượt văng ra lắc đầu chào thua.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chưa hết đâu",
+   "layout": "Phóng đại kính lúp vào mép dưới từng chiếc vảy của {HERO}: các cạnh vảy sắc lẹm lóe tia sáng thép hệt hàng trăm lưỡi dao cạo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi gặp nguy",
+   "layout": "{HERO} xoay nhẹ cơ bắp khiến cạnh vảy sắc khứa thẳng vào chiếc mũi của kẻ săn mồi làm gã to xác giật lùi hốt hoảng bỏ chạy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngoài lớp áo",
+   "layout": "Cảnh hài hước: {HERO} giơ bảng cảnh báo khí độc xanh lá xịt luồng mùi hôi dưới gốc đuôi khiến kẻ rượt đuổi bịt mũi chạy thục mạng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thậm chí nhờ",
+   "layout": "{HERO} dùng chiếc mũi nhạy bén đánh dấu bản đồ hương thơm dọc gốc cây rừng đêm tạo mạng liên lạc thầm lặng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ấy thế mà",
+   "layout": "Sự tương phản đau lòng: quả bóng cuộn tròn thắng được sư tử nhưng lại nằm gọn lỏn trước chiếc bao tải tối màu của kẻ săn trộm. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Bản tin 12 giờ trưa tại phòng xét nghiệm hóa sinh: hai đĩa cân lớn đặt chiếc vảy tê tê cạnh ống nghiệm phân tích phân tử. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trên thị trường",
+   "layout": "Tin đồn chợ đen bị phóng đại thành bảng giá ảo hàng chục triệu đồng với chữ 'thần dược' giả bị kính lúp phóng viên gạch chéo đỏ X. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cô trợ lý",
+   "layout": "BÊN TRÁI là {REPORTER} đặt câu hỏi; BÊN PHẢI là {ASSISTANT} mặc blouse giơ kết quả máy quang phổ phân tử sáng rực. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Có ngay rồi",
+   "layout": "Cú bẻ lái khoa học hài hước ở GIỮA: kết quả cho thấy vảy của {HERO} cấu tạo 100% từ chất KERATIN giống hệt sợi tóc và MÓNG TAY người!",
+   "stickers": [
+    {
+     "at": "KERATIN",
+     "side": "L",
+     "y": 330,
+     "value": "100% SỪNG",
+     "label": "y hệt móng tay người",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Quý vị không",
+   "layout": "So sánh hài hước trên bàn cân: TRÁI là đĩa vảy tê tê giá đắt bị gạch X; PHẢI là chiếc kềm bấm móng tay và ngón tay người cười ngặt nghẽo. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hơn thế nữa",
+   "layout": "Cuốn sách y học chính thống gạch bỏ hình vảy sừng và đóng mộc đỏ cảnh báo mầm bệnh từ buôn bán động vật hoang dã. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nếu so với",
+   "layout": "{HERO} miệt mài diệt sạch 70 triệu con mối giúp bảo vệ tán rừng xanh tốt khỏe mạnh gấp ngàn lần giá trị giả tạo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa kể việc",
+   "layout": "{HERO} đội mũ công nhân đào đất tơi xốp đưa oxy xuống tầng rễ làm hàng cây rừng nở hoa xanh mướt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Hoàng hôn 18 giờ ấm áp tại Trạm Cứu hộ Động vật Hoang dã Vườn Quốc gia Cúc Phương Việt Nam tràn ngập màu xanh bình yên. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khi vừa mới",
+   "layout": "Bé {HERO} sơ sinh bé tí teo nằm ngoan ngoãn với bộ vảy trắng hồng mềm mịn như cao su non trước khi cứng cáp dần.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nhìn lên phần",
+   "layout": "Khoảnh khắc cực dễ thương: chú tê tê con bám chặt hai tay nhỏ lên gốc đuôi rộng của tê tê mẹ {HERO} đi chuyến xe buýt đêm xuyên rừng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Này phóng viên",
+   "layout": "BÊN TRÁI là {ELDER} đội mũ kiểm lâm ân cần hỏi; BÊN PHẢI là lịch năm chỉ có đúng 1 bông hoa tượng trưng 1 năm đẻ 1 con. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "một bé con",
+     "side": "R",
+     "y": 330,
+     "value": "1 CON/NĂM",
+     "label": "sinh sản cực kỳ chậm",
+     "target": [
+      0.65,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chính vì tốc",
+   "layout": "Đồng hồ cát biểu thị mấy chục năm dài đằng đẵng mới phục hồi nổi quần thể {HERO} nếu bị suy giảm vì stress nuôi nhốt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thật đáng tự",
+   "layout": "Các bác sĩ thú y và kiểm lâm Cúc Phương Việt Nam mở lồng cứu hộ thả nhiều chú {HERO} khỏe mạnh tung tăng trở về rừng xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chính ánh đèn",
+   "layout": "Ánh đèn pin ấm áp của người giữ rừng soi đường cho {HERO} bước đi bình yên giữa đại ngàn Cúc Phương.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Ánh bình minh 24 giờ rực sáng cánh rừng Cúc Phương khi {HERO} vẫy tay chào máy quay trước khi chui gọn vào hang nghỉ ngơi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nếu gặp bài",
+   "layout": "Biểu tượng bàn tay bảo vệ rừng xanh và điện thoại bấm báo cáo bảo vệ động vật hoang dã Việt Nam phát sáng rực rỡ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "KHOAN ĐÃ! Cáp",
+   "layout": "Cảnh teaser Tập 57 cực kỳ bí ẩn: ngoài khơi đảo Farallon và biển Nam Phi tối sầm nổi lên BÓNG ĐEN SÁT THỦ ĐẠI DƯƠNG khổng lồ với vây lưng tam giác sắc bén kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế nhưng cú",
+   "layout": "Cảnh teaser Tập 57: BÓNG ĐEN SÁT THỦ VÂY TAM GIÁC hoảng hốt bỏ chạy biệt tăm ngay khi thấy hai bóng đen trắng Tập 35 và thiết bị định vị lật ngửa kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "Bóng đèn phòng xét nghiệm chiếu thẳng vào tấm vảy tê tê bị gắn nhãn thần dược triệu đô nhưng bị gạch X đỏ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "hóa ra lại",
+   "layout": "So sánh hài hước: bộ vảy đắt đỏ đặt cân thăng bằng ngang ngửa với đúng chiếc MÓNG TAY người và cây giũa móng tay!",
+   "stickers": [
+    {
+     "at": "MÓNG TAY",
+     "side": "L",
+     "y": 580,
+     "value": "KERATIN",
+     "label": "giống hệt móng tay bạn",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Kẻ đang giữ",
+   "layout": "{HERO} đứng oai vệ bằng hai chân sau khoe toàn thân phủ kín bộ áo giáp vảy xếp lớp lấp lánh dưới ánh đèn pin rừng đêm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Điều điên rồ",
+   "layout": "{HERO} há miệng không một chiếc răng, phóng chiếc lưỡi dính dài tới 40cm xuyên xuống gần xương chậu như tia chớp.",
+   "stickers": [
+    {
+     "at": "40cm",
+     "side": "R",
+     "y": 600,
+     "value": "LƯỠI 40CM",
+     "label": "ăn 70 triệu côn trùng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Khi gặp sư",
+   "layout": "{HERO} cuộn tròn thành quả bóng bọc thép sắc như dao cạo khiến chú sư tử há hốc mồm gãy răng bỏ cuộc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Còn xét nghiệm",
+   "layout": "Máy quang phổ khoa học hiện biểu đồ chứng minh vảy tê tê là 100% chất sừng keratin y hệt móng tay và tóc người. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Hãy chung tay",
+   "layout": "{HERO} vẫy tay mỉm cười an toàn giữa cánh rừng Cúc Phương Việt Nam xanh tốt dưới ánh nắng mai, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

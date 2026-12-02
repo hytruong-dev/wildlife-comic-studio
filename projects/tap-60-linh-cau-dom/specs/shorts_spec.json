@@ -1,0 +1,373 @@
+{
+ "episode": "tap-60-linh-cau-dom",
+ "title_lines": [
+  "BÀ TRÙM ĐỒNG CỎ:",
+  "CON ĐỰC XẾP DƯỚI CON NON?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 39.15,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-60-linh-cau-dom_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  5.09,
+  8.81,
+  12.61,
+  16.63,
+  20.37,
+  24.21,
+  28.47,
+  32.25,
+  36.45,
+  39.09
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.6,
+     "text": "Có một xã"
+    },
+    {
+     "t": 1.0,
+     "text": "hội động vật"
+    },
+    {
+     "t": 1.54,
+     "text": "kỳ lạ tới"
+    },
+    {
+     "t": 2.2,
+     "text": "mức con đực"
+    },
+    {
+     "t": 2.78,
+     "text": "trưởng thành"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 3.19,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 3.16,
+     "text": "oai vệ lại"
+    },
+    {
+     "t": 3.86,
+     "text": "có địa vị..."
+    },
+    {
+     "t": 4.4,
+     "text": "thấp kém hơn"
+    },
+    {
+     "t": 5.2,
+     "text": "cả một đứa"
+    },
+    {
+     "t": 5.78,
+     "text": "trẻ con non"
+    },
+    {
+     "t": 6.4,
+     "text": "mới đẻ!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 7.01,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 7.26,
+     "text": "Chào mừng đến"
+    },
+    {
+     "t": 7.92,
+     "text": "với đế chế"
+    },
+    {
+     "t": 8.38,
+     "text": "nữ quyền của"
+    },
+    {
+     "t": 8.94,
+     "text": "Linh Cẩu Đốm"
+    },
+    {
+     "t": 9.56,
+     "text": "trên đồng cỏ"
+    },
+    {
+     "t": 10.24,
+     "text": "châu Phi!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 10.81,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 11.06,
+     "text": "Ở đây,"
+    },
+    {
+     "t": 11.74,
+     "text": "mọi con cái"
+    },
+    {
+     "t": 12.28,
+     "text": "đều to lớn"
+    },
+    {
+     "t": 13.1,
+     "text": "và nắm trọn"
+    },
+    {
+     "t": 13.7,
+     "text": "quyền lực tối"
+    },
+    {
+     "t": 14.32,
+     "text": "thượng —"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 14.73,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S03b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 14.98,
+     "text": "ngay cả cô"
+    },
+    {
+     "t": 15.58,
+     "text": "nàng xếp bét"
+    },
+    {
+     "t": 16.32,
+     "text": "trong bầy vẫn"
+    },
+    {
+     "t": 16.94,
+     "text": "đứng trên con"
+    },
+    {
+     "t": 17.46,
+     "text": "đực mạnh nhất đàn!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 18.57,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 18.82,
+     "text": "Khi con đực"
+    },
+    {
+     "t": 19.42,
+     "text": "trưởng thành chuyển"
+    },
+    {
+     "t": 20.2,
+     "text": "sang bầy mới,"
+    },
+    {
+     "t": 21.32,
+     "text": "anh ta lập"
+    },
+    {
+     "t": 21.76,
+     "text": "tức bị đẩy"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 22.31,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 22.3,
+     "text": "xuống cuối bảng"
+    },
+    {
+     "t": 22.98,
+     "text": "xếp hạng,"
+    },
+    {
+     "t": 23.68,
+     "text": "phải xếp hàng"
+    },
+    {
+     "t": 24.26,
+     "text": "ăn sau cả"
+    },
+    {
+     "t": 24.86,
+     "text": "lũ con non"
+    },
+    {
+     "t": 25.46,
+     "text": "của gia tộc"
+    },
+    {
+     "t": 26.04,
+     "text": "chủ nhà!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 26.67,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "t": 31.78,
+     "side": "R",
+     "y": 600,
+     "value": "TỰ SĂN 80%",
+     "label": "chạy 60km/h săn mồi",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 26.92,
+     "text": "Và quên định"
+    },
+    {
+     "t": 27.5,
+     "text": "kiến chỉ ăn"
+    },
+    {
+     "t": 28.12,
+     "text": "xác thối đi"
+    },
+    {
+     "t": 28.62,
+     "text": "nhé: thực tế"
+    },
+    {
+     "t": 29.58,
+     "text": "bầy Linh Cẩu Đốm"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 30.35,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 30.42,
+     "text": "tự đi săn"
+    },
+    {
+     "t": 31.28,
+     "text": "tới 60 đến"
+    },
+    {
+     "t": 31.78,
+     "text": "80% thức ăn"
+    },
+    {
+     "t": 32.88,
+     "text": "ở tốc độ 60km/h,"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 34.65,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 35.8,
+     "side": "L",
+     "y": 620,
+     "value": "1.100 PSI",
+     "label": "nghiền nát xương trắng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 34.9,
+     "text": "còn hàm răng"
+    },
+    {
+     "t": 35.8,
+     "text": "1.100 PSI"
+    },
+    {
+     "t": 37.0,
+     "text": "nghiền nát"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start_s": 37.29,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 37.4,
+     "text": "cả xương trắng"
+    },
+    {
+     "t": 38.08,
+     "text": "canxi luôn đấy!"
+    }
+   ]
+  }
+ ]
+}

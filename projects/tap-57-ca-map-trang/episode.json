@@ -1,0 +1,378 @@
+{
+ "episode_no": 57,
+ "animal": "Cá Mập Trắng",
+ "slug": "tap-57-ca-map-trang",
+ "format": "F7",
+ "persona": "binh_luan_vien",
+ "_angle_from_roadmap": "Bình luận trực tiếp trận đấu vì sao 'vua đại dương' bỏ chạy: cá mập trắng rời Farallon cả năm khi cá voi sát thủ xuất hiện (2009), cặp Port & Starboard moi gan cá mập ở Nam Phi. Callback Cá Voi Sát Thủ Tập 35.",
+ "_shorts_idea_from_roadmap": "Kẻ săn mồi đáng sợ nhất đại dương... bỏ chạy khi thấy vây đen này!",
+ "nickname": "Vua Biển Trốn Chạy",
+ "sources": [
+  "Jorgensen et al. (2019), Scientific Reports — Dữ liệu gắn thẻ định vị tại đảo Farallon (từ 2009) chứng minh Cá Mập Trắng rời bỏ khu săn mồi ngay trong vài giờ và né tránh suốt cả mùa/gần 1 năm khi Cá Voi Sát Thủ (Orca) xuất hiện",
+  "Towner et al. (2022–2024), African Journal of Marine Science & Ecology — Cặp Cá Voi Sát Thủ Port & Starboard tại Nam Phi săn Cá Mập Trắng, lật ngửa gây bất động trương lực (tonic immobility) và lấy lá gan giàu squalene chiếm ~25-30% trọng lượng cơ thể",
+  "Florida Museum / International Shark Attack File & Worm et al. (2013) — Khoảng ~5-10 vụ cá mập cắn tử vong mỗi năm trên toàn cầu so với gần 100 triệu con cá mập bị con người đánh bắt mỗi năm",
+  "Carey et al. — Cá Mập Trắng nội nhiệt vùng giữ cơ lõi ấm hơn nước biển tới 14°C, sở hữu tới 300 chiếc răng tam giác trong nhiều hàng dự bị và cơ quan Lorenzini cảm nhận xung điện cơ tim cực nhỏ"
+ ],
+ "whisper_prompt": "Cá Mập Trắng, Vua Biển Trốn Chạy, Farallon, Port, Starboard, Cá Voi Sát Thủ, Tập 35, Lorenzini, squalene, 300 răng, 2 tấn, 100 triệu",
+ "display_fix": {
+  "Tập năm mươi bảy": "Tập 57",
+  "Tập năm mươi tám": "Tập 58",
+  "Tập ba mươi lăm": "Tập 35",
+  "năm mươi tám": "58",
+  "năm mươi bảy": "57",
+  "ba mươi lăm": "35",
+  "năm hai ngàn không trăm lẻ chín": "năm 2009",
+  "hai ngàn không trăm lẻ chín": "2009",
+  "năm hai ngàn không trăm hai mươi hai": "năm 2022",
+  "hai ngàn không trăm hai mươi hai": "2022",
+  "sáu mét": "6m",
+  "hai tấn": "2 tấn",
+  "ba trăm chiếc răng": "300 chiếc răng",
+  "bảy xăng-ti-mét": "7cm",
+  "mười bốn độ C": "14°C",
+  "năm mươi sáu ki-lô-mét mỗi giờ": "56km/h",
+  "ba mét": "3m",
+  "mười lăm phút": "15 phút",
+  "một phần ba": "1/3",
+  "một trăm triệu": "100 triệu",
+  "mười người": "10 người",
+  "hai mươi lăm phần trăm": "25%",
+  "ba mươi phần trăm": "30%",
+  "mười ba xăng-ti-mét": "13cm",
+  "hai ngàn": "2.000",
+  "ba trăm": "300",
+  "hàng triệu năm": "hàng triệu năm",
+  "một năm": "1 năm",
+  "mười bảy": "17",
+  "MỘT TRĂM TRIỆU": "100 triệu",
+  "mười ca": "10 ca",
+  "hai mươi lăm ngàn": "25.000",
+  "ba trăm ngàn": "300.000",
+  "hai ngàn cây số": "2.000km",
+  "năm mươi": "50",
+  "hai mươi ngàn": "20.000",
+  "ba mươi ngàn": "30.000",
+  "bảy mươi năm": "70 năm",
+  "mười hai đến mười tám tháng": "12-18 tháng",
+  "mười hai": "12",
+  "mười tám": "18"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12,
+  "tempo_shorts_min": 1.02
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Bình Luận Trực Tiếp Đấu Trường Biển Sâu & Bảng Điểm Thể Thao Retro (Deep-Sea Arena Sports Broadcast & Scoreboard Ink): nét vẽ thể thao kịch tính sắc sảo kết hợp bảng tỷ số xanh navy - vàng gold, vạch sân vận động đại dương và mũi tên chiến thuật cam rực; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Bình Luận Đấu Trường Thể Thao Biển Sâu (Deep-Sea Arena Broadcast)",
+  "decor": "glowing stadium scoreboard badges, golden championship belts, tactical chalk playbook arrows, referee whistle accents",
+  "banner_bar_style": "on the left is a bold scarlet stadium VS round shield containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a gleaming deep-ocean navy scoreboard banner bar with golden stadium spotlights containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Deep-Sea Sports Arena Jumbotron plaque isolated on a pure solid white background: a dark navy-blue stadium scoreboard frame with gleaming gold championship trims, tactical chalk wave lines and spotlights, a top scarlet round match-round badge containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom vibrant cyan live-commentary ticker bar containing bold white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Deep-Sea Arena Sports Championship title plaque isolated on a pure solid white background: a metallic navy scoreboard banner with gleaming golden spotlights, whistle emblem on left, and shark-fin championship belt buckle on right",
+  "shorts_mascot": "a hilarious cartoon Great White Shark wearing boxing gloves and a championship belt jumping out of a referee ring looking terrified while peeking over its shoulder",
+  "thumb_bg": "Dramatic split deep ocean stadium arena with blazing golden searchlights contrasting dark abyssal blue water",
+  "thumb_title": [
+   "HUNG THẦN ĐẠI DƯƠNG",
+   "BỎ CHẠY VÌ KẺ NÀY?!"
+  ],
+  "thumb_scene": "Dramatic cartoon Great White Shark opening its huge triangular serrated jaws with a gleaming gold championship belt on the left while looking panicked backwards at two menacing black-and-white Orca dorsal fins rising behind it on the right",
+  "thumb_gag": "A tiny cartoon referee seahorse blowing a brass whistle frantically holding up a red card at the bottom right",
+  "thumb_prop": "còi trọng tài đồng thau và đai vô địch"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "KHAI MẠC ĐẤU TRƯỜNG",
+    "banner_title": "VÕ SĨ ĐẠI DƯƠNG BỎ CHẠY MẤT DÉP",
+    "chapter_title": "Sân vận động Farallon: Cú chạy mất tăm",
+    "hook": "SÁT THỦ 2 TẤN RỜI SÂN CHỈ SAU VÀI GIỜ",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Chào mừng toàn thể khán giả đã quay lại khán đài bình luận trực tiếp trận thư hùng đỉnh cao của đại dương! Hôm nay chúng ta không xem đá bóng trên cỏ đâu mà đặt ngay máy quay dưới đáy sân vận động lạnh buốt ngoài khơi đảo Farallon và bờ biển Nam Phi!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Ở góc khán đài màu xanh thẫm là đương kim vô địch phòng vé Hollywood suốt nhiều thập kỷ: Cá Mập Trắng vĩ đại! Dài tới sáu mét, nặng hai tấn với hơn ba trăm chiếc răng tam giác bén ngót, ngài vẫn tự hào mang danh hiệu tối cao — nhưng hôm nay giới bình luận thể thao gọi ngài bằng biệt danh đầy kịch tính: Vua Biển Trốn Chạy!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khoan đã anh bình luận viên ơi! Con cá mập trắng khét tiếng ăn thịt hung dữ nhất biển cả mà lại đi bỏ chạy mất dép như võ sĩ sợ đòn là sao ạ?!",
+      "cast": "phat_thanh_vien"
+     },
+     {
+      "text": "[laughter] Câu hỏi quá chí mạng luôn đồng nghiệp ơi! Nếu chỉ xem phim ảnh thì ai cũng tưởng Vua Biển Trốn Chạy bất khả chiến bại, đánh đâu thắng đó không có đối thủ.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thế nhưng bảng dữ liệu truyền hình trực tiếp thu từ các con chip định vị vệ tinh ngoài đảo Farallon năm hai ngàn không trăm lẻ chín lại ghi nhận một vụ bỏ trận tập thể điên rồ nhất lịch sử thể thao tự nhiên!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hãy thắt chặt dây an toàn trên ghế bình luận đi quý vị: ngay sau tiếng còi khai cuộc, chúng ta sẽ tua chậm từng hiệp đấu để giải mã bộ trang bị tối tân của võ sĩ hai tấn này... và danh tính cặp sát thủ đen trắng từng khiến nhà vua đại dương hoảng loạn rút lui không kèn không trống!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Để quý vị dễ hình dung quy mô thể chất, nếu dựng thẳng Vua Biển Trốn Chạy cạnh một chiếc xe buýt mini thì chiều dài sáu mét của nó vẫn nhỉnh hơn hẳn cùng bộ vây đuôi hình trăng khuyết đẩy nước mạnh như chân vịt tàu cao tốc!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Và điểm đặc biệt của đội quân Cá Mập Trắng chính là đôi mắt đen láy tưởng vô hồn nhưng thực ra luôn xoay đảo liên tục để quan sát kỹ con mồi trước khi quyết định tấn công hay rút lui!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "HIỆP 1 · CHỈ SỐ VŨ KHÍ",
+    "banner_title": "300 RĂNG TAM GIÁC & RADAR ĐIỆN",
+    "chapter_title": "Hiệp 1: Kiểm tra chỉ số Vua Biển",
+    "hook": "CẢM BIẾN ĐỌC NHỊP TIM DƯỚI CÁT",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Tiếng còi hiệp một vang lên! Trước khi nói chuyện thua trận, hãy công tâm nhìn lại bảng chỉ số thể lực khủng khiếp của Vua Biển Trốn Chạy! Nó không hề yếu chút nào đâu thưa quý vị khán giả!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nhìn vào khoang miệng ngài kìa: ba trăm chiếc răng cưa hình tam giác dài tới bảy xăng-ti-mét xếp thành nhiều hàng liên tiếp! Hễ chiếc răng phía trước bị sứt khi va chạm xương hải cẩu thì chiếc dự bị phía sau lập tức trượt lên thế chỗ trong vài ngày!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Không dừng lại ở bộ hàm siêu bén, chiếc mõm nhọn của Vua Biển Trốn Chạy còn được tích hợp hàng trăm lỗ nhỏ chứa đầy chất nhầy gọi là cơ quan cảm biến Lorenzini! Chỉ cần một chú hải cẩu hay con cá đang nấp dưới lớp cát biển co cơ hoặc đập tim phát ra xung điện nhỏ bằng vài phần tỷ vôn, hệ thống radar sinh học đó bắt sóng nét căng ngay tức khắc!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Và cú bứt tốc đánh úp từ dưới lên mới thực sự là thương hiệu làm nên tên tuổi của ngài! Nhờ bó cơ lưng giữ thân nhiệt ấm hơn nước biển tới mười bốn độ C, Vua Biển Trốn Chạy lao thẳng từ đáy sâu như một quả ngư lôi ở tốc độ năm mươi sáu ki-lô-mét mỗi giờ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-wa] Với đà lao kinh hồn đó, cả khối thịt nặng hai tấn bật tung lên khỏi mặt sóng cao tới ba mét giữa không trung để tung cú đớp gọn gàng! Mạnh mẽ là thế — ấy vậy mà vừa bước sang hiệp hai, cả sân vận động đại dương bỗng nhiên im bặt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí các nhà giải phẫu học còn đếm được trong suốt cả cuộc đời chiến đấu kéo dài hàng chục năm, một chú Cá Mập Trắng có thể thay rụng từ hai mươi ngàn tới ba mươi ngàn chiếc răng sắc lẹm!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Lớp sụn nhẹ thay cho xương nặng giúp cơ thể hai tấn xoay trở cực kỳ linh hoạt dưới nước sâu, biến nó thành cỗ máy săn mồi hiệu suất bậc nhất từng tồn tại suốt hàng triệu năm qua!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Không dừng lại ở khứu giác siêu nhạy ngửi được mùi dầu cá pha loãng hàng cây số, bộ vây ngực lớn của ngài hoạt động hệt đôi cánh tàu lượn giữ thăng bằng cực kỳ chuẩn xác!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "HIỆP 2 · SỰ KIỆN FARALLON",
+    "banner_title": "ĐỘI BÓNG BỎ SÂN TRONG VÀI GIỜ",
+    "chapter_title": "Hiệp 2: Hồ sơ định vị đảo Farallon 2009",
+    "hook": "BIỆT TĂM GẦN CẢ NĂM CHỈ VÌ MỘT ĐỘI KHÁCH",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Bước vào hiệp hai đầy kịch tính: năm hai ngàn không trăm lẻ chín, các nhà khoa học hải dương học gắn thiết bị định vị lên hàng loạt cá thể Vua Biển Trốn Chạy đang dự tiệc hải cẩu voi béo múp quanh hòn đảo Farallon gần bờ biển California!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Mọi ngày khu vực này là 'nhà hàng năm sao' đông đúc bậc nhất của hàng chục chiến binh cá mập trắng to lớn. Thế nhưng chỉ một buổi sáng, radar vệ tinh bỗng ghi nhận đôi vây lưng đen trắng khổng lồ tiến vào rìa sân vận động — đúng rồi quý vị ơi, đội khách chính là Cá Voi Sát Thủ ở Tập ba mươi lăm!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Đoán xem phản ứng của toàn bộ dàn siêu sao cá mập trắng lúc ấy ra sao? Có hợp sức dàn trận bảo vệ lãnh thổ không? Không hề!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "[surprise-oh] Chỉ trong vòng vài giờ đồng hồ kể từ lúc bầy Cá Voi Sát Thủ lướt ngang qua, TẤT CẢ mọi con cá mập trắng có gắn chíp định vị đều lập tức nhấn ga bơi thẳng ra khơi xa hàng trăm cây số... và bỏ trống hoàn toàn bàn tiệc hải cẩu suốt gần một năm trời!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Ủa bình luận viên ơi, sao bầy cá mập trắng to khỏe như thế mà không con nào dám ở lại đấu một hiệp thử sức xem ai thắng hả chú?!",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Bởi vì trong thế giới hoang dã, anh bạn ngơ ngác ơi, đội nào biết rõ mình không có cửa thắng thì chạy trước một năm luôn là chiến thuật giữ mạng thông minh nhất! Chúng thà nhịn bữa tiệc hải cẩu béo bở chứ nhất quyết không đánh cược mạng sống với đội quân cá voi nặng gấp ba lần và thông minh bậc nhất đại dương!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Điều khiến giới khoa học kinh ngạc hơn nữa là bằng cách phân tích dữ liệu vệ tinh nhiều năm liên tiếp, họ nhận ra ngay cả khi bầy Cá Voi Sát Thủ chỉ bơi lướt qua chớp nhoáng chứ chưa hề săn giết con nào ở Farallon, mùi hương và sóng âm cảnh báo cũng đủ đẩy sạch dàn Cá Mập Trắng!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nghĩa là ký ức tiến hóa cảnh giác trước Cá Voi Sát Thủ đã ăn sâu vào bản năng sinh tồn của loài cá mập trắng tới mức thà bỏ ăn cả mùa còn hơn đứng lại chạm trán!",
+      "mood": "bi_hai"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "HIỆP 3 · CẶP BÀI TRÙNG NAM PHI",
+    "banner_title": "PORT & STARBOARD MOI ĐÚNG LÁ GAN",
+    "chapter_title": "Hiệp 3: Bí kíp lật ngửa tại Nam Phi",
+    "hook": "TRẠNG THÁI TÊ LIỆT BẤT ĐỘNG TRƯƠNG LỰC",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Nhưng câu chuyện ở đảo Farallon mới chỉ là màn khởi động nhẹ! Hãy chuyển ngay máy quay trực tiếp sang vùng biển Nam Phi từ năm hai ngàn mười bảy đến năm hai ngàn không trăm hai mươi hai để chứng kiến cặp tiền đạo sát thủ nổi tiếng nhất thế giới mang tên Port và Starboard!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hai chú Cá Voi Sát Thủ đực có chiếc vây lưng đổ rạp sang trái và sang phải đặc trưng này đã biến Vua Biển Trốn Chạy từ kẻ săn mồi đỉnh cao trở thành món 'hộp cơm đặc sản' ngay giữa ban ngày!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Hãy nhìn cách cặp sát thủ phối hợp chiến thuật cực kỳ quái chiêu trong pha quay chậm VAR! Đầu tiên, một con húc mạnh vào mạn sườn Vua Biển Trốn Chạy để cắt đứt đà bơi, rồi ngay lập tức dùng đầu và vây lật ngửa bụng đối thủ lên trời!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-wa] Đòn lật ngửa này đánh trúng đúng huyệt tử sinh học của loài cá mập mang tên trạng thái bất động trương lực! Chỉ cần bị lật ngửa bụng lên trên, toàn bộ hệ thần kinh của Vua Biển Trốn Chạy lập tức rơi vào trạng thái đơ cứng hôn mê trong suốt gần mười lăm phút không phản kháng nổi một cái quẫy đuôi!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Và hành động tiếp theo mới khiến hàng triệu khán giả sửng sốt: cặp Port và Starboard rạch một đường cực kỳ chuẩn xác ngay dưới vây ngực để lấy trọn vẹn ĐÚNG LÁ GAN giàu dầu squalene chiếm gần một phần ba trọng lượng cơ thể cá mập, rồi bỏ nguyên phần thân còn lại chẳng thèm ăn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khán giả ngoài đời cũng hay ví von hài hước cảnh này giống như việc mở cả hộp bánh trung thu sang trọng nhưng chỉ ăn đúng phần nhân trứng muối béo ngậy nhất rồi bỏ hết phần vỏ lại vậy!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Vì sao cặp Port và Starboard lại mê mẩn lá gan của Vua Biển Trốn Chạy đến vậy? Vì trong đại dương thiếu lớp mỡ dày dưới da như hải cẩu, toàn bộ năng lượng dự trữ của cá mập đều dồn vào lá gan khổng lồ chứa đầy dầu squalene giàu năng lượng gấp nhiều lần thịt cá bình thường!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thậm chí các nhà hải dương học Nam Phi còn phát hiện sau nhiều vụ tấn công của cặp Port và Starboard, cả ngành du lịch lặn lồng xem cá mập ở vịnh Gansbaai bỗng vắng bóng cá mập trắng suốt nhiều năm liền!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hơn thế nữa, chính bản năng lặn tránh và truyền tin cảnh báo cực nhanh của Cá Mập Trắng còn giúp các nhà sinh học đại dương nhận ra cấu trúc mạng lưới xã hội bí ẩn dưới biển sâu phức tạp hơn rất nhiều so với suy nghĩ cũ!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "HIỆP PHỤ · BÓC PHỐT HOLLYWOOD",
+    "banner_title": "CON NGƯỜI HAY CÁ MẬP SÁT THỦ?",
+    "chapter_title": "Hiệp phụ: 100 triệu cá mập vs 10 người",
+    "hook": "SỰ THẬT PHÍA SAU CHIẾC LỒNG THÉP",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Và trong hiệp phụ hôm nay, ban bình luận xin phép giải đáp một thắc mắc cực nóng mà hàng chục ngàn người xem bình luận suốt bao năm nay: liệu Vua Biển Trốn Chạy có thật sự là 'quái vật khát máu chuyên rình săn con người' như phim Hàm Cá Mập hay không?",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Này bình luận viên ơi, ông thấy trên phim con cá mập cứ húc rầm rầm vào lồng sắt thợ lặn rồi nhai người rào rạo, ghê quá cháu ơi!",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Cụ ơi, thống kê khoa học toàn cầu sẽ khiến cả khán đài phải giật mình đảo ngược tỷ số đấy ạ! Trung bình mỗi năm trên toàn thế giới chỉ ghi nhận khoảng dưới mười ca tử vong do cá mập cắn — ít hơn cả số người gặp tai nạn vì rơi dừa hay chụp ảnh tự sướng!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Phần lớn các cú táp nhầm xảy ra là do người lướt ván nằm sấp chèo tay trên mặt sóng trông góc nhìn từ dưới lên giống hệt hình bóng chú hải cẩu! Hầu hết cá mập trắng sau một nhát thử nhận ra đây không phải món thịt mỡ quen thuộc liền nhả ra bơi đi ngay!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong khi ngược lại trên bảng tỷ số tàn khốc của nhân loại: mỗi năm con người chúng ta đánh bắt tới gần MỘT TRĂM TRIỆU con cá mập đủ loại chỉ để lấy vây và dầu gan! Nếu xét sòng phẳng xem ai mới là kẻ đáng sợ thật sự thì Vua Biển Trốn Chạy mới là đội bóng đang lâm vào nguy cơ bị xóa sổ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thậm chí các nhà nghiên cứu còn phát hiện Vua Biển Trốn Chạy biết vượt đại dương hàng ngàn cây số tới vùng 'Quán cà phê Cá Mập Trắng' bí ẩn giữa Thái Bình Dương để giao lưu kiếm ăn, chứ chẳng hề quanh quẩn bãi tắm chỉ để rình người như lời đồn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ngoài ra, tuổi thọ thật sự của Cá Mập Trắng ngoài tự nhiên từng làm giới sinh học sững sờ: phân tích đồng vị phóng xạ trong đốt sống chứng minh chúng có thể sống tới bảy mươi năm hoặc hơn — lâu ngang tuổi thọ một con người!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Mỗi cú sinh sản của cá mập trắng mẹ cũng vô cùng chật vật khi phải mang thai tới mười hai đến mười tám tháng mới sinh được vài chú cá con dài chừng một mét rưỡi tự lập hoàn toàn!",
+      "mood": "am_ap"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "BẾ MẠC · TỔNG KẾT TỶ SỐ",
+    "banner_title": "CHUNG CUỘC TRẬN ĐẤU ĐẠI DƯƠNG",
+    "chapter_title": "Khép lại trận đấu & Bóng đen Amazon Tập 58",
+    "hook": "VUỐT DÀI BẰNG GẤU XÁM TRÊN TÁN RỪNG",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Tiếng còi mãn cuộc vang lên! Trận đấu hôm nay cho thấy dù mang biệt danh Vua Biển Trốn Chạy trước bầy Cá Voi Sát Thủ quá tầm, Cá Mập Trắng vẫn là kiến trúc sư giữ cân bằng tuyệt vời cho hệ sinh thái đại dương suốt hàng triệu năm qua!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Theo bạn, nếu hai chú Vua Biển Trốn Chạy trưởng thành phối hợp chiến thuật cùng nhau thì liệu có xoay chuyển nổi thế trận trước cặp Port và Starboard không? Hãy bình luận đội hình dự đoán của bạn ngay dưới khán đài nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[surprise-oh] KHOAN ĐÃ! Bộ phận kỹ thuật vừa nối đường dây từ xưởng chế tác vũ khí giữa rừng rậm Amazon để chuẩn bị cho Tập năm mươi tám! Trên màn hình radar vừa hiện lên BÓNG ĐEN CỦA MỘT CHIẾN BINH BIẾT BAY khổng lồ ẩn mình trên ngọn cây cao chót vót!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bóng đen bí ẩn này sở hữu khuôn mặt lông xòe rộng như đĩa ăng-ten thu âm thanh... và cặp móng vuốt sau dài tới mười ba xăng-ti-mét — TO NGANG MÓNG GẤU XÁM BẮC MỸ dùng để bóp nát xương và nhấc bổng cả khỉ lẫn con lười ngay giữa không trung! Bạn đoán xem cỗ máy săn mồi trên tán rừng Tập năm mươi tám là loài chim nào? Bình luận đáp án ngay nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Kẻ săn mồi khiến cả thế giới khiếp sợ dài sáu mét nặng hai tấn với ba trăm chiếc răng tam giác... lại bỏ chạy biệt tăm cả năm trời chỉ vì nhìn thấy một đôi vây lưng màu đen trắng! Hung thần bị dọa sợ đó chính là Cá Mập Trắng! Năm hai ngàn không trăm lẻ chín tại đảo Farallon, thiết bị định vị ghi nhận toàn bộ cá mập trắng đồng loạt bỏ chạy ngay trong vài giờ sau khi Cá Voi Sát Thủ xuất hiện! [laughter] Thậm chí ở Nam Phi, cặp Cá Voi Sát Thủ tên Port và Starboard còn nắm thóp được tử huyệt của Cá Mập Trắng: chúng lật ngửa con cá mập khiến nó rơi vào trạng thái tê liệt đơ cứng rồi phẫu thuật lấy đúng... lá gan béo chiếm gần một phần ba cơ thể và bỏ phần thịt còn lại! Đúng là núi cao còn có núi cao hơn giữa lòng đại dương!"
+ },
+ "seo": {
+  "title": "Cá Mập Trắng: Vì Sao Hung Thần 2 Tấn Bỏ Chạy Cả Năm?! | Tập 57",
+  "title_alternatives": [
+   "Bình Luận Trận Đấu: Port & Starboard Hạ Gục Cá Mập Trắng Lấy Gan?! | Tập 57",
+   "Sự Thật Cá Mập Trắng: Thua Tuyệt Chiêu Lật Ngửa Của Cá Voi Sát Thủ! | Tập 57"
+  ],
+  "en_title": "Great White Shark vs Orca: Why the 2-Ton Apex Predator Fled for a Year?! | Ep 57",
+  "en_hook": "Live sports-style breakdown of why GPS-tagged Great White Sharks abandoned Farallon Island within hours of Orca sightings — and how South Africa's Port & Starboard flip them for their squalene-rich livers!",
+  "en_chapters": [
+   "Kickoff: The 2-Ton Predator Caught Fleeing",
+   "Round 1: 300 Teeth & Lorenzini Bio-Radar Specs",
+   "Round 2: 2009 Farallon Telemetry Mass Retreat",
+   "Round 3: Port & Starboard Tonic Immobility Heist",
+   "Extra Time: 100 Million Sharks vs Hollywood Myths",
+   "Full Time & Amazon Talon Silhouette Ep 58"
+  ],
+  "en_shorts_title": "Why the 2-Ton Great White Shark Fled for a Year From This Black Fin?! #Shark",
+  "hook_paragraph": "Tường thuật trực tiếp cuộc đụng độ chấn động đại dương: vì sao Cá Mập Trắng nặng 2 tấn sở hữu 300 răng tam giác và radar điện trường Lorenzini vẫn lập tức bỏ chạy gần cả năm khỏi đảo Farallon khi Cá Voi Sát Thủ (Tập 35) xuất hiện, và cách cặp sát thủ Port & Starboard lật ngửa moi đúng lá gan!",
+  "bullets": [
+   "Vũ khí Cá Mập Trắng: 300 chiếc răng cưa 7cm, cơ quan Lorenzini dò nhịp tim và cú lao 56km/h",
+   "Sự kiện đảo Farallon (2009): toàn bộ cá mập trắng bỏ chạy trong vài giờ khi Orca đi ngang",
+   "Chiến thuật của cặp Port & Starboard Nam Phi: lật ngửa gây tê liệt trương lực (tonic immobility)",
+   "Sự thật bảo tồn: <10 vụ tử vong/năm toàn cầu so với gần 100 triệu cá mập bị con người đánh bắt"
+  ],
+  "question": "Theo bạn, nếu hai chú Cá Mập Trắng trưởng thành hợp sức đấu lại cặp Port & Starboard thì có xoay chuyển nổi thế trận không? Và bạn đoán bóng đen trên tán rừng Amazon có vuốt dài 13cm ngang gấu xám ở Tập 58 là loài chim nào?",
+  "next_teaser": "Tập 58: Kỹ sư vũ khí phân tích cỗ máy săn mồi trên tán rừng Amazon có móng vuốt sau dài 13cm to hơn cả vuốt gấu xám, chuyên bắt khỉ và lười!",
+  "tags": [
+   "cá mập trắng",
+   "ca map trang",
+   "cá mập trắng vs cá voi sát thủ",
+   "cá voi sát thủ săn cá mập trắng",
+   "port và starboard",
+   "động vật đại dương",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "tập 57"
+  ],
+  "shorts_title": "Hung thần 2 tấn bỏ chạy biệt tăm cả năm vì vây đen này?! 🦈⚡ #độngvật #cámập",
+  "shorts_desc": "Dữ liệu định vị chứng minh Cá Mập Trắng rời bỏ đảo Farallon chỉ trong vài giờ khi Cá Voi Sát Thủ xuất hiện — và ở Nam Phi cặp Port & Starboard còn biết lật ngửa nó để moi đúng lá gan béo!",
+  "shorts_tags": [
+   "cá mập trắng",
+   "cá voi sát thủ",
+   "động vật đại dương",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

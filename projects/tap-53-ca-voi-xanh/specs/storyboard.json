@@ -1,0 +1,678 @@
+{
+ "_doc": "Storyboard cho Tập 53: Cá Voi Xanh — Gã Khổng Lồ Trầm Lặng (F1 Hồ Sơ Bệnh Án). Phong cách: Oceanic Clinical X-Ray.",
+ "visual_style": "tỉ lệ {AR}; phong cách Phim Chụp X-Quang Y Khoa Đại Dương & Hồ Sơ Bệnh Án Biển Sâu (Oceanic Clinical X-Ray & Marine Anatomy Illustration): nét mực đen sắc nét kết hợp phim chụp X-quang xanh cyan phát sáng, đường nhịp tim ECG xanh ngọc và mảng màu xanh biển thẫm tinh tế; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Hồ Sơ X-Quang Y Khoa Đại Dương (Oceanic Clinical X-Ray)",
+ "characters": {
+  "HERO": "chú cá voi xanh hoạt hình khổng lồ hiền lành màu xanh biển đậm, đeo băng đô bác sĩ có gương tròn phản quang trên trán và tấm thẻ y bạ nhỏ cài bên vây",
+  "HERO_S": "chú cá voi xanh khổng lồ đeo gương bác sĩ trên trán",
+  "NO_HERO": "KHÔNG có chú cá voi xanh đeo gương bác sĩ trong cảnh này",
+  "ASSISTANT": "cô y tá trợ lý hoạt hình cầm ống nghe y tế ngoại cỡ và bảng kẹp X-quang xanh",
+  "KID": "bé con hoạt hình đội nón thám hiểm cầm sách hỏi ngơ ngác",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác gãi đầu mặc áo blouse nhỏ tò mò",
+  "ELDER": "cụ già thủy thủ râu trắng mặc áo mưa vàng đội mũ thủy thủ kể chuyện"
+ },
+ "side_characters": [
+  "ASSISTANT",
+  "KID",
+  "NAIVE",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "TIM NẶNG 180KG",
+  "ĐẬP CHỈ 2 NHỊP/PHÚT?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Phòng khám ngoại cỡ trên mặt vịnh biển xanh: bác sĩ hoạt hình mặc áo blouse trắng đứng trên chiếc phao cầm ống nghe khổng lồ tiếp đón bảng hồ sơ X-quang lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Xin trân trọng",
+   "layout": "So sánh kích thước choáng ngợp: TRÁI là {HERO} dài 30m nặng 150 tấn nằm cạnh thước đo xanh cyan; PHẢI là mô hình khủng long cổ dài hóa thạch nhỏ hơn đặt bên cạnh.",
+   "stickers": [
+    {
+     "at": "30m",
+     "side": "L",
+     "y": 320,
+     "value": "30M - 150T",
+     "label": "lớn hơn mọi khủng long",
+     "target": [
+      0.38,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trong y bạ",
+   "layout": "BÊN TRÁI bác sĩ trưởng khoa tháo kính lau mồ hôi trước bảng thông số; BÊN PHẢI là khung X-quang miệng cá voi chuẩn bị mở. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "chỉ riêng chiếc",
+   "layout": "Trên bàn cân y khoa ở GIỮA: chiếc lưỡi khổng lồ của {HERO} đặt cân thăng bằng ngang ngửa với một chú voi châu Phi nặng 2,5 tấn.",
+   "stickers": [
+    {
+     "at": "2,5 tấn",
+     "side": "R",
+     "y": 350,
+     "value": "2,5 TẤN",
+     "label": "lưỡi nặng bằng con voi",
+     "target": [
+      0.65,
+      0.55
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Báo cáo bác",
+   "layout": "BÊN TRÁI là {ASSISTANT} soi đèn pin; BÊN PHẢI mô hình miệng cá voi khổng lồ mở rộng chứa vừa một đội bóng đá tí hon 11 cầu thủ hoạt hình đứng vẫy tay bên trong. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đúng đấy cô",
+   "layout": "Miệng của {HERO} căng phồng nếp gấp cổ họng xuống dưới như quả bóng bay nước biển khổng lồ trong khi bác sĩ bật đèn nội soi sáng rực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khi mở rộng",
+   "layout": "Bản đồ X-quang cổ họng {HERO} phồng to như chiếc dù khổng lồ chứa lượng nước biển tương đương cả thể tích cơ thể nó.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khi gắn cảm",
+   "layout": "Bác sĩ dán ba cảm biến xanh cyan lên ngực {HERO}, màn hình hiển thị 3 chỉ số sinh tồn chớp đỏ kỳ lạ cùng sách giáo khoa mở tung.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ngay cả tuổi",
+   "layout": "Bác sĩ soi kính lúp vào vòng sáp trong ống tai của {HERO} hiện biểu tượng bánh sinh nhật 90 tuổi bơi xuyên suốt gần một thế kỷ.",
+   "stickers": [
+    {
+     "at": "90 tuổi",
+     "side": "L",
+     "y": 330,
+     "value": "90 TUỔI",
+     "label": "tuổi thọ gần 1 thế kỷ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Màn hình điện tâm đồ ECG y khoa cỡ lớn ở GIỮA khung: nhóm nghiên cứu giáo sư Goldbogen năm 2019 gắn giác hút đo nhịp tim lên lưng cá voi ngoài biển. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khi bệnh nhân",
+   "layout": "{HERO} lặn sâu xuống tầng nước tối thẫm tìm thức ăn, tấm phim X-quang lồng ngực phát sáng cyan khiến các bác sĩ nín thở theo dõi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhịp tim của",
+   "layout": "Cận cảnh màn hình ECG phát sáng: đường nhịp tim tụt từ 4-8 nhịp/phút xuống đáy kỷ lục chỉ còn 2 nhịp/phút cứ 30 giây nháy 1 tiếng.",
+   "stickers": [
+    {
+     "at": "2 nhịp/phút",
+     "side": "R",
+     "y": 330,
+     "value": "2 NHỊP/P",
+     "label": "tiết kiệm khi lặn sâu",
+     "target": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Đừng hoảng loạn",
+   "layout": "Bác sĩ giơ tay ngăn cô y tá cầm máy sốc tim, chỉ sang biểu đồ chế độ tiết kiệm pin 30 phút lặn sâu và cảnh {HERO} trồi lên mặt nước thở làm nhịp tim vọt lên 37 nhịp/phút.",
+   "stickers": [
+    {
+     "at": "37 nhịp/phút",
+     "side": "L",
+     "y": 350,
+     "value": "37 NHỊP/P",
+     "label": "nhịp tim lúc trồi thở",
+     "target": [
+      0.65,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Bác sĩ ơi",
+   "layout": "BÊN TRÁI là {KID} giơ cuốn sách cũ vẽ người thợ lặn bơi vào ống động mạch to như đường hầm xe hơi ở BÊN PHẢI có dấu chấm hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Vào năm 2014",
+   "layout": "Trong phòng giải phẫu bảo quản năm 2014: các nhà khoa học bật đèn soi khám nghiệm mô hình trái tim thật to lớn, bóc phốt lời đồn cũ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "180kg",
+   "layout": "So sánh kích thước thật ở GIỮA: đặt mô hình trái tim 180kg cao 1,5m bên cạnh chiếc xe golf 4 bánh cỡ bằng đúng nó, nhỏ hơn chiếc xe ô tô bị gạch dấu X đỏ.",
+   "stickers": [
+    {
+     "at": "180kg",
+     "side": "L",
+     "y": 320,
+     "value": "TIM 180KG",
+     "label": "cỡ chiếc xe golf",
+     "target": [
+      0.35,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "23cm",
+   "layout": "Ở GIỮA đặt lát cắt ống động mạch chủ 23cm cạnh một chiếc đĩa ăn cơm vừa khít, chứng minh chỉ thò được đầu hoặc tay chứ không thể bơi lọt.",
+   "stickers": [
+    {
+     "at": "23cm",
+     "side": "R",
+     "y": 360,
+     "value": "RỘNG 23CM",
+     "label": "bằng chiếc đĩa ăn cơm",
+     "target": [
+      0.65,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Trong phòng nội soi tiêu hóa: bác sĩ lắc đầu bất lực bên cạnh bảng hồ sơ ghi 30m dài và 150 tấn của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "tưởng đâu mỗi",
+   "layout": "BÊN TRÁI là suy nghĩ tưởng tượng hài hước vẽ cá voi ăn cá mập cá ngừ lớn; BÊN PHẢI ống nội soi soi thẳng vào dạ dày toàn các chấm đỏ tí hon bằng đốt ngón tay. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "bệnh nhân nặng",
+   "layout": "Miệng {HERO} há rộng cho bác sĩ kiểm tra cho thấy hoàn toàn KHÔNG có răng, chỉ có hàng trăm tấm sừng lược màu nâu vàng giống những chiếc lược chải tóc khổng lồ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mỗi cú há",
+   "layout": "Cổ họng xếp nếp đàn hồi của {HERO} phình ra như chiếc túi khổng lồ rồi cái lưỡi 2,5 tấn ép sạch nước biển qua kẽ lược giữ lại mẻ tép biển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "4 tấn nhuyễn",
+   "layout": "Trên bàn cân y khoa: BÊN TRÁI chất đống núi 4 tấn tép nhuyễn thể màu cam rực tương đương 40 triệu con; BÊN PHẢI {HERO} 150 tấn thưởng thức ngon lành.",
+   "stickers": [
+    {
+     "at": "4 tấn",
+     "side": "L",
+     "y": 330,
+     "value": "4 TẤN/NGÀY",
+     "label": "40 triệu con tép biển",
+     "target": [
+      0.35,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nghe thì giống",
+   "layout": "{HERO} đớp gọn một ngụm nước lớn thu về cả đống tép biển đỏ rực biến thành nguồn năng lượng xanh sáng lấp lánh chạy vào bắp thịt khổng lồ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ủa bác sĩ ơi",
+   "layout": "BÊN TRÁI {NAIVE} gãi đầu thắc mắc chỉ vào đĩa cá thu cá ngừ to lớn; BÊN PHẢI khung X-quang cổ họng bí ẩn có dấu chấm hỏi xanh. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi khám nghiệm",
+   "layout": "Sơ đồ cắt lớp thực quản X-quang ở GIỮA: cổ họng {HERO} đặt cạnh một quả bưởi xanh vừa khít, không thể nuốt lọt cá lớn hay thợ lặn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thiết kế cổ",
+   "layout": "{HERO} lướt nhẹ thong dong qua đám mây tép biển dày đặc nhất đại dương mà chẳng cần phải tốn sức rượt đuổi bất kỳ con mồi nhanh nhẹn nào.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Trong phòng đo thính lực: bác sĩ đeo bịt tai chống ồn thật dày đứng nhìn {HERO} phát sóng âm xanh cyan rung chuyển nước biển với bảng đo 188 dB lớn hơn máy bay phản lực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tiếng gọi bầy",
+   "layout": "Trong phòng đo thính lực: {HERO} phát sóng âm xanh cyan đạt mức 188 dB (lớn hơn máy bay phản lực) rung chuyển đáy biển.",
+   "stickers": [
+    {
+     "at": "188 dB",
+     "side": "R",
+     "y": 330,
+     "value": "188 DB",
+     "label": "hơn máy bay phản lực",
+     "target": [
+      0.65,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhờ sóng âm",
+   "layout": "Bản đồ đại dương xanh ngọc: hai chú cá voi xanh cách nhau xa tới 800km kết nối với nhau bằng các vòng sóng âm thanh cyan phát sáng dưới đáy biển.",
+   "stickers": [
+    {
+     "at": "800km",
+     "side": "L",
+     "y": 330,
+     "value": "XA 800KM",
+     "label": "trò chuyện xuyên biển",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thậm chí ở",
+   "layout": "Khoa nhi đại dương dễ thương: chú cá voi xanh con sơ sinh dài 7m nặng 2,5 tấn (bằng hà mã) đang bú dòng sữa cạnh bình đo 380 lít và cân tăng 90kg trong 24 giờ.",
+   "stickers": [
+    {
+     "at": "380 lít",
+     "side": "R",
+     "y": 340,
+     "value": "380 LÍT",
+     "label": "tăng 90kg mỗi ngày",
+     "target": [
+      0.68,
+      0.55
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tại sao sữa",
+   "layout": "Phòng thí nghiệm nhi khoa: ống nghiệm đựng sữa của {HERO} đặc sánh như kem phô mai chứa 50% chất béo không bị hòa tan trong nước biển mặn.",
+   "stickers": [
+    {
+     "at": "50%",
+     "side": "L",
+     "y": 340,
+     "value": "50% BÉO",
+     "label": "sữa đặc như phô mai",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Điều này giúp",
+   "layout": "Những giọt sữa đặc sệt giàu năng lượng tách biệt rõ nét dưới nước biển giúp bé con {HERO} dễ dàng hấp thu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Này bác sĩ ơi",
+   "layout": "BÊN TRÁI là {ELDER} đội mũ thủy thủ chỉ tay lên cột hơi trắng cao bằng tòa nhà 3 tầng phun trên đầu cá voi ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cụ già hỏi",
+   "layout": "Cụ già thủy thủ {ELDER} cười gật gù trước màn hình X-quang giải thích đó không phải vòi phun nước biển mà là hơi nóng ngưng tụ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cột hơi trắng",
+   "layout": "Cột hơi sương trắng nóng ẩm cao 9m phun thẳng từ hai lỗ mũi trên đỉnh đầu {HERO} ngưng tụ trong gió biển lạnh giống hơi thở mùa đông.",
+   "stickers": [
+    {
+     "at": "9m",
+     "side": "R",
+     "y": 320,
+     "value": "CAO 9M",
+     "label": "hơi ngưng tụ nóng ẩm",
+     "target": [
+      0.65,
+      0.4
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Đôi phổi khổng",
+   "layout": "Sơ đồ hai lá phổi X-quang khổng lồ của {HERO} thay mới gần 90% không khí trong một hơi thở gấp 4-5 lần lá phổi người.",
+   "stickers": [
+    {
+     "at": "90%",
+     "side": "L",
+     "y": 350,
+     "value": "90% KHÍ",
+     "label": "đổi khí gấp 5 lần",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Hồ sơ cấp cứu trên biển: {HERO} bơi giữa mặt biển trong khi xung quanh có bầy cá voi sát thủ Tập 35 bơi vòng vây theo dõi với bảng dấu hỏi chấm y khoa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cá voi xanh",
+   "layout": "Sơ đồ sinh lý hô hấp ở GIỮA: lá phổi X-quang của {HERO} đếm ngược đồng hồ 20-30 phút khiến nó phải trồi lên mặt nước thở oxy trong khi bầy sát thủ vây kín phía trên suốt 3 giờ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Tuy nhiên, trong",
+   "layout": "Cảnh đối đầu kịch tính ngoài khơi: vòng tròn tới 75 con cá voi sát thủ tí hon vây quanh con non, đối lập với tượng đài {HERO} trưởng thành sừng sững hiên ngang.",
+   "stickers": [
+    {
+     "at": "75 con",
+     "side": "R",
+     "y": 340,
+     "value": "75 SÁT THỦ",
+     "label": "vây kín suốt 3 giờ",
+     "target": [
+      0.65,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thêm một bí",
+   "layout": "Đường đua đại dương X-quang: {HERO} 150 tấn nặng bằng 25 con voi bứt tốc lướt sóng đạt tốc độ 50km/h với đồng hồ đo tốc độ sáng xanh rực rỡ.",
+   "stickers": [
+    {
+     "at": "50km/h",
+     "side": "L",
+     "y": 330,
+     "value": "50 KM/H",
+     "label": "bứt tốc đại dương",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và điều đáng",
+   "layout": "Bản đồ di cư hải trình: {HERO} bơi hàng ngàn cây số từ biển băng vùng cực tới xích đạo nhiệt đới ấm áp suốt 4-6 tháng mà không ăn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Suốt nửa năm",
+   "layout": "Sơ đồ X-quang lớp mỡ dày 30cm trên lưng {HERO} mẹ cung cấp năng lượng bơm đều đặn 400 lít sữa mỗi ngày nuôi bé con lớn như thổi.",
+   "stickers": [
+    {
+     "at": "30cm",
+     "side": "R",
+     "y": 350,
+     "value": "MỠ 30CM",
+     "label": "bơm 400 lít sữa/ngày",
+     "target": [
+      0.55,
+      0.55
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Trong khi bản",
+   "layout": "Bác sĩ theo dõi nhiệt kế năng lượng của {HERO} mẹ truyền thẳng sang bé con dù bản thân không ăn lấy một con tép nào.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Tổng kết hồ sơ y khoa: {HERO} bơi thanh bình trong đại dương xanh sạch bên cạnh tấm phim X-quang 180kg và biểu đồ 4 tấn tép biển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "tiếng ồn tàu",
+   "layout": "Thông điệp bảo vệ đại dương ấm áp: chiếc tàu thủy đi đường vòng tránh tiếng ồn giúp {HERO} bơi tự do dưới biển xanh trong lành.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Trong ba phát",
+   "layout": "Bảng tổng kết ba kỷ lục y khoa nổi bật phát sáng xung quanh hình tượng {HERO} oai vệ giữa biển khơi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khoan đã! Vừa",
+   "layout": "Cảnh teaser Tập 54 cực kỳ bí ẩn: giữa hòn đảo núi lửa sương mù xuất hiện BÓNG ĐEN KHỔNG LỒ dài 3m giống một con rồng cổ đại thè lưỡi chẻ đôi kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nhưng bằng chứng",
+   "layout": "Cảnh teaser Tập 54: cận cảnh BÓNG ĐEN HÀM RỒNG nhe bộ răng phủ lớp màu cam sắt bên cạnh chiếc cân công lý tòa án kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Hãy ghi tên",
+   "layout": "Bảng dấu hỏi vàng lấp lánh bên trên hòn đảo núi lửa sương mù bí ẩn Tập 54 mời người xem bình luận. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} dài 30m nặng 150 tấn bơi ngang màn hình ECG, hiện ra phim X-quang trái tim nặng 180kg phát sáng xanh cyan.",
+   "stickers": [
+    {
+     "at": "180kg",
+     "side": "L",
+     "y": 580,
+     "value": "TIM 180KG",
+     "label": "lớn nhất Trái Đất",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Bệnh nhân khổng",
+   "layout": "{HERO} lặn sâu xuống tầng biển tối thẫm khiến đường sóng tim ECG trên ngực chậm hẳn lại chỉ nháy đúng 2 nhịp/phút.",
+   "stickers": [
+    {
+     "at": "2 nhịp/phút",
+     "side": "R",
+     "y": 600,
+     "value": "2 NHỊP/P",
+     "label": "lặn sâu tiết kiệm oxy",
+     "target": [
+      0.52,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "để tiết kiệm",
+   "layout": "Đôi phổi phát sáng cyan của {HERO} giữ trọn vẹn lượng oxy tinh khiết giữa đáy biển tối sâu thẳm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "30 giây",
+   "layout": "Đồng hồ bấm giờ 30 giây đếm nhịp thình thịch thật chậm bên cạnh lá phổi xanh phát sáng của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Thú vị hơn",
+   "layout": "Bác sĩ đặt mô hình trái tim 180kg lên cạnh chiếc xe golf 4 bánh có kích thước tương đồng hoàn toàn, gạch dấu X đỏ lên chiếc ô tô.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "còn động mạch",
+   "layout": "Lát cắt động mạch chủ đường kính 23cm vừa khít một chiếc đĩa ăn cơm trắng đặt trước mặt bác sĩ đang lắc đầu.",
+   "stickers": [
+    {
+     "at": "23cm",
+     "side": "L",
+     "y": 620,
+     "value": "RỘNG 23CM",
+     "label": "bằng đĩa ăn cơm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "chỉ vừa chiếc",
+   "layout": "Mặt cắt động mạch chủ của {HERO} nằm bên cạnh quả dưa nhỏ khẳng định con người không thể chui lọt vào trong.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Và gã khổng",
+   "layout": "{HERO} há miệng hoàn toàn không có răng lộ tấm lược sừng vàng nâu dày đặc lọc nước biển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "sống hoàn toàn",
+   "layout": "Cân đo khổng lồ chứa đầy 4 tấn tép biển nhuyễn thể màu cam rực rỡ nuôi sống gã khổng lồ 150 tấn, khép lại câu chuyện.",
+   "stickers": [
+    {
+     "at": "4 tấn",
+     "side": "R",
+     "y": 620,
+     "value": "4 TẤN TÉP",
+     "label": "ăn qua tấm lược sừng",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  }
+ ]
+}

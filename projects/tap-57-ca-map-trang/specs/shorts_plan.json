@@ -1,0 +1,98 @@
+{
+ "title_lines": [
+  "HUNG THẦN ĐẠI DƯƠNG",
+  "BỎ CHẠY VÌ KẺ NÀY?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "2 tấn",
+     "side": "L",
+     "y": 580,
+     "value": "6M - 2 TẤN",
+     "label": "300 răng tam giác sắc",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "lại bỏ chạy",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": []
+  },
+  {
+   "at": "Hung thần bị",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "Năm 2009",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "at": "vài giờ",
+     "side": "R",
+     "y": 600,
+     "value": "RÚT CẢ NĂM",
+     "label": "chạy sau đúng vài giờ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mập trắng đồng",
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Thậm chí ở",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "chúng lật ngửa",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "lấy đúng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [
+    {
+     "at": "1/3",
+     "side": "L",
+     "y": 620,
+     "value": "GAN 1/3",
+     "label": "nhân giàu năng lượng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Đúng là núi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  }
+ ]
+}

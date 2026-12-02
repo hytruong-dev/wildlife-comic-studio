@@ -1,0 +1,409 @@
+{
+ "episode": "tap-52-ca-sau-nuoc-man",
+ "title_lines": [
+  "LỰC CẮN 3.700 PSI",
+  "THUA MỘT CUỘN BĂNG KEO?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 40.39,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-52-ca-sau-nuoc-man_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  6.73,
+  9.93,
+  13.79,
+  18.05,
+  23.05,
+  28.97,
+  32.45,
+  36.21
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 3.54,
+     "side": "L",
+     "y": 580,
+     "value": "3.700 PSI",
+     "label": "cú cắn mạnh nhất",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.56,
+     "text": "Cá Sấu Nước"
+    },
+    {
+     "t": 1.02,
+     "text": "Mặn sở hữu"
+    },
+    {
+     "t": 1.74,
+     "text": "lực cắn mạnh"
+    },
+    {
+     "t": 2.18,
+     "text": "nhất từng đo"
+    },
+    {
+     "t": 2.7,
+     "text": "được trên hành"
+    },
+    {
+     "t": 3.14,
+     "text": "tinh: 3.700 PSI,"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 4.93,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 6.52,
+     "side": "R",
+     "y": 600,
+     "value": "X20 NGƯỜI",
+     "label": "gấp đôi chúa sơn lâm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 5.18,
+     "text": "mạnh gấp đôi"
+    },
+    {
+     "t": 5.62,
+     "text": "sư tử và"
+    },
+    {
+     "t": 6.34,
+     "text": "gần 20 lần"
+    },
+    {
+     "t": 6.84,
+     "text": "lực cắn của"
+    },
+    {
+     "t": 7.58,
+     "text": "con người!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 8.13,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "t": 13.36,
+     "side": "L",
+     "y": 620,
+     "value": "XOAY 360°",
+     "label": "xé mồi không cần nhai",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 8.38,
+     "text": "Với thân hình"
+    },
+    {
+     "t": 8.82,
+     "text": "bọc giáp dài"
+    },
+    {
+     "t": 9.44,
+     "text": "tới 6m"
+    },
+    {
+     "t": 10.2,
+     "text": "nặng hơn 1"
+    },
+    {
+     "t": 10.62,
+     "text": "tấn, nó chỉ"
+    },
+    {
+     "t": 11.56,
+     "text": "cần ngoạm"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 11.89,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S03b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 11.94,
+     "text": "hàm răng hình"
+    },
+    {
+     "t": 12.46,
+     "text": "nón rồi xoay"
+    },
+    {
+     "t": 13.16,
+     "text": "tròn 360°"
+    },
+    {
+     "t": 14.64,
+     "text": "là xé toạc"
+    },
+    {
+     "t": 15.26,
+     "text": "con mồi ngay"
+    },
+    {
+     "t": 15.72,
+     "text": "trong nước!"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 16.25,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 16.5,
+     "text": "Ấy vậy mà..."
+    },
+    {
+     "t": 17.0,
+     "text": "tạo hóa lại"
+    },
+    {
+     "t": 17.64,
+     "text": "tặng cho cỗ"
+    },
+    {
+     "t": 18.14,
+     "text": "máy hủy diệt"
+    },
+    {
+     "t": 18.84,
+     "text": "này một cú"
+    },
+    {
+     "t": 19.44,
+     "text": "lỗi thiết kế"
+    },
+    {
+     "t": 20.02,
+     "text": "cực kỳ hài hước!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 21.25,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "t": 21.5,
+     "side": "R",
+     "y": 600,
+     "value": "80% ĐÓNG",
+     "label": "cơ mở hàm siêu yếu",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 21.5,
+     "text": "80% cơ bắp"
+    },
+    {
+     "t": 22.48,
+     "text": "được dồn sạch"
+    },
+    {
+     "t": 23.14,
+     "text": "cho động cơ"
+    },
+    {
+     "t": 23.58,
+     "text": "ĐÓNG hàm,"
+    },
+    {
+     "t": 24.02,
+     "text": "còn nhóm cơ"
+    },
+    {
+     "t": 25.04,
+     "text": "MỞ hàm lên"
+    },
+    {
+     "t": 25.5,
+     "text": "lại yếu xìu"
+    },
+    {
+     "t": 26.08,
+     "text": "đến đáng thương!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 27.17,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 27.92,
+     "side": "L",
+     "y": 640,
+     "value": "1 BĂNG KEO",
+     "label": "khóa cứng hàm cá sấu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 27.42,
+     "text": "Yếu tới mức"
+    },
+    {
+     "t": 27.8,
+     "text": "chỉ 1 cuộn"
+    },
+    {
+     "t": 28.3,
+     "text": "băng keo bạc"
+    },
+    {
+     "t": 28.92,
+     "text": "loại bán ngoài"
+    },
+    {
+     "t": 29.46,
+     "text": "tiệm tạp hóa"
+    },
+    {
+     "t": 30.06,
+     "text": "quấn một vòng"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 30.55,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 30.58,
+     "text": "quanh mõm cũng"
+    },
+    {
+     "t": 31.1,
+     "text": "đủ khóa chặt"
+    },
+    {
+     "t": 31.86,
+     "text": "bộ hàm mạnh"
+    },
+    {
+     "t": 32.34,
+     "text": "nhất hành tinh"
+    },
+    {
+     "t": 32.86,
+     "text": "khiến nó không"
+    },
+    {
+     "t": 33.3,
+     "text": "há miệng nổi!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 34.41,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 34.66,
+     "text": "Đúng là nghịch"
+    },
+    {
+     "t": 35.28,
+     "text": "lý kỹ thuật"
+    },
+    {
+     "t": 35.8,
+     "text": "trớ trêu:"
+    },
+    {
+     "t": 36.5,
+     "text": "đóng cửa bằng"
+    },
+    {
+     "t": 37.04,
+     "text": "búa tạ,"
+    },
+    {
+     "t": 37.86,
+     "text": "nhưng chốt khóa"
+    },
+    {
+     "t": 38.54,
+     "text": "ngoài lại thua"
+    },
+    {
+     "t": 39.16,
+     "text": "đúng một mẩu"
+    },
+    {
+     "t": 39.78,
+     "text": "băng keo!"
+    }
+   ]
+  }
+ ]
+}

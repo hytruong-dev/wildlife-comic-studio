@@ -1,0 +1,1204 @@
+{
+ "_doc": "Meta của episode.json — TẬP ĐẶC BIỆT nội dung MỚI HOÀN TOÀN (Mega 06: Chuyến Tàu Tốc Hành Xuyên Đêm: 10 Toa Bí Ẩn, thể loại Classic Whodunit Mystery theo TASTE-76). Sinh lại: python src/mega/build_from_content.py projects/mega-06-chuyen-tau-toc-hanh-bi-an",
+ "episode_no": 0,
+ "animal": "10 hành khách bí ẩn — Chuyến Tàu Tốc Hành Xuyên Đêm",
+ "slug": "mega-06-chuyen-tau-toc-hanh-bi-an",
+ "format": "F_SPECIAL",
+ "persona": "tham_tu_co_dien",
+ "nickname": "Chuyến Tàu Xuyên Đêm",
+ "sources": [
+  "Rắn Hổ Mang Chúa: Young, B. A. (1991), J. Exp. Biol. — Cơ chế phát tiếng gầm tần số thấp dưới 2.500 Hz qua túi khí phổi và khí quản cộng hưởng",
+  "Rắn Hổ Mang Chúa: Das et al. (2021), Mol. Phylogenet. Evol. — Phân tách phức hợp Ophiophagus hannah thành 4 loài riêng biệt theo vùng địa lý",
+  "Cá Sấu Nước Mặn: Seidel, M. R. (1979), Copeia — Tấm vảy xương lưng osteoderms giàu mạch máu hoạt động như bộ thu nhiệt mặt trời",
+  "Cá Sấu Nước Mặn: Merchant et al. (2005), Comp. Biochem. Physiol. B — Huyết thanh chứa peptide crocodilin kháng khuẩn và ức chế virus mạnh",
+  "Cá Sấu Nước Mặn: Kelly et al. (2015), J. Exp. Biol. — Ngủ một nửa bán cầu não (unihemispheric sleep) với một mắt mở cảnh giới",
+  "Cá Voi Xanh: Trumble et al. (2013), PNAS — Nút sáp tai lưu giữ hồ sơ hormone cortisol và ô nhiễm suốt vòng đời theo từng lớp năm",
+  "Cá Voi Xanh: McDonald et al. (2009), Endang. Species Res. — Tần số tiếng hát cá voi xanh toàn cầu giảm 31% từ thập niên 1960",
+  "Cá Voi Xanh: Roman & McCarthy (2010), PLoS ONE — Bơm sinh học đại dương vận chuyển sắt và nitơ lên tầng mặt nuôi thực vật phù du",
+  "Rồng Komodo: Auffenberg, W. (1981), Univ. Presses of Florida — Tốc độ trao đổi chất thấp giúp sinh tồn chỉ với khoảng 12 bữa ăn lớn mỗi năm",
+  "Rồng Komodo: Maisano et al. (2019), Anat. Rec. — Áo giáp vảy xương osteoderms hình hoa thị đan kín dưới lớp da đầu và thân",
+  "Cá Mập Megalodon: Shimada et al. (2021), Hist. Biol. — Vòng tăng trưởng đốt sống chỉ ra tuổi thọ 88-100 năm và hiện tượng thai nhi ăn phôi (oophagy)",
+  "Cá Mập Megalodon: Perez et al. (2021), Palaeontol. Electron. — Phân tích đốt sống hóa thạch tại Bỉ và hình thái răng tam giác dày cắt xương cá voi",
+  "Tê Tê: Chan, L. K. (1995), J. Morphol. — Lưỡi dài không gắn xương hàm mà neo tận mỏm ức trong lồng ngực",
+  "Tê Tê: Heath, M. E. (1992), Mamm. Species — Dạ dày sừng hóa kết hợp sỏi nuốt vào (gastroliths) nghiền nát xác kiến mối",
+  "Cá Mập Trắng: Kalmijn, A. J. (1971), J. Exp. Biol. — Ống Lorenzini cảm nhận điện trường yếu tới ngưỡng nanovolt từ nhịp tim con mồi dưới cát",
+  "Cá Mập Trắng: Jorgensen et al. (2010), Proc. R. Soc. B — Tập trung tại vùng biển hoang giữa Thái Bình Dương (White Shark Café) lặn sâu 900m",
+  "Đại Bàng Harpy: Touchton et al. (2002), J. Raptor Res. — Cơ ngực chiếm khoảng 30% khối lượng cơ thể giúp cất cánh thẳng đứng giữa tán rừng",
+  "Đại Bàng Harpy: Muñiz-López et al. (2012), Wilson J. Ornithol. — Chu kỳ thay lông tuần tự kéo dài gần 2 năm giữ nguyên khả năng săn mồi",
+  "Tắc Kè Hoa: Prötzel et al. (2018), Sci. Rep. — Gờ xương đầu phát huỳnh quang sinh học xanh lam dưới tia cực tím UV",
+  "Tắc Kè Hoa: Herrel et al. (2013), J. Exp. Biol. — Bàn chân kìm đối xứng zygodactyl và đuôi cầm nắm làm chi thứ năm leo trèo",
+  "Linh Cẩu Đốm: Drea & Carter (2009), Anim. Behav. — Hợp tác giải đố kéo dây đôi thành công 100% và nhanh hơn tinh tinh",
+  "Linh Cẩu Đốm: Holekamp et al. (2007), Philos. Trans. R. Soc. B — Vỏ não trước phát triển lớn để ghi nhớ mạng lưới thứ bậc đàn phức tạp",
+  "Linh Cẩu Đốm: Theis et al. (2013), PNAS — Hệ vi khuẩn lên men trong tuyến mùi tạo chữ ký mùi riêng cho từng gia tộc"
+ ],
+ "whisper_prompt": "Chuyến Tàu Xuyên Đêm, Hoang Dã Express, Thám Tử Cổ Điển, Viên Ngọc Tiến Hóa, Rắn Hổ Mang Chúa, Cá Sấu Nước Mặn, Cá Voi Xanh, Rồng Komodo, Cá Mập Megalodon, Tê Tê, Cá Mập Trắng, Đại Bàng Harpy, Tắc Kè Hoa, Linh Cẩu Đốm, osteoderms, crocodilin, White Shark Café, Lorenzini, oophagy, gastroliths, zygodactyl, prehensile, cortisol, Poirot",
+ "display_fix": {
+  "hai ngàn năm trăm héc": "2.500 Hz",
+  "hai ngàn năm trăm": "2.500",
+  "ba mươi mốt phần trăm": "31%",
+  "ba mươi phần trăm": "30%",
+  "chín trăm mét": "900m",
+  "bốn ngàn cây số": "4.000km",
+  "bốn ngàn ki-lô-mét": "4.000km",
+  "tám mươi tám đến một trăm năm": "88-100 năm",
+  "tám mươi tám": "88",
+  "một trăm năm": "100 năm",
+  "mười một mét": "11m",
+  "bốn mươi sáu đốt sống": "46 đốt sống",
+  "bốn mươi sáu": "46",
+  "mười hai bữa": "12 bữa",
+  "năm hai ngàn không trăm hai mươi mốt": "năm 2021",
+  "năm hai ngàn không trăm mười chín": "năm 2019",
+  "năm hai ngàn không trăm mười tám": "năm 2018",
+  "năm hai ngàn không trăm mười lăm": "năm 2015",
+  "năm hai ngàn không trăm mười ba": "năm 2013",
+  "năm hai ngàn không trăm mười": "năm 2010",
+  "năm hai ngàn không trăm lẻ chín": "năm 2009",
+  "năm hai ngàn không trăm lẻ năm": "năm 2005",
+  "năm một ngàn chín trăm chín mươi mốt": "năm 1991",
+  "năm một ngàn chín trăm bảy mươi mốt": "năm 1971",
+  "thập niên một ngàn chín trăm sáu mươi": "thập niên 1960",
+  "thập niên một ngàn chín trăm ba mươi": "thập niên 1930",
+  "bốn loài": "4 loài",
+  "bảy vùng": "7 vùng",
+  "mười toa": "10 toa",
+  "mười hành khách": "10 hành khách",
+  "hai năm": "2 năm",
+  "mười tháng": "10 tháng",
+  "ba lần": "3 lần",
+  "hai ngón": "2 ngón",
+  "ba ngón": "3 ngón",
+  "năm phần": "5 phần",
+  "một trăm phần trăm": "100%",
+  "một nửa": "1/2",
+  "một tỷ": "1 tỷ",
+  "một phần tỷ": "1 phần tỷ",
+  "một phần ba": "1/3",
+  "một phần trăm": "1%",
+  "chín phần mười": "90%",
+  "tám lần": "8 lần",
+  "hai ngàn không trăm hai mươi mốt": "2021",
+  "hai ngàn không trăm mười chín": "2019",
+  "hai ngàn không trăm mười tám": "2018",
+  "hai ngàn không trăm mười lăm": "2015",
+  "hai ngàn không trăm mười ba": "2013",
+  "hai ngàn không trăm mười hai": "2012",
+  "hai ngàn không trăm mười": "2010",
+  "hai ngàn không trăm lẻ chín": "2009",
+  "hai ngàn không trăm lẻ năm": "2005",
+  "hai ngàn không trăm lẻ hai": "2002",
+  "hai ngàn lẻ bảy": "2007",
+  "một ngàn chín trăm chín mươi lăm": "1995",
+  "một ngàn chín trăm chín mươi hai": "1992",
+  "một ngàn chín trăm chín mươi mốt": "1991",
+  "một ngàn chín trăm tám mươi mốt": "1981",
+  "một ngàn chín trăm bảy mươi chín": "1979",
+  "một ngàn chín trăm bảy mươi mốt": "1971",
+  "một ngàn chín trăm sáu mươi": "1960",
+  "bốn mươi lăm": "45",
+  "mười lần": "10 lần",
+  "ba ngàn": "3.000",
+  "mười sáu ngàn cây số": "16.000km",
+  "chín mươi cân": "90kg",
+  "hai trăm mét": "200m",
+  "hai xăng-ti-mét": "2cm",
+  "hai mươi bốn tháng": "24 tháng",
+  "mười lăm triệu năm": "15 triệu năm",
+  "hai trăm triệu năm": "200 triệu năm",
+  "một trăm năm mươi tấn": "150 tấn",
+  "một trăm mét": "100m",
+  "năm mươi": "50",
+  "không một": "0",
+  "một tiếng": "1 tiếng",
+  "một con": "1 con",
+  "một lần": "1 lần",
+  "Không một con": "0 con",
+  "ngàn con": "ngàn con",
+  "trăm con": "trăm con",
+  "hàng trăm ngàn tấn": "hàng trăm ngàn tấn",
+  "tám trăm": "800",
+  "sáu mươi": "60",
+  "bốn mươi": "40",
+  "ba mươi": "30",
+  "hai mươi": "20",
+  "mười hai": "12",
+  "mười một": "11",
+  "Mười Một": "11",
+  "mười": "10",
+  "chín": "9",
+  "tám": "8",
+  "bảy": "7",
+  "sáu": "6",
+  "năm": "5",
+  "bốn": "4",
+  "ba": "3",
+  "hai": "2"
+ },
+ "voice": {
+  "min_long_s": 3600,
+  "min_avg_tempo": 1.1
+ },
+ "art": {
+  "style_label": "Art Deco Noir & Golden Age 1930s Travel Poster",
+  "palette": [
+   "#1b263b",
+   "#d4af37",
+   "#780000",
+   "#f5ebe0",
+   "#0d1b2a"
+  ],
+  "theme": "Art Deco Noir & Golden Age 1930s Travel Poster: tranh minh họa trinh thám cổ điển thập niên 1930 sang trọng đậm chất điện ảnh Noir, khung viền hình học mạ vàng ánh kim, ánh đèn lồng ấm áp tương phản bóng đêm xanh thẫm (midnight indigo) và làn khói tàu hơi nước, NỀN TRẮNG TINH hoàn toàn để ghép bảng vẽ.",
+  "render_theme": "detective",
+  "thumb_badge": "TẬP ĐẶC BIỆT"
+ },
+ "seo": {
+  "title": "10 Sinh Vật Nguy Hiểm Nhất Hành Tinh Bị Nhốt Chung Trên Chuyến Tàu Lúc Nửa Đêm?!",
+  "shorts_title": "10 Quái Thú Bị Nhốt Chung Trên Tàu Nửa Đêm?!",
+  "hook_paragraph": "Đoàn tàu hơi nước Hoang Dã Express vừa chui vào đường hầm tuyết phủ thì Viên Ngọc Tiến Hóa bỗng dưng biến mất! Trên tàu là 10 hành khách đáng gờm nhất hành tinh từ Tập 51 đến Tập 60: Rắn Hổ Mang Chúa, Cá Sấu Nước Mặn, Cá Voi Xanh, Rồng Komodo, Cá Mập Megalodon, Tê Tê, Cá Mập Trắng, Đại Bàng Harpy, Tắc Kè Hoa và Linh Cẩu Đốm.",
+  "shorts_desc": "Đèn vụt tắt trong đường hầm và Viên Ngọc Tiến Hóa biến mất! 10 quái kiệt từ Tập 51-60 đều là nghi phạm trên Chuyến Tàu Xuyên Đêm. Xem ngay video dài để phá án cùng Thám Tử Cổ Điển!",
+  "shorts_tags": [
+   "chuyến tàu tốc hành bí ẩn",
+   "trinh thám động vật",
+   "sinh vật nguy hiểm nhất",
+   "vẽ chuyện hoang dã",
+   "shorts động vật"
+  ],
+  "bullets": [
+   "Vụ án mất tích Viên Ngọc Tiến Hóa trên đoàn tàu Hoang Dã Express với 10 hành khách VIP từ Tập 51 đến Tập 60",
+   "100% nội dung khoa học mới chưa từng kể ở tập lẻ: tiếng gầm dưới 2.500 Hz của Rắn Hổ Mang Chúa, ngủ nửa não của Cá Sấu, sáp tai Cá Voi Xanh",
+   "Giáp xương dưới da Rồng Komodo, đồng vị oxy Megalodon, Tê Tê bơi bằng dạ dày, điện cảm biến 1 phần tỷ vôn của Cá Mập Trắng",
+   "Màn lật mặt bất ngờ lúc bình minh giữa Đại Bàng Harpy, Tắc Kè Hoa phát sáng UV và bà trùm Linh Cẩu Đốm"
+  ],
+  "question": "Theo bạn, hành khách nào trên Chuyến Tàu Xuyên Đêm có siêu năng lực sinh tồn đỉnh nhất? Bình luận bên dưới nhé!",
+  "next_teaser": "Mùa mới từ Tập 61 với những sinh vật kỳ lạ chưa từng lộ diện!",
+  "en_title": "10 Deadliest Animals Trapped on a Midnight Express Train?! (Mystery Compilation #06)",
+  "en_hook": "When the lights go out inside a snowy mountain tunnel, the Evolution Gem vanishes aboard the Wild Express! Join the Classic Detective as he interrogates 10 apex animals from Episodes 51-60 in this 100% original Art Deco Noir mystery special.",
+  "alternatives": [
+   "Chuyến Tàu Tốc Hành Bí Ẩn: Phá Án 10 Quái Kiệt Tự Nhiên Tập 51-60",
+   "Ai Đã Đánh Cắp Viên Ngọc Tiến Hóa Trên Chuyến Tàu Xuyên Đêm?"
+  ],
+  "description": "Đoàn tàu hơi nước Hoang Dã Express vừa chui vào đường hầm tuyết phủ thì Viên Ngọc Tiến Hóa bỗng dưng biến mất! Trên tàu là 10 hành khách đáng gờm nhất hành tinh từ Tập 51 đến Tập 60: Rắn Hổ Mang Chúa, Cá Sấu Nước Mặn, Cá Voi Xanh, Rồng Komodo, Cá Mập Megalodon, Tê Tê, Cá Mập Trắng, Đại Bàng Harpy, Tắc Kè Hoa và Linh Cẩu Đốm.\n\nHãy cùng Thám Tử Cổ Điển bước qua từng toa tàu thẩm vấn từng nghi phạm, bóc tách những bí mật khoa học chấn động chưa từng được kể ở tập lẻ, và tìm ra sự thật bất ngờ lúc bình minh!\n\n#VẽChuyệnHoangDã #ChuyếnTàuXuyênĐêm #TrinhThámĐộngVật #KhoaHọcHàiHước #ThếGiớiĐộngVật",
+  "tags": [
+   "chuyến tàu tốc hành bí ẩn",
+   "sinh vật nguy hiểm nhất hành tinh",
+   "trinh thám động vật",
+   "rắn hổ mang chúa",
+   "cá sấu nước mặn",
+   "cá voi xanh",
+   "rồng komodo",
+   "cá mập megalodon",
+   "tê tê",
+   "cá mập trắng",
+   "đại bàng harpy",
+   "tắc kè hoa",
+   "linh cẩu đốm",
+   "tập đặc biệt động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ },
+ "special": true,
+ "series_label": "Mega Compilation #06",
+ "next_label": "Mùa Mới Tập 61+: Những Bí Ẩn Chưa Kể",
+ "mega": {
+  "mega_no": 6,
+  "type": "A",
+  "genre": "Trinh Thám Cổ Điển Trên Chuyến Tàu (Classic Whodunit Mystery)",
+  "episodes": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ]
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "CHUYẾN TÀU ĐÊM",
+    "banner_title": "HOANG DÃ EXPRESS: VỤ ÁN ĐÊM",
+    "chapter_title": "Khởi Hành: Vụ mất tích Viên Ngọc Tiến Hóa",
+    "hook": "BẢN ÁN MỞ MÀN TRONG BÓNG TỐI",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Nửa đêm. Cơn bão tuyết gầm rú trắng xóa qua bảy vùng khí hậu khắc nghiệt, nơi đoàn tàu hơi nước Hoang Dã Express đang xé màn đêm lao đi. Trên tấm vé đồng thau mạ vàng khắc nổi bốn chữ: Chuyến Tàu Xuyên Đêm. Một chuyến đi chỉ dành riêng cho mười hành khách nguy hiểm nhất hành tinh. Tôi là Thám Tử Cổ Điển, người đã giải mã hàng trăm vụ án hóc búa từ Luân Đôn sương mù tới những con tàu tốc hành vượt lục địa. Thế nhưng, khi nhìn qua danh sách mười vị khách đặt khoang tối nay, chính đôi tay cầm kính lúp của tôi cũng phải khựng lại đôi chút.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Toàn bộ con tàu được chia làm mười toa biệt lập, mô phỏng đủ mọi môi trường từ đáy vực băng giá cho tới rừng mưa nhiệt đới oi bức. Và nằm trang trọng trong chiếc tủ kính chống đạn tại toa trung tâm là báu vật vô giá: Viên Ngọc Tiến Hóa.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngài thám tử ơi! Không ổn rồi! Tàu sắp chui vào đường hầm núi đá dài nhất hành trình, mà hệ thống đèn báo động toa trung tâm cứ chập chờn liên tục!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "Bình tĩnh nào anh bạn cú mèo. Càng những lúc bóng tối chuẩn bị ập xuống, sự thật lại càng lộ rõ những vết nứt đầu tiên. Rầm! Còi tàu rền vang chói tai đúng khoảnh khắc đầu máy lao thẳng vào lòng đường hầm đen kịt không một tia sáng. Suốt ba mươi giây tối đen như mực, hành lang toa tàu vang lên những tiếng bước chân vội vã, tiếng vảy sừng va lách cách và tiếng gầm khe khẽ. Khi đoàn tàu thoát khỏi đường hầm và ánh đèn vàng rực bật sáng trở lại, tiếng hét thất thanh của trưởng tàu xé toạc bầu không khí sang trọng!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Báo động khẩn cấp! Tủ kính tại toa trung tâm đã bị phá vỡ! Viên Ngọc Tiến Hóa đã biến mất không dấu vết! Toàn bộ cửa toa lập tức khóa chặt!",
+      "cast": "phat_thanh_vien"
+     },
+     {
+      "text": "[surprise-oh] Chà, một màn ảo thuật kinh điển ngay giữa không gian khép kín. Không ai có thể nhảy xuống đoàn tàu đang chạy hết tốc lực giữa bão tuyết cả. Thưa ngài thám tử, tất cả mười vị khách VIP đều khẳng định mình không rời khỏi toa suốt ba mươi giây mất điện! Họ đều đang la lối đòi xuống tàu! Không ai được phép rời đi khi vụ án chưa khép lại. Bởi vì kẻ trộm chắc chắn đang ngồi ngay giữa mười vị khách thượng lưu kia!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Hãy điểm mặt từng nghi phạm đang có mặt trên chuyến tàu định mệnh tối nay xem chúng ta đang đối đầu với những bộ óc quái kiệt nào! Nghi phạm số một tại Toa Khoang Vàng: Ngài Rắn Hổ Mang Chúa khoác áo nhung đỏ, kẻ có thể phát ra tiếng gầm trầm đục như thú dữ có vú! Nghi phạm số hai tại Toa Đầm Lầy: Gã Cá Sấu Nước Mặn mặc giáp thép, kẻ ngủ bằng một nửa bộ não nhưng vẫn mở trừng một mắt canh chừng cả đêm! Nghi phạm số ba tại Toa Đáy Vực: Quý ngài Cá Voi Xanh to lớn quá khổ, mang theo cả cuốn nhật ký stress lịch sử giấu kín bên trong ống tai! Nghi phạm số bốn tại Toa Lưu Huỳnh: Tên Rồng Komodo thắt cà vạt đỏ sậm, kẻ mặc sẵn áo giáp xích xương dưới da và chỉ ăn mười hai bữa mỗi năm!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nghi phạm số năm tại Toa Bảo Tàng: Bá chủ Cá Mập Megalodon, kẻ sống thọ tới một trăm năm và có hàm răng chuyên cắt nát xương cá voi! Nghi phạm số sáu tại Toa Phóng Viên: Đặc vụ Tê Tê rụt rè, kẻ giấu chiếc lưỡi dài tận xương ức và nuốt cả sỏi đá vào dạ dày để nghiền thức ăn! Nghi phạm số bảy tại Toa Đấu Trường: Võ sĩ Cá Mập Trắng đeo đai vô địch, kẻ dò tìm nhịp tim con mồi dưới cát bằng dòng điện yếu một phần tỷ vôn! Nghi phạm số tám tại Toa Đài Quan Sát: Phi công Đại Bàng Harpy, kẻ có khối cơ ngực chiếm tới ba mươi phần trăm trọng lượng để bay vọt thẳng đứng! Nghi phạm số chín tại Vườn Kính: Công tử Tắc Kè Hoa cà vạt đen, kẻ phát sáng huỳnh quang xanh lam kỳ dị khi rọi tia cực tím lên xương sọ! Và nghi phạm số mười tại Toa Thảo Nguyên: Bà trùm Linh Cẩu Đốm đội vương miện vàng, kẻ giải đố hợp tác còn nhanh hơn cả tinh tinh!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Trời đất ơi, nhốt chung mười quái kiệt này trên cùng một đoàn tàu chẳng khác nào châm ngòi cho một kho thuốc nổ di động! Ngược lại đấy anh bạn nhỏ ạ. Khi mười bộ óc dị thường bị khóa chung một chỗ, chính những phản xạ sinh học của chúng sẽ tự tố cáo chủ nhân! Tôi không cần dùng tới còng tay sắt hay tra khảo thô bạo. Tôi sẽ dùng khoa học giải phẫu để thẩm vấn từng toa tàu một!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Trước khi bước đi, tôi phát hiện thêm hai chi tiết kỳ lạ ngay trên mặt sàn gỗ gụ cạnh tủ kính: một sợi chỉ nhung đỏ và vài hạt sỏi nhỏ li ti! Không chỉ vậy, trên mép khung thông gió đồng thau phía trên đầu còn vương lại đúng một chiếc lông vũ màu xám tro! Ngoài ra, khi rọi ánh đèn dầu xuống bề mặt chiếc ổ khóa đồng thau nằm lăn lóc trên sàn, tôi thấy trên tay nắm vẫn còn vương một lớp bột trắng mờ như phấn! Và điều kỳ quặc nhất: chiếc đồng hồ treo tường ngay phía trên tủ kính lại dừng kim đúng khoảnh khắc mười hai giờ ba mươi giây, dù các toa khác vẫn chạy bình thường!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ngài thám tử ơi, hay là trên tàu có bóng ma vô hình thật?! Chứ làm sao ai có thể bẻ khóa, đập kính rồi biến mất không một tiếng động giữa toa khóa kín được!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Trên đời này không có bóng ma nào biết dùng ổ khóa cơ khí đâu anh bạn nhỏ ạ. Mọi màn ảo thuật đều có công cụ vật lý đứng đằng sau cả! Mảnh ghép manh mối đầu tiên đã vào túi áo. Quá nhiều nghi phạm có năng lực siêu phàm, nhưng sự thật bao giờ cũng chỉ có một! Quý vị hành khách thân mến, xin hãy thắt chặt dây an toàn và giữ nguyên vị trí. Đừng tin bất kỳ lời khai ngoại phạm nào ngay lúc này! Bởi vì sau cánh cửa gỗ gụ đầu tiên kia, nghi phạm số một đang chờ sẵn với một bí mật âm thanh mà ngay cả sách giáo khoa cũng ít khi nhắc tới! Nào, hãy cùng tôi bước vào Toa Số Một và bắt đầu cuộc thẩm vấn lịch sử trên chuyến tàu Hoang Dã Express!",
+      "mood": "bi_hai"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "TOA SỐ 1",
+    "banner_title": "KHOANG VÀNG RẮN HỔ MANG CHÚA",
+    "chapter_title": "Toa 1: Tiếng Gầm Kỳ Lạ & 4 Loài Ẩn Danh",
+    "hook": "NGHI PHẠM SỐ 1: RẮN HỔ MANG CHÚA",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Cánh cửa toa số một vừa khép lại, một luồng âm thanh trầm đục rền vang khiến ly rượu vang trên bàn gỗ rung lên lách tách! Ngài Rắn Hổ Mang Chúa đang ngồi uy nghi trên chiếc ghế bành mạ vàng, cổ dựng cao sừng sững như một vị bá tước khó tính. Chào ngài bá tước rừng rậm. Trong ba mươi giây tàu tắt đèn vừa qua, hành khách ở toa bên cạnh nghe thấy một tiếng gầm trầm như chó ngao chứ không phải tiếng rít! Ngài đừng vội chối. Rắn thông thường không có dây thanh quản nên chỉ biết rít xì xì. Vậy tiếng gầm kỳ quái đó từ đâu mà chui ra?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] Thám tử quả nhiên tai thính đấy, nhưng tiếc là ngài lại nghi ngờ nhầm ngay vào đặc sản âm thanh độc quyền của dòng họ nhà tôi rồi! Hầu hết mọi người đều tưởng mọi loài rắn đều chỉ biết kêu xì xì đơn điệu. Nhưng nghiên cứu năm một ngàn chín trăm chín mươi mốt của Bruce Young đã chứng minh điều hoàn toàn ngược lại!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khác hẳn họ hàng nhà rắn phát tiếng rít ở tần số cao chót vót, tiếng gầm gừ trứ danh của Rắn Hổ Mang Chúa lại nằm sâu ở dải tần dưới hai ngàn năm trăm héc! Khoan đã, không có dây thanh quản thì làm sao ngài tạo ra được âm trầm vang dội như tiếng gầm của thú dữ có vú được chứ? Rất đơn giản! Bên trong khí quản của nó có hàng loạt túi khí phụ cộng hưởng nối liền với phổi, hoạt động hệt như thùng đàn ghi-ta trầm tự nhiên! Mỗi khi luồng khí bị nén ép đi qua hệ thống túi khí ấy, nó tạo ra tiếng gầm trầm đục nghe chẳng khác nào tiếng chó gầm trong đêm tối!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Vậy là ngài dùng tiếng gầm đó để hù dọa trưởng tàu trong bóng tối rồi lẻn ra ngoài phải không? Không đâu thám tử, tôi còn một bí mật lớn hơn nữa! Quý vị hành khách trên tàu đều tưởng trên đời chỉ có một loài Rắn Hổ Mang Chúa duy nhất. Thực chất tấm vé tàu của tôi đang giấu một bí mật phân loại học! Công trình phân tích gen năm hai ngàn không trăm hai mươi mốt của nhóm tác giả Das công bố rằng cái tên Rắn Hổ Mang Chúa thực ra là bốn loài tách biệt! Từ quần thể ở Ấn Độ, Đông Nam Á lục địa cho tới đảo Lu-dông hay vùng Xu-đa, chúng mang mã di truyền khác xa nhau tới mức không thể gộp chung! Nếu bắt tôi nhận tội thay cho cả ba anh em sinh đôi khác vùng địa lý trên thì e rằng bản án của ngài hơi thiếu công bằng đấy!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Chà chà, một cú lật bài bằng di truyền học khá ngoạn mục đấy. Nhưng ngài giải thích thế nào về chiếc tủ kính bị bẻ gãy và cái bụng phình to bất thường kia? Chẳng lẽ ngài đã nuốt chửng luôn cả hộp đựng Viên Ngọc Tiến Hóa to gấp ba lần đầu mình vào bụng rồi ngồi đây chối tội?",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nếu tôi thật sự muốn nuốt cái hộp vuông vức đó, tôi cũng chẳng cần dùng tay hay búa đâu thám tử ạ. Cơ thể tôi sinh ra để làm chuyện bất khả thi! Khác với động vật có vú bị khóa chặt lồng ngực bởi xương ức cứng nhắc, loài rắn hoàn toàn không có xương ức ở phía trước bụng! Toàn bộ các xương sườn của nó nối vào cột sống bằng khớp cơ động tự do, giúp lồng ngực mở bung sang hai bên như cánh cửa xếp! Kèm theo đó, hai nửa xương hàm dưới không hề dính liền ở cằm mà nối bằng dây chằng đàn hồi cực dẻo, cho phép nuốt trọn vật to gấp ba lần đường kính đầu!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chưa hết đâu, tôi còn để ý thêm một chi tiết rất lạ trên đôi mắt của ngài Rắn Hổ Mang Chúa! Khác với các loài rắn săn đêm có đồng tử xẻ dọc như mắt mèo, Hổ Mang Chúa sở hữu đồng tử tròn hoàn toàn và tầm nhìn ban ngày sắc nét đáng kinh ngạc! Nhờ thủy tinh thể lọc tia sáng chói và mật độ tế bào nón cao, nó có thể phát hiện chuyển động của một chú rắn nhỏ từ khoảng cách gần một trăm mét! Thế nhưng, điều đó lại vô tình chứng minh một điểm yếu chí mạng của ngài trong bóng tối đặc quánh của đường hầm tối nay: thị lực ban đêm của ngài kém hơn nhiều so với rắn đêm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khoan đã bá tước! Ngài còn một chiêu trò nổi tiếng nữa khi bị dồn vào chân tường: khả năng nôn ngược bữa ăn và giả chết bất động suốt nhiều giờ! Ồ, thám tử biết cả chiêu đó sao? Khi bị kẻ thù to lớn bất ngờ tóm cổ, việc nôn bớt con mồi vừa nuốt giúp cơ thể nhẹ hẳn đi để vọt chạy nhanh gấp đôi! Còn khi hoàn toàn hết đường lui, một số cá thể thậm chí lật ngửa bụng nằm đơ cứng như khúc gỗ để đánh lừa kẻ săn mồi tưởng nhầm là xác chết thối! Nhưng tối nay tôi chẳng việc gì phải giả chết cả, bởi vì tôi có chứng cứ ngoại phạm sạch bóng!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hơn nữa, hãy nhìn những mảnh pha lê vỡ tại hiện trường toa trung tâm. Vết cắt trên kính rất sắc gọn do lực đập từ bên ngoài, không hề có vết nước bọt hay dấu vảy trườn! Thêm một chi tiết nữa: loài rắn máu lạnh như ngài cực kỳ ghét khí lạnh bão tuyết luồn qua khe cửa toa trung tâm. Ngài chẳng dại gì mò ra ngoài lúc nửa đêm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Vậy là ngài Rắn Hổ Mang Chúa vô tội sao thưa thám tử? Thế còn tên hàng xóm mặc giáp sắt ở Toa Số Hai thì sao, hắn cứ lườm tôi suốt từ nãy tới giờ!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "Khoan kết luận vội. Trên chuyến tàu này, kẻ không biết ngủ yên mới là kẻ đáng ngờ nhất! Hãy sang Toa Đầm Lầy gặp gã Cá Sấu Nước Mặn ngay!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Quý vị hãy chuẩn bị tinh thần, bởi vị khách tiếp theo đang giữ một bí mật miễn dịch có thể khiến cả ngành y học hiện đại phải ngả mũ thán phục!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Và quan trọng hơn cả: gã này tuyên bố mình đang ngủ say suốt lúc tàu mất điện... trong khi một con mắt của gã vẫn mở trừng trừng nhìn thẳng ra cửa!",
+      "mood": "bi_hai"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "TOA SỐ 2",
+    "banner_title": "KHOANG THÉP ĐẦM LẦY",
+    "chapter_title": "Toa 2: Ngủ Nửa Não & Giáp Mặt Trời",
+    "hook": "NGHI PHẠM SỐ 2: CÁ SẤU NƯỚC MẶN",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Bước qua cánh cửa sắt nặng nề của Toa Số Hai, hơi ấm ẩm ướt của vùng đầm lầy nhiệt đới phả thẳng vào mặt chúng tôi. Nằm dài trên chiếc ghế da khâu tay là gã Cá Sấu Nước Mặn to lớn mặc áo giáp thép, cặp kính bảo hộ đồng thau gác trễ trên trán. Chào anh bạn thủy quân lục chiến. Có người làm chứng rằng đúng lúc mất điện, anh vẫn mở to mắt trái nhìn chằm chằm ra hành lang! Chứng cứ rành rành như thế, anh định giải thích thế nào về việc mình thức trắng đêm canh cửa toa trung tâm?",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[laughter] Thám tử ơi là thám tử, ngài thông minh thế mà không biết chiêu ngủ nửa bộ não trứ danh của anh em nhà cá sấu chúng tôi sao? Nói thật nhé, lúc tàu chui vào đường hầm, một nửa não bên phải của tôi đang ngủ say giấc nồng, còn nửa não bên trái vẫn thức trực gác đề phòng kẻ gian!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoan đã, ngủ một nửa bộ não? Đó không phải lời nói dối bịa đặt đâu quý vị! Năm hai ngàn không trăm mười lăm, nhóm nghiên cứu của Kelly đã chứng minh sự thật này! Hiện tượng này được giới khoa học gọi là ngủ đơn bán cầu não. Khi nằm nghỉ ở vùng nước lạ hoặc gần mối nguy, cá sấu chỉ tắt một nửa bộ não! Con mắt nối với nửa não đang thức vẫn mở trừng trừng để theo dõi mọi chuyển động xung quanh, trong khi nửa não kia được nghỉ ngơi hồi phục hoàn toàn! Đó là lý do cả đêm tôi chẳng bước chân ra khỏi toa nửa bước, chỉ mở một mắt xem có tên trộm nào lảng vảng ngang cửa sổ nhà mình không thôi!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Lập luận khá vững đấy. Nhưng tôi lại thấy trên vạt áo giáp sau lưng anh có một vết trầy xước rất mới, lại còn ấm nóng bất thường nữa! À, mấy tấm vảy lưng cứng như thép này không chỉ dùng để đỡ đạn đâu thám tử. Đó chính là hệ thống pin năng lượng mặt trời cổ đại của tôi đấy!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ngay từ năm một ngàn chín trăm bảy mươi chín, nhà nghiên cứu Seidel đã giải mã cấu trúc kỳ diệu của các tấm vảy xương lưng cá sấu gọi là osteoderms! Ẩn sâu bên dưới từng khối vảy sừng cứng như đá ở lưng cá sấu là một mạng lưới mạch máu dày đặc đan chéo nhau vô cùng tinh vi. Mỗi khi nằm phơi nắng trên bãi bùn hay dưới đèn sưởi toa tàu, các tấm vảy lưng này hấp thụ nhiệt cực nhanh rồi truyền thẳng qua dòng máu đi khắp cơ thể! Ngược lại khi trời quá nóng, chính mạng lưới mạch máu ấy lại tỏa nhiệt ra ngoài giúp cỗ máy bò sát không bị sốc nhiệt! Một bộ điều hòa hai chiều hoàn hảo!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chà, vừa là áo giáp chống va đập, vừa là tấm thu nhiệt mặt trời. Nhưng anh giải thích sao về vệt chất lỏng dính trên gờ cửa thép toa mình? Nếu có ẩu đả xảy ra trong đường hầm và anh bị thương, vết thương đó chắc hẳn đã nhiễm trùng nặng giữa cái đầm lầy bẩn thỉu này rồi chứ?",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[laughter] Thưa ngài thám tử, vết đỏ kia là của anh bạn trưởng tàu vô tình làm rơi lọ si-rô dâu lúc chạy hớt hải thôi! Còn tôi mà bị xước da ấy à? Không bao giờ nhiễm trùng! Nước đầm lầy có bẩn tới mức nào, bọn tôi cắn nhau rách thịt mất cả chân tay dưới bùn lầy thì vết thương vẫn tự lành sạch sẽ không một giọt mủ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoa học năm hai ngàn không trăm lẻ năm của Merchant đã làm cả thế giới choáng váng khi phân tích huyết thanh máu của Cá Sấu Nước Mặn! Bên trong máu cá sấu chứa một loại peptide kháng khuẩn đặc biệt được đặt tên là crocodilin, mạnh hơn gấp nhiều lần thuốc kháng sinh thông thường của con người! Thậm chí trong phòng thí nghiệm, huyết thanh của nó còn tiêu diệt được cả những chủng tụ cầu vàng kháng thuốc và ức chế virus gây suy giảm miễn dịch! Sống qua hai trăm triệu năm giữa những vùng nước tù đọng đầy mầm bệnh mà chẳng cần tới một viên thuốc kháng sinh nào, tất cả nhờ dòng máu thép ấy!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khoan đã anh bạn giáp thép! Tôi còn thấy trong góc bể nước toa hai có một cái van rất lạ nằm ngay sau cuống họng của anh! Đó là van vòm miệng thứ cấp đấy thám tử! Khi tôi há to hàm dưới nước để ngoạm mồi, chiếc van này đóng sập lại chặn đứng nước tràn vào phổi! Nhờ vậy tôi ngậm miệng dưới nước hàng giờ mà không hề sặc một giọt nào, đồng thời vẫn nghe rõ từng tiếng động nhỏ trên bờ! Ngoài ra, trong suốt cuộc đời kéo dài bảy mươi năm, cá sấu có thể mọc thay tới hơn ba ngàn chiếc răng mới mỗi khi răng cũ bị gãy hay mòn!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Ấy thế mà gã chiến binh bọc thép lạnh lùng này lại có một khía cạnh dịu dàng ít ai ngờ tới mỗi khi nghe thấy tiếng kêu nhỏ xíu phát ra từ dưới lớp bùn ẩm! Ngay từ khi còn nằm bên trong vỏ trứng cứng vùi sâu dưới lớp đất cát, cá sấu con đã cất tiếng kêu chíp chíp rất vang để gọi mẹ! Nhờ thính giác siêu nhạy lọc đúng tần số tiếng con kêu, cá sấu mẹ lập tức dùng hàm răng sắt nhẹ nhàng đào đất và ngậm từng chú con nhỏ đưa xuống nước an toàn! Có lẽ đó là khoảnh khắc duy nhất mà bộ hàm khủng khiếp nhất hành tinh trở nên nhẹ nhàng như chiếc nôi em bé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Một hệ miễn dịch và cơ khí đáng kinh ngạc thật. Và tôi cũng đã kiểm tra xong vết si-rô dâu trên khung cửa: hoàn toàn không phải máu, cũng chẳng liên quan tới vụ trộm. Anh được minh oan hoàn toàn, anh bạn giáp thép ạ. Tiếp tục ngủ nửa não của mình đi nhé, nhưng nhớ để mắt trái canh hành lang giúp tôi!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thông báo từ buồng lái: Đoàn tàu sắp tiến vào khu vực cầu cạn băng giá! Quý khách tại Toa Số Ba vui lòng giữ chặt đồ đạc kẻo ngập nước!",
+      "cast": "phat_thanh_vien"
+     },
+     {
+      "text": "Phía sau cánh cửa kính dày chịu lực kia là một bể thủy cung khổng lồ đặt gọn trên toa tàu đặc biệt: khoang của Quý Ngài Cá Voi Xanh. Ngài ấy to bằng cả toa tàu, nặng một trăm năm mươi tấn thì không thể chui qua cửa hành lang trộm ngọc được... Nhưng tại sao máy đo âm thanh lại báo động ngay ở toa này? Hãy bước vào Toa Đáy Vực ngay lập tức! Có một bản ghi âm lịch sử đang nằm gọn bên trong đôi tai của gã khổng lồ này!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "TOA SỐ 3",
+    "banner_title": "KHOANG ĐÁY VỰC CÁ VOI XANH",
+    "chapter_title": "Toa 3: Cuốn Nhật Ký Sáp Tai & Bơm Oxy",
+    "hook": "NGHI PHẠM SỐ 3: CÁ VOI XANH",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Toa Số Ba mát lạnh như một lát cắt đại dương sâu thẳm. Toàn bộ khoang là một bể kính cường lực khổng lồ với ánh sáng xanh lam dịu mắt. Quý ngài Cá Voi Xanh khổng lồ nằm gọn bên trong, đường sóng điện tâm đồ phát sáng nhẹ dọc hai bên sườn như chiếc tàu ngầm quý tộc. Xin lỗi đã làm phiền giấc nghỉ của ngài, quý ngài khổng lồ. Tôi biết kích thước của ngài không thể nào lọt qua cánh cửa hành lang toa trung tâm được. Thế nhưng hệ thống ghi âm của trưởng tàu vừa báo rằng đúng lúc mất điện, có một tần số âm thanh cực lạ phát ra từ chính toa của ngài!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] Thám tử đừng nghi oan cho giọng hát trầm ấm của tôi chứ! Nhưng đúng là giọng hát của dòng họ nhà tôi đang thay đổi một cách bí ẩn thật đấy! Các nhà khoa học đại dương còn phát hiện một chuyện lạ lùng hơn nhiều: trong suốt nửa thế kỷ qua, giọng hát của cá voi xanh trên toàn thế giới đang ngày càng trầm xuống!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chính xác! Nghiên cứu năm hai ngàn không trăm lẻ chín của McDonald công bố con số gây ngạc nhiên: tần số tiếng hát cá voi xanh đã giảm ba mươi mốt phần trăm từ thập niên một ngàn chín trăm sáu mươi! Tại sao giọng hát của chúng lại trầm xuống như vậy? Các nhà nghiên cứu đặt giả thuyết rằng vì số lượng cá thể phục hồi hoặc tiếng ồn tàu biển tăng cao nên chúng đổi tông để tránh nhiễu! Cứ mỗi thập kỷ trôi qua, bản giao hưởng vĩ đại nhất đại dương lại hạ xuống thêm vài nấc trầm buồn đầy suy tư!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Quả là một phát hiện thú vị. Nhưng điều khiến tôi tò mò hơn cả lại nằm sâu bên trong ống tai của ngài... một thứ giống như cuộn băng ghi âm bằng sáp! À, ngài thám tử tinh tường thật! Đó là nút sáp tai của cá voi tấm sừng hàm. Nó chính là cuốn nhật ký sinh học lưu giữ toàn bộ cuộc đời chúng tôi đấy!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Năm hai ngàn không trăm mười ba, Trumble cùng cộng sự đã công bố trên tạp chí danh tiếng về bí mật nút sáp tai của cá voi xanh! Mỗi năm trôi qua, tai cá voi lại tích tụ thêm một lớp sáp mới, xếp chồng lên nhau từng tầng y hệt vòng gỗ của một cái cây cổ thụ! Điều kỳ diệu là từng lớp sáp ấy khóa chặt lại toàn bộ nồng độ hormone căng thẳng cortisol, chất ô nhiễm thủy ngân và thuốc trừ sâu mà cá voi tiếp xúc trong năm đó! Nhờ cuốn băng ghi âm sáp tai này, khoa học đọc lại được lịch sử stress của đại dương từ thời kỳ săn bắt cá voi tàn khốc cho tới tận ngày nay!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-oh] Tức là nếu ngài cá voi này có căng thẳng hay lo âu vì trộm ngọc tối nay, mai này cái nút sáp tai kia cũng ghi lại bằng chứng rành rành luôn sao! Chính xác anh bạn cú mèo ạ! Nhưng tôi thì chẳng việc gì phải căng thẳng cả, vì tôi bận thực hiện một nhiệm vụ vĩ đại hơn nhiều cho cả đoàn tàu và hành tinh này!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ít ai biết rằng, một sinh vật nặng hàng trăm tấn như ngài lại đóng vai trò như một chiếc máy bơm oxy thầm lặng cho toàn bộ Trái Đất! Công trình năm hai ngàn không trăm mười của Roman và McCarthy gọi đó là hiện tượng Bơm Sinh Học Cá Voi! Khi lặn xuống tầng nước sâu tối tăm săn mồi rồi ngoi lên mặt nước thở, cá voi thải ra lượng phân lỏng cực kỳ giàu chất sắt và nitơ! Nguồn phân bón tự nhiên vô giá đó kích thích thực vật phù du sinh sôi nảy nở bùng nổ, hấp thụ khí các-bô-níc và tạo ra hàng trăm ngàn tấn oxy cho bầu khí quyển!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Chưa dừng lại ở đó đâu thám tử! Ngài thử nhìn xem tại sao một khối cơ thể khổng lồ như tôi lại nhịn thở dưới đáy biển lâu tới vậy mà không bị chuột rút! Bí mật nằm ở loại đạm myoglobin dự trữ oxy trong cơ bắp của cá voi có nồng độ cao gấp mười lần so với cơ bắp con người! Lượng oxy dự trữ khổng lồ đó biến cơ bắp của tôi thành hàng trăm bình dưỡng khí dự phòng giúp tôi bơi băng qua hành trình di cư mười sáu ngàn cây số mỗi năm! Cộng thêm hàng trăm tấm sừng hàm cấu tạo từ chất keratin liên tục mọc dài như tấm rèm lọc mồi khổng lồ, tôi hoàn toàn tự cung tự cấp suốt chuyến đi dài!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Khoan đã quý ngài đại dương! Tôi còn thấy trên hồ sơ y tế của ngài ghi nhận một hiện tượng kỳ lạ khác về bộ khung xương khổng lồ dưới đáy biển! Khi một con cá voi xanh già yếu qua đời và chìm xuống đáy biển sâu hàng ngàn mét, cơ thể nó không hề biến mất vô nghĩa mà tạo thành một ốc đảo sự sống kéo dài cả thế kỷ! Giới khoa học gọi hiện tượng kỳ diệu ấy là Whale Fall — nơi hàng trăm loài sinh vật đáy biển sống sót qua nhiều thế hệ nhờ nguồn dinh dưỡng từ xác cá voi! Ngay cả trong lúc sống hay khi nằm lại dưới đáy vực, loài cá voi xanh vẫn nuôi sống cả một thế giới bao quanh mình!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Không chỉ hiền lành, ngài còn là ân nhân thầm lặng của bầu khí quyển. Và với bể kính khóa kín từ bên ngoài, ngài có chứng cứ ngoại phạm tuyệt đối! Nhưng khoan đã... vừa rồi trong lúc trò chuyện với ngài, tôi bỗng nghe thấy tiếng cãi vã ầm ĩ vọng tới từ phía Toa Số Bốn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Chết rồi thám tử ơi! Mấy vị khách kia đang tụ tập ở Toa Ăn Uống và bắt đầu tố cáo lẫn nhau ầm trời rồi! Mau chạy sang đó can ngăn kẻo vỡ hết bát đĩa!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "Ngài Thám Tử còn nhắc thêm một chi tiết ít người để ý: nhịp tim của cá voi xanh khi lặn sâu có thể hạ xuống chỉ còn bốn đến tám nhịp mỗi phút! Cơ chế tiết kiệm oxy đỉnh cao này cho phép gã khổng lồ giữ bình tĩnh tuyệt đối giữa đại dương sâu thẳm suốt hàng chục phút mà không cần ngoi lên thở.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nghe vậy, bác Trưởng Tàu Tê Giác liền đùa rằng giá như bác cũng giảm được nhịp tim xuống còn năm nhịp lúc kiểm tra vé thì đỡ hồi hộp biết bao!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Tuyệt vời! Trong trinh thám cổ điển, không có lúc nào kẻ có tật giật mình dễ lộ sơ hở hơn là trong một bữa tối hỗn loạn! Đi thôi!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "TOA SỐ 4",
+    "banner_title": "TOA ĂN UỐNG — HỖN CHIẾN BỮA TỐI",
+    "chapter_title": "Toa 4: Bữa Tối Hỗn Loạn & Mười Lời Tố Cáo",
+    "hook": "KHUNG CẢNH TỐ CÁO NHAU CỰC HÀI",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Cánh cửa Toa Ăn Uống vừa bật mở, một cảnh tượng hỗn loạn chưa từng thấy bày ra ngay trước mắt ngài Thám Tử Cổ Điển! Thay vì thưởng thức món súp nóng hổi dưới ánh nến vàng, các hành khách VIP đang đứng bật cả dậy, chỉ trỏ tố cáo lẫn nhau không ngớt!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Trưởng tàu đâu rồi?! Tôi yêu cầu thiết lập ngay chế độ nữ quyền trên chuyến tàu này! Tên trộm chắc chắn là một gã đực yếu đuối nào đó đang run sợ!",
+      "cast": "ba_trum"
+     },
+     {
+      "text": "[laughter] Bà trùm Linh Cẩu Đốm vừa dứt lời, cả bàn ăn bỗng im bặt rồi quay phắt sang nhìn... công tử Tắc Kè Hoa ngồi ở góc cửa sổ! Mỗi khi một ánh mắt nghi ngờ lia tới, lớp da của công tử Tắc Kè Hoa lại chớp nháy đổi màu loạn xạ từ xanh lam sang cam chói rồi đỏ rực như đèn tín hiệu giao thông! Tôi không có lấy! Tôi chỉ... tôi chỉ đang chỉnh màu cho hợp với rèm cửa thôi mà! Sao mọi người cứ nhìn tôi chằm chằm thế?!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoan đã! Có kẻ đang cố tình lẩn trốn dưới gầm bàn ăn kia kìa! Bắt lấy quả bóng gai... à nhầm quả bóng vảy nâu đang lăn tròn kia lại! Hóa ra là Đặc vụ Tê Tê! Cứ mỗi lần nghe tiếng người hỏi cung dồn dập, anh chàng rụt rè này lại tự động cuộn tròn thành quả bóng giáp lăn dọc lối đi! Xin lỗi... tôi không cố ý va vào chân bàn đâu... tôi chỉ bị giật mình khi nghe tiếng gõ thìa của bà trùm thôi mà!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Đúng lúc đó, một tờ giấy ghi chú bị vo tròn bất ngờ bay vèo tới rơi trúng ngay chiếc tách trà của võ sĩ Cá Mập Trắng! Chỉ một câu đùa ác ý ghi trên giấy: Nghe đồn hai chị em Cá Voi Sát Thủ ở Mega bốn vừa mua vé lên tàu ở ga tiếp theo đấy! Cái gì?! Cho tôi đổi toa! Cho tôi xuống ga ngay lập tức! Tôi thà nhảy xuống đống tuyết kia còn hơn đi chung tàu với hai kẻ moi gan đó!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chưa kịp dứt tiếng ồn ào, bên kia bàn ăn, ngài Rắn Hổ Mang Chúa và tên Rồng Komodo lại bắt đầu đấu khẩu nảy lửa về thực đơn tối nay! Này gã thằn lằn đeo cà vạt đỏ, món sườn cừu nóng hổi ngon thế mà ngươi không thèm đụng đũa là có ý khinh thường đầu bếp hoàng gia à?! Khinh thường cái đầu ngươi ấy! Ta chỉ là người biết tiết kiệm năng lượng, chứ đâu phải loại ăn cả đồng loại như ai kia! Cả hai bên chuẩn bị lao vào tranh luận xem ai mới là kẻ máu lạnh thông minh hơn thì một tiếng còi đồng thau vang dội cắt ngang tất cả!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Đủ rồi! Toàn thể quý vị hãy ngồi xuống vị trí ngay lập tức! Nếu còn ai gây rối, tôi sẽ coi người đó là đồng phạm tiêu hủy hiện trường! Mọi người tưởng cãi cọ ầm ĩ là có thể che mắt được thám tử sao? Trái lại, trong lúc hỗn loạn vừa rồi, tôi đã nhìn thấy ba chi tiết cực kỳ đắt giá!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thứ nhất: Tên Rồng Komodo ở đầu bàn kia suốt nãy giờ không hề động đũa tới miếng thịt bít-tết nào, chỉ thè lưỡi ngửi mùi lưu huỳnh từ ống thông gió! Thứ hai: Ngài Cá Mập Megalodon dù ngồi trong bể kính nối liền toa sau nhưng liên tục dùng cặp kính tím quan sát thái độ của từng người qua vách ngăn! Và thứ ba: Khi đèn vụt tắt, tại sao không một ai nghe thấy tiếng vỗ cánh của Phi công Đại Bàng Harpy hay tiếng bước chân nặng nề của loài nào khác?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] À, tôi biết tại sao tên Rồng Komodo không thèm đụng đũa rồi thám tử ạ! Chắc chắn là hắn đã lén ăn no nê ở toa hàng hóa trước khi tàu chạy! Quý bà đừng vội quy chụp. Sự thật là hệ thống trao đổi chất kỳ lạ của gã này khiến hắn có thể nhịn ăn cả tháng trời mà vẫn khỏe như vâm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Vua Rồng vừa nghe tới chuyện nghi ngờ liền khịt mũi cười khẩy, rồi kể luôn bí quyết giữ nhiệt cực kỳ tiết kiệm năng lượng ngoài đảo núi lửa nắng gắt. Là động vật máu lạnh, ban ngày Rồng Komodo phơi nắng dưới tán cây thưa, còn đêm xuống chúng đào hang sâu tới hai mét dưới đất để giữ ấm cơ thể.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhờ chiếc hang đất cách nhiệt tuyệt vời ấy, nhịp tim của chúng giảm chậm lại suốt đêm dài, giúp tiết kiệm lượng calo đáng kinh ngạc cho cả tuần lễ sau đó. Chưa dừng ở đó, khứu giác của Vua Rồng còn vận hành bằng chiếc lưỡi chẻ đôi liên tục thè ra thụt vào để bắt phân tử mùi từ xác động vật cách xa hàng cây số.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngài Hổ Mang Chúa ngồi bàn bên cạnh nghe xong liền gật gù công nhận đồng nghiệp bò sát có bộ radar mũi quá đỉnh, nhưng vẫn lẩm bẩm chê ông bạn ăn uống hơi bừa bãi.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thám Tử Cáo Đỏ gõ nhẹ tẩu thuốc lên mép bàn, nhắc khéo rằng bất kỳ ai sở hữu khứu giác nhạy bén từ xa đều có thể đánh hơi được mùi kim loại quý trong két sắt.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Không chỉ có chiếc mũi siêu hạng, rùa biển và cá sấu ngồi cùng bàn ăn cũng phải dè chừng tốc độ chạy nước rút ngắn của Rồng Komodo lên tới hai mươi cây số một giờ. Đáng nể hơn, Rồng Komodo có hệ thống miễn dịch cực kỳ bền bỉ, mang trong máu các phân tử kháng khuẩn tự nhiên giúp vết thương mau lành dù sống ở môi trường khắc nghiệt.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nghe vậy, Vua Rồng lập tức vênh mặt tự hào rồi làm một ngụm súp nóng, nhưng lại suýt sặc vì chiếc mũ phớt của bác Trưởng Tàu vô tình rơi xuống mép bàn.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thám Tử Cáo Đỏ mỉm cười ghi thêm một dòng vào sổ: sức khỏe dẻo dai như thép và khứu giác từ xa khiến Vua Rồng trở thành ứng viên sáng giá cho màn trộm đồ đêm nay!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Mời quý vị hành khách khác tiếp tục dùng súp tráng miệng. Riêng anh bạn Rồng Komodo, xin mời theo tôi sang Khoang Hơi Nóng Lưu Huỳnh! Những bí mật về chiếc áo giáp xích xương ẩn dưới lớp da sần sùi và thói quen ăn uống tiết kiệm đến khó tin sắp được phơi bày ngay sau đây!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "TOA SỐ 5",
+    "banner_title": "KHOANG LƯU HUỲNH RỒNG KOMODO",
+    "chapter_title": "Toa 5: Giáp Xích Xương & Thực Đơn 12 Bữa",
+    "hook": "NGHI PHẠM SỐ 4: RỒNG KOMODO",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Toa Số Năm nóng rực như một phòng xông hơi giữa vùng đảo núi lửa khô cằn, đối lập hoàn toàn với cơn bão tuyết đang gầm rú ngoài khung cửa sổ. Tên Rồng Komodo nới lỏng chiếc cà vạt đỏ sậm, thẻ số mười sáu lủng lẳng trước ngực, chậm rãi nhìn ngài Thám Tử Cổ Điển bước vào. Nào anh bạn thằn lằn khổng lồ. Trong Toa Ăn Uống vừa rồi, mọi người đều ăn ngấu nghiến, riêng anh không thèm chạm vào bất kỳ món nào! Có phải vì anh vừa nuốt xong một món đồ cứng bằng pha lê hoặc kim loại tại toa trung tâm nên mới no ngang như vậy không?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] Thám tử quá khen rồi! Thực ra chẳng cần ăn trộm viên ngọc gì cả, bình thường cả năm tôi cũng chỉ cần ăn vài bữa là đủ sống khỏe re rồi! Chính xác là công trình nghiên cứu kinh điển của nhà sinh vật học Walter Auffenberg năm một ngàn chín trăm tám mươi mốt đã ghi nhận điều khó tin này!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhờ tốc độ trao đổi chất cực thấp của loài bò sát biến nhiệt, một con Rồng Komodo trưởng thành chỉ cần ăn khoảng mười hai bữa lớn trong suốt một năm! Tức là trung bình cả tháng trời nó chỉ cần nạp năng lượng đúng một lần, sau đó nằm phơi nắng tiêu hóa từ từ mà chẳng hề sụt cân! So với các loài thú ăn thịt máu nóng phải săn mồi liên tục để giữ thân nhiệt, Komodo tiết kiệm được tới gần chín phần mười năng lượng sống!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nghe hợp lý đấy. Nhưng tôi còn phát hiện trên kính tủ đựng ngọc tại hiện trường có dấu vết trầy xước rất sâu, cứ như bị va đập bởi một bộ giáp kim loại cứng! Cốp! Cốp! Tiếng va chạm phát ra đanh gọn chẳng khác nào gõ vào tấm gỗ cứng hay bộ áo giáp xích của hiệp sĩ trung cổ! Quý vị hành khách đừng lầm tưởng lớp da sần sùi kia chỉ là vảy mềm thông thường. Năm hai ngàn không trăm mười chín, nhóm nghiên cứu của Maisano đã chụp cắt lớp vi tính và phát hiện ra một kỳ quan! Bên dưới lớp da của Rồng Komodo trưởng thành là hàng ngàn tấm xương nhỏ li ti gọi là osteoderms đan xen chặt chẽ như một bộ áo giáp xích tự nhiên! Các mảnh xương hình hoa thị và hình sao này bao phủ kín từ đỉnh đầu, cổ cho tới bốn chân, giúp nó chống lại những cú cắn xé chí mạng từ chính đồng loại của mình! Điều kỳ lạ là những con non mới nở hoàn toàn không có bộ giáp xích xương này; chúng chỉ mọc dần lên khi đạt độ tuổi trưởng thành để bước vào những cuộc tranh giành lãnh thổ!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Chà, không có giáp xương khi còn nhỏ thì mấy chú rồng con làm sao sống sót nổi trước chính những gã hàng xóm khổng lồ háu đói như anh? Ồ, câu hỏi hay đấy anh bạn trưởng tàu! Lũ nhóc đó không chỉ trèo lên ngọn cây cao trốn đâu, chúng còn dùng một chiêu ngụy trang có mùi hơi... khó ngửi một chút! Khi chưa kịp leo lên cây mà gặp đồng loại to lớn đi ngang qua, rồng Komodo con sẵn sàng lăn mình vào đống phân tươi để bôi kín khắp cơ thể! Mùi hôi thối nồng nặc đó khiến những gã rồng trưởng thành tưởng nhầm là đồ bỏ đi nên ngoảnh mặt bước qua không thèm ăn thịt! Một màn thoát chết tuy hơi mất vệ sinh nhưng hiệu quả tuyệt đối!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoan đã! Tôi còn thấy trong góc phòng anh đặt một chiếc xô nhựa, vài đôi giày cũ và một quả bóng vải! Một gã sát thủ máu lạnh lại thích chơi đồ chơi sao?! À, các nhà khoa học hành vi động vật từng ghi nhận chúng tôi cực kỳ thích chơi đùa với vật thể lạ trong điều kiện nuôi nhốt, thậm chí còn nhận ra mặt từng người chăm sóc! Kèm theo đó, hai nhánh đầu lưỡi chẻ đôi của chúng tôi hoạt động như bộ cảm biến lập thể: nhánh trái và nhánh phải đo độ đậm nhạt mùi hương độc lập để biết chính xác hướng đi của con mồi!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[laughter] Đúng là nghệ thuật sinh tồn vừa thông minh vừa không ngại bẩn! Tuy nhiên, quay lại vụ án tối nay: anh có bộ giáp xích xương cứng thật, nhưng khi kiểm tra kỹ dấu vết cạnh tủ kính... Vết trầy trên bệ nhung lại nằm ở độ cao sát sàn và tạo thành những vết răng cưa hình tam giác cực kỳ sắc bén, hoàn toàn không khớp với dấu chân của anh! Thêm nữa, nhiệt độ lạnh buốt ở hành lang toa trung tâm khiến tốc độ di chuyển của loài bò sát nặng nề như anh giảm đi rõ rệt trong bóng tối. Vậy là hung thủ không phải ngài Rắn, không phải gã Cá Sấu, cũng chẳng phải anh bạn Komodo này. Vậy vết cắt hình tam giác sắc lẹm kia từ đâu ra?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Vết răng cưa hình tam giác dày cộp... chuyên dùng để cắt xuyên xương sườn cá voi cổ đại... Chẳng lẽ nào hung thủ là bóng ma từ kỷ nguyên hóa thạch?!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong ánh sáng mờ ảo của Khoang Hơi Nóng trên Chuyến Tàu Xuyên Đêm, Thám Tử Cáo Đỏ bất ngờ đặt lên bàn một mẫu men răng hóa thạch cổ đại có ánh xà cừ kỳ lạ. Các nhà cổ sinh vật học từng phân tích đồng vị oxy bên trong lớp men răng ấy để đo nhiệt độ cơ thể thực sự của siêu quái thú Megalodon thời tiền sử.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Kết quả cho thấy chúng sở hữu khả năng giữ nhiệt cục bộ, giúp máu ở cơ bơi và não bộ luôn ấm hơn nước biển lạnh giá xung quanh tới bảy độ C. Nhờ cơ thể ấm áp ấy, gã khổng lồ dài bằng cả toa tàu có thể tăng tốc truy đuổi con mồi ở những vùng nước sâu lạnh lẽo mà loài cá máu lạnh khác phải bỏ cuộc.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Vị khách khổng lồ vừa nghe nhắc tới chuyện bơi nhanh liền vỗ ngực tự hào, làm nước trong bể kính sánh ra ướt cả vạt áo choàng của bác Trưởng Tàu Tê Giác. Thế nhưng gã to xác lại quên mất một điểm yếu chí mạng: kích thước đồ sộ khiến mỗi ngày hắn cần tiêu thụ hàng tấn thịt tươi để duy trì lò sưởi sinh học đó!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Phía sau cánh cửa đồng thau nặng nề của Toa Số Sáu, bá chủ đại dương cổ đại Cá Mập Megalodon đang chờ đợi với những bí mật rợn người ngay từ khi còn nằm trong bụng mẹ!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene07",
+    "badge": "TOA SỐ 6",
+    "banner_title": "KHOANG BẢO TÀNG MEGALODON",
+    "chapter_title": "Toa 6: Cuộc Chiến Trong Bụng Mẹ & Sống Thọ 100 Năm",
+    "hook": "NGHI PHẠM SỐ 5: MEGALODON",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Ánh sáng tím huyền bí của Toa Bảo Tàng Hóa Thạch bao trùm lấy không gian ngay khi ngài Thám Tử Cổ Điển bước qua cánh cửa đồng thau. Bơi lượn chậm rãi sau lớp kính cường lực dày ba lớp là bá chủ đại dương cổ đại: Cá Mập Megalodon với cặp kính tím và mã vạch bảo tàng kẹp bên vây. Chào ngài bá chủ từ thế kỷ Mi-ô-xen. Tại hiện trường toa trung tâm, chúng tôi tìm thấy những vết cắt hình tam giác có răng cưa cực kỳ sắc bén! Không một con dao hay móng vuốt bình thường nào cắt gọn được khung gỗ gụ bọc đồng như thế. Phải chăng ngài đã thò hàm ra ngoài phá tủ kính?",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[laughter] Thám tử ơi là thám tử, ngài nhìn kỹ lại hình dạng hàm răng của tôi đi rồi hãy kết tội! Răng của tôi không dùng để cạy tủ kính đâu! Cá mập thời nay có răng mảnh dẻ như lưỡi dao để xé thịt cá nhỏ. Còn răng hình tam giác cân đối và dày cui của tôi được tạo ra cho một mục đích hoàn toàn khác!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chính xác! Nghiên cứu hình thái học năm hai ngàn không trăm hai mươi mốt của Perez cùng cộng sự đã giải mã thiết kế vũ khí tối thượng này! Lớp men răng siêu dày kết hợp cạnh răng cưa mịn như lưỡi cưa sắt cho phép Megalodon cắn xuyên qua cả những thanh xương sườn đặc cứng của cá voi cổ đại mà không bị mẻ! Cùng năm đó, việc tái dựng lại cột sống hóa thạch gồm bốn mươi sáu đốt sống dài tới mười một mét tìm thấy tại Bỉ đã gây chấn động giới cổ sinh học! Kích thước đốt sống đồ sộ ấy chứng minh rằng thân hình thật của nó không chỉ to ngang mà còn sở hữu hệ cơ đuôi khỏe gấp nhiều lần để vượt đại dương!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Sức mạnh hủy diệt từ hàm răng tới cột sống thật đáng nể. Thế nhưng, điều khiến tôi tò mò hơn cả lại là hồ sơ tuổi tác trên mã vạch bảo tàng của ngài! Thông thường những kẻ săn mồi khổng lồ sẽ sống rất ngắn vì tốn quá nhiều năng lượng. Ấy thế mà tuổi thọ của ngài lại vượt ngoài mọi dự đoán!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Năm hai ngàn không trăm hai mươi mốt, nhà cổ sinh vật học Kenshu Shimada công bố nghiên cứu chấn động về các vòng tăng trưởng trên đốt sống Megalodon! Giống như vòng gỗ thân cây, mỗi năm sống sót để lại một vòng sụn mới. Kết quả đếm vòng cho thấy Megalodon có tuổi thọ trung bình từ tám mươi tám đến một trăm năm! Nhưng bí mật rợn người nhất được phát hiện trong chính công trình ấy không nằm ở tuổi già... mà nằm ở giai đoạn ngài còn chưa chào đời!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khoa học gọi đó là hiện tượng oophagy — tức là cuộc chiến sinh tồn tàn khốc diễn ra ngay bên trong bụng mẹ! Con cá mập con nở sớm nhất trong tử cung sẽ lập tức ăn thịt toàn bộ các phôi thai và trứng chưa nở xung quanh để nạp năng lượng khổng lồ! Nhờ cuộc thanh trừng tàn nhẫn ấy ngay từ trong trứng nước, khi vừa lọt lòng mẹ, một chú Megalodon sơ sinh đã dài ngang một người trưởng thành rồi!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Chưa hết đâu, khi soi kỹ men răng của những chú cá mập non thời cổ đại, giới khoa học còn tìm thấy cả bản đồ những vườn ươm bí mật của ngài nữa! Tại những vùng vịnh nước nông ấm áp đó, hàng trăm con Megalodon non tập trung sinh sống an toàn suốt nhiều năm đầu đời trước khi bơi ra đại dương sâu thẳm! Thế nhưng khi khí hậu Trái Đất nguội lạnh đi, mực nước biển rút xuống làm mất sạch các vườn ươm nông ấm này, khiến thế hệ kế cận không còn nơi trú ẩn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Trời đất ơi, mới chưa đẻ ra mà đã ăn hết anh chị em để lớn, lớn lên lại mất sạch vườn ươm tuổi thơ! Thảo nào nhìn mặt ngài ấy lúc nào cũng lạnh lùng bất cần như thế! Thế mới xứng danh kẻ đứng đầu chuỗi thức ăn suốt mười lăm triệu năm chứ anh bạn cú mèo! Nhưng thám tử này, tôi đâu có lý do gì để trộm viên ngọc đó!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Quả thật vậy. Lớp kính bể của ngài dày ba lớp và khóa chặt bằng chốt đồng thau từ bên ngoài suốt từ ga khởi hành tới giờ. Ngài hoàn toàn vô can! Khoan đã... nếu vết răng cưa tam giác không phải của Megalodon, vậy thì tại sao trên mặt sàn cạnh tủ kính lại có vài hạt cát nhỏ và vệt bụi đất khô? Hạt cát và sỏi nhỏ... Không lẽ nào lại liên quan tới anh chàng Đặc vụ Tê Tê đang thu mình cuộn tròn dưới gầm bàn ăn ban nãy?!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bước vào vùng ánh sáng tím của Toa Số Sáu, Thám Tử Cáo Đỏ lại phát hiện một vệt bột trắng mịn bám trên tay nắm cửa dẫn ra hành lang tối. Trong thế giới thực, anh bạn Tê Tê hay đi dạo ban đêm không dùng tiếng gầm để đánh dấu lãnh thổ, mà dùng tuyến mùi đặc biệt tiết ra thứ dịch hăng nồng.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thậm chí khi gặp kẻ săn mồi quá lì lợm không chịu bỏ đi, Tê Tê có thể phun thứ chất lỏng mùi hắc gần giống axit butyric từ tuyến hậu môn để xua đuổi đối thủ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ít ai ngờ hiệp sĩ mặc giáp vảy sừng nặng nề này lại biết bơi cực giỏi bằng cách chủ động hít đầy không khí vào dạ dày như một chiếc phao cứu sinh tự nhiên! Chính chiếc phao hơi trong bụng ấy giúp Tê Tê vượt qua những con sông rộng giữa rừng già mà không bị lớp áo giáp vảy keratin kéo chìm xuống đáy.",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nhưng ngài Thám Tử chỉ ra ngay một chi tiết đáng ngờ: nếu Tê Tê hoạt động về đêm và leo trèo khéo như vậy, anh ta hoàn toàn có thể đi qua hành lang không một tiếng động! Thêm vào đó, chiếc lưỡi dài gần bằng cả thân mình của Tê Tê gắn sâu tận xương chậu, giúp nó thò sâu vào những khe hẹp mà không cần dùng tay!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hiệp sĩ Tê Tê vội xua tay thanh minh rằng lưỡi mình chỉ dùng để bắt kiến ăn tối chứ tuyệt đối không biết móc khóa két sắt bằng lưỡi đâu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Đúng lúc đó, tiếng còi tàu rít lên chói tai khi đoàn tàu vượt qua vùng rừng đêm rậm rạp! Hãy vào Toa Phóng Viên Đêm thẩm vấn kẻ không có răng nhưng lại nuốt sỏi đá!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene08",
+    "badge": "TOA SỐ 7",
+    "banner_title": "KHOANG PHÓNG VIÊN TÊ TÊ",
+    "chapter_title": "Toa 7: Lưỡi Neo Xương Ức & Sỏi Nghiền Thức Ăn",
+    "hook": "NGHI PHẠM SỐ 6: TÊ TÊ",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Toa Số Bảy tối om và yên tĩnh lạ thường, chỉ có ánh đèn pin nhỏ xíu hắt ra từ góc ghế bọc nỉ xanh lá cây. Đặc vụ Tê Tê đội chiếc đèn pin mỏ trên trán, mặc áo gilet nhiều túi, khẽ giật mình khi thấy ngài Thám Tử Cổ Điển đẩy cửa bước vào. Xin đừng căng thẳng quá, anh bạn đặc vụ nhút nhát. Tôi chỉ tới để hỏi về vài hạt sỏi nhỏ rơi ra từ túi áo của anh ở Toa Trung Tâm thôi! Chẳng lẽ anh đã dùng sỏi đá để ném vỡ tủ kính pha lê lấy cắp Viên Ngọc Tiến Hóa, rồi tiện tay giấu luôn vào ba lô kiểm lâm?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ôi không! Xin thám tử đừng hiểu lầm! Tôi mà ném sỏi đi thì tối nay lấy gì để... tiêu hóa bữa tối của mình đây chứ?! Tôi có hàm răng nào đâu mà nhai thức ăn! Mấy viên sỏi nhỏ trong túi áo đó là gia vị dự phòng cho cái dạ dày đặc biệt của tôi đấy ạ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoan đã, nuốt sỏi để tiêu hóa thức ăn? Nghe tưởng chuyện đùa nhưng hoàn toàn là sự thật giải phẫu được Heath ghi nhận năm một ngàn chín trăm chín mươi hai! Vì tiến hóa bỏ đi toàn bộ răng hàm, Tê Tê phải nuốt thêm những viên sỏi nhỏ gọi là gastroliths vào bên trong dạ dày của mình! Lớp niêm mạc dạ dày của nó dày cộp như lớp sừng cứng, phủ đầy gai nhọn và co bóp cực mạnh kết hợp cùng đống sỏi đá kia để nghiền nát hàng ngàn xác kiến mối cứng! Nói một cách hình tượng thì Tê Tê mang hẳn một chiếc máy nghiền đá mini chạy bằng cơ bắp ngay bên trong ổ bụng của mình!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thật là một chiếc mề gà tự nhiên tuyệt đỉnh! Nhưng còn một điều nữa làm tôi băn khoăn suốt nãy giờ: chiếc lưỡi siêu dài của anh được cất ở đâu? Theo logic giải phẫu thông thường, một chiếc lưỡi dài hàng chục phân phải gắn vào xương hàm hoặc xương móng ngay dưới cằm chứ?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Chính xác là công trình nghiên cứu năm một ngàn chín trăm chín mươi lăm của giáo sư Chan đã khiến giới giải phẫu học phải trầm trồ kinh ngạc! Lưỡi của Tê Tê hoàn toàn không neo vào xương hàm hay cổ họng! Nó chạy tuốt xuống bên dưới lồng ngực và neo chặt thẳng vào mỏm xương ức! Khi nghỉ ngơi, chiếc lưỡi khổng lồ ấy được cuộn gọn gàng vào một túi chứa đặc biệt nằm ngay trong khoang ngực gần xương chậu! Thiết kế táo bạo này giúp Tê Tê phóng lưỡi sâu vào những ngóc ngách tổ mối chật hẹp nhất mà chẳng làm cồng kềnh khuôn mặt nhỏ nhắn chút nào!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-oh] Chà, giấu cả cái lưỡi dài vào trong lồng ngực! Thế khi anh chàng đào bới trong hang mối đầy bụi đất và hàng ngàn con mối lính cắn xé, mắt với tai anh không bị sưng vù lên sao? Ồ không đâu bác trưởng tàu! Tạo hóa trang bị cho Tê Tê bộ kính bảo hộ và nút bịt tai tự động tích hợp sẵn ngay trên mặt rồi!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ngay trước khi thò mũi vào tổ kiến hay tổ mối hung dữ, Tê Tê có khả năng khép chặt cả hai lỗ mũi và đóng kín hai lỗ tai bằng cơ vòng chuyên dụng! Đồng thời đôi mí mắt dày bất thường đóng sập lại giúp ngăn chặn hoàn toàn axit kiến và những cú cắn điên cuồng từ đội quân mối lính bảo vệ tổ! Bịt tai, nhắm mắt, khóa mũi và thò lưỡi từ lồng ngực ra hút mồi — một đặc vụ hoạt động trong bóng tối hoàn hảo tới từng mi-li-mét!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Chưa hết đâu nhé, khi di chuyển trên mặt đất, anh còn có dáng đi vô cùng kỳ lạ nữa: gập ngược bộ móng vuốt khổng lồ vào trong để đi bằng đốt ngón tay! Đúng thế ạ! Bộ móng đào đất dài ngang cả cẳng tay quý giá lắm, tôi phải đi bằng mu bàn chân kiểu võ sĩ quyền anh để khỏi làm mòn mũi khoan của mình! Thậm chí khi gặp dòng sông cản đường, tôi chỉ cần hít đầy không khí vào dạ dày làm phao nổi rồi bơi băng qua bờ bên kia dễ như ăn kẹo!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Khoan đã! Nếu anh là bậc thầy hoạt động trong bóng tối hoàn hảo như thế, chẳng phải khi đèn tàu tắt phụt ba mươi giây, anh là người duy nhất không bị mù đường sao?! Hơn nữa, tại sao trên tay áo gilet của anh lại có một mảnh vải nhung màu đỏ ruby... giống hệt tấm vải lót dưới bệ đựng Viên Ngọc Tiến Hóa?!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Á! Cái đó... cái đó là... tôi chỉ lỡ va vào rèm cửa lúc chạy đi trốn thôi mà! Tôi thề là tôi không hề đập vỡ tủ kính! Bình tĩnh nào anh bạn nhỏ. Sợi chỉ đỏ này đúng là từ bệ nhung, nhưng tôi nhận thấy trên đó không có mảnh kính vỡ nào cả. Tôi tạm ghi nhận tình tiết này và sẽ quay lại gặp anh ở toa cuối!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ngồi trong Toa Phóng Viên Đêm ngập tràn mùi gỗ thông, Thám Tử Cáo Đỏ lật giở hồ sơ hải dương học để đối chiếu lịch trình di chuyển của vị khách số tám. Vào mỗi mùa thu, Cá Mập Trắng thường tập trung quanh những hòn đảo có rừng tảo bẹ dày đặc, tận dụng bóng tối dưới đáy biển để tung cú đớp bất ngờ từ dưới lên.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Không chỉ là thợ săn đơn độc, sự hiện diện của Cá Mập Trắng còn giữ cân bằng cho cả hệ sinh thái biển bằng cách kiểm soát đàn hải cẩu không ăn cạn nguồn cá.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ấy thế mà trên chuyến tàu này, tay võ sĩ đại dương lại tỏ ra cực kỳ sốt ruột vì khoang nước muối hơi chật và cứ nằng nặc đòi xuống trạm kế tiếp để đi săn.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Điều kỳ lạ là vết cắt hình tam giác trên tấm rèm nhung đỏ tại toa trung tâm lại có góc cạnh sắc lẹm giống hệt vết răng cưa của loài săn mồi biển cả. Nhưng ngài Thám Tử vẫn giữ vẻ điềm tĩnh lạ thường, bởi một tay đấm to lớn như Cá Mập Trắng liệu có thể chui lọt qua ô cửa nhỏ để lấy chiếc đồng hồ vàng hay không?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Sợi chỉ đỏ ở áo Tê Tê, cộng thêm vết cắt tam giác chưa rõ chủ nhân... Mảnh ghép đang dần hướng về gã võ sĩ cứ đòi xuống tàu ở Toa Số Tám: Cá Mập Trắng!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene09",
+    "badge": "TOA SỐ 8",
+    "banner_title": "KHOANG ĐẤU TRƯỜNG CÁ MẬP TRẮNG",
+    "chapter_title": "Toa 8: Cảm Biến Điện Từ & Quán Cà Phê Giữa Biển",
+    "hook": "NGHI PHẠM SỐ 7: CÁ MẬP TRẮNG",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Cánh cửa đồng thau của Toa Số Tám vừa mở ra, không khí mát lạnh mang theo mùi muối biển phả ra từ bể đấu trường kính lớn. Võ sĩ Cá Mập Trắng quấn băng đô đỏ ngang trán, chiếc đai vô địch vàng lấp lánh quanh bụng, mắt liếc nhìn ngài Thám Tử Cổ Điển đầy vẻ cảnh giác. Chào nhà vô địch đại dương. Ban nãy ở Toa Ăn Uống, mới chỉ thấy tờ giấy nhắc tên Cá Voi Sát Thủ mà anh đã nhảy dựng lên đòi xuống tàu! Nhưng điều tôi thắc mắc hơn là: tại sao anh biết chắc có người đang tiến tới cửa toa mình ngay cả khi đèn hành lang còn chưa bật sáng?",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[laughter] Ngài thám tử ơi, tôi chẳng cần mở đèn làm gì cho chói mắt! Trên mõm tôi lắp sẵn cả một dàn ra-đa điện từ nhạy hơn cả máy dò kim loại của cảnh sát đấy! Mọi người thường nghĩ cá mập chỉ biết đánh hơi mùi máu từ xa. Thực chất vũ khí săn mồi đáng sợ nhất của tôi lại là điện trường sinh học!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoa học gọi hệ thống chấm đen li ti chứa chất keo dẫn điện quanh mõm cá mập ấy là các ống Lorenzini! Ngay từ năm một ngàn chín trăm bảy mươi mốt, nhà khoa học Kalmijn đã thực hiện một thí nghiệm gây rúng động giới sinh vật học biển! Ông chôn giấu hoàn toàn những con cá bơn dưới lớp cát dày để chặn đứng tầm nhìn lẫn mùi hương, thậm chí bọc cả lớp màng cách ly hóa học! Ấy vậy mà cá mập vẫn lao thẳng xuống đớp chính xác vị trí con mồi chỉ nhờ cảm nhận điện trường cực nhỏ phát ra từ nhịp đập trái tim và cơ mang con cá ở ngưỡng một phần tỷ vôn! Nói cách khác, anh có thể nghe thấy từng nhịp tim đập thình thịch của bất kỳ kẻ nào đứng gần mình trong bóng tối mà chẳng cần nhìn thấy mặt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thật đáng gờm! Nhưng khoan đã... nếu hệ thống cảm biến của anh siêu nhạy như thế, vậy trong ba mươi giây mất điện, anh có nghe thấy nhịp tim của tên trộm chạy ngang toa mình không? Ơ... lúc đó tôi đang mải run rẩy lo sợ tàu chạy qua vùng biển có hai ả Cá Voi Sát Thủ nên tim tôi tự đập thình thịch át hết tín hiệu rồi!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hừm, lấy lý do tim đập nhanh để trốn tránh khai báo sao? Vậy còn chuyện hành trình bí mật hàng năm của anh giữa vùng biển hoang vắng thì sao? Năm hai ngàn không trăm mười, công trình theo dõi vệ tinh của Jorgensen đã vén màn một bí mật kỳ lạ mang tên Quán Cà Phê Cá Mập Trắng! Hàng trăm con Cá Mập Trắng bất ngờ rời bỏ vùng săn mồi béo bở ven bờ, bơi thẳng bốn ngàn cây số ra vùng hoang mạc đại dương chẳng có mấy thức ăn! Tại đó, chúng thực hiện những cú lặn sâu tới chín trăm mét xuống vùng nước lạnh tối om rồi lại ngoi lên theo chu kỳ suốt nhiều tháng liền! Giới khoa học tới nay vẫn tranh luận xem đó là chuyến đi săn mực khổng lồ tầng sâu hay một buổi hẹn hò ghép đôi bí mật giữa lòng đại dương!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "À, ra là đi hẹn hò bí mật ở quán cà phê giữa biển! Nhưng quay lại vụ án trên tàu: tại sao lúc anh bơi qua lại trong bể, tôi chẳng nghe thấy tiếng nước rẽ sóng ồn ào nào cả? Đó là nhờ bộ đồ bơi công nghệ cao tự nhiên của tôi đấy ngài thám tử: hàng triệu chiếc vảy răng siêu nhỏ gọi là dermal denticles! Bề mặt da cá mập không trơn nhẵn như cá thường mà phủ kín những rãnh siêu nhỏ giúp triệt tiêu dòng nước xoáy gây lực cản và tiếng ồn! Thậm chí các hãng đồ bơi Olympic và thiết kế vỏ tàu ngầm hiện đại của con người cũng phải sao chép cấu trúc vảy da cá mập để tăng tốc tối đa!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chưa hết đâu, tôi còn nghe nói anh có cơ chế sưởi ấm riêng biệt cho đôi mắt và bộ não để nhìn rõ trong làn nước sâu lạnh giá chín trăm mét kia! Đúng thế! Mạng lưới trao đổi nhiệt chuyên dụng giữ cho võng mạc mắt và não bộ luôn ấm áp, giúp tôi phản xạ nhanh gấp nhiều lần trong nước lạnh! Và nếu lỡ có cắn nhầm vật lạ như tấm ván lướt sóng, chúng tôi thường chỉ dùng cú cắn thăm dò nhẹ nhàng chứ chẳng bao giờ tung lực săn mồi thật sự!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] Thám tử thấy chưa! Tôi vừa bơi êm, vừa có ra-đa điện từ, nhưng đáng tiếc là bể kính toa tám cũng có song sắt ngăn cách hoàn toàn với toa trung tâm! Đúng thế, anh có động cơ chạy trốn khỏi Cá Voi Sát Thủ thật, nhưng lại không có cơ hội rời khỏi bể nước. Tuy nhiên, lúc đèn tắt, hệ thống cảm biến điện của anh hẳn đã bắt được chuyển động trên trần toa!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Trong Toa Đấu Trường Kính ồn ào tiếng sóng, Thám Tử Cáo Đỏ lại chuyển hướng suy luận sang bầu trời cao nơi nữ phi công Đại Bàng Harpy đang chễm chệ trên xà gỗ. Trong tự nhiên, Đại Bàng Harpy thường tái sử dụng chiếc tổ khổng lồ trên ngọn cây cao suốt nhiều năm liền, liên tục gia cố bằng cành cây tươi để xua ký sinh trùng.",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Đáng nói hơn, dù đã lớn gần bằng bố mẹ, chim non Harpy vẫn nổi tiếng là đứa con bám mẹ nhất nhì rừng rậm khi tiếp tục xin ăn thêm suốt hơn hai năm trời!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chính vì phải nuôi con lâu như vậy nên cặp bố mẹ Harpy chỉ đẻ một lứa duy nhất mỗi hai đến ba năm, dồn toàn bộ kỹ năng săn mồi tinh nhuệ cho hậu duệ.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngài Thám Tử mỉm cười ghi chú: một người mẹ kiên nhẫn và quan sát tinh tường từ trên cao chắc chắn đã nhìn thấy bóng dáng kẻ nào đó lướt qua nóc toa tàu đêm qua!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Trên trần toa trung tâm có cửa thông gió nhỏ vừa đúng sải cánh hoặc thân hình của những vị khách biết bay và biết leo trèo! Phi công Đại Bàng Harpy ở Toa Số Chín sắp phải đối mặt với bài thẩm vấn gắt gao nhất về chiếc lông vũ rơi tại hiện trường!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene10",
+    "badge": "TOA SỐ 9",
+    "banner_title": "ĐÀI QUAN SÁT ĐẠI BÀNG HARPY",
+    "chapter_title": "Toa 9: Cơ Ngực 30% & Thị Lực Gấp 8 Lần",
+    "hook": "NGHI PHẠM SỐ 8: ĐẠI BÀNG HARPY",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Toa Số Chín là đài quan sát mái vòm kính cao vút như một tán rừng mưa nhiệt đới thu nhỏ lơ lửng trên nóc đoàn tàu tốc hành. Trên thanh đồng thau cao sát vòm kính, Phi công Đại Bàng Harpy khoanh cánh đậu uy nghi, cặp kính bay đồng thau ánh lên vẻ kiêu hãnh. Chào ngài phi công bầu trời. Tôi vừa tìm thấy một chiếc lông vũ xám vướng ngay trên cửa thông gió trần toa trung tâm! Đừng nói với tôi là toa tàu chật hẹp nên ngài phi công không thể cất cánh bay thẳng đứng lên đường ống thông gió lúc tàu tắt đèn nhé!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[laughter] Thám tử tinh mắt đấy, chiếc lông vũ đó đúng là của tôi rụng ra... nhưng không phải tôi trộm ngọc! Đó là lông thay theo chu kỳ tự nhiên thôi mà! Với lại, ngài đừng đánh giá thấp khả năng bay thẳng đứng của tôi trong không gian chật hẹp nhé. Động cơ cất cánh của tôi cực kỳ khủng khiếp đấy!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Công trình nghiên cứu năm hai ngàn không trăm lẻ hai của Touchton chứng minh rằng cơ ngực của Đại Bàng Harpy chiếm tới ba mươi phần trăm toàn bộ trọng lượng cơ thể! Nhờ bộ cơ ngực siêu khỏe ấy, Harpy có thể tạo ra lực nâng tức thời để cất cánh thẳng đứng từ mặt đất bay vọt xuyên qua tán rừng rậm mà không cần đường băng chạy đà! Thú vị hơn nữa, nghiên cứu năm hai ngàn không trăm mười hai của Muñiz-López phát hiện chu kỳ thay lông của Harpy kéo dài gần hai năm liền! Lông cánh của chúng rụng từng cặp đối xứng rất chậm rãi suốt hai năm để giữ cân bằng khí động học tuyệt đối, không bao giờ mất khả năng săn mồi! Và sau khi ra ràng, chim non vẫn ở lại quanh tổ nhận thức ăn từ bố mẹ suốt hơn mười tháng trời ngay cả khi đã mọc đủ lông bay!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ngài bay giỏi như vậy, lại có đôi mắt nhìn xuyên kẽ lá... Vậy chắc chắn từ trên đài quan sát này, ngài đã nhìn thấy kẻ nào lẻn vào toa trung tâm lúc đèn sắp tắt! Quả thực đôi mắt của tôi giống như ống nhòm quân sự bậc nhất thế giới vậy thám tử ạ! Thị lực của đại bàng Harpy sắc bén gấp tám lần mắt người! Tôi có thể nhìn rõ từng cử động của một vật nhỏ chỉ hai xăng-ti-mét từ khoảng cách hai trăm mét! Nhưng lúc tàu chui vào đường hầm, trần toa tối đen như mực!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Chưa hết đâu, tôi còn thấy một chi tiết cực hay ở bộ móng vuốt của ngài: ngay cả khi ngủ say trên cành cây, ngón chân ngài vẫn không bao giờ buông lỏng! Đó là cơ chế gân khóa tự động đấy thám tử! Trọng lượng cơ thể đè xuống làm sợi gân kéo căng, tự động khóa chặt các ngón vuốt quanh cành cây suốt đêm! Nhờ vậy tôi có thể đứng ngủ thẳng giấc trên cành cây cao chót vót giữa cơn bão mà chẳng tốn một giọt sức lực nào để bám! Và về đời sống gia đình, cặp đôi đại bàng Harpy chúng tôi cực kỳ chung thủy một vợ một chồng suốt đời, cùng nhau tu sửa một chiếc tổ duy nhất suốt hàng chục năm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Vậy thì ngài phi công hoàn toàn đứng yên tại chỗ suốt cơn mất điện sao? Thế còn chiếc lông vũ rơi trên cửa thông gió? Chiếc lông vũ đó đã rơi từ chiều lúc tôi kiểm tra hệ thống điều hòa không khí giúp trưởng tàu thôi! Nếu tôi bay trong ống thông gió chật hẹp đó thì cánh tôi kẹt cứng từ lâu rồi!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Vừa bước qua cửa toa, Thám Tử Cáo Đỏ nhận ra nhiệt độ trong Vườn Kính bỗng tăng nhẹ bởi công tử Tắc Kè Hoa vừa đổi màu da sang tông xanh ngọc mát mẻ. Các nghiên cứu sinh học hiện đại chỉ ra rằng ngoài khả năng ngụy trang, lớp da tắc kè hoa còn phản xạ mạnh tia cận hồng ngoại giúp giảm hấp thụ nhiệt mặt trời.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Chưa hết, đôi mắt tháp pháo độc nhất vô nhị của chúng còn sử dụng thấu kính phân kỳ đặc biệt để đo chính xác khoảng cách tới con mồi chỉ bằng một mắt! Nhờ trí nhớ không gian sắc sảo, Tắc Kè Hoa nhớ chính xác từng nhánh cây và vị trí lá rậm trong khu vườn rộng lớn để di chuyển êm ru giữa màn đêm.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thế nhưng công tử sành điệu vừa nghe bị nghi ngờ chui ống gió liền giãy nảy lên, khẳng định bộ vest lụa mới may của mình tuyệt đối không bao giờ chịu dính bụi!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ngài Thám Tử bật đèn pin tia cực tím rọi lướt qua đôi găng tay của công tử, nhưng kỳ lạ thay lại chẳng tìm thấy bất kỳ dấu vết dầu mỡ nào của đường ống gió!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bù lại, ánh sáng tím lại làm lộ ra một đặc điểm sinh học cực kỳ thú vị: dưới tia cực tím, các hoa văn xương trên đầu tắc kè hoa phát sáng rực màu xanh lam huyền ảo. Các nhà khoa học tin rằng tín hiệu phát sáng bí mật này giúp chúng nhận diện đồng loại và đánh giá sức khỏe bạn đời giữa tán rừng nhiệt đới rậm rạp.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Công tử Tắc Kè Hoa khoái chí cười tít mắt, bảo rằng đây chính là trang sức dạ hội tự nhiên giúp anh ta tỏa sáng trong mọi bữa tiệc đêm không cần đèn chùm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thế nhưng nếu đôi tay công tử hoàn toàn sạch sẽ không dính bụi ống gió, vậy rốt cuộc ai mới là người đã leo lên trần toa tàu và để lại chiếc lông vũ xám kia?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khoan đã! Thám Tử Cáo Đỏ chợt nhớ ra chiếc tổ khổng lồ của Đại Bàng Harpy rộng tới gần hai mét ngoài rừng Amazon thường được lót thêm lá xanh tươi mỗi tuần. Chính tập tính giữ vệ sinh tổ cực kỳ kỹ lưỡng ấy chứng tỏ nữ phi công Harpy rất ghét bụi bẩn và tuyệt đối không bao giờ chui vào ống gió đầy dầu mỡ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Đúng là một chứng cứ vật lý thuyết phục! Sải cánh hai mét không thể xoay xở trong ống gió nhỏ được. Nhưng có một người bạn cùng ở khu rừng nhiệt đới lại chui vừa khít đấy! Bậc thầy leo trèo có đuôi làm chi thứ năm và đầu phát sáng tia cực tím... Hãy xem công tử Tắc Kè Hoa giải thích thế nào về những vết bám trên ống thông gió!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene11",
+    "badge": "TOA SỐ 10",
+    "banner_title": "VƯỜN KÍNH TẮC KÈ HOA",
+    "chapter_title": "Toa 10: Chân Kìm 2-3 & Phát Sáng Tia Cực Tím",
+    "hook": "NGHI PHẠM SỐ 9: TẮC KÈ HOA",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Toa Số Mười được trang trí như một nhà kính thực vật học Art Deco lộng lẫy với hàng trăm nhành cây xanh mướt và ánh đèn pha lê dịu nhẹ. Công tử Tắc Kè Hoa thắt cà vạt đen công sở ngay ngắn, đang cố nép mình vào tán lá xanh, hai mắt tháp pháo đảo tròn lo lắng nhìn cửa toa bật mở. Thôi nào công tử, đừng giả vờ làm chiếc lá nữa, chiếc cà vạt đen kia tố cáo cậu rồi! Tôi cần hỏi cậu về những vết trượt nhỏ trên ống thông gió đồng thau! Trần toa thông gió bằng đồng rất trơn và hẹp. Chỉ có một bậc thầy leo trèo kích thước gọn nhẹ như cậu mới bám dính lên đó được trong bóng tối!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ái chà! Bị nhìn thấu rồi sao... à không! Ý tôi là... đúng là tôi leo trèo giỏi thật, nhưng tôi chỉ leo lên đó hít thở không khí cho đỡ ngột ngạt thôi mà! Ngài thám tử nhìn bàn tay tôi đi! Làm sao tôi cầm nổi hộp đựng Viên Ngọc Tiến Hóa nặng trịch khi mà tay chân tôi được thiết kế chỉ để kẹp chặt cành cây?",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khoa học năm hai ngàn không trăm mười ba của Herrel mô tả bàn chân kìm đối xứng zygodactyl của tắc kè hoa như một kiệt tác cơ khí hoàn hảo! Ở hai chân trước, hai ngón hướng ra ngoài và ba ngón hướng vào trong; còn ở hai chân sau thì ngược lại, ba ngón ngoài kẹp hai ngón trong! Chưa hết, chiếc đuôi dài cuộn tròn còn đóng vai trò như chi thứ năm hoàn chỉnh có khả năng chịu trọn trọng lượng cơ thể khi vươn người qua khoảng trống!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chân kìm khóa chặt, đuôi làm chi thứ năm... Nhưng có một bí mật về công tử Tắc Kè Hoa mà ngay cả trong bóng tối hoàn toàn cũng khiến hắn bị phát hiện! Quý vị hãy xem điều kỳ diệu gì xảy ra khi tôi chiếu tia cực tím lên đỉnh đầu công tử Tắc Kè Hoa nhé! Vụt! Toàn bộ các gờ xương trên sống mũi, đỉnh đầu và quanh hốc mắt của công tử Tắc Kè Hoa bỗng phát sáng huỳnh quang xanh lam rực rỡ như đèn neon!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Phát hiện gây chấn động năm hai ngàn không trăm mười tám của Prötzel trên tạp chí khoa học tự nhiên chứng minh gờ xương đầu tắc kè hoa phát huỳnh quang sinh học! Lớp vảy mỏng trong suốt phủ trên các u xương hộp sọ hoạt động như cửa sổ cho tia cực tím đi qua, kích thích xương phát ra ánh sáng xanh lam giao tiếp bí mật trong rừng! Chưa dừng lại ở đó, công tử Tắc Kè Hoa còn sở hữu thêm tầng tế bào sắc tố iridophore nằm sâu bên dưới da chuyên dùng để phản xạ lại tia hồng ngoại mặt trời! Và mỗi buổi sáng sớm lạnh giá trên tàu, cậu ta lại tự động chuyển da sang màu đen thẫm để hấp thụ tối đa hơi ấm trước khi bắt đầu ngày mới!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[laughter] Và đó cũng là lý do công tử Tắc Kè Hoa có chứng cứ ngoại phạm! Nếu cậu ta chui vào ống thông gió tối om, ánh sáng tia cực tím từ đèn khử trùng hành lang sẽ làm đầu cậu ta sáng rực như bóng đèn rồi! Thêm nữa, với thói quen ghi nhớ bản đồ vị trí từng cành cây quen thuộc, cậu ta chẳng bao giờ chịu rời khỏi vườn kính an toàn của mình lúc nửa đêm đâu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Vậy là chín trên mười hành khách đều có lý do hợp lý rồi sao thám tử?! Chỉ còn duy nhất Bà Trùm Linh Cẩu Đốm ở Toa Số Mười Một thôi!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "Sau khi rời Vườn Kính, Thám Tử Cáo Đỏ bước vào Toa Thảo Nguyên nơi bà trùm Linh Cẩu Đốm đang ngồi ung dung nhâm nhi món sườn hầm xương cứng. Trong thế giới hoang dã, linh cẩu đốm nổi tiếng với sức bền chạy đường dài đáng nể, có thể duy trì tốc độ bốn mươi cây số một giờ suốt nhiều dặm liền.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Điểm kỳ dị hơn nữa nằm ở hệ tiêu hóa siêu hạng: chúng nghiền nát xương động vật giàu canxi rồi thải ra phân trắng tinh như phấn viết bảng! Không chỉ săn mồi giỏi, bầy linh cẩu còn tổ chức tuần tra ranh giới lãnh thổ rất bài bản và giao tiếp bằng hơn mười kiểu tiếng kêu khác nhau tùy thứ bậc.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bà trùm cười khà khà khẳng định nếu mình muốn lấy chiếc đồng hồ vàng, bà sẽ đi thẳng vào cửa chính chứ chẳng thèm chui rúc ống thông gió làm gì cho bẩn áo!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nghe câu nói ấy kết hợp với vệt phấn trắng kỳ lạ ở đầu toa sáu, ánh mắt của Thám Tử Cáo Đỏ chợt lóe sáng một tia suy đoán cực kỳ táo bạo!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Xét về cấu trúc xã hội, bầy linh cẩu đốm tuân theo chế độ mẫu hệ tuyệt đối, nơi ngay cả con cái non tuổi nhất vẫn có địa vị cao hơn con đực trưởng thành. Điều đáng kinh ngạc là não bộ vùng thùy trán của linh cẩu đốm phát triển rất mạnh, giúp chúng giải quyết các bài toán hợp tác nhóm phức tạp ngang ngửa loài linh trưởng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thảo nào bà trùm trên tàu luôn giữ phong thái điềm tĩnh như đang điều hành cả một tập đoàn lớn, chẳng hề nao núng trước ánh mắt soi xét của thám tử lừng danh.",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhưng chính trí thông minh vượt trội ấy lại là lý do khiến bà trùm có thể tính toán chuẩn xác từng phút một để phối hợp nhịp nhàng trong vụ mất tích bí ẩn đêm nay!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Không chỉ có trí óc sắc bén, hàm răng và cơ nhai khổng lồ của Linh Cẩu Đốm tạo ra lực cắn ngang ngửa gấu nâu, nghiền vụn cả xương đùi linh dương cứng nhất. Ấy thế mà khi ở gần đàn con nhỏ, bà mẹ linh cẩu lại cực kỳ dịu dàng, chăm chút từng miếng ăn và bảo vệ con trước cả sư tử đầu đàn hung dữ! Chính sự kết hợp giữa bộ não thông minh, sức bền chạy đường dài và tinh thần đồng đội sắt đá khiến Linh Cẩu Đốm trở thành đối thủ khó lường nhất trên thảo nguyên.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Đúng thế! Mà bà trùm này lại đang đòi lật đổ chính anh để nắm quyền kiểm soát đoàn tàu! Hãy sang Toa Thảo Nguyên gặp kẻ mưu trí nhất đêm nay!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene12",
+    "badge": "TOA SỐ 11",
+    "banner_title": "KHOANG THẢO NGUYÊN LINH CẨU ĐỐM",
+    "chapter_title": "Toa 11: Trí Tuệ Giải Đố & Chữ Ký Mùi Hương",
+    "hook": "NGHI PHẠM SỐ 10: LINH CẨU ĐỐM",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Toa Số Mười Một được bài trí sang trọng bậc nhất trên chuyến tàu Hoang Dã Express, với rèm nhung vàng đồng, thảm da báo giả và ngai gỗ chạm khắc tinh xảo. Bà trùm Linh Cẩu Đốm đội chiếc vương miện vàng lệch nhẹ trên đầu, chuỗi ngọc trai trắng lấp lánh trước ngực, ánh mắt sắc sảo nhìn thẳng vào ngài Thám Tử Cổ Điển. Chào quý bà quyền lực của đồng cỏ. Có hai nhân chứng khai rằng trước khi tàu vào đường hầm, quý bà từng hỏi thăm rất kỹ về cơ chế khóa kép của tủ kính toa trung tâm! Đừng nói với tôi là quý bà hỏi cho vui. Một kẻ đứng đầu gia tộc tám mươi thành viên chẳng bao giờ làm việc gì mà không có tính toán chiến lược!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[laughter] Thám tử quả nhiên nhìn người rất chuẩn xác! Tôi có hỏi thăm cái khóa kép đó thật... bởi vì tôi thích những câu đố đòi hỏi sự hợp tác thông minh! Đừng đem mấy lời đồn ngu ngốc trong phim hoạt hình ra đánh giá trí tuệ của tôi nhé thám tử. Về khoản giải đố phối hợp đồng đội, cả khu rừng phải gọi tôi bằng sư phụ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Không hề nói quá chút nào đâu quý vị hành khách! Năm hai ngàn không trăm lẻ chín, Christine Drea và Allisa Carter đã thực hiện một thí nghiệm chấn động! Các nhà khoa học thiết kế một bệ thức ăn treo cao đòi hỏi phải có hai cá thể kéo cùng lúc hai sợi dây mới mở được nắp hộp; nếu chỉ một con kéo thì thất bại hoàn toàn! Kết quả khiến cả giới nghiên cứu sửng sốt: các cặp Linh Cẩu Đốm giải thành công một trăm phần trăm thử thách, phối hợp ăn ý ngay từ lần đầu mà không cần huấn luyện trước! Thậm chí khi so sánh tốc độ xử lý vấn đề nhóm, Linh Cẩu Đốm còn giải quyết câu đố nhanh và hiệu quả hơn cả loài tinh tinh thông minh bậc nhất!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Một bộ óc tập thể siêu việt! Nhưng làm sao một loài thú ăn thịt đồng cỏ lại sở hữu khả năng tư duy chiến lược sắc bén tới nhường ấy? Câu trả lời nằm ngay bên trong cấu trúc vỏ não trước khổng lồ của dòng họ nhà tôi đấy thám tử ạ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nghiên cứu năm hai ngàn lẻ bảy của Kay Holekamp chỉ ra rằng Linh Cẩu Đốm có phần vỏ não trước phát triển vượt trội tỷ lệ thuận với độ phức tạp của xã hội đàn! Để sinh tồn trong một đế chế đông tới hàng chục cá thể, mỗi con linh cẩu phải ghi nhớ chính xác ai cao hơn ai, ai là đồng minh của ai và ai vừa nợ mình một ân huệ! Cứ mỗi lần giải quyết xung đột hay lập liên minh tranh giành quyền lực, não bộ của chúng lại được rèn luyện hệt như những chính trị gia lão luyện!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa hết đâu nhé, các nhà sinh vật học năm hai ngàn mười ba của Theis còn phát hiện thêm một bí mật khó tin về hệ thống liên lạc mùi hương của quý bà! Đúng thế! Mỗi gia tộc Linh Cẩu Đốm có một đội quân vi khuẩn lên men riêng biệt sống trong tuyến mùi, tạo ra chữ ký mùi hương độc quyền không thể làm giả! Nhờ vậy dù đi xa hàng chục cây số trong đêm tối, chỉ cần ngửi lướt qua dấu mùi trên ngọn cỏ là biết ngay đây là người nhà hay kẻ lạ đột nhập! Thêm vào đó, trái tim của loài linh cẩu nặng tới gần một phần trăm trọng lượng cơ thể, giúp chúng chạy đuổi mồi đường dài bền bỉ mà chẳng hề biết mệt!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Vậy thì chết chắc rồi thám tử ơi! Trí thông minh hơn cả tinh tinh, lại biết phối hợp mở khóa kép, vậy bà trùm này dư sức mở tủ kính toa trung tâm rồi! Khoan đã anh bạn trưởng tàu! Nếu tôi dùng trí thông minh của mình để mở tủ kính, tôi cần gì phải đập vỡ mặt kính pha lê làm rơi mảnh vụn đầy sàn nhà chứ?!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Rời Toa Thảo Nguyên của Chuyến Tàu Xuyên Đêm, ngài Thám Tử lật lại cuốn sổ da, rà soát từng chứng cứ vật lý tưởng chừng rời rạc từ đầu hành trình tới giờ. Một vết răng tam giác trên rèm nhung, một sợi chỉ đỏ vướng dưới đế giày, một chiếc lông vũ xám ở cửa gió trần, và vệt bột phấn trắng trên tay nắm cửa!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khi ghép bốn dữ kiện ấy theo đúng trình tự thời gian từ lúc đồng hồ điểm mười hai giờ đêm, một kịch bản tinh vi không ngờ bỗng hiện lên rõ mồn một. Hóa ra không một hành khách nào làm việc một mình, mà cả bốn dấu vết đều thuộc về những thời điểm khác nhau khi đoàn tàu vừa vượt qua đường hầm đá tối!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác đứng bên cạnh nghe tới đây thì toát mồ hôi hột, vội lấy khăn chấm trán vì sợ chính mình cũng bị liệt vào danh sách đồng phạm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thám Tử Cáo Đỏ phì cười vỗ vai bác Trưởng Tàu, bảo bác hãy yên tâm cầm đèn lồng dẫn đường xuống kiểm tra ổ khóa két sắt ở tầng hầm phía dưới.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Trên đường bước xuống cầu thang xoắn, ngài Thám Tử tổng kết lại một phát hiện thú vị: tất cả mười vị khách đều sở hữu cơ chế phòng vệ và săn mồi mang tính chuyên môn hóa cực cao. Từ nọc độc thần kinh của Hổ Mang Chúa, lớp giáp sừng của Tê Tê cho tới khả năng giữ nhiệt máu nóng của Cá Mập Trắng và Megalodon thời tiền sử.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác nghe xong liền gật gù cảm thán rằng làm người giữ vé trên chuyến tàu toàn siêu sao thế giới tự nhiên đúng là áp lực ngang ngửa đi vào rừng Amazon!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Và cũng chính vì hiểu rõ bản tính từng loài, kẻ chủ mưu thực sự đã khéo léo mượn đặc điểm của nhiều hành khách để tạo ra màn đánh lạc hướng hoàn hảo nhất!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bà trùm nói hoàn toàn chính xác! Đây chính là điểm mấu chốt khiến vụ án tối nay trở nên kỳ lạ nhất trong sự nghiệp của tôi! Nhưng trước khi tập hợp tất cả mọi người, tôi cần xuống Toa Hầm Hàng Hóa phía dưới kiểm tra một bằng chứng cuối cùng để khóa chặt toàn bộ suy luận!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene13",
+    "badge": "TOA HẦM HÀNG",
+    "banner_title": "KHÁM NGHIỆM BẰNG CHỨNG CUỐI CÙNG",
+    "chapter_title": "Toa 12: Tái Hiện 30 Giây Trong Đường Hầm",
+    "hook": "BẰNG CHỨNG VẬT LÝ KHÔNG THỂ CHỐI CÃI",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Toa Hầm Hàng Hóa nằm ngay bên dưới Toa Trung Tâm, chật kín những hòm gỗ đóng dấu hải quan, dây thừng và ánh đèn bão vàng vọt rung lắc. Ngài Thám Tử Cổ Điển đặt chiếc hộp đựng mẫu vật lên bàn gỗ, cẩn thận xếp cạnh nhau bốn manh mối thu được từ đầu đêm tới giờ. Nào anh bạn cú mèo trưởng tàu, anh có thấy điều kỳ lạ khi tôi đặt bốn vật chứng này nằm cạnh nhau dưới ánh kính lúp không?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thú thật là tôi thấy rối như tơ vò rồi thám tử ạ! Người thì gầm tần số thấp, kẻ ngủ nửa não, người lại phát sáng tia cực tím... chẳng biết ai là thủ phạm cả!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "Hãy dùng vật lý học để tái hiện lại đúng ba mươi giây đèn tắt trong đường hầm vừa rồi. Bí mật nằm ở quy luật rơi của mảnh kính vỡ! Khi tôi soi kỹ mặt cắt của những mảnh pha lê rơi trên tấm thảm nhung đỏ, toàn bộ các mảnh kính lớn đều văng ra... phía bên ngoài hành lang! Khoan đã! Nếu một tên trộm đứng ngoài đập vỡ tủ kính để thò tay vào lấy ngọc, mảnh kính vỡ phải bắn vào bên trong bệ nhung chứ?! Đúng thế! Mảnh kính bắn ra ngoài chứng tỏ lực tác động xuất phát từ một chiếc búa hẹn giờ gắn sẵn bên trong hộp... hoặc từ một cú đánh lạc hướng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hãy xâu chuỗi lại toàn bộ sự thật vừa được kiểm chứng qua mười toa tàu: Thứ nhất: Rắn Hổ Mang Chúa ghét khí lạnh, Cá Sấu ngủ nửa não canh cửa, Cá Voi Xanh và Megalodon bị khóa chặt sau ba lớp kính cường lực! Thứ hai: Rồng Komodo di chuyển chậm trong gió lạnh, Cá Mập Trắng bận hoảng loạn vì tin đồn Cá Voi Sát Thủ, còn Đại Bàng Harpy sải cánh hai mét không chui vừa ống thông gió! Thứ ba: Tắc Kè Hoa mà chui vào ống thông gió sẽ bị đèn UV hành lang chiếu sáng rực đầu như bóng đèn, còn Linh Cẩu Đốm thông minh chẳng bao giờ thèm đập vỡ kính thô bạo!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Vậy thì chỉ còn lại duy nhất một người trên chuyến tàu này có đủ cả ba điều kiện: đi lại hoàn hảo trong bóng tối, giữ sợi chỉ nhung đỏ và mang theo sỏi đá trong túi áo!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Đặc vụ Tê Tê! Chính anh ta đã lẻn vào toa trung tâm lúc đèn tắt phải không thám tử?! Mau còng tay anh ta lại ngay!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Bình tĩnh nào anh bạn cú mèo! Nếu Đặc vụ Tê Tê là tên trộm thật, tại sao cậu ta lại ngây thơ để rơi sỏi đá và giữ nguyên sợi chỉ đỏ trên áo cho tôi bắt bài dễ dàng thế? Và điều quan trọng nhất: làm sao một sinh vật không có lấy một chiếc răng nào lại có thể bẻ gãy chiếc ổ khóa đồng thau trên tủ kính được chứ?!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Dưới ánh đèn dầu vàng vọt của Toa Hầm Hàng Hóa, Thám Tử Cáo Đỏ rắc một lớp bụi phấn mỏng lên ổ khóa đồng thau của chiếc két sắt bị mở tung. Kỳ lạ thay, ổ khóa hoàn toàn không hề có dấu hiệu cạy phá thô bạo, mà được mở êm ái bằng chính chiếc chìa khóa dự phòng cất trong phòng trực của bác Trưởng Tàu!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Chưa hết, lớp bụi than từ đầu máy hơi nước đọng bên trong khay nhung chứng tỏ chiếc đồng hồ vàng đã được nhấc ra trước khi con tàu bước vào đường hầm thứ hai. Mọi mảnh ghép về đặc điểm sinh học của mười vị khách VIP giờ đây trở thành chiếc chìa khóa vàng giúp giải thích tại sao mỗi người lại xuất hiện đúng chỗ ấy.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác lúc này mới ớ người nhận ra chiếc chìa khóa dự phòng trên thắt lưng mình thực ra là đồ giả bằng đồng sơn vàng đã bị tráo từ tối qua!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thám Tử Cáo Đỏ mỉm cười đầy đắc thắng, cất kính lúp vào túi áo khoác dạ nâu và khẳng định màn kịch lớn nhất đêm nay đã tới hồi hạ màn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ngài Thám Tử chỉ tay lên chiếc đồng hồ treo tường bằng đồng trong khoang hầm: kim đồng hồ vẫn chạy đều tăm tắp, chứng tỏ hệ thống điện từ đầu máy không hề bị ngắt. Điều đó có nghĩa là vụ đánh tráo không hề xảy ra trong bóng tối hỗn loạn, mà diễn ra ngay trước mắt mọi người lúc đoàn tàu đang dừng lấy nước ở trạm giữa đèo!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác vỗ trán cái bốp vì nhớ ra lúc tàu dừng lấy nước, bác có rời phòng trực đúng năm phút để đi pha một bình trà gừng nóng cho hành khách!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Mọi manh mối cuối cùng đã khớp nhau tới từng milimet! Giờ là lúc triệu tập tất cả mười vị khách VIP lên Toa Đầu Tàu để vạch trần chân tướng thật sự!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trước khi rời khoang hầm, ngài Thám Tử còn cẩn thận nhặt lên một mảnh giấy ghi chú nhỏ viết bằng mực tàng hình chỉ hiện chữ khi hơ nhẹ gần ngọn đèn dầu. Trên mảnh giấy ghi vỏn vẹn một câu đố hóc búa: chỉ những sinh vật vượt qua bài kiểm tra tiến hóa khắc nghiệt nhất mới xứng đáng nhìn thấy ánh bình minh! Bác Trưởng Tàu Tê Giác đọc xong liền tròn mắt kinh ngạc: hóa ra toàn bộ vụ án đêm nay chính là bài sát hạch đặc biệt do chính ngài Thám Tử bí mật sắp đặt?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Đã tới lúc rồi! Hãy kéo cần gạt đồng thau truyền tin, tập hợp toàn bộ mười hành khách VIP lên Toa Đầu Tàu ngay lập tức! Màn phá án kinh điển nhất lịch sử Hoang Dã Express sắp chính thức bắt đầu trước khi đoàn tàu cập ga cuối!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene14",
+    "badge": "TOA ĐẦU TÀU",
+    "banner_title": "MÀN TẬP HỢP PHÁ ÁN BÌNH MINH",
+    "chapter_title": "Toa Cuối: Vén Màn Bí Ẩn & Sự Thật Bất Ngờ",
+    "hook": "BÌNH MINH LÓ DẠNG — SỰ THẬT CHỈ CÓ MỘT",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Ánh bình minh vàng nhạt đầu tiên xuyên qua tầng mây tuyết, rọi sáng Toa Đầu Tàu rộng lớn nơi cả mười hành khách VIP đang tề tựu đông đủ. Không khí căng thẳng tới mức người ta có thể nghe rõ tiếng đồng hồ quả quýt tích tắc trên tay chú cú mèo trưởng tàu. Ngài Thám Tử Cổ Điển chậm rãi bước lên bục gỗ phía trước tấm bảng sơ đồ đoàn tàu, ánh mắt quét qua từng gương mặt của mười nghi phạm. Thưa quý vị hành khách, suốt đêm qua chúng ta đã đi qua mười một toa tàu, lật mở hàng chục bí mật sinh học kỳ diệu chưa từng được ghi trong hồ sơ cũ.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Quý vị đều có những vũ khí tối thượng: từ tiếng gầm hai ngàn năm trăm héc của Rắn Hổ Mang Chúa, dòng máu diệt khuẩn của Cá Sấu Nước Mặn... Cho tới cuốn nhật ký sáp tai của Cá Voi Xanh, áo giáp xương của Rồng Komodo và tuổi thọ một trăm năm từ trong bụng mẹ của Megalodon! Cộng thêm cảm biến một phần tỷ vôn của Cá Mập Trắng, cơ ngực ba mươi phần trăm của Đại Bàng Harpy, ánh sáng cực tím của Tắc Kè Hoa và trí tuệ giải đố của Linh Cẩu Đốm! Thế nhưng... tất cả chín vị khách trên đều có chứng cứ ngoại phạm không thể chối cãi! Vậy thì Viên Ngọc Tiến Hóa thực sự đang ở đâu?!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Mọi ánh mắt lập tức đổ dồn vào nhân vật im lặng và rụt rè nhất từ đầu chuyến đi tới giờ: Đặc vụ Tê Tê! Ôi không! Là chú Tê Tê sao?! Tôi biết ngay mà, anh ta có sợi chỉ nhung đỏ dính trên tay áo gilet và biết đi lại trong bóng tối! Khoan đã anh bạn trưởng tàu! Đừng kết tội oan cho người hùng thầm lặng của chuyến tàu đêm nay!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Cái gì cơ?! Người hùng thầm lặng?! Thám tử nói vậy nghĩa là sao? Sợi chỉ nhung đỏ và mảnh kính vỡ kia thì sao ạ?! Hãy mở chiếc ba lô kiểm lâm của Đặc vụ Tê Tê ra cho toàn thể quý vị cùng chiêm ngưỡng ngay bây giờ! Lách cách! Bên trong chiếc ba lô là chiếc hộp nhung đỏ còn nguyên vẹn, và nằm lấp lánh bên trong chính là Viên Ngọc Tiến Hóa sáng rực!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thưa quý vị, chính tôi đã bí mật nhờ Đặc vụ Tê Tê bảo vệ Viên Ngọc Tiến Hóa ngay trước khi tàu chui vào đường hầm! Khi phát hiện có kẻ gian định trà trộn lên tàu đánh cắp viên ngọc lúc mất điện, tôi cần một người bảo vệ đáng tin cậy nhất, khiêm nhường nhất và biết hoạt động trong bóng tối! Khi đèn tàu tắt phụt trong đường hầm, chiếc tủ kính giả đặt ở toa trung tâm đã tự kích hoạt cơ chế vỡ kính đánh lạc hướng... Còn đặc vụ Tê Tê thì lặng lẽ cuộn tròn ôm viên ngọc thật về toa an toàn! Sợi chỉ nhung đỏ trên tay áo cậu ta chính là dấu vết lúc nhận mật lệnh từ tay tôi trước giờ khởi hành!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[laughter] Trời đất ơi! Hóa ra suốt cả đêm nay chúng ta nghi ngờ lẫn nhau, cãi vã ầm ĩ ở Toa Ăn Uống, còn kẻ bị hiểu lầm nhút nhát nhất lại chính là người bảo vệ báu vật! Và xin lỗi anh bạn Tê Tê nhé! Từ giờ trở đi không ai được phép coi thường đặc vụ không răng biết nuốt sỏi này nữa đâu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Quý vị hành khách thân mến, đó cũng là thông điệp sâu sắc nhất mà Chuyến Tàu Tốc Hành Xuyên Đêm muốn gửi gắm trong tập đặc biệt hôm nay! Thực chất, Viên Ngọc Tiến Hóa không phải là một món đồ trang sức bằng pha lê nằm trong tủ kính. Nó chính là sự đa dạng kỳ diệu đang chảy trong huyết quản của mỗi loài vật! Từ tiếng gầm của Rắn Hổ Mang Chúa, giáp mặt trời của Cá Sấu, bài ca đại dương của Cá Voi Xanh cho tới chiếc lưỡi neo xương ức của Tê Tê... mỗi loài đều là một kiệt tác độc bản không thể thay thế! Và câu hỏi dành cho quý vị đang theo dõi trên màn hình: Trong mười vị khách đặc biệt trên chuyến tàu đêm nay, bạn ấn tượng với bí mật khoa học của loài vật nào nhất? Hãy bình luận ngay bên dưới nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khi ánh bình minh rực rỡ tràn qua khung cửa kính Toa Đầu Tàu, toàn bộ mười quái kiệt tự nhiên bỗng bật cười sảng khoái vì hiểu ra trò chơi thử thách trí tuệ suốt đêm qua. Từ cú đớp hàm năm tấn của Cá Sấu, màn đóng băng thân nhiệt của Rùa, đến khả năng đọc điện trường của Cá Mập, mỗi kỹ năng đều là kiệt tác tiến hóa hàng triệu năm.",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chuyến tàu xuyên đêm không chỉ là một vụ án phá giải chiếc đồng hồ vàng, mà còn là hành trình chiêm ngưỡng trí tuệ sinh tồn kỳ diệu của thiên nhiên hoang dã. Mười vị khách dù đến từ đại dương sâu thẳm, rừng mưa rậm rạp hay thảo nguyên nắng cháy đều chứng minh sự cân bằng tuyệt mỹ của hệ sinh thái Trái Đất.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác bấy giờ mới thở phào nhẹ nhõm, tự tay pha một ấm trà nóng mời cả hội đồng quái kiệt vừa nhâm nhi vừa kể chuyện phiếm. Còn ngài Cá Mập Trắng thì vẫn lẩm bẩm hỏi xem ga tới có bán hải sản tươi sống không khiến cả toa tàu lại được trận cười nghiêng ngả!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Dưới ánh nắng ban mai ấm áp, mười quái kiệt cùng nhau nâng ly nước ép trái cây chúc mừng chuyến hành trình kỳ diệu trên Chuyến Tàu Xuyên Đêm đã về đích an toàn. Mỗi tập phim từ năm mươi mốt tới sáu mươi đều để lại một bài học quý giá về sự thích nghi tuyệt vời của muôn loài trước thiên nhiên rộng lớn.",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã... đoàn tàu Hoang Dã Express của chúng ta vẫn chưa dừng hẳn đâu! Tiếng còi tàu lại vừa hú vang phía trước đường chân trời mới! Mùa sau, từ Tập sáu mươi mốt trở đi, những vùng đất hoang dã bí ẩn hơn nữa đang chờ đón chúng ta với những quái kiệt chưa từng lộ diện! Hãy nhấn đăng ký kênh và bật chuông thông báo để không bỏ lỡ tấm vé bước lên chuyến hành trình tiếp theo cùng Vẽ Chuyện Hoang Dã! Còn bây giờ, bình minh đã lên... Vụ án Chuyến Tàu Xuyên Đêm chính thức khép lại! Xin chào và hẹn gặp lại quý vị ở ga kế tiếp!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ấy khoan đã quý vị ơi! Trước khi đoàn tàu thực sự dừng bánh tại nhà ga cuối cùng, Thám Tử Cáo Đỏ vừa rút từ trong cặp da ra một tập hồ sơ đóng dấu mật màu đỏ thẫm! Trong tập hồ sơ hậu kỳ này là những phép so sánh đối chiếu cực kỳ thú vị giữa mười vị khách VIP mà ngay cả những nhà tự nhiên học kỳ cựu cũng phải bật ngửa! Hãy cùng điểm qua bảng xếp hạng những kỷ lục khó tin nhất của các hành khách trên chuyến tàu Hoang Dã Express ngay trước giờ xuống ga nhé!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Kỷ lục đầu tiên thuộc về sức bền và kích thước: nếu đặt Cá Voi Xanh nằm cạnh đoàn tàu mười toa của chúng ta, chiều dài của ngài ấy vẫn ngang ngửa một toa rưỡi! Trong khi đó, nếu xét về mật độ vũ khí trên từng xăng-ti-mét cơ thể, Hổ Mang Chúa chỉ nặng vài cân nhưng lượng nọc trong một cú cắn đủ hạ gục cả một con voi trưởng thành. Còn xét về độ lì lợm qua hàng triệu năm lịch sử, Cá Sấu Nước Mặn và Tê Tê gần như giữ nguyên thiết kế áo giáp hoàn hảo từ thời tiền sử tới tận ngày nay!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Tiếp theo là bảng xếp hạng giác quan siêu phàm: Đại Bàng Harpy nhìn rõ mục tiêu nhỏ xíu từ khoảng cách hai trăm mét giữa tán rừng rậm rạp âm u. Không hề kém cạnh, Tắc Kè Hoa lại xoay hai mắt độc lập để quét trọn không gian ba trăm sáu mươi độ xung quanh mà chẳng cần nhúc nhích đầu dù chỉ một ly! Trong khi đó dưới làn nước tối đen, Cá Mập Trắng lại bỏ qua ánh sáng mà dùng hàng trăm lỗ cảm biến điện để nghe nhịp tim của con mồi ẩn mình dưới cát!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Và cuối cùng là giải thưởng phong cách ẩm thực kỳ dị nhất đoàn tàu: Rồng Komodo ăn một bữa no nê rồi nằm nghỉ cả tháng trời không cần đụng đũa thêm lần nào! Ngược lại hoàn toàn, bà trùm Linh Cẩu Đốm lại nhai rốp rốp cả xương ống cứng nhất như bánh quy giòn tan để không lãng phí bất kỳ chút canxi quý giá nào! Riêng bạo chúa cổ đại Megalodon thì ngậm ngùi nhận giải kẻ ăn nhiều nhất lịch sử đại dương khi mỗi ngày phải nạp khối lượng thức ăn nặng bằng cả một chiếc xe tải nhỏ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Mười loài vật, mười tuyệt kỹ tiến hóa khác biệt hoàn toàn, nhưng tất cả đều góp phần giữ nhịp đập sống động cho hành tinh xanh kỳ diệu của chúng ta! Đoàn tàu Hoang Dã Express đã chính thức kéo còi cập bến ga Bình Minh! Cảm ơn quý vị khán giả đã đồng hành trọn vẹn suốt hành trình dài hơn một tiếng đồng hồ! Đừng quên để lại bình luận cho kênh biết vị khách nào trên Chuyến Tàu Xuyên Đêm khiến bạn ấn tượng nhất nhé! Chúc quý vị một ngày thật nhiều năng lượng và hẹn gặp lại!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "À suýt nữa thì quên mất một chi tiết thú vị cuối cùng: bác Trưởng Tàu Tê Giác vẫn đang đứng ở cửa toa phát phiếu bốc thăm trúng thưởng vé tàu mùa sau cho khán giả! Chỉ cần bình luận tên loài vật bạn thích nhất bên dưới, biết đâu chuyến tàu Hoang Dã Express tiếp theo sẽ ghé đón bạn tới vùng đất bí ẩn mới! Còn ngài Thám Tử Cáo Đỏ thì xin phép châm lại tẩu thuốc và khép cuốn sổ tay trinh thám lại tại đây! Hẹn gặp lại quý vị ở những hành trình rực rỡ phía trước!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ấy khoan đã quý vị ơi! Khi đoàn tàu vừa lăn bánh rời ga Bình Minh, bác Trưởng Tàu Tê Giác lại hớt hải chạy tới gõ cửa khoang riêng của Thám Tử Cáo Đỏ! Hóa ra trên sân ga vừa nhận được một túi thư hỏi đáp nóng hổi từ khán giả gửi về hỏi những câu cực kỳ hóc búa liên quan tới mười vị khách VIP! Thám Tử Cáo Đỏ bật cười bảo rằng đã phá án xong xuôi thì ngại gì mà không giải mã nốt vài lầm tưởng kinh điển nhất của giới tự nhiên ngay trên toa tàu!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Câu hỏi đầu tiên hỏi rằng có thật Rắn Hổ Mang Chúa lúc nào cũng hung hăng rượt đuổi con người như trong phim hành động hay không? Thực tế hoàn toàn ngược lại nhé quý vị: dù sở hữu lượng nọc thần kinh đáng sợ, Hổ Mang Chúa cực kỳ nhút nhát và luôn ưu tiên lẩn tránh khi nghe tiếng bước chân người! Chỉ khi bị dồn vào đường cùng hoặc khi rắn mẹ đang canh giữ ổ trứng lá khô quý giá, nó mới buộc phải dựng cao cổ bành mang để cảnh báo đối phương! Thắc mắc thứ hai nhắm thẳng vào anh bạn Cá Sấu Nước Mặn: liệu loài bò sát khổng lồ này có thực sự khóc thương con mồi lúc đang ăn như truyền thuyết vẫn đồn?",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Các nhà sinh học giải thích rằng tuyến lệ của cá sấu tiết nước mắt để bôi trơn mắt và thải bớt muối dư thừa, hoàn toàn không liên quan tới cảm xúc buồn thương! Câu hỏi thứ ba gửi tới quý bà Cá Voi Xanh: tại sao một sinh vật nặng hàng trăm tấn lại chỉ ăn những chú nhuyễn thể bé xíu xiu bằng đầu ngón tay? Bí mật nằm ở hiệu suất năng lượng: đại dương có hàng tỷ tấn nhuyễn thể tập trung thành đàn dày đặc, giúp cá voi hớp một ngụm là thu được hàng triệu calo mà không tốn sức đuổi bắt! Thắc mắc thứ tư dành cho Vua Rồng Komodo: phải chăng vết cắn của nó nguy hiểm chỉ nhờ vi khuẩn bẩn trong khoang miệng chứ chẳng hề có tuyến nọc độc nào? Các nghiên cứu chụp cộng hưởng từ hiện đại đã xác nhận Rồng Komodo sở hữu tuyến nọc độc thực thụ ở hàm dưới giúp làm tụt huyết áp và ngăn đông máu con mồi cực nhanh!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Câu hỏi thứ năm hỏi về Cá Mập Trắng: có đúng là loài sát thủ đại dương này sẽ bị chết ngạt ngay lập tức nếu dừng bơi dù chỉ vài giây hay không? Sự thật là nhiều loài cá mập vẫn biết tận dụng dòng hải lưu ngầm giàu oxy để nằm nghỉ tại các hang đá dưới đáy biển mà không cần quạt mang liên tục! Còn đối với câu hỏi về cặp đôi rừng rậm Đại Bàng Harpy và Tắc Kè Hoa: cả hai có chung bí quyết gì để giữ thăng bằng hoàn hảo trên những cành cây đung đưa? Nếu Đại Bàng Harpy dùng chiếc đuôi dài làm bánh lái lượn lách giữa tán rừng rậm, thì Tắc Kè Hoa lại biến chiếc đuôi thành mỏ neo thứ năm bám chặt mọi nhành cây nhỏ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Bác Trưởng Tàu Tê Giác nghe xong liền vỗ tay rào rào, bảo rằng tập phụ lục giải đáp hôm nay đúng là món quà tri ân quá đỗi tuyệt vời cho những khán giả tò mò nhất! Chuyến tàu Hoang Dã Express giờ đây thực sự khuất bóng sau rặng núi xa, mang theo mọi ký ức đẹp đẽ của mùa phim thứ sáu để chuẩn bị cho hành trình mới!",
+      "mood": "am_ap"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 53.0,
+  "mood": "don_dap",
+  "text": "Nửa đêm trên chuyến tàu Hoang Dã Express! Đèn vụt tắt trong đường hầm và Viên Ngọc Tiến Hóa bỗng dưng biến mất không dấu vết! Trên tàu nhốt chung mười hành khách nguy hiểm nhất hành tinh! Ngài Rắn Hổ Mang Chúa gầm gừ tần số thấp dưới hai ngàn năm trăm héc bằng túi khí phổi! Cá Sấu Nước Mặn nằm ngủ một nửa bộ não, mắt trái mở trừng trừng canh cửa với dòng máu kháng khuẩn siêu hạng! Cá Voi Xanh nặng trăm tấn giấu cuốn nhật ký stress lịch sử ngay trong nút sáp tai và bơm oxy nuôi cả đại dương! Rồng Komodo mặc sẵn áo giáp xích xương dưới da chỉ ăn mười hai bữa mỗi năm, còn Megalodon sống thọ tới một trăm năm từ cuộc chiến trong bụng mẹ! Cá Mập Trắng dò nhịp tim con mồi ở ngưỡng một phần tỷ vôn, Đại Bàng Harpy sở hữu cơ ngực ba mươi phần trăm bay thẳng đứng! Tắc Kè Hoa phát sáng huỳnh quang xanh lam dưới tia cực tím, Linh Cẩu Đốm giải đố đồng đội nhanh hơn cả tinh tinh, còn Tê Tê giấu lưỡi tận xương ức! Ai là kẻ đã đập vỡ tủ kính trong ba mươi giây bóng tối kinh hoàng đó?! Bấm ngay vào video dài để cùng Thám Tử Cổ Điển phá án trên chuyến tàu xuyên đêm này nhé!"
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "episode_no": 60,
+ "animal": "Linh Cẩu Đốm",
+ "slug": "tap-60-linh-cau-dom",
+ "format": "F6",
+ "persona": "ong_trum",
+ "_angle_from_roadmap": "Đế chế Nữ quyền: con cái to hơn và cầm quyền, con đực xếp dưới cả con non; tự săn phần lớn thức ăn (oan danh 'chỉ ăn xác'), tiếng cười thật ra là tín hiệu căng thẳng, hàm nghiền xương và tiêu hóa luôn cả xương.",
+ "_shorts_idea_from_roadmap": "Trong bầy linh cẩu, con đực trưởng thành còn thấp kém hơn cả con non!",
+ "nickname": "Bà Trùm Đồng Cỏ",
+ "sources": [
+  "Kay Holekamp / MSU Mara Hyena Project — Xã hội mẫu hệ nghiêm ngặt ở Linh cẩu đốm (Crocuta crocuta): con cái nặng hơn (~65-80kg vs 45-60kg), con cái thấp nhất vẫn đứng trên con đực cao nhất; con đực trưởng thành xếp dưới cả con non của bầy mới",
+  "Drea et al. / East & Hofer — Phơi nhiễm nội tiết tố androgen bào thai dẫn tới cơ quan sinh dục ngoài giả dương vật ở con cái (pseudo-penis) phục vụ giao tiếp chào hỏi và sinh nở khắc nghiệt",
+  "Cooper / Kruuk — Tự đi săn theo bầy tốc độ ~60km/h chiếm khoảng 60-80% nguồn thức ăn (lật ngược định kiến 'chỉ ăn xác thối'; sư tử cướp mồi từ linh cẩu ngang bằng chiều ngược lại)",
+  "Mathevon et al. (2010), BMC Ecology — Tiếng 'cười khúc khích' (giggle) mã hóa tuổi tác, địa vị và mức độ căng thẳng cạnh tranh chứ không phải niềm vui; cộng lực cắn >1.100 PSI nghiền nát cả xương và phân trắng giàu canxi"
+ ],
+ "whisper_prompt": "Linh Cẩu Đốm, Bà Trùm Đồng Cỏ, nữ quyền, Crocuta crocuta, 1100 PSI, 60 phần trăm, 80 phần trăm, 60km/h, canxi, giả dương vật, Đại Hội Sinh Tồn",
+ "display_fix": {
+  "Tập sáu mươi": "Tập 60",
+  "Tập sáu mươi mốt": "Tập 61",
+  "sáu mươi mốt": "61",
+  "sáu mươi": "60",
+  "năm mươi": "50",
+  "sáu mươi phần trăm": "60%",
+  "bảy mươi phần trăm": "70%",
+  "tám mươi phần trăm": "80%",
+  "sáu mươi ki-lô-mét mỗi giờ": "60km/h",
+  "một ngàn một trăm PSI": "1.100 PSI",
+  "mười phần trăm": "10%",
+  "ba con": "3 con",
+  "tám mươi con": "80 con",
+  "một trăm": "100",
+  "hai con": "2 con",
+  "bốn con": "4 con",
+  "một hai": "1-2",
+  "mười con": "10",
+  "năm hai ngàn không trăm mười": "năm 2010",
+  "hai ngàn không trăm mười": "2010",
+  "hai đến ba năm": "2-3 năm",
+  "năm ki-lô-mét": "5km",
+  "sáu mươi lăm": "65",
+  "tám mươi": "80",
+  "bốn mươi lăm": "45",
+  "hàng triệu năm": "hàng triệu năm",
+  "trăm năm": "trăm năm",
+  "KHÔNG một": "KHÔNG 1",
+  "bốn năm": "4-5",
+  "MỘT NGÀN MỘT TRĂM PSI": "1.100 PSI",
+  "tám mươi ki-lô-gam": "80kg",
+  "sáu mươi lăm đến tám mươi ki-lô-gam": "65-80kg",
+  "mười hai đến mười tám tháng": "12-18 tháng",
+  "hai mươi lăm phút": "25 phút"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12,
+  "tempo_shorts_min": 0.96
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Đế Chế Nữ Quyền Đồng Cỏ Châu Phi & Bảng Sơ Đồ Gia Tộc Hoàng Kim (Savannah Matriarchy Crest & Bone-Crusher Ink): nét vẽ châm biếm vương giả sắc bén phối tông vàng đất đồng cỏ châu Phi, đỏ nhung hoàng gia, vương miện mẫu hệ và sơ đồ thứ bậc gia tộc; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Đế Chế Nữ Quyền Đồng Cỏ & Vương Miện Mẫu Hệ (Savannah Matriarchy Crest)",
+  "decor": "royal crimson matriarch wax crowns, golden hierarchy ladder icons, savannah acacia silhouette seals, cracked bone badges",
+  "banner_bar_style": "on the left is a deep crimson savannah matriarchy crown crest badge containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a dark mahogany & burnished gold empire scroll bar containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Savannah Matriarchy Empire Plaque isolated on a pure solid white background: a deep burgundy and burnished gold royal decree plaque with spotted savannah trim, bone-crusher jaw emblem and golden crown crest, a top velvet crimson seal badge containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom warm ochre hierarchy ribbon containing bold black uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Savannah Matriarchy Empire header plaque isolated on a pure solid white background: a dark burgundy royal crest plaque with gleaming gold borders, jeweled matriarch crown on left, and bone-crusher badge on right",
+  "shorts_mascot": "a hilarious bossy female cartoon Spotted Hyena wearing a tiny tilted gold crown and pearl necklace looking sternly down while an adult male hyena carries her handbag nervously",
+  "thumb_bg": "Dramatic golden African savannah sunset glowing behind dark acacia silhouettes and crimson royal spotlight beams",
+  "thumb_title": [
+   "BÀ TRÙM ĐỒNG CỎ:",
+   "CON ĐỰC XẾP DƯỚI CON NON?!"
+  ],
+  "thumb_scene": "Hilarious dramatic cartoon bossy female Spotted Hyena wearing a gleaming crown sitting comfortably on a golden throne with a tiny newborn hyena wearing a VIP crown above an adult male hyena nervously sweating at the bottom of the hierarchy pyramid",
+  "thumb_gag": "A tiny cartoon lion cub looking shocked peeking from behind a rock seeing the hyena pack stealing its dinner",
+  "thumb_prop": "vương miện mẫu hệ vàng ròng và kim tự tháp thứ bậc"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "LUẬT ĐẾ CHẾ #1",
+    "banner_title": "XÃ HỘI NỮ QUYỀN NGHIÊM NGẶT NHẤT",
+    "chapter_title": "Đế chế Bà Trùm Đồng Cỏ châu Phi",
+    "hook": "CON ĐỰC TRƯỞNG THÀNH THẤP HƠN CON NON",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Chào mừng quý vị bước vào kỳ án khép lại chùm mười tập tuyệt mật: Đế Chế Nữ Quyền quyền lực nhất đồng cỏ châu Phi! Quên hình ảnh mấy con vật gầy gò lén lút ăn thừa trong phim hoạt hình ngày xưa đi, bởi hôm nay ngai vàng thuộc về Bà Trùm thực sự!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Xin trân trọng kính cẩn cúi đầu trước nữ hoàng gia tộc: Linh Cẩu Đốm — hay trong thế giới ngầm đồng cỏ savanna phải gọi trang trọng bằng mật danh: Bà Trùm Đồng Cỏ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ở đế chế của Bà Trùm Đồng Cỏ, mọi quy tắc gia trưởng thông thường đều bị lật ngược hoàn toàn một cách triệt để nhất vương quốc thú ăn thịt! Mỗi đàn linh cẩu đốm có thể quy tụ tới gần tám mươi thành viên hoạt động chặt chẽ như một tập đoàn gia đình!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Và luật sắt số một của tập đoàn này mới gây sốc tận óc: BẤT KỲ CON CÁI NÀO — kể cả cô ả xếp hạng bét nhất trong hàng ngũ phái nữ — đều mặc nhiên ngồi ở chiếu trên so với con đực khỏe mạnh đẹp trai nhất đàn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Cô trợ lý ơi, thế còn mấy chú linh cẩu đực trưởng thành to lớn có được tôn trọng hơn lũ con nít mới đẻ không ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Dạ thưa ngài, hoàn toàn KHÔNG luôn ạ! Khi lớn khoảng hai đến ba năm, con đực phải xách ba lô rời bầy mẹ đi xin gia nhập bầy mới! Và ở gia tộc mới, anh đực trưởng thành ấy bị đẩy xuống ĐÁY BẢNG XẾP HẠNG — tức là thấp kém hơn cả một chú nhóc con non mới tập đi của gia tộc chủ nhà!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thậm chí thứ hạng xã hội của con non được thừa kế thẳng từ vị thế bà mẹ: con gái của Nữ Hoàng vừa sinh ra đã nghiễm nhiên đứng trên đầu toàn bộ các anh đực lớn tuổi hơn mình hàng chục lần!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hơn thế nữa, nếu xếp hai giới lên bàn cân, Bà Trùm Đồng Cỏ cái trưởng thành nặng tới khoảng sáu mươi lăm đến tám mươi ki-lô-gam — to con, vai rộng và hung hãn vượt trội hoàn toàn so với cánh mày râu cùng đàn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chế độ xã hội mẫu hệ chia tách rồi tái hợp của Bà Trùm Đồng Cỏ thông minh tới mức các thành viên tách nhóm nhỏ đi tuần tra rồi tụ hợp lại bảo vệ ranh giới lãnh thổ cực kỳ ăn ý!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "BÍ MẬT NỘI TIẾT",
+    "banner_title": "VÌ SAO CON CÁI CẦM QUYỀN?",
+    "chapter_title": "Hormone bào thai & kỳ án giải phẫu",
+    "hook": "CẤU TẠO ĐỘC NHẤT ĐỂ KIỂM SOÁT HOÀN TOÀN",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Bây giờ mời cả hội đồng giở trang hồ sơ tối mật số hai để lý giải: điều gì đã rèn giũa nên những bà trùm đồng cỏ cứng rắn và quyền uy bậc nhất thế giới động vật có vú?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nghiên cứu nội tiết học cho thấy ngay từ khi còn nằm trong bụng mẹ, các bào thai linh cẩu cái đã được tắm trong nồng độ nội tiết tố nam mạnh mẽ vượt trội! Liều hormone đặc biệt đó thúc đẩy cơ bắp ngực vai phát triển vạm vỡ và tính cách quyết đoán ngay từ thuở lọt lòng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Điều gây ngã ngửa nhất cho hàng thế hệ nhà sinh học suốt nhiều thế kỷ chính là cấu trúc cơ quan sinh dục ngoài kỳ lạ bậc nhất tự nhiên của cô nàng Bà Trùm Đồng Cỏ: thoạt nhìn bên ngoài, bộ phận đó kéo dài giống hệt hình dạng của con đực!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thậm chí trong suốt hàng trăm năm xưa, ngay cả các học giả nổi tiếng cũng từng nhìn nhầm tưởng nhầm loài linh cẩu đốm có hai giới lẫn lộn vì không phân biệt nổi đâu là anh đực đâu là chị cái bằng mắt thường!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Cấu tạo đặc biệt ấy đóng vai trò hai trong một cực kỳ lợi hại: vừa dùng trong nghi thức chào hỏi kiểm tra thứ bậc cực kỳ khắt khe mỗi khi thành viên gặp lại nhau, vừa giúp cô nàng kiểm soát tuyệt đối quyền lựa chọn bạn đời — KHÔNG một anh đực nào có thể ép buộc nếu nữ hoàng không đồng ý!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Tuy nhiên, cái giá phải trả cho quyền lực tuyệt đối ấy vô cùng khắc nghiệt khi lâm bồn: tỷ lệ rủi ro ở lần sinh đầu tiên của linh cẩu mẹ khá cao, bù lại sữa của Bà Trùm Đồng Cỏ thuộc hàng giàu đạm và chất béo bậc nhất trong bộ thú ăn thịt để nuôi lũ con lớn nhanh như thổi!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Vì thế mỗi chú con non lớn lên trong hang cộng đồng được bảo vệ và chăm bẵm kỹ lưỡng hàng năm trời mới có đủ bản lĩnh thống trị đồng cỏ!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Đáng khâm phục hơn cả là giai đoạn chăm con kéo dài tới mười hai đến mười tám tháng trời: mỗi chú con non chỉ cần cai sữa muộn để học đủ kỹ năng săn mồi và ghi nhớ vị thế gia tộc trước khi bước ra trường đời!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Các bà mẹ hoàng tộc còn truyền lại cho con gái quyền ưu tiên khi cùng xúm lại bên con mồi lớn — giúp thế hệ tiểu thư linh cẩu giữ vững vị thế thượng đẳng ngay từ lúc chập chững bước ra đồng cỏ!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "MINH OAN SĂN MỒI",
+    "banner_title": "OAN ÁN 'CHỈ ĂN XÁC THỐI'",
+    "chapter_title": "Tự đi săn 80% & màn đòi nợ Sư Tử",
+    "hook": "SƯ TỬ MỚI LÀ KẺ HAY CƯỚP MỒI CỦA LINH CẨU?!",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Này Bà Trùm ơi, trên phim hoạt hình Vua Sư Tử ông thấy bầy linh cẩu toàn rình rập lượm đồ ăn thừa thiu thối với chầu chực cướp mồi của sư tử thôi mà cháu?!",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Cụ ơi, đó là vụ vu oan thế kỷ do phim hoạt hình nhào nặn đấy ạ! Thực địa khoa học suốt hàng chục năm tại đồng cỏ châu Phi đã lật ngược hoàn toàn sổ sách cho Bà Trùm Đồng Cỏ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "[surprise-wa] Thống kê chuẩn xác chứng minh: khoảng sáu mươi đến tám mươi phần trăm toàn bộ thức ăn của bầy Bà Trùm Đồng Cỏ là DO CHÍNH BẦY TỰ TỔ CHỨC ĐI SĂN TƯƠI SỐNG chứ chẳng hề chờ đợi ai hết!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Đừng coi thường vóc dáng vai cao mông dốc trông hơi lù đù kia nhé: đôi tim phổi ngoại cỡ cho phép Bà Trùm Đồng Cỏ chạy rượt đuổi liên tục ở tốc độ sáu mươi ki-lô-mét mỗi giờ trên quãng đường dài nhiều cây số cho đến khi linh dương đầu bò hay ngựa vằn kiệt sức!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Và cú sốc lật mặt thật sự mới nằm ở mối quan hệ giữa sư tử và linh cẩu: ban ngày người ta hay thấy bầy sư tử đông đúc xua đuổi linh cẩu khỏi xác mồi, rồi đinh ninh linh cẩu đi ăn trộm của sư tử!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Sự thật lúc đêm xuống khi ít máy quay theo dõi mới gây ngã ngửa: trong nhiều trường hợp, CHÍNH BẦY LINH CẨU ĐỐM là người vất vả săn hạ con mồi trước, rồi mấy anh chị sư tử to xác nghe tiếng hú liền chạy tới cướp trắng giữa đường!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Tất nhiên khi đủ quân số áp đảo bốn năm chọi một, chị em Bà Trùm Đồng Cỏ hoàn toàn đủ gan vây quanh gầm gừ đòi lại công bằng trước cả sư tử cái — một cuộc giằng co quyền lực không phân thắng bại suốt hàng triệu năm qua!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa kể trong những cuộc đụng độ với đàn chó hoang châu Phi hay báo đốm đơn lẻ, chỉ một cái nhăn nheo mép của Bà Trùm Đồng Cỏ cũng đủ khiến đối thủ vội vã nhường bàn tiệc để bảo toàn tính mạng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hơn thế nữa, khả năng săn mồi ban đêm bằng đôi mắt tinh tường và sức bền tim mạch đáng kinh ngạc cho phép bầy Bà Trùm Đồng Cỏ rượt đuổi liên tục nhiều ki-lô-mét mà không hề hụt hơi!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "HÀM NGHIỀN XƯƠNG",
+    "banner_title": "LỰC CẮN 1.100 PSI & DẠ DÀY AXIT",
+    "chapter_title": "Ăn sạch cả xương trắng giàu canxi",
+    "hook": "PHÂN MÀU TRẮNG NHƯ PHẤN BẢNG?!",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Mở kho vũ khí dưới hầm đế chế để chiêm ngưỡng cỗ máy nghiền phế liệu hạng nặng khiến sư tử cũng phải chào thua của Bà Trùm Đồng Cỏ: BỘ HÀM NGHIỀN XƯƠNG MỘT NGÀN MỘT TRĂM PSI!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong khi sư tử và báo chỉ rỉa thịt nạc rồi bỏ lại bộ xương ống cứng như đá cho kiến ăn, thì bàn tiệc của Bà Trùm Đồng Cỏ mới thực sự bắt đầu ở giai đoạn đó! Chiếc hộp sọ hình vòm đặc biệt kết hợp cặp răng hàm to dày như búa tạ dễ dàng cắn vỡ đôi xương đùi của một con hươu cao cổ trưởng thành!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Không dừng lại ở hàm răng búa tạ, axit trong dạ dày của Bà Trùm Đồng Cỏ mạnh khủng khiếp tới mức tiêu hóa trọn vẹn toàn bộ khoáng chất trong xương cốt lẫn tủy béo bên trong — kể cả các vi khuẩn gây bệnh chết người từ xác thối cũng bị tiêu diệt sạch sẽ!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ủa bà trùm ơi, vậy nếu ăn sạch cả một rổ xương ống cứng nhắc như thế thì lúc đi vệ sinh đầu ra trông nó ra hình thù gì vậy ạ?!",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Câu hỏi vừa táo bạo vừa chuẩn khoa học luôn anh bạn ngơ ngác ơi! Chính vì hấp thụ lượng lớn canxi từ xương động vật không tiêu hóa hết ở dạng bột trắng, nên sản phẩm đầu ra của Bà Trùm Đồng Cỏ có màu TRẮNG TINH như những viên phấn viết bảng vậy đấy!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Còn những thứ siêu cứng đầu như búi lông hay móng guốc thì sao? Dạ dày của ngài cuộn gọn thành cục rồi khạc ra ngoài nhẹ nhàng, biến Bà Trùm Đồng Cỏ thành đội ngũ công nhân dọn dẹp vệ sinh dịch tễ số một giữ cho cả đồng cỏ châu Phi sạch bóng bệnh dịch!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thậm chí về mặt phân loại tiến hóa, nhiều người cứ tưởng linh cẩu là họ hàng nhà chó sói — nhưng kỳ thực tổ tiên của nó lại gần gũi với họ cầy hương và cầy mangut thuộc nhánh giống mèo hơn đấy!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thậm chí chỉ trong vòng hai mươi lăm phút ngắn ngủi, một đàn linh cẩu đốm trưởng thành có thể giải quyết sạch sẽ cả xác một con ngựa vằn nặng hàng tạ mà chẳng để sót lại khúc xương nào cho kền kền!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Bộ răng tiền hàm lớn hình chóp nón của Bà Trùm Đồng Cỏ được bảo vệ bởi cấu trúc men răng xoắn đặc biệt giúp phân tán lực nén cực mạnh tránh bị nứt mẻ khi cắn xương cứng!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "MẬT MÃ ÂM THANH",
+    "banner_title": "SỰ THẬT ĐẰNG SAU TIẾNG CƯỜI",
+    "chapter_title": "Giải mã tiếng cười khúc khích 2010",
+    "hook": "KHÔNG CƯỜI VUI MÀ ĐANG CĂNG THẲNG",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Đã bao giờ bạn nghe thấy tiếng cười khanh khách rợn gáy của Bà Trùm Đồng Cỏ vang vọng giữa đêm châu Phi rồi tự hỏi: bộ lũ này đang kể chuyện hài trêu chọc con mồi à?!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Bản phân tích âm học năm hai ngàn không trăm mười đã giải mã sạch sẽ mật mã bí ẩn đó: tiếng 'cười khúc khích' kia HOÀN TOÀN KHÔNG PHẢI tiếng cười vui sướng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Cao độ và nhịp ngắt quãng trong chuỗi âm thanh ấy mã hóa chính xác tuổi tác, vị thế trong gia tộc... và mức độ CĂNG THẲNG hoặc BỰC BỘI của cá thể đang phát ra tiếng kêu khi bị tranh giành miếng ăn hay gặp kẻ thù mạnh!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Giống như một thông điệp báo động khẩn cấp giữa đám đông hỗn loạn vậy: anh nào thấp cổ bé họng bị chen lấn mất phần thịt liền ré lên tiếng cười cao vút để cầu viện hoặc xin nhường đường!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ngoài tiếng 'cười căng thẳng', gia tộc Bà Trùm Đồng Cỏ còn sở hữu cả bộ từ điển với hơn chục loại âm thanh giao tiếp phức tạp — đặc biệt là tiếng hú 'whoop' trầm bổng vang xa tới tận năm ki-lô-mét xuyên đêm tối để gọi bầy tập hợp bảo vệ biên giới lãnh thổ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Về trí thông minh xã hội, các thí nghiệm giải câu đố hợp tác còn chứng minh Bà Trùm Đồng Cỏ biết phối hợp kéo dây đôi cùng lúc giỏi ngang ngửa thậm chí nhỉnh hơn cả nhiều loài linh trưởng trong việc giải quyết vấn đề tập thể!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thế nên thay vì cười cợt cái biệt danh 'kẻ cười đêm', các nhà khoa học ngày nay dành sự tôn trọng tối đa cho bộ não đầy toan tính chiến lược của gia tộc nữ quyền này!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Và ngay cả chiếc mũi siêu thính hay đôi tai tròn to như cái đĩa thu âm trên đầu ngài cũng là công cụ dò tìm âm thanh săn mồi hoàn hảo xuyên qua màn đêm tối thẫm của savanna châu Phi!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nhờ mạng lưới tình báo âm thanh nhạy bén suốt năm ki-lô-mét đó, hiếm có cuộc đột kích nào của sư tử hay đối thủ lạ mặt lọt qua được hàng rào cảnh giới của đại gia tộc Bà Trùm Đồng Cỏ!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "BẾ MẠC CHÙM TẬP",
+    "banner_title": "HOÀN TẤT BỘ SƯU TẬP 51 ĐẾN 60",
+    "chapter_title": "Chào kết Bà Trùm & Đấu trường Tập 61",
+    "hook": "ĐẠI HỘI SINH TỒN TẬP 61 CHỜ ĐÓN",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Khép lại Tập sáu mươi và trọn vẹn hành trình mười tuyệt phẩm từ Tập năm mươi mốt tới Tập sáu mươi! Bà Trùm Đồng Cỏ Linh Cẩu Đốm xứng đáng được minh oan hoàn toàn: từ nữ hoàng mẫu hệ công bằng nghiêm khắc, thợ săn tốc độ sáu mươi cây số giờ cho tới hàm nghiền xương một ngàn một trăm PSI và bộ não tập thể siêu việt!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Trong suốt mười tập vừa qua từ Rắn Hổ Mang Chúa, Cá Sấu Nước Mặn, Cá Voi Xanh, Rồng Komodo, Megalodon, Tê Tê, Cá Mập Trắng, Đại Bàng Harpy, Tắc Kè Hoa cho tới Linh Cẩu Đốm hôm nay — bạn ấn tượng với chiến binh nào nhất? Hãy bình luận ngay ở dưới để bỏ phiếu nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[surprise-oh] KHOAN ĐÃ! Cánh cổng đấu trường khổng lồ của Tập sáu mươi mốt sắp sửa mở toang để đón ĐẠI HỘI SINH TỒN TỐI THƯỢNG — nơi mười quán quân khét tiếng nhất bước vào vòng chung kết loại trực tiếp sinh tử!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nếu nhốt những quái kiệt đỉnh cao nhất mọi môi trường vào cùng một đấu trường giả định, ai sẽ trụ lại cuối cùng trên đỉnh vương miện tiến hóa? Đừng quên nhấn theo dõi để đón chờ ĐẠI HỘI SINH TỒN ở Tập sáu mươi mốt nhé!",
+      "mood": "hao_hung"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "nghiem_trang_gia",
+  "text": "[surprise-oh] Có một xã hội động vật kỳ lạ tới mức con đực trưởng thành oai vệ lại có địa vị... thấp kém hơn cả một đứa trẻ con non mới đẻ! Chào mừng đến với đế chế nữ quyền của Linh Cẩu Đốm trên đồng cỏ châu Phi! Ở đây, mọi con cái đều to lớn và nắm trọn quyền lực tối thượng — ngay cả cô nàng xếp bét trong bầy vẫn đứng trên con đực mạnh nhất đàn! [laughter] Khi con đực trưởng thành chuyển sang bầy mới, anh ta lập tức bị đẩy xuống cuối bảng xếp hạng, phải xếp hàng ăn sau cả lũ con non của gia tộc chủ nhà! Và quên định kiến chỉ ăn xác thối đi nhé: thực tế bầy Linh Cẩu Đốm tự đi săn tới sáu mươi đến tám mươi phần trăm thức ăn ở tốc độ sáu mươi ki-lô-mét mỗi giờ, còn hàm răng một ngàn một trăm PSI nghiền nát cả xương trắng canxi luôn đấy!"
+ },
+ "seo": {
+  "title": "Linh Cẩu Đốm: Đế Chế Nữ Quyền & Con Đực Thấp Hơn Con Non?! | Tập 60",
+  "title_alternatives": [
+   "Sự Thật Linh Cẩu Đốm: Tự Săn 80% Bữa Ăn & Hàm 1.100 PSI Nghiền Xương! | Tập 60",
+   "Minh Oan Linh Cẩu Đốm: Tiếng Cười Thực Chất Là Gì & Quyền Lực Bà Trùm! | Tập 60"
+  ],
+  "en_title": "Spotted Hyena Matriarchy: Why Adult Males Rank Below Newborn Cubs?! | Ep 60",
+  "en_hook": "Inside Africa's strictest matriarchy empire: female Spotted Hyenas outrank every male (even immigrant adult males sit below cubs), cooperatively hunt 60-80% of their own meals at 60 km/h, and crush femur bones at 1,100 PSI!",
+  "en_chapters": [
+   "Empire Law #1: Strictest Matriarchy Where Males Rank Below Cubs",
+   "Fetal Hormone Secret & Unique Female Biology",
+   "Busting the Scavenger Myth: Hunting 60-80% & Lion Rivalry",
+   "1,100 PSI Bone Crusher & White Calcium Chalk Poop",
+   "2010 Acoustic Study: What Hyena Laughs Actually Mean",
+   "Collection Ep 51-60 Finale & Tournament Teaser Ep 61"
+  ],
+  "en_shorts_title": "Inside a Kingdom Where Adult Males Outrank Nobody — Even Newborn Cubs?! #Hyena",
+  "hook_paragraph": "Khép lại series Tập 51-60 với Đế Chế Nữ Quyền Linh Cẩu Đốm tại châu Phi: giải mã vì sao con cái cầm quyền tối thượng khiến con đực trưởng thành xếp dưới cả con non, minh oan định kiến 'chỉ ăn xác thối' khi tự săn 60-80% bữa ăn ở tốc độ 60km/h, lực cắn 1.100 PSI nghiền nát cả xương và sự thật sau tiếng cười đêm!",
+  "bullets": [
+   "Luật nữ quyền tuyệt đối: con cái nặng hơn (65-80kg), con đực nhập bầy mới xếp dưới cả con non",
+   "Minh oan hoạt hình: tự đi săn 60-80% thức ăn (60km/h), thường bị sư tử cướp ngược con mồi",
+   "Hàm nghiền xương 1.100 PSI & dạ dày axit tiêu hóa hết xương tạo ra phân trắng giàu canxi",
+   "Phân tích âm thanh 2010: tiếng 'cười' là tín hiệu căng thẳng, tuổi tác & thứ bậc"
+  ],
+  "question": "Suốt 10 tập từ Tập 51 đến Tập 60 (Rắn Hổ Mang Chúa, Cá Sấu, Cá Voi Xanh, Komodo, Megalodon, Tê Tê, Cá Mập Trắng, Đại Bàng Harpy, Tắc Kè Hoa, Linh Cẩu Đốm), loài nào khiến bạn bất ngờ nhất cho vòng chung kết Đại Hội Sinh Tồn Tập 61?",
+  "next_teaser": "Tập 61: ĐẠI HỘI SINH TỒN — Mười quán quân khét tiếng nhất bước vào đấu trường giả lập phân định vị vua sinh tồn toàn diện nhất hành tinh!",
+  "tags": [
+   "linh cẩu đốm",
+   "linh cau dom",
+   "linh cẩu",
+   "sư tử vs linh cẩu",
+   "nữ quyền linh cẩu",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã",
+   "tập 60"
+  ],
+  "shorts_title": "Trong bầy này, con đực trưởng thành còn thua cả... con non?! 👑😂 #độngvật #linhcẩu",
+  "shorts_desc": "Đế chế nữ quyền Linh Cẩu Đốm: con cái cầm quyền tuyệt đối, con đực trưởng thành xếp dưới cả con non, tự săn 60-80% thức ăn ở 60km/h và hàm nghiền xương 1.100 PSI!",
+  "shorts_tags": [
+   "linh cẩu đốm",
+   "linh cẩu",
+   "động vật châu phi",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

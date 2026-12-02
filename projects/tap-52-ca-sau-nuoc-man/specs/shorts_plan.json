@@ -1,0 +1,122 @@
+{
+ "title_lines": [
+  "LỰC CẮN 3.700 PSI",
+  "THUA MỘT CUỘN BĂNG KEO?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "3.700 PSI",
+     "side": "L",
+     "y": 580,
+     "value": "3.700 PSI",
+     "label": "cú cắn mạnh nhất",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mạnh gấp đôi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "20 lần",
+     "side": "R",
+     "y": 600,
+     "value": "X20 NGƯỜI",
+     "label": "gấp đôi chúa sơn lâm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Với thân hình",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "at": "360°",
+     "side": "L",
+     "y": 620,
+     "value": "XOAY 360°",
+     "label": "xé mồi không cần nhai",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "răng hình nón",
+   "image": "assets/shorts/S03b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Ấy vậy mà",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "80% cơ bắp",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "R",
+     "y": 600,
+     "value": "80% ĐÓNG",
+     "label": "cơ mở hàm siêu yếu",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Yếu tới mức",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "1 cuộn băng keo",
+     "side": "L",
+     "y": 640,
+     "value": "1 BĂNG KEO",
+     "label": "khóa cứng hàm cá sấu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mõm cũng đủ",
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là nghịch",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  }
+ ]
+}

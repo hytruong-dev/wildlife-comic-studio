@@ -1,0 +1,110 @@
+{
+ "title_lines": [
+  "SÁT THỦ 60 TẤN",
+  "THUA CÁ MẬP NHỎ HƠN?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "18m",
+     "side": "L",
+     "y": 580,
+     "value": "18M - 60T",
+     "label": "sát thủ đại dương",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "nhưng lại bị",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": []
+  },
+  {
+   "at": "Kẻ khổng lồ",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "at": "18cm",
+     "side": "R",
+     "y": 600,
+     "value": "276 RĂNG",
+     "label": "mỗi chiếc dài 18cm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Nhưng tại sao",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "cắn nát cá voi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "Hai phát hiện",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "Hóa ra Megalodon",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [
+    {
+     "at": "7°C",
+     "side": "L",
+     "y": 620,
+     "value": "ẤM +7°C",
+     "label": "tốn 100K calo mỗi ngày",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mỗi ngày tốn",
+   "image": "assets/shorts/S07b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Khi đại dương",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  },
+  {
+   "at": "Nhờ cơ thể",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": []
+  },
+  {
+   "at": "thắng cuộc đua",
+   "image": "assets/shorts/S09b.png",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "_doc": "Storyboard cho Tập 52: Cá Sấu Nước Mặn — Cỗ Máy Hàm Sắt (F2 Giải Mã Vũ Khí). Phong cách: Armored Hydraulic Swamp Blueprint.",
+ "visual_style": "tỉ lệ {AR}; phong cách Bản Vẽ Cơ Khí Đầm Lầy Đen-Vàng & Khung Giáp Thủy Lực Bọc Thép (Armored Hydraulic Swamp Blueprint): nét mực kỹ thuật sắc nét kết hợp lớp vảy giáp xanh rêu đậm, các chỉ số áp lực màu vàng cam công nghiệp, lò xo thủy lực và bu-lông thép; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Bản Vẽ Cơ Khí Đầm Lầy Giáp Thép Đen-Vàng (Armored Swamp Blueprint)",
+ "characters": {
+  "HERO": "chú cá sấu nước mặn hoạt hình lực lưỡng mặc áo giáp xanh rêu bọc đinh tán thép, đeo kính bảo hộ kỹ sư màu vàng hổ phách và nụ cười hàm răng nón sáng bóng",
+  "HERO_S": "chú cá sấu nước mặn đeo kính bảo hộ kỹ sư bọc đinh tán thép",
+  "NO_HERO": "KHÔNG có chú cá sấu nước mặn đeo kính kỹ sư trong cảnh này",
+  "REPORTER": "cô phát thanh viên phòng đo áp lực cầm micro bảng kiểm định vàng",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội nón bảo hộ gãi đầu tròn mắt nhìn",
+  "BEAST": "gã khổng lồ cá sấu hoạt hình đeo băng đô đỏ chuẩn bị xoay tròn giữa hồ nước",
+  "ASSISTANT": "cô trợ lý kỹ sư cầm kính lúp soi chấm cảm biến đen trên bản vẽ"
+ },
+ "side_characters": ["REPORTER", "NAIVE", "BEAST", "ASSISTANT"],
+ "shorts_title_lines": [
+  "LỰC CẮN 3.700 PSI",
+  "THUA MỘT CUỘN BĂNG KEO?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Bàn bản vẽ kỹ thuật CAD màu xanh thép: ở GIỮA là bản thiết kế cỗ máy thủy lực đầm lầy khắc ký hiệu thời gian 200 triệu năm với bánh răng đồng thau nguyên vẹn chưa hề rỉ sét. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy nhìn ra",
+   "layout": "Cảnh đầm lầy nước lợ mờ sương ở GIỮA: {HERO} trồi phần đầu bọc vảy thép xanh rêu lên sát mặt nước lặng, đôi mắt kính kỹ sư vàng hổ phách ánh lên đầy tự tin.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Các đồng nghiệp",
+   "layout": "Chia khung tỷ lệ: BÊN TRÁI {HERO} dài 6m nằm cạnh thước đo CAD vàng cam; BÊN PHẢI là sơ đồ phóng đại hai khối cơ khổng lồ sau gáy phát sáng rực màu cam đỏ công nghiệp.",
+   "stickers": [
+    {"at": "6m", "side": "L", "y": 330, "value": "DÀI 6-7M", "label": "bò sát lớn nhất", "target": [0.35, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Năm 2012",
+   "layout": "Trong phòng thử nghiệm chịu lực ở GIỮA: nhóm kỹ sư mặc đồ bảo hộ hồi hộp đưa thanh cảm biến kim loại bọc cao su vào giữa hàm của 23 loài cá sấu xếp hàng bên cạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tin khẩn từ",
+   "layout": "BÊN TRÁI là {REPORTER} cầm micro chỉ về phía đồng hồ đo áp suất kim loại ở BÊN PHẢI đang rung bần bật kim quay kịch vạch đỏ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Kết quả khiến",
+   "layout": "Phòng đo áp lực hỗn loạn hài hước: hai kỹ sư đeo kính bảo hộ đánh rơi kẹp hồ sơ gỗ xuống sàn trong khi kim đồng hồ áp suất ở PHẢI rung lên bần bật.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "3.700 PSI",
+   "layout": "Ở GIỮA {HERO} cắn phập vào chiếc máy đo lực bọc thép làm tia lửa điện cam văng ra, màn hình kết nối bật vọt lên con số áp suất khổng lồ 3.700 PSI tương đương 16.460 N.",
+   "stickers": [
+    {"at": "3.700 PSI", "side": "R", "y": 330, "value": "3.700 PSI", "label": "cú cắn kỷ lục thế giới", "target": [0.65, 0.45]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Để dễ hình",
+   "layout": "Bảng xếp hạng so sánh lực ép gồm 4 thanh cột dọc từ TRÁI sang PHẢI: người 150-200 PSI thấp lè tè, sư tử 1.000 PSI, Hà Mã Tập 12 1.800 PSI, và cột cuối của {HERO} cao vút gấp 20 lần vọt lên 3.700 PSI.",
+   "stickers": [
+    {"at": "1.000 PSI", "side": "L", "y": 360, "value": "X2 SƯ TỬ", "label": "gấp 20 lần người", "target": [0.75, 0.35]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đỉnh cao hơn",
+   "layout": "Sơ đồ phóng đại đầu răng hình nón bằng kính lúp ở GIỮA: mũi nhọn chiếc răng trắng tụ lực 350.000 PSI xuyên gọn qua mai rùa đá hoạt hình và làm bẹp chiếc thùng phuy sắt rỗng như chiếc bánh tráng.",
+   "stickers": [
+    {"at": "350.000 PSI", "side": "R", "y": 350, "value": "350K PSI", "label": "áp lực ngay đầu răng", "target": [0.5, 0.5]}
+   ],
+   "impacts": []
+  },
+
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Ở GIỮA bản vẽ mặt cắt nắp ca-pô hộp sọ của {HERO} mở tung ra như nắp động cơ xe đua, để lộ hệ thống piston và dây cáp cơ học phức tạp bên trong.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nếu chỉ nhìn",
+   "layout": "BÊN TRÁI chụp cận cảnh lớp vảy sừng trên lưng {HERO} dày như thép tấm công nghiệp; BÊN PHẢI mũi tên nhấp nháy dấu chấm than chỉ xuống dưới cổ họng khiến cả đội kỹ sư bật cười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Để đạt được",
+   "layout": "Nhìn từ trên xuống hộp sọ ở GIỮA: hai khối cơ khép hàm chiếm 80%-90% hai bên mang tai nở phồng như hai khối động cơ tăng áp màu cam rực có mũi tên ép chặt vào nhau.",
+   "stickers": [
+    {"at": "80%", "side": "L", "y": 340, "value": "80-90% CƠ", "label": "dồn hết cho đóng hàm", "target": [0.45, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhóm cơ mở",
+   "layout": "Cảnh hài hước ở GIỮA: chiếc cần cẩu mở hàm bên dưới mõm {HERO} bé tí xíu như sợi dây thun mỏng tang bị gãy gập, khiến {HERO} nhăn mặt gồng sức mà hàm trên chẳng nhúc nhích.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ủa anh kỹ",
+   "layout": "BÊN TRÁI là {NAIVE} giơ hai bàn tay trống không tròn mắt chỉ về phía chiếc bóng cá sấu nặng 1 tấn ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chính vì động",
+   "layout": "Một nhân viên cứu hộ mặc áo gile xanh điềm tĩnh dùng một bàn tay đặt nhẹ giữ đầu mõm của {HERO}, làm cỗ máy nặng 1 tấn nằm im phăng phắc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí, các",
+   "layout": "Cảnh hài hước kinh điển ở GIỮA: 1 cuộn băng keo bạc loại bán ở tiệm tạp hóa lăn tới quấn đúng 1 vòng quanh đầu mõm {HERO}, biến nó thành khúc gỗ có vảy nằm chớp mắt ngoan ngoãn chờ khám.",
+   "stickers": [
+    {"at": "1 cuộn băng keo", "side": "R", "y": 340, "value": "1 BĂNG KEO", "label": "khóa hàm 3.700 PSI", "target": [0.55, 0.48]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Đúng là nghịch",
+   "layout": "So sánh đôi hài hước: TRÁI là chiếc búa tạ sắt khổng lồ ghi đóng cửa 3.700 PSI; PHẢI là mẩu băng keo nhỏ xíu dán khóa chốt bên ngoài kèm biểu tượng cười chảy nước mắt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Không chỉ có",
+   "layout": "Cảnh ánh nắng sớm chiếu lên lưng {HERO} ở GIỮA: các tấm vảy xương cứng hoạt động giống tấm pin năng lượng mặt trời mini hấp thụ tia nắng vàng khởi động động cơ máu lạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí ngay",
+   "layout": "Cảnh hài hước về ổ trứng trong bùn: ở GIỮA cắm chiếc nhiệt kế to chỉ mức 32°C làm những chú cá sấu con đội mũ chiến binh đực hoặc nơ hồng tiểu thư cái nở ra theo nhiệt độ.",
+   "stickers": [
+    {"at": "32°C", "side": "L", "y": 350, "value": "32°C", "label": "nhiệt độ ổ trứng", "target": [0.5, 0.48]}
+   ],
+   "impacts": []
+  },
+
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Soi đèn pin khám miệng ở GIỮA: kỹ sư rọi đèn vào hàng răng hình nón tròn đều tăm tắp giống những chiếc đinh sắt đóng cọc của {HERO}, hoàn toàn không có răng hàm nghiền hay răng cưa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hàm răng hình",
+   "layout": "Bảng so sánh 3 mẫu răng ở GIỮA: răng bò phẳng để nghiền cỏ, răng cá mập hình tam giác cưa, và răng {HERO} hình nón chỉ dùng ghim chặt mục tiêu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hãy lùi ra",
+   "layout": "Biển cảnh báo công trường 5m đặt ở góc TRÁI dưới nước khi {HERO} chuẩn bị kích hoạt chế độ xoay tròn trong hồ nước sủi bọt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mồi to quá",
+   "layout": "{BEAST} mặc đồ võ sĩ gồng cơ cuộn tròn tạo xoáy nước như cánh quạt máy giặt quay tay giữa đầm lầy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi hàm răng",
+   "layout": "Sơ đồ động lực học ở GIỮA: {HERO} thu bốn chân ép sát vào sườn, quất đuôi dài làm trục xoay tạo vòng xoáy mũi tên tròn quanh trục dọc thân.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhờ lực mô-men",
+   "layout": "Cơ thể 6m của {HERO} xoay tròn 360° trong lốc xoáy nước màu xanh lam trông như chiếc máy vặn đinh khổng lồ tách gọn khối thức ăn giả định thành miếng vừa nuốt.",
+   "stickers": [
+    {"at": "360°", "side": "L", "y": 330, "value": "XOAY 360°", "label": "tách thức ăn vừa miệng", "target": [0.5, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Trong thí nghiệm",
+   "layout": "Cảnh phòng lab hài hước: hai kỹ sư phải giữ chặt đầu mô hình cá sấu không cho xoay vì sợ lực quay đánh văng tung tóe toàn bộ máy cảm biến xung quanh trong thí nghiệm năm 2012.",
+   "stickers": [],
+   "impacts": []
+  },
+
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Chế độ ban đêm xanh thẫm: trong nước đục ngầu không nhìn rõ tay, {HERO} nổi lờ đờ trông y hệt một khúc gỗ mục trôi sông nhưng đầu mõm đang phát tín hiệu radar xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Báo cáo chỉ",
+   "layout": "BÊN TRÁI {ASSISTANT} cầm kính lúp tròn phóng đại mảng da hàm của mô hình cá sấu ở BÊN PHẢI có hàng chấm đen li ti xếp hàng ngay ngắn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "4.000 chấm đen",
+   "layout": "Cận cảnh bản vẽ kỹ thuật 4.000 điểm cảm biến áp suất ISO phát sáng xanh neon dọc viền hàm của {HERO}, bên cạnh là đầu ngón tay người so sánh độ nhạy.",
+   "stickers": [
+    {"at": "4.000", "side": "R", "y": 330, "value": "4.000 ĐIỂM", "label": "dò gợn sóng từ xa", "target": [0.52, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chỉ cần một",
+   "layout": "Một giọt nước nhỏ rơi xuống mặt hồ cách xa vài mét tạo vòng sóng lăn tăn chạm tới mõm {HERO}, lập tức hiện ra bản đồ radar 3D màu xanh lá sắc nét trong bộ não.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa hết đâu",
+   "layout": "Sơ đồ cắt lớp lồng ngực và van tim của {HERO} ở GIỮA: chiếc van cơ học thông minh chuyển hướng dòng chảy từ phổi sang dạ dày như bẻ ghi đường ray xe lửa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "giúp dạ dày",
+   "layout": "Trong khoang dạ dày phát sáng màu vàng của {HERO}: dòng axit mạnh gấp 10 lần làm tan rã hoàn toàn mẫu mô hình xương trắng và sừng bò trong 15 phút - 2 giờ.",
+   "stickers": [
+    {"at": "2 giờ", "side": "L", "y": 350, "value": "LẶN 2 GIỜ", "label": "nhờ van mạch máu tim", "target": [0.5, 0.48]}
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thêm một chi",
+   "layout": "Cận cảnh đầu lưỡi {HERO} ở GIỮA có hàng chục tuyến lọc muối mini đang bơm các tinh thể muối trắng lấp lánh ra ngoài giúp nó vượt đại dương hàng trăm km dễ dàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Và đôi mắt",
+   "layout": "Góc cận khuôn mặt {HERO} bật chiếc kính bơi trong suốt màu xanh ngọc tự động trượt qua nhãn cầu khi lặn dưới bùn đục giống kính tiềm vọng tàu ngầm.",
+   "stickers": [],
+   "impacts": []
+  },
+
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Bản thiết kế tổng hợp hoàn chỉnh của {HERO} ở GIỮA khung hình: hội tụ lực ép 3.700 PSI, van tim 2 tiếng, 4.000 cảm biến ISO trên nền bản vẽ kỹ thuật giáp thép vàng rực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thậm chí suốt",
+   "layout": "Sơ đồ băng chuyền tự động bên trong xương hàm dưới của {HERO}: răng cũ rụng ra lập tức có răng mới tinh màu trắng mọc từ dưới đẩy lên thay thế liên tục.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và đó cũng",
+   "layout": "Sân khấu đối chiếu thân thiện: BÊN TRÁI Hà Mã Tập 12 cầm biển 1.800 PSI; BÊN PHẢI {HERO} cầm cúp vàng vô địch áp lực khóa hàm 3.700 PSI giơ tay bắt hòa bình.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nhưng nhớ nhé:",
+   "layout": "Biển báo an toàn màu vàng đặt giữa {HERO} và vị khách tham quan đeo mũ bảo hộ đứng nhìn từ xa ngoài bờ rào bảo vệ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khoan đã! Cả",
+   "layout": "Cảnh teaser Tập 53 cực kỳ bí ẩn: màn hình radar sonar đại dương sâu thẳm hiện lên BÓNG ĐEN KHỔNG LỒ dài 30m nặng 150 tấn lướt qua khiến tàu ngầm nghiên cứu nhỏ xíu như hạt đậu kèm dấu hỏi vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bên trong lồng",
+   "layout": "Cảnh teaser Tập 53: bên trong bóng đen khổng lồ đại dương phát sáng hình TRÁI TIM nặng 180kg to ngang xe máy nhưng trên màn hình điện tâm đồ tim chỉ nháy chậm chạp đúng 2 nhịp mỗi phút bên cạnh đám sinh vật bé xíu như đốt ngón tay. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} vươn mình khỏi mặt nước đầm lầy gầm vang làm đồng hồ áp suất bên cạnh nhảy vọt lên mức 3.700 PSI rực lửa.",
+   "stickers": [
+    {"at": "3.700 PSI", "side": "L", "y": 580, "value": "3.700 PSI", "label": "cú cắn mạnh nhất", "target": [0.5, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "at": "mạnh gấp đôi",
+   "layout": "Bảng so sánh hài hước: hàm của {HERO} ép mạnh gấp đôi sư tử và gấp 20 lần người đang gồng cắn hạt dẻ.",
+   "stickers": [
+    {"at": "20 lần", "side": "R", "y": 600, "value": "X20 NGƯỜI", "label": "gấp đôi chúa sơn lâm", "target": [0.5, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Với thân hình",
+   "layout": "{HERO} dài 6m nặng 1 tấn thực hiện cú xoay tròn 360° giữa xoáy nước xanh dương trông như mũi khoan khổng lồ.",
+   "stickers": [
+    {"at": "360°", "side": "L", "y": 620, "value": "XOAY 360°", "label": "xé mồi không cần nhai", "target": [0.5, 0.52]}
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Ấy vậy mà",
+   "layout": "Mặt cắt hộp sọ kỹ thuật của {HERO} bật nắp lộ lỗi thiết kế hài hước bên trong đầy dấu chấm than vàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "80% cơ bắp",
+   "layout": "Hai khối cơ ĐÓNG hàm 80% phồng to khổng lồ hai bên đầu, đối lập với sợi cơ MỞ hàm bên dưới mỏng tang yếu xìu.",
+   "stickers": [
+    {"at": "80%", "side": "R", "y": 600, "value": "80% ĐÓNG", "label": "cơ mở hàm siêu yếu", "target": [0.5, 0.55]}
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Yếu tới mức",
+   "layout": "1 cuộn băng keo bạc lăn tới quấn gọn quanh đầu mõm {HERO}, khóa chặt bộ hàm 3.700 PSI khiến nó chớp mắt ngơ ngác.",
+   "stickers": [
+    {"at": "1 cuộn băng keo", "side": "L", "y": 640, "value": "1 BĂNG KEO", "label": "khóa cứng hàm cá sấu", "target": [0.5, 0.5]}
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là nghịch",
+   "layout": "Bên trái chiếc búa tạ sắt khổng lồ đối diện mẩu băng keo bạc nhỏ bé giữ chặt mõm {HERO}, khép lại câu chuyện trọn ý.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

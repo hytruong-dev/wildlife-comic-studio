@@ -1,0 +1,411 @@
+{
+ "episode": "tap-51-ran-ho-mang-chua",
+ "title_lines": [
+  "CHUYÊN ĂN RẮN ĐỘC",
+  "VÀ TỰ XÂY NHÀ HAI TẦNG?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 41.34,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-51-ran-ho-mang-chua_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  8.35,
+  11.63,
+  17.25,
+  19.83,
+  24.07,
+  29.53,
+  34.93,
+  36.95,
+  40.19
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.7,
+     "text": "Trong thế giới"
+    },
+    {
+     "t": 1.16,
+     "text": "ngầm rừng xanh,"
+    },
+    {
+     "t": 2.1,
+     "text": "Rắn Hổ Mang"
+    },
+    {
+     "t": 2.56,
+     "text": "Chúa chính là"
+    },
+    {
+     "t": 3.24,
+     "text": "Bố Già Rừng"
+    },
+    {
+     "t": 3.82,
+     "text": "Rậm chuyên ăn"
+    },
+    {
+     "t": 4.42,
+     "text": "thịt các băng"
+    },
+    {
+     "t": 4.98,
+     "text": "đảng rắn khác,"
+    },
+    {
+     "t": 5.58,
+     "text": "kể cả rắn độc!"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 6.55,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 8.86,
+     "side": "L",
+     "y": 580,
+     "value": "5,5 MÉT",
+     "label": "rắn độc dài nhất",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 6.8,
+     "text": "Là loài rắn"
+    },
+    {
+     "t": 7.42,
+     "text": "độc dài nhất"
+    },
+    {
+     "t": 8.12,
+     "text": "hành tinh lên"
+    },
+    {
+     "t": 8.68,
+     "text": "tới 5,5m,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 9.83,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "t": 13.12,
+     "side": "R",
+     "y": 600,
+     "value": "CAO 1,8M",
+     "label": "nhìn thẳng mắt người",
+     "target": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 10.08,
+     "text": "ngài còn có"
+    },
+    {
+     "t": 10.72,
+     "text": "tuyệt chiêu dựng"
+    },
+    {
+     "t": 11.42,
+     "text": "đứng 1/3 thân"
+    },
+    {
+     "t": 12.34,
+     "text": "người lên cao"
+    },
+    {
+     "t": 13.02,
+     "text": "tới 1,8m để"
+    },
+    {
+     "t": 14.02,
+     "text": "nhìn thẳng vào"
+    },
+    {
+     "t": 14.74,
+     "text": "mắt đối thủ!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 15.45,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 15.7,
+     "text": "Tên khoa học"
+    },
+    {
+     "t": 16.14,
+     "text": "của ngài có"
+    },
+    {
+     "t": 16.54,
+     "text": "nghĩa đen là"
+    },
+    {
+     "t": 17.1,
+     "text": "Kẻ Ăn Thịt Rắn:"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 18.03,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 18.28,
+     "text": "chạm mặt hổ"
+    },
+    {
+     "t": 18.84,
+     "text": "mang thường hay"
+    },
+    {
+     "t": 19.4,
+     "text": "cạp nia là"
+    },
+    {
+     "t": 19.98,
+     "text": "ngài ngoạm gáy"
+    },
+    {
+     "t": 20.56,
+     "text": "nuốt chửng gọn"
+    },
+    {
+     "t": 21.12,
+     "text": "gàng như húp"
+    },
+    {
+     "t": 21.68,
+     "text": "mì sợi!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 22.27,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 24.3,
+     "side": "L",
+     "y": 620,
+     "value": "500 MG",
+     "label": "đủ hạ 20 người",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 22.52,
+     "text": "Chỉ một cú"
+    },
+    {
+     "t": 22.98,
+     "text": "cắn, ngài bơm"
+    },
+    {
+     "t": 24.18,
+     "text": "tới 500mg nọc"
+    },
+    {
+     "t": 25.34,
+     "text": "độc đủ sức"
+    },
+    {
+     "t": 25.96,
+     "text": "hạ gục 20"
+    },
+    {
+     "t": 26.54,
+     "text": "người trưởng thành!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 27.73,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 27.98,
+     "text": "Ấy vậy mà"
+    },
+    {
+     "t": 28.66,
+     "text": "bà mẹ của"
+    },
+    {
+     "t": 29.1,
+     "text": "đế chế này"
+    },
+    {
+     "t": 29.52,
+     "text": "lại là loài"
+    },
+    {
+     "t": 29.96,
+     "text": "rắn duy nhất"
+    },
+    {
+     "t": 30.44,
+     "text": "trên thế giới"
+    },
+    {
+     "t": 31.04,
+     "text": "biết tự vun"
+    },
+    {
+     "t": 31.72,
+     "text": "lá khô xây"
+    },
+    {
+     "t": 32.34,
+     "text": "tổ hai tầng"
+    },
+    {
+     "t": 32.88,
+     "text": "ấm áp"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 33.13,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [
+    {
+     "t": 33.74,
+     "side": "R",
+     "y": 640,
+     "value": "40 TRỨNG",
+     "label": "ấp trong tổ 2 tầng",
+     "target": [
+      0.5,
+      0.65
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 33.38,
+     "text": "để ấp 40"
+    },
+    {
+     "t": 34.0,
+     "text": "quả trứng suốt"
+    },
+    {
+     "t": 34.66,
+     "text": "2 tháng!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 35.15,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 35.4,
+     "text": "Và đúng lúc"
+    },
+    {
+     "t": 35.9,
+     "text": "trứng sắp nở,"
+    },
+    {
+     "t": 36.92,
+     "text": "bà mẹ âm"
+    },
+    {
+     "t": 37.42,
+     "text": "thầm bỏ đi"
+    },
+    {
+     "t": 38.02,
+     "text": "vào rừng"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 38.39,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S10.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 38.36,
+     "text": "sâu... chỉ để"
+    },
+    {
+     "t": 39.14,
+     "text": "tránh lỡ miệng"
+    },
+    {
+     "t": 39.68,
+     "text": "ăn nhầm chính"
+    },
+    {
+     "t": 40.06,
+     "text": "đàn con mới"
+    },
+    {
+     "t": 40.64,
+     "text": "nở của mình!"
+    }
+   ]
+  }
+ ]
+}

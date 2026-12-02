@@ -1,0 +1,513 @@
+{
+ "_doc": "Storyboard cho Tập 60: Linh Cẩu Đốm — Bà Trùm Đồng Cỏ (F6 Đế Chế Nữ Quyền). Phong cách: Savannah Matriarchy Crest.",
+ "visual_style": "tỉ lệ {AR}; phong cách Đế Chế Nữ Quyền Đồng Cỏ Châu Phi & Bảng Sơ Đồ Gia Tộc Hoàng Kim (Savannah Matriarchy Crest & Bone-Crusher Ink): nét vẽ châm biếm vương giả sắc bén phối tông vàng đất đồng cỏ châu Phi, đỏ nhung hoàng gia, vương miện mẫu hệ và sơ đồ thứ bậc gia tộc; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Đế Chế Nữ Quyền Đồng Cỏ & Vương Miện Mẫu Hệ (Savannah Matriarchy Crest)",
+ "characters": {
+  "HERO": "cô linh cẩu đốm cái hoạt hình oai vệ dáng vạm vỡ vai cao lông đốm nâu vàng đặc trưng, đội chiếc vương miện mẫu hệ vàng nhỏ lệch cá tính và vòng cổ ngọc trai đỏ hoàng gia",
+  "HERO_S": "cô linh cẩu đốm cái đội vương miện vàng nhỏ",
+  "NO_HERO": "KHÔNG có cô linh cẩu đốm đội vương miện vàng trong cảnh này",
+  "ASSISTANT": "cô trợ lý gia tộc cầm bảng sơ đồ kim tự tháp quyền lực và máy tính bảng",
+  "ELDER": "cụ già râu trắng cầm quyển sách tranh hoạt hình sư tử cổ điển tò mò",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đeo kính lúp nhìn viên phấn trắng thắc mắc"
+ },
+ "side_characters": [
+  "ASSISTANT",
+  "ELDER",
+  "NAIVE"
+ ],
+ "shorts_title_lines": [
+  "BÀ TRÙM ĐỒNG CỎ:",
+  "CON ĐỰC XẾP DƯỚI CON NON?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Khán phòng ngai vàng đồng cỏ châu Phi: rèm nhung đỏ hoàng gia mở ra phô diễn chiếc ngai vàng rực rỡ trên thảm cỏ savanna. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Xin trân trọng",
+   "layout": "{HERO} vạm vỡ bước lên ngai vàng đội vương miện hoàng gia oai phong giữa vòng tràng pháo tay của đồng cỏ châu Phi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ở đế chế",
+   "layout": "Tòa nhà trụ sở tập đoàn gia tộc khổng lồ có tới 80 thành viên linh cẩu đốm đứng xếp hàng trật tự dưới quyền điều hành của {HERO}.",
+   "stickers": [
+    {
+     "at": "80 thành viên",
+     "side": "L",
+     "y": 320,
+     "value": "ĐÀN 80 CON",
+     "label": "tập đoàn nữ quyền lớn",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và luật sắt",
+   "layout": "Bảng kim tự tháp quyền lực: ngay cả cô linh cẩu cái đứng cuối bậc nữ vẫn ngồi ghế VIP bên trên anh chàng linh cẩu đực cơ bắp đứng ở bậc dưới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Cô trợ lý",
+   "layout": "BÊN TRÁI {ASSISTANT} chỉ bảng xếp hạng thắc mắc; BÊN PHẢI hình ảnh anh linh cẩu đực to lớn ngó nhìn nhóm con non bé xíu. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Dạ thưa ngài",
+   "layout": "Cảnh hài hước: anh linh cẩu đực trưởng thành đeo ba lô đi xin gia nhập bầy mới liền bị đẩy xuống cuối hàng nhường chỗ cho chú nhóc con non mới tập đi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thậm chí thứ",
+   "layout": "Bé linh cẩu non con của Nữ Hoàng đội vương miện tí hon ngồi kiêu hãnh trên vai {HERO} cao hơn cả các chú đực trưởng thành.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hơn thế nữa",
+   "layout": "Trên bàn cân quyền lực: {HERO} nặng 65-80kg vai vạm vỡ cao lớn vượt trội hẳn so với bạn đực đứng bên cạnh.",
+   "stickers": [
+    {
+     "at": "65-80kg",
+     "side": "R",
+     "y": 330,
+     "value": "CÁI 80KG",
+     "label": "to khỏe hơn con đực",
+     "target": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Chế độ xã",
+   "layout": "Sơ đồ mạng lưới tách nhóm và hợp đàn bảo vệ biên giới savanna cực kỳ ăn ý của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Hồ sơ tối mật sinh học mở ra trên bàn đá hoàng gia giải thích nguồn gốc bản lĩnh nữ vương của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nghiên cứu nội",
+   "layout": "Phòng xét nghiệm hormone: biểu đồ nội tiết tố tăng vọt rực rỡ tạo nên cơ bắp vai vạm vỡ và khí chất quyết đoán của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Điều gây ngã",
+   "layout": "Bản vẽ giải phẫu sinh học lịch sử khiến các bác sĩ thú y thời xưa bối rối cầm kính lúp gãi đầu so sánh hai giới giống hệt nhau. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí trong",
+   "layout": "Cuốn sách cổ đóng dấu chấm hỏi khi hàng thế hệ học giả nhìn hai cá thể linh cẩu đốm y hệt nhau không phân biệt nổi bằng mắt thường. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Cấu tạo đặc",
+   "layout": "Nghi lễ chào hỏi nghiêm trang của bầy linh cẩu: {HERO} nắm trọn quyền lựa chọn bạn đời giơ thẻ veto từ chối thẳng thừng nếu không ưng ý.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Tuy nhiên, cái",
+   "layout": "Góc ấm áp bên hang mẹ con: {HERO} cho hai chú con non bú dòng sữa béo ngậy giàu đạm dinh dưỡng giúp con non lớn nhanh như thổi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Vì thế mỗi",
+   "layout": "Đàn con non linh cẩu đốm vui chơi an toàn trước cửa hang cộng đồng được cả gia tộc {HERO} che chở bảo vệ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Đáng khâm phục",
+   "layout": "{HERO} mẹ chăm sóc con non tận 12-18 tháng dạy bài học sinh tồn và giữ vị thế trong đàn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Các bà mẹ",
+   "layout": "{HERO} mẹ trao vương miện ưu tiên bên bàn tiệc cho con gái nhỏ trước ánh mắt kính nể của cả đàn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "BÊN TRÁI {ELDER} cầm quyển truyện tranh cũ vẽ bầy linh cẩu gầy ốm rình sau lưng sư tử; BÊN PHẢI bảng minh oan tỏa sáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Cụ ơi, đó",
+   "layout": "{HERO} đóng dấu mộc đỏ 'VU OAN' thẳng lên cuốn kịch bản phim hoạt hình cũ giữa đồng cỏ savanna.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thống kê chuẩn",
+   "layout": "Biểu đồ bánh thực địa rực sáng cho thấy bầy {HERO} tự tổ chức đi săn tươi sống tới 60-80% toàn bộ thực đơn hàng ngày.",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "L",
+     "y": 330,
+     "value": "TỰ SĂN 80%",
+     "label": "lật ngược án ăn thừa",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đừng coi thường",
+   "layout": "{HERO} bung sức bền đôi tim phổi ngoại cỡ chạy nước rút dài hơi đạt 60km/h rượt đuổi theo đàn linh dương đầu bò.",
+   "stickers": [
+    {
+     "at": "60km/h",
+     "side": "R",
+     "y": 330,
+     "value": "60 KM/H",
+     "label": "sức bền vượt đường dài",
+     "target": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Và cú sốc",
+   "layout": "Bức ảnh ban ngày dễ gây hiểu lầm: bầy sư tử đứng bên con mồi còn bầy linh cẩu đứng ngoài khiến người xem đoán sai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Sự thật lúc",
+   "layout": "Camera ban đêm phanh phui cảnh bầy {HERO} tự tay hạ mồi xong xuôi thì anh sư tử to xác chạy tới tranh giành trắng trợn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Tất nhiên khi",
+   "layout": "Đội hình bốn năm chị em {HERO} sát cánh gầm gừ đòi lại công bằng trước sư tử cái tạo thế giằng co ngang ngửa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chưa kể trong",
+   "layout": "{HERO} chỉ nhăn mép một cái đã khiến chú báo đốm và bầy chó hoang vội vã lùi bước nhường đường.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hơn thế nữa",
+   "layout": "Đôi mắt sáng rực trong đêm của {HERO} dẫn đầu cuộc truy đuổi dẻo dai dưới ánh trăng châu Phi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Kho vũ khí hầm đế chế: hộp sọ hình vòm đặc biệt và cặp răng hàm búa tạ của {HERO} phát sáng áp suất 1.100 PSI.",
+   "stickers": [
+    {
+     "at": "1.100 PSI",
+     "side": "L",
+     "y": 320,
+     "value": "1.100 PSI",
+     "label": "hàm nghiền xương thép",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trong khi sư",
+   "layout": "TRÁI sư tử chê khúc xương ống cứng bỏ đi; PHẢI {HERO} cắn vỡ đôi khúc xương đùi hươu cao cổ ngon lành rôm rốp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Không dừng lại",
+   "layout": "Phim X-quang dạ dày axit siêu mạnh của {HERO} phân giải sạch sẽ xương cốt thành khoáng chất và tiêu diệt vi khuẩn gây bệnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ủa bà trùm",
+   "layout": "BÊN TRÁI là {NAIVE} giơ ngón tay gãi đầu thắc mắc tò mò; BÊN PHẢI là dấu chấm hỏi lớn đặt cạnh khúc xương trắng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Câu hỏi vừa",
+   "layout": "Cảnh hài hước: bên cạnh hộp phấn viết bảng trắng tinh là mô hình minh họa viên canxi trắng muốt từ chế độ ăn xương của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Còn những thứ",
+   "layout": "{HERO} đeo tạp dề đội mũ công nhân vệ sinh đồng cỏ dọn sạch sẽ mọi tàn dư bệnh dịch giữ savanna xanh sạch đẹp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thậm chí về",
+   "layout": "Cây gia phả tiến hóa thú vị: gạch dấu X nối tới chó sói, vẽ đường nối {HERO} gần hơn với họ cầy hương và nhánh mèo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thậm chí chỉ",
+   "layout": "Đồng hồ đếm đúng 25 phút cả đàn {HERO} dọn sạch đĩa xương lớn không sót một mẩu vụn nào.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Bộ răng tiền",
+   "layout": "Sơ đồ cắt lớp chiếc răng tiền hàm xoắn chịu lực 1.100 PSI không nứt mẻ của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Dưới ánh trăng đồng cỏ châu Phi: {HERO} cất tiếng cười khúc khích vang vọng bên bảng dấu hỏi nốt nhạc bí ẩn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bản phân tích",
+   "layout": "Máy phân tích sóng âm thanh năm 2010 đóng dấu X lên mặt cười vui vẻ, hé lộ sự thật khoa học bất ngờ. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "năm 2010",
+     "side": "R",
+     "y": 330,
+     "value": "SÓNG ÂM",
+     "label": "nghiên cứu năm 2010",
+     "target": [
+      0.58,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cao độ và",
+   "layout": "Bảng phổ âm thanh hiện rõ 3 thông số ẩn trong tiếng gọi của {HERO}: tuổi tác, vị thế gia tộc và mức độ căng thẳng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Giống như một",
+   "layout": "Chú linh cẩu cấp dưới bị chen lấn mất miếng thịt liền ré lên tiếng cười cao vút gọi cứu viện giữa đàn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngoài tiếng",
+   "layout": "Bản đồ đồng cỏ 5km: tiếng hú 'whoop' trầm bổng của {HERO} lan truyền qua màn đêm gọi cả đàn tập hợp bảo vệ biên giới.",
+   "stickers": [
+    {
+     "at": "5km",
+     "side": "L",
+     "y": 340,
+     "value": "VANG 5KM",
+     "label": "tiếng hú gọi bầy đêm",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Về trí thông",
+   "layout": "Thí nghiệm hợp tác thông minh: hai cô {HERO} đồng loạt kéo hai đầu sợi dây cùng lúc để mở hộp phần thưởng một cách xuất sắc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thế nên thay",
+   "layout": "Bác sĩ sinh học giơ ngón cái tán thưởng bộ não chiến lược đầy bản lĩnh của {HERO} và gia tộc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và ngay cả",
+   "layout": "Đôi tai tròn như đĩa radar và chiếc mũi nhạy bén của {HERO} dò sóng âm giữa đồng cỏ ban đêm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Bức tranh tập hợp trọn bộ siêu sao Tập 51 đến 60 đứng quanh {HERO} tỏa hào quang khép lại chùm tập tuyệt đẹp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Trong suốt mười",
+   "layout": "Bảng bình chọn 10 quán quân từ Tập 51 tới Tập 60 mời khán giả thả phiếu bầu bên dưới phần bình luận.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "KHOAN ĐÃ! Cánh",
+   "layout": "Cảnh teaser Tập 61 cực kỳ hoành tráng: cánh cổng đấu trường khổng lồ vàng rực mở toang với 10 bóng đen quán quân huyền thoại chuẩn bị bước vào ĐẠI HỘI SINH TỒN kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nếu nhốt những",
+   "layout": "Chiếc cúp vương miện ĐẠI HỘI SINH TỒN TỐI THƯỢNG Tập 61 tỏa hào quang giữa vòng 10 bóng đen đối đầu nảy lửa kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "Kim tự tháp quyền lực đảo ngược: anh linh cẩu đực to lớn vã mồ hôi xếp tuốt ở bậc dưới cùng thua cả chú nhóc con non đội vương miện nhỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Chào mừng đến",
+   "layout": "{HERO} đội vương miện vàng ngồi hiên ngang trên ngai vàng đồng cỏ châu Phi giữa bầy gia tộc đông đúc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Ở đây, mọi",
+   "layout": "Ngay cả cô linh cẩu cái đứng cuối bậc nữ vẫn ngồi ghế cao hơn hẳn anh đực khỏe nhất bầy bên cạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Khi con đực",
+   "layout": "Anh đực trưởng thành đeo ba lô đi xin gia nhập bầy mới bị đẩy ngay xuống cuối hàng ăn sau cả nhóc con non chủ nhà.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Và quên định",
+   "layout": "Đội quân {HERO} lao đi săn tươi sống ở tốc độ 60km/h chiếm 60-80% thực đơn đồng cỏ, xé bỏ nhãn ăn xác thối.",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "R",
+     "y": 600,
+     "value": "TỰ SĂN 80%",
+     "label": "chạy 60km/h săn mồi",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "còn hàm răng",
+   "layout": "{HERO} nhe hàm răng lực cắn 1.100 PSI nghiền vỡ đôi khúc xương ống cứng rồi nở nụ cười vương giả.",
+   "stickers": [
+    {
+     "at": "1.100 PSI",
+     "side": "L",
+     "y": 620,
+     "value": "1.100 PSI",
+     "label": "nghiền nát xương trắng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "xương trắng canxi",
+   "layout": "{HERO} vẫy tay đầy uy quyền trên ngai vàng đồng cỏ savanna, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

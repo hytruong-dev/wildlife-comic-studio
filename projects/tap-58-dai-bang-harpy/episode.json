@@ -1,0 +1,399 @@
+{
+ "episode_no": 58,
+ "animal": "Đại Bàng Harpy",
+ "slug": "tap-58-dai-bang-harpy",
+ "format": "F2",
+ "persona": "ky_su_vu_khi",
+ "_angle_from_roadmap": "Giải mã cặp móng vuốt dài ngang móng gấu xám (≈13 cm) và lực siết bẻ xương: cỗ máy săn khỉ, săn lười ngay trên tán rừng Amazon; mặt đĩa lông như ăng-ten thu âm.",
+ "_shorts_idea_from_roadmap": "Móng vuốt dài bằng móng gấu xám — và nó dùng để bắt khỉ trên ngọn cây!",
+ "nickname": "Phi Cơ Săn Khỉ",
+ "sources": [
+  "Peregrine Fund & San Diego Zoo Wildlife Alliance — Đại bàng Harpy (Harpia harpyja) cái nặng tới ~9 kg với móng vuốt sau dài tới 13 cm (5 inch), ngang hoặc vượt móng vuốt gấu xám Bắc Mỹ",
+  "Aguiar-Silva et al. & Vargas González — Lực bóp móng vuốt bẻ gãy xương ~530 PSI (~50 kg lực siết), chuyên săn con lười (sloth) và khỉ nhện/khỉ hú ngay trên tán rừng Amazon",
+  "Giải phẫu bay rừng rậm — Sải cánh ~2 m ngắn nhưng bản rất rộng (tải trọng cánh tối ưu slalom lượn vòng qua thân cây ở tốc độ ~80 km/h) + đĩa lông mặt phản xạ sóng âm như cú mèo",
+  "Chu kỳ sinh sản cực chậm — Chỉ nuôi 1 chim non mỗi 2 đến 3 năm và bố mẹ tiếp tục mớm mồi suốt gần 10-12 tháng sau khi chim non rời tổ"
+ ],
+ "whisper_prompt": "Đại Bàng Harpy, Phi Cơ Săn Khỉ, Amazon, gấu xám, 13 xăng-ti-mét, 530 PSI, con lười, khỉ, 2 mét, 9 ki-lô-gam, ăng-ten, Tắc Kè Hoa",
+ "display_fix": {
+  "Tập năm mươi tám": "Tập 58",
+  "Tập năm mươi chín": "Tập 59",
+  "năm mươi chín": "59",
+  "năm mươi tám": "58",
+  "mười ba xăng-ti-mét": "13cm",
+  "chín ki-lô-gam": "9kg",
+  "bốn ki-lô-gam": "4kg",
+  "năm ki-lô-gam": "5kg",
+  "năm trăm ba mươi PSI": "530 PSI",
+  "năm mươi ki-lô-gam": "50kg",
+  "hai mét": "2m",
+  "tám mươi ki-lô-mét mỗi giờ": "80km/h",
+  "hai đến ba năm": "2-3 năm",
+  "mười hai tháng": "12 tháng",
+  "mười tháng": "10 tháng",
+  "bảy ki-lô-gam": "7kg",
+  "ba trăm": "300",
+  "một trăm": "100",
+  "một con": "1 con",
+  "hai trăm": "200",
+  "ba trăm sáu mươi độ": "360°",
+  "một phần trăm giây": "1/100 giây",
+  "hàng triệu năm": "hàng triệu năm",
+  "MƯỜI BA XĂNG-TI-MÉT": "13cm",
+  "Mười ba xăng-ti-mét": "13cm",
+  "tám một chiều": "8 một chiều",
+  "còng số tám": "còng số 8",
+  "ba bốn mét": "3-4m",
+  "chín mươi độ": "90°",
+  "không một": "không 1",
+  "hàng trăm năm": "hàng trăm năm",
+  "năm hai ngàn không trăm mười lăm": "năm 2015",
+  "hai ngàn không trăm mười lăm": "2015",
+  "hai mươi lăm ngàn": "25.000",
+  "bốn mươi mét": "40m",
+  "năm mươi phần trăm": "50%",
+  "bảy mươi phần trăm": "70%",
+  "một trăm bốn mươi": "140"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12,
+  "tempo_shorts_min": 0.99
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Xưởng Kỹ Thuật Hàng Không Sinh Học & Thiết Kế Vũ Khí Tán Rừng Amazon (Rainforest Bio-Aviation Blueprint & Tactical Wing Ink): nét vẽ kỹ thuật sắc nét phối vàng đất đồng thau, xanh lục tán rừng nhiệt đới Amazon, sơ đồ khí động học cánh và bản vẽ cắt lớp khớp khóa vuốt; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Thiết Kế Hàng Không Sinh Học Tán Rừng Amazon (Bio-Aviation Blueprint)",
+  "decor": "aerodynamic wing airfoil vector lines, brass talon calipers, radar acoustic wave arcs, riveted hangar blueprint badges",
+  "banner_bar_style": "on the left is an olive aviation engineer octagonal rivet badge with small golden wing emblem containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a dark rainforest emerald blueprint steel bar with brass corner bolts containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Rainforest Bio-Aviation Hangar Plaque isolated on a pure solid white background: a dark canopy-olive riveted aircraft blueprint panel with brass airfoil dials, talon caliper arcs and radar curves, a top bright gold aviation shield badge containing bold black uppercase Vietnamese text \"{badge}\", center large gleaming white uppercase Vietnamese headline \"{title}\", and a bottom warm amber telemetry ticker bar containing bold dark-slate uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Rainforest Bio-Aviation Blueprint title header isolated on a pure solid white background: a riveted canopy-green steel aircraft plate with golden wing rivets, talon gauge dial on left, and acoustic dish radar emblem on right",
+  "shorts_mascot": "a fearless fierce-looking funny cartoon Harpy Eagle wearing brass aviator goggles with a tiny measuring caliper checking its own gigantic grizzly-bear-sized claws",
+  "thumb_bg": "Lush emerald Amazon rainforest canopy sky lit by dramatic golden sunrise beams breaking through towering misty trees",
+  "thumb_title": [
+   "MÓNG VUỐT TO HƠN",
+   "GẤU XÁM BẮC MỸ?!"
+  ],
+  "thumb_scene": "Dramatic close-up cartoon fierce Harpy Eagle spreading its broad stealth wings wearing aviator goggles while extending giant 13cm curved steel-like talons gripping a branch on the right, compared next to a grizzly bear paw in shock",
+  "thumb_gag": "A tiny cartoon sleepy sloth wearing a construction helmet clinging nervously to a tiny branch at the bottom right corner",
+  "thumb_prop": "kính phi công đồng thau và thước kẹp móng vuốt"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "HỒ SƠ PHI CƠ",
+    "banner_title": "CHIẾN ĐẤU CƠ RỪNG AMAZON",
+    "chapter_title": "Mở xưởng chế tạo Phi Cơ Săn Khỉ",
+    "hook": "CON CÁI NẶNG GẤP ĐÔI CON ĐỰC",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Chào mừng cả xưởng cơ khí sinh học đã quay lại bàn thiết kế vũ khí tối mật! Hôm nay chúng ta không mổ xẻ xe bọc thép dưới bùn lầy nữa, mà sẽ ngước thẳng lên ngọn cây cao chót vót giữa rừng rậm Amazon để khám phá một chiến đấu cơ sống đáng sợ nhất bầu trời!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-oh] Xin trân trọng ra mắt bản vẽ kỹ thuật của cỗ máy không chiến hạng nặng mang tên Đại Bàng Harpy — hay còn được tổ kỹ sư chúng tôi gọi bằng mật danh Phi Cơ Săn Khỉ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Đừng nhìn cái mào lông dựng đứng như vương miện hoàng gia mà tưởng nó chỉ biết làm kiểng trên ngọn cây! Con Phi Cơ Săn Khỉ cái trưởng thành nặng tới khoảng chín ki-lô-gam — lớn gần gấp đôi con đực chỉ nặng tầm bốn đến năm ki-lô-gam!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Cô trợ lý kỹ thuật ơi, sao con mái nhà Phi Cơ Săn Khỉ lại to khỏe gấp đôi con trống thế này ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Thiết kế chuẩn quân sự luôn đấy kỹ sư tập sự ơi! Trong khi anh chồng gọn nhẹ nhanh thoăn thoắt bay đi tiếp tế mồi nhỏ lẻ, thì chị vợ nặng chín ki-lô-gam đóng vai trò pháo đài hạng nặng trấn giữ tổ cao tầng và đủ sức nhấc bổng những con mồi cỡ lớn như con lười hay khỉ nhện!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Và trong bản vẽ hôm nay, tổ kỹ sư phát hiện ba chi tiết cơ khí không tưởng giúp cỗ máy này thống trị tuyệt đối tán rừng rậm Amazon suốt hàng triệu năm!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thậm chí cái tên Harpy của ngài còn bắt nguồn từ tên gọi một nữ thần cánh chim trong thần thoại Hy Lạp cổ đại — đủ thấy người xưa đã kinh ngạc tới nhường nào trước dáng vẻ oai nghiêm pha chút kỳ bí của vị bá chủ tầng cây cao!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Với chiều dài cơ thể gần một mét và bộ chân trắng muốt vằn đen khỏe khoắn như cột trụ thép, Phi Cơ Săn Khỉ xứng đáng đứng đầu bảng xếp hạng những loài đại bàng rừng rậm nặng ký nhất hành tinh!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "VŨ KHÍ SỐ 1",
+    "banner_title": "VUỐT DÀI 13CM TO BẰNG GẤU XÁM",
+    "chapter_title": "Giải mã cặp càng kẹp 530 PSI",
+    "hook": "CHỐT KHÓA BÁNH CÓC BẺ GÃY XƯƠNG",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Đi thẳng vào bộ phận đáng sợ nhất trên thân máy bay: hệ thống càng đáp thủy lực nằm ngay dưới đôi chân to ngang cổ tay người lớn của Phi Cơ Săn Khỉ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-wa] Hãy đặt thước kẹp đồng thau vào đo từng chiếc móng vuốt sau của ngài kìa: nó dài tới MƯỜI BA XĂNG-TI-MÉT — tức là dài ngang bằng hoặc thậm chí TO HƠN cả móng vuốt của một con gấu xám Bắc Mỹ trưởng thành nặng hàng tạ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chỉ riêng bộ khung kẹp đó đã đủ biến Phi Cơ Săn Khỉ thành loài chim sở hữu đôi vuốt lớn nhất thế giới tự nhiên hiện nay! Nhưng kích thước chưa phải thứ khiến con mồi tuyệt vọng nhất — mà chính là lực xiết cơ học bên trong!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khi đặt vào máy đo áp suất thủy lực, cặp chân to khỏe của Phi Cơ Săn Khỉ tạo ra lực siết tới khoảng năm trăm ba mươi PSI — tức hơn năm mươi ki-lô-gam lực bóp tập trung trên bốn mũi kim loại nhọn hoắt, đủ sức nghiền nát xương sống con mồi ngay trong tích tắc va chạm!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Chưa hết đâu nhé: bên trong ngón chân còn có cơ chế gân khóa tự động hệt như chiếc còng số tám một chiều! Một khi cặp vuốt đã găm chặt vào cành cây hoặc chú khỉ, hệ thống bánh cóc tự khóa lại giúp ngài treo lơ lửng mang nặng tới bảy ki-lô-gam bay xuyên rừng mà ngón chân chẳng tốn giọt sức nào!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thật sự đáng kinh ngạc: các bộ tộc bản địa Amazon ngày xưa đặt biệt danh nó là loài chim 'bắt cả thế giới trên ngọn cây' hoàn toàn không hề phóng đại chút nào!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Và điểm an toàn cực kỳ thông minh trong bản thiết kế cặp chân đó: lớp vảy da sừng dày cộp bao bọc toàn bộ ống chân đóng vai trò tấm khiên chống đạn tự nhiên, giúp Phi Cơ Săn Khỉ miễn nhiễm trước những cú cào cắn phản kháng tuyệt vọng của khỉ hoang hay con lười!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Các kỹ sư giải phẫu còn so sánh khớp bàn chân của ngài với kìm cộng lực thủy lực: chỉ cần nhấc nhẹ con mồi lên không trung là mấu gân khóa cứng không thể rơi ra dù bay qua cơn gió giật mạnh giữa hai đỉnh cây!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Các nhà nghiên cứu còn ghi nhận ngay cả nhím cây lông gai nhọn hoắt hay kỳ đà cây nặng cân cũng nằm gọn trong danh sách thực đơn thường ngày của Phi Cơ Săn Khỉ nhờ đôi vuốt thép đâm xuyên qua lớp phòng vệ tự nhiên!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "KHÍ ĐỘNG HỌC",
+    "banner_title": "SẢI CÁNH 2M LẠNG LÁCH XUYÊN RỪNG",
+    "chapter_title": "Vì sao 2 mét lại gọi là cánh 'ngắn'?",
+    "hook": "TIÊM KÍCH TÁN RỪNG BAY 80KM/H",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Ủa anh kỹ sư ơi, em đọc tài liệu thấy sải cánh của đại bàng Harpy rộng tới hai mét lận mà sao người ta lại bảo cánh nó thuộc loại 'ngắn' vậy anh?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Câu hỏi chuẩn chuyên ngành khí động học luôn anh bạn ngơ ngác ơi! Nếu đem so một con chim nặng chín ki-lô-gam với loài chim biển bay lượn trên đại dương, đáng lẽ sải cánh phải dài tới ba bốn mét mới đúng chuẩn lướt gió!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhưng giữa khu rừng rậm Amazon chi chít thân cây cổ thụ và dây leo chằng chịt, mang bộ cánh quá dài giống như lái chiếc xe buýt khổng lồ vào con hẻm nhỏ xíu — chỉ cần quẹt nhẹ một cành khô là rơi rầm ngay lập tức!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Vì thế kỹ sư tiến hóa đã thiết kế cho Phi Cơ Săn Khỉ đôi cánh sải hai mét NHƯNG bản cánh cực RỘNG và gọn gàng, kết hợp chiếc đuôi dài đóng vai bánh lái phản lực nhạy bén!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nhờ cấu trúc đó, Phi Cơ Săn Khỉ bay lượn y hệt chiếc tiêm kích thế hệ mới lao xuyên kẽ hở hẹp giữa tán cây với tốc độ lao xuống tới tám mươi ki-lô-mét mỗi giờ mà không hề chạm một chiếc lá nào!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thậm chí nó còn sở hữu kỹ năng thắng gấp ngoặt chín mươi độ ngay giữa không trung để tóm gọn con lười bám chặt thân cây theo phương thẳng đứng — điều mà hầu hết các loài đại bàng chuyên săn đồng cỏ trống trải đều bó tay chịu thua!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa dừng lại ở sải cánh luồn lách siêu đẳng, bộ lông đuôi cực dài có các sọc đen trắng rõ rệt hoạt động hệt cánh đuôi đứng trên máy bay phản lực giúp ngài bẻ lái cực gắt chỉ trong tấc gang trước thân cây cổ thụ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Không phải ngẫu nhiên mà các chuyên gia hàng không sinh học nhận xét Phi Cơ Săn Khỉ hy sinh khả năng lượn đường trường trên đồng cỏ để đổi lấy danh hiệu vô địch đánh cận chiến trong rừng rậm nhiệt đới!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Mặt khác, nhờ cấu trúc xương rỗng nhẹ bền chắc điển hình của loài chim kết hợp khối cơ ngực khổng lồ, tỷ lệ lực đẩy trên trọng lượng của cỗ máy chín ki-lô-gam này vượt xa hầu hết mọi đối thủ trên không!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "RADAR ÂM THANH",
+    "banner_title": "CHẢO ĂNG-TEN TRÊN KHUÔN MẶT",
+    "chapter_title": "Đĩa lông dẫn sóng & thực đơn khỉ - lười",
+    "hook": "NGHE TIẾNG KHỈ NHAI LÁ SAU TÁN CÂY",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Bây giờ mời cả xưởng soi kính lúp thẳng vào phần mũi máy bay — bộ phận tưởng chỉ để trang trí cho oai hóa ra lại là radar quân sự bí mật của Phi Cơ Săn Khỉ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Khi quan sát kỹ khuôn mặt ngài ở góc chính diện, bạn có thấy hai vòng lông xòe tròn xung quanh má có thể cụp mở tùy ý giống hệt khuôn mặt của loài cú mèo ban đêm không?",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Đó thực chất là một CHIẾC CHẢO ĂNG-TEN PHẢN XẠ ÂM THANH sinh học! Bất cứ tiếng sột soạt cực nhỏ nào của một chú con lười chậm chạp đang trở mình hay chú khỉ nhện bước nhẹ sau tầng lá rậm đều được đĩa lông kia gom tụ thẳng vào hai lỗ tai siêu thính!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Kết hợp cùng đôi mắt sắc nét gấp nhiều lần mắt người, Phi Cơ Săn Khỉ có thể đậu im phăng phắc suốt nhiều giờ trên nhánh cây cao rình nghe tiếng động, trước khi tung cú bổ nhào lặng im không một tiếng rít gió!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Chưa kể chiếc mào lông dựng ngược trên đỉnh đầu còn giúp ngài giao tiếp tâm trạng với đồng loại — cụp xuống khi lén lút rình mồi và dựng xòe rực rỡ mỗi khi cảnh báo đối thủ xâm phạm không phận!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong hồ sơ săn mồi thực địa tại Amazon và Panama, món khoái khẩu chiếm phần lớn thực đơn của Phi Cơ Săn Khỉ chính là những chú lười ba ngón, lười hai ngón, khỉ hú và cả nhím cây đầy gai nhọn!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thú vị hơn nữa, đôi mắt của Phi Cơ Săn Khỉ không quá khổng lồ như đại bàng săn đồng cỏ mà vừa vặn cân bằng hoàn hảo với hệ thống thính giác — chứng minh nó săn mồi dựa vào cặp bài trùng mắt tinh kết hợp tai radar cực nhạy dưới tán lá tối mờ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Những chú con lười chậm chạp vốn nổi tiếng tàng hình nhờ lớp rêu xanh mọc trên bộ lông lưng cứ tưởng thoát nạn... nào ngờ chỉ một tiếng gãy cành khô rất khẽ cũng bị chảo ăng-ten trên mặt Phi Cơ Săn Khỉ bắt gọn tọa độ!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhờ săn đều đặn những loài ăn lá cỡ trung bình như khỉ hú hay lười cây, Phi Cơ Săn Khỉ đóng vai trò bác sĩ cân bằng giúp hàng ngàn cây rừng Amazon phát triển xanh tươi không bị ăn trụi!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Hơn thế nữa, khả năng nhìn xuyên kẽ lá ngược sáng trong rừng mưa nhiệt đới giúp ngài phát hiện từng cử động nhỏ nhất của đàn khỉ từ khoảng cách hơn hai trăm mét trước khi bắt đầu lướt cánh!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "BẢO TRÌ PHÁO ĐÀI",
+    "banner_title": "MỖI 3 NĂM NUÔI ĐÚNG 1 CHIM NON",
+    "chapter_title": "Tổ khổng lồ cao 40m & bài học bảo tồn",
+    "hook": "NUÔI CON SUỐT GẦN MỘT NĂM TRỜI",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Này kỹ sư ơi, mạnh mẽ vô địch bầu trời Amazon như thế chắc đẻ nhiều con đàn cháu đống đầy rừng luôn hả cháu?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[sigh] Dạ hoàn toàn ngược lại cụ ơi — đây chính là điểm yếu duy nhất trong bảng thiết kế của Phi Cơ Săn Khỉ! Để chế tạo nên một pháo đài sống dài hạn như vậy, cặp bố mẹ đầu tư thời gian cực kỳ khủng khiếp cho mỗi thế hệ kế thừa!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thay vì đẻ hàng chục trứng mỗi mùa, đôi vợ chồng Phi Cơ Săn Khỉ thường chỉ chọn đúng những cây gỗ Kapok cao chót vót vượt tán rừng xây chiếc tổ rộng tới hai mét bằng hàng trăm cành khô!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Dù có khi đẻ hai quả trứng nhưng phần lớn cặp bố mẹ chỉ tập trung toàn lực nuôi dưỡng DUY NHẤT MỘT CHÚ CHIM NON mỗi chu kỳ hai đến ba năm!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngay cả khi chú phi công nhí đã đủ lông đủ cánh tập bay khỏi tổ, bố mẹ vẫn tiếp tục mang khỉ và lười về tiếp tế nuôi ăn thêm suốt mười đến mười hai tháng trời nữa cho tới khi con non thành thạo kỹ năng không chiến!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Chính vì chu kỳ sinh sản chậm rãi đó mà nạn chặt phá những cây đại thụ Amazon đang đẩy Phi Cơ Săn Khỉ vào tình trạng báo động đỏ — mất một cái cây tổ cổ thụ đồng nghĩa mất luôn cả bệ phóng của nhiều thế hệ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Không dừng lại ở kích thước tổ rộng hai mét, đôi vợ chồng Phi Cơ Săn Khỉ còn thể hiện độ chung thủy đáng ngưỡng mộ khi gắn bó nhiều năm liền và tái sử dụng đúng chiếc tổ cổ thụ đó qua hàng thập kỷ bằng cách bồi thêm cành tươi có mùi thơm chống ký sinh trùng!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Hiện nay nhiều nhóm bảo tồn tại Brazil và Panama đang gắn camera năng lượng mặt trời và thiết bị GPS nhẹ lên chim non để lập bản đồ bảo vệ từng cụm cây cổ thụ tổ ấm cho gia đình Phi Cơ Săn Khỉ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "May mắn thay, ở những khu vực người dân địa phương tham gia du lịch sinh thái ngắm chim thay vì săn bắn trộm, số lượng tổ thành công đã bắt đầu nhích tăng trở lại một cách đáng khích lệ!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nhờ kích thước hùng vĩ và vai trò sinh thái không thể thay thế, Phi Cơ Săn Khỉ còn được tôn vinh làm quốc điểu biểu tượng kiêu hãnh trên quốc huy đất nước Panama!",
+      "mood": "am_ap"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "HẠ CÁNH AN TOÀN",
+    "banner_title": "BẢO VỆ VUA BẦU TRỜI AMAZON",
+    "chapter_title": "Tổng kết thông số & Phiên tòa Tập 59",
+    "hook": "BỊ CÁO ĐỔI MÀU KHÔNG ĐỂ NGỤY TRANG",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Khép lại bản vẽ kỹ thuật Tập năm mươi tám, Phi Cơ Săn Khỉ Đại Bàng Harpy thực sự là kiệt tác hàng không sinh học: vuốt dài mười ba xăng-ti-mét ngang gấu xám, lực bóp năm trăm ba mươi PSI, đôi cánh tiêm kích hai mét luồn lách tám mươi ki-lô-mét mỗi giờ và chiếc chảo radar trên khuôn mặt!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Theo bạn, nếu giữ được đầy đủ những tán rừng cổ thụ nguyên sinh, liệu Phi Cơ Săn Khỉ có đủ sức đối đầu trực diện một con đại bàng đầu trắng trên sân nhà tán rừng rậm hay không? Bình luận phân tích của bạn nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[surprise-oh] KHOAN ĐÃ! Búa thẩm phán vừa gõ vang khắp phòng xử án thiên nhiên Tập năm mươi chín để triệu tập một BỊ CÁO CỰC KỲ SẶC SỠ vừa bị cả thế giới hiểu lầm suốt hàng trăm năm qua!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bị cáo bí ẩn này nổi tiếng với đôi mắt tháp pháo xoay ba trăm sáu mươi độ độc lập và chiếc lưỡi lò xo bắn nhanh trong một phần trăm giây... nhưng nghiên cứu năm hai ngàn không trăm mười lăm vừa minh oan: nó KHÔNG hề đổi màu da để ngụy trang, mà dùng các tinh thể na-nô dưới da để 'tâm sự' và chỉnh nhiệt độ cơ thể!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bạn đoán xem bị cáo Tập năm mươi chín là loài nào? Ghi ngay đáp án vào bình luận nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Có một loài chim sở hữu đôi móng vuốt dài tới MƯỜI BA XĂNG-TI-MÉT — to bằng cả móng vuốt gấu xám Bắc Mỹ — và nó dùng cặp vuốt đó để nhấc bổng khỉ và con lười ngay trên ngọn cây! Quái kiệt bầu trời này chính là Đại Bàng Harpy nặng tới chín ki-lô-gam ở rừng rậm Amazon! [laughter] Lực bóp từ cặp chân khổng lồ của nó đạt năm trăm ba mươi PSI, đủ sức bẻ gãy xương sống con mồi chỉ trong tích tắc kèm khóa bánh cóc giữ chặt con mồi bay xuyên rừng! Đặc biệt, đôi cánh sải hai mét bản rộng giúp nó luồn lách như tiêm kích ở vận tốc tám mươi ki-lô-mét mỗi giờ giữa thân cây rậm rạp, cùng vòng lông mặt hoạt động hệt chảo ăng-ten nghe tiếng khỉ ăn lá từ xa! Đúng là phi cơ săn mồi đỉnh cao của tán rừng Amazon!"
+ },
+ "seo": {
+  "title": "Đại Bàng Harpy: Móng Vuốt To Hơn Gấu Xám Chuyên Bắt Khỉ?! | Tập 58",
+  "title_alternatives": [
+   "Giải Mã Vũ Khí Đại Bàng Harpy: Vuốt 13cm Bóp 530 PSI & Radar Mặt! | Tập 58",
+   "Phi Cơ Săn Khỉ Amazon: Vì Sao Đại Bàng Harpy Đáng Sợ Nhất Rừng Xanh?! | Tập 58"
+  ],
+  "en_title": "Harpy Eagle Engineering: 13cm Claws Bigger Than Grizzly Bear Talons?! | Ep 58",
+  "en_hook": "Bio-aviation blueprint breakdown of the 9kg Amazon Harpy Eagle: 13cm bear-sized talons with 530 PSI ratchet grip, slalom 80 km/h canopy wings, and an owl-like acoustic facial radar dish!",
+  "en_chapters": [
+   "Hangar Intro: The Heavyweight Canopy Fighter Jet",
+   "Weapon #1: 13cm Talons Bigger Than a Grizzly Bear's (530 PSI)",
+   "Aerodynamics: Why 2m Wings Are Built for Slalom Tree Dodging",
+   "Acoustic Dish: The Owl-Like Facial Radar Tracking Monkeys",
+   "Slow Maintenance: Raising 1 Chick Every 2-3 Years",
+   "Safe Landing & Chameleon Color Trial Silhouette Ep 59"
+  ],
+  "en_shorts_title": "Talons Bigger Than a Grizzly Bear — Built to Snatch Monkeys From Trees?! #HarpyEagle",
+  "hook_paragraph": "Khám phá bản vẽ kỹ thuật sinh học của Đại Bàng Harpy tại rừng Amazon: nặng tới 9kg, cặp móng vuốt sau dài 13cm to ngang móng gấu xám Bắc Mỹ tạo lực siết 530 PSI kèm khóa bánh cóc bẻ xương, sải cánh 2m luồn lách 80km/h giữa thân cây và khuôn mặt chảo radar bắt trọn tiếng động của khỉ & con lười!",
+  "bullets": [
+   "Kích thước ngược: con cái nặng tới 9kg gấp đôi con đực (4-5kg) để nhấc mồi nặng",
+   "Móng vuốt sau dài 13cm bằng móng gấu xám + lực bóp 530 PSI với khóa bánh cóc tự động",
+   "Khí động học tán rừng: sải cánh 2m bản rộng ngoặt góc siêu hẹp ở 80km/h",
+   "Đĩa lông mặt phản xạ âm thanh như ăng-ten + chu kỳ nuôi 1 chim non mỗi 2-3 năm"
+  ],
+  "question": "Theo bạn, Đại Bàng Harpy có đủ sức thắng thế nếu đối đầu trực diện trong tán rừng rậm với đại bàng đầu trắng hoặc báo đốm không? Và bạn đoán bị cáo đổi màu Tập 59 KHÔNG đổi màu để ngụy trang là loài nào?",
+  "next_teaser": "Tập 59: Phiên tòa minh oan lời đồn trăm năm — sinh vật mắt xoay 360° lưỡi bắn 1/100 giây KHÔNG đổi màu để ngụy trang mà để 'tâm sự' bằng tinh thể nano!",
+  "tags": [
+   "đại bàng harpy",
+   "dai bang harpy",
+   "đại bàng lớn nhất thế giới",
+   "chim săn mồi amazon",
+   "đại bàng săn khỉ",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "khoa học động vật",
+   "tập 58"
+  ],
+  "shorts_title": "Móng vuốt dài bằng GẤU XÁM — dùng để bắt khỉ trên ngọn cây?! 🦅⚡ #độngvật #đạibàng",
+  "shorts_desc": "Đại Bàng Harpy sở hữu móng vuốt sau dài 13cm to ngang gấu xám Bắc Mỹ, lực siết 530 PSI bẻ xương và đĩa lông mặt như chảo radar bắt khỉ và lười trên tán rừng Amazon!",
+  "shorts_tags": [
+   "đại bàng harpy",
+   "đại bàng săn mồi",
+   "rừng amazon",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

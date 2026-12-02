@@ -1,0 +1,406 @@
+{
+ "episode_no": 55,
+ "animal": "Cá Mập Megalodon",
+ "slug": "tap-55-ca-map-megalodon",
+ "format": "F5",
+ "persona": "nha_khoa_hoc",
+ "_angle_from_roadmap": "Thí nghiệm pháp y hóa thạch: răng to bằng bàn tay, cơ thể ẤM hơn nước biển (PNAS 2023), và nghi phạm làm nó tuyệt chủng — chính tổ tiên cá mập trắng tranh mồi (đồng vị kẽm 2022). Tiền sử = chủ đề người Việt tìm nhiều nhất.",
+ "_shorts_idea_from_roadmap": "Sát thủ lớn nhất đại dương bị đánh bại bởi... một con cá mập nhỏ hơn?!",
+ "nickname": "Bá Chủ Hóa Thạch",
+ "sources": [
+  "Griffiths et al. (2023), PNAS — Phân tích đồng vị kết tụ trên men răng hóa thạch chứng minh Otodus megalodon có cơ thể ấm hơn nước biển xung quanh khoảng 7°C (nội nhiệt vùng), đòi hỏi nhu cầu năng lượng khổng lồ",
+  "McCormack et al. (2022), Nature Communications — Phân tích đồng vị kẽm hóa thạch cho thấy cá mập trắng cổ đại Carcharodon carcharias có cùng bậc dinh dưỡng và cạnh tranh trực tiếp nguồn mồi với Megalodon thời Tiền Pliocene",
+  "Cooper et al. (2022), Science Advances — Mô hình 3D kích thước toàn thân ~15-18m, trọng lượng ~50-60 tấn, vận tốc bơi 5 km/h và khả năng tiêu thụ cá voi cổ đại",
+  "Shimada et al. (2020), Historical Biology — Kích thước răng hóa thạch kỷ lục dài tới 17-18 cm lớn gấp 3 lần răng cá mập trắng hiện đại"
+ ],
+ "whisper_prompt": "Megalodon, Otodus megalodon, Bá Chủ Hóa Thạch, PNAS, kẽm, Cá Mập Trắng, 18m, 50 tấn, 18cm, Tê Tê",
+ "display_fix": {
+  "Tập năm mươi lăm": "Tập 55",
+  "Tập năm mươi sáu": "Tập 56",
+  "Tập năm mươi hai": "Tập 52",
+  "Tập năm mươi ba": "Tập 53",
+  "năm mươi sáu": "56",
+  "mười tám mét": "18m",
+  "Mười tám mét": "18m",
+  "mười lăm đến mười tám mét": "15-18m",
+  "mười lăm đến hai mươi mét": "15-20m",
+  "hai mươi mét": "20m",
+  "sáu mét": "6m",
+  "bốn đến sáu mét": "4-6m",
+  "mười con voi": "10 con voi",
+  "năm mươi đến sáu mươi tấn": "50-60 tấn",
+  "năm mươi tấn": "50 tấn",
+  "sáu mươi tấn": "60 tấn",
+  "hai tấn": "2 tấn",
+  "mười tám xăng-ti-mét": "18cm",
+  "ba mươi sáu xăng-ti-mét": "36cm",
+  "bốn mươi xăng-ti-mét": "40cm",
+  "sáu xăng-ti-mét": "6cm",
+  "ba lần": "3 lần",
+  "năm lần": "5 lần",
+  "mười lần": "10 lần",
+  "bốn năm lần": "4-5 lần",
+  "hai trăm bảy mươi sáu chiếc răng": "276 chiếc răng",
+  "năm hàng răng": "5 hàng răng",
+  "bốn mươi ngàn chiếc răng": "40.000 chiếc răng",
+  "bảy độ C": "7°C",
+  "ba triệu sáu trăm ngàn năm": "3,6 triệu năm",
+  "hai mươi triệu năm": "20 triệu năm",
+  "mười triệu năm": "10 triệu năm",
+  "ba triệu năm": "3 triệu năm",
+  "năm hai ngàn không trăm hai mươi ba": "năm 2023",
+  "hai ngàn không trăm hai mươi ba": "2023",
+  "năm hai ngàn không trăm hai mươi hai": "năm 2022",
+  "hai ngàn không trăm hai mươi hai": "2022",
+  "năm một ngàn sáu trăm sáu mươi bảy": "năm 1667",
+  "một trăm ngàn": "100.000",
+  "mười tám ngàn Newton": "18.000 N",
+  "mười sáu ngàn Newton": "16.000 N",
+  "bốn mươi ngàn Newton": "40.000 N",
+  "một trăm tám mươi ngàn Newton": "180.000 N",
+  "bảy mươi triệu": "70 triệu",
+  "hai trăm ngàn": "200.000",
+  "hai mươi phần trăm": "20%",
+  "hai mươi bốn giờ": "24 giờ",
+  "bốn lăm": "45",
+  "năm ki-lô-mét mỗi giờ": "5km/h",
+  "mười bảy cây số": "17km",
+  "ba mét": "3m",
+  "hai mét": "2m",
+  "hàng triệu năm": "hàng triệu năm",
+  "triệu năm": "triệu năm",
+  "năm mươi lăm": "55",
+  "nửa tấn": "0,5 tấn",
+  "hai mươi ki-lô-mét mỗi giờ": "20km/h",
+  "mười bảy phần trăm": "17%",
+  "hai trăm năm mươi ngàn": "250.000",
+  "bốn mươi lăm": "45"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Pháp Y Hóa Thạch Cổ Sinh Học & Phòng Thí Nghiệm Đen-Tím Neon (Prehistoric Fossil Forensics & Bio-Lab Spectrometer): nét vẽ kỹ thuật sắc bén kết hợp mô hình khung xương sụn 3D phát quang, biểu đồ phổ đồng vị kẽm và nhiệt ảnh hồng ngoại đại dương cổ đại; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Pháp Y Hóa Thí Nghiệm Cổ Sinh Học Đen-Tím Neon (Prehistoric Fossil Forensics)",
+  "decor": "fossilized shark teeth, glowing neon purple spectrometer dials, amber thermal scanner waves, barcode specimen tags",
+  "banner_bar_style": "on the left is a glowing laboratory purple fossil specimen tag with a barcode and bubbling flask icon containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a high-tech stainless steel deep-sea lab bar with neon acid-green hazard borders containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Prehistoric Fossil Forensics lab chamber board isolated on a pure solid white background: a dark purple bio-containment plaque with neon acid-green tubes, fossil tooth hologram and spectrometer gauge, a top purple barcode specimen badge containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom cyber-lab ribbon containing bold cyan uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Prehistoric Fossil Forensics lab title plaque isolated on a pure solid white background: a metallic dark purple containment board with glowing neon green tube borders, giant fossil tooth emblem on left, and bubbling test flasks on the corners",
+  "shorts_mascot": "a colossal funny cartoon prehistoric Megalodon shark wearing lab safety goggles holding a glowing magnifying glass examining its own giant hand-sized tooth",
+  "thumb_bg": "Abyssal neon ocean blue-purple split with blazing thermal infrared heat waves and prehistoric underwater light rays",
+  "thumb_title": [
+   "AI ĐÃ ĐÁNH BẠI",
+   "MEGALODON?!"
+  ],
+  "thumb_scene": "Colossal cartoon prehistoric Megalodon shark opening giant serrated jaws on the right while shivering next to an ice cube thermometer, facing off against a nimble smirking smaller Great White Shark",
+  "thumb_gag": "A tiny cartoon fossil detective crab holding a glowing zinc spectrometer flask looking shocked at the bottom right",
+  "thumb_prop": "kính lúp pháp y hóa thạch và nhiệt kế thân nhiệt"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "PHÁP Y HÓA THẠCH",
+    "banner_title": "SÁT THỦ 18M BIẾN MẤT BÍ ẨN",
+    "chapter_title": "Mở hồ sơ pháp y đại dương cổ đại",
+    "hook": "CHIẾC RĂNG TO BẰNG CẢ BÀN TAY",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Chào mừng cả phòng thí nghiệm quay lại ca giải mã pháp y cổ sinh học tối mật! Hôm nay chúng ta không soi mẫu vật đang bơi ngoài biển đâu, mà sẽ đặt lên bàn kính hiển vi một chiếc răng hóa thạch màu đen bóng nặng trịch to bằng cả bàn tay người trưởng thành!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Đây là chứng tích sót lại của gã trùm đại dương từng thống trị suốt hai mươi triệu năm: Cá Mập Megalodon, kẻ được chúng tôi đặt mật danh là Bá Chủ Hóa Thạch!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hồ sơ tái dựng ba chiều công bố gần đây khiến mọi nhà khoa học phải đứng bật dậy khỏi ghế: Bá Chủ Hóa Thạch dài từ mười lăm đến mười tám mét và nặng từ năm mươi đến sáu mươi tấn — nặng ngang mười con voi châu Phi gộp lại!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Với hai trăm bảy mươi sáu chiếc răng cưa khổng lồ mỗi chiếc dài tới mười tám xăng-ti-mét, lực cắn tối đa của nó từng đạt một trăm tám mươi ngàn Newton, dư sức cắn đứt đôi một con cá voi cổ đại chỉ trong vài nhát!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thưa giáo sư, khủng khiếp bất khả chiến bại như thế thì sao bỗng dưng khoảng ba triệu sáu trăm ngàn năm trước nó lại biến mất sạch sẽ không còn một mống vậy ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Câu hỏi triệu đô đấy cô trợ lý ơi! Chúng ta sẽ bật máy phân tích đồng vị qua năm cấp độ thí nghiệm cực hạn để truy tìm xem: rốt cuộc hung thủ nào đã hạ gục gã sát thủ vĩ đại nhất từng bơi dưới đáy biển!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hơn thế nữa, dấu vết hàm răng cưa của Bá Chủ Hóa Thạch còn xuất hiện từ châu Mỹ, châu Âu sang tới tận bờ biển châu Á — chứng minh đây từng là kẻ thống trị toàn cầu đúng nghĩa suốt hàng triệu năm trước khi biến mất!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "THỬ THÁCH CẤP 1",
+    "banner_title": "CHIẾC RĂNG DÀI 18 XĂNG-TI-MÉT",
+    "chapter_title": "Cấp độ 1: Giải mã hàm răng 18cm",
+    "hook": "SO SÁNH RĂNG MEGALODON VS CÁ MẬP TRẮNG",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Ở cấp độ thí nghiệm thứ nhất, hãy đặt chiếc răng của Bá Chủ Hóa Thạch lên bàn cân so sánh ngay cạnh chiếc răng của Cá Mập Trắng hiện đại! Một chiếc răng cá mập trắng trưởng thành chỉ dài khoảng sáu xăng-ti-mét — trông khá đáng sợ cho tới khi ta đặt chiếc răng hóa thạch mười tám xăng-ti-mét xuống ngay bên cạnh!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-wa] Dài gấp ba lần và dày đặc như một chiếc rìu đá thời tiền sử! Khung hàm của nó rộng tới mức hai người đàn ông trưởng thành đứng cạnh nhau vẫn lọt thỏm vào bên trong mà chưa chạm mép răng!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Nhưng tại sao bộ xương toàn thân của gã khổng lồ này lại biến mất gần hết chỉ để lại răng? Bởi vì cũng giống mọi loài cá mập khác, toàn bộ khung xương của nó làm bằng SỤN mềm dễ phân hủy, chỉ có lớp men răng siêu cứng mới hóa thạch trường tồn cùng thời gian!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thú vị hơn nữa là dây chuyền thay răng không biết mệt mỏi: miệng Bá Chủ Hóa Thạch có tới năm hàng răng dự bị xếp lớp phía sau như băng đạn súng liên thanh tự động! Hễ chiếc nào gãy khi xé thịt cá voi là chiếc mới lập tức trượt lên thế chỗ sau vài ngày, giúp nó thay hơn bốn mươi ngàn chiếc răng suốt cả cuộc đời!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Và tốc độ chuyển hóa năng lượng mới đáng kinh ngạc: với thân hình sáu mươi tấn đồ sộ, mỗi ngày Bá Chủ Hóa Thạch phải nạp vào người tới gần một trăm ngàn đơn vị calo — tương đương ăn sạch hơn nửa tấn thịt cá voi mới đủ xăng vận hành!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thậm chí các hóa thạch xương cá voi cổ đại tìm thấy ở Nam Mỹ còn lưu lại vết răng cưa cực sâu cho thấy chiến thuật săn mồi tàn khốc của nó: nó thường tấn công thẳng vào vùng đuôi hoặc khung xương lồng ngực con mồi để làm mất khả năng bơi trước khi kết liễu!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa hết đâu nhé, khi đo độ rộng chân răng bằng công thức cổ sinh học, các nhà khoa học còn bất ngờ nhận ra chỉ cần tìm thấy một chiếc răng lẻ mọc ở vị trí cửa hàm là họ có thể suy ngược ra chiều dài cả con quái vật như đo kích cỡ giày dép vậy!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Tuy nhiên cũng chính thói quen chỉ tìm thấy răng rải rác suốt nhiều thế kỷ từng khiến con người nhầm lẫn tai hại: thuở xưa nhiều học giả còn tưởng răng cá mập hóa thạch là lưỡi rồng hóa đá rơi từ trên trời xuống đấy!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "THỬ THÁCH CẤP 2",
+    "banner_title": "BẰNG CHỨNG THÂN NHIỆT 2023",
+    "chapter_title": "Cấp độ 2: Bí mật cơ thể ấm hơn nước biển",
+    "hook": "ĐIỂM YẾU TỪ CHÍNH CỖ MÁY SƯỞI ẤM",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Bây giờ tăng độ khó lên cấp độ hai với máy đo nhiệt độ hóa thạch năm hai ngàn không trăm hai mươi ba! Trước đây mọi người vẫn mặc định cá mập tiền sử là sinh vật máu lạnh hoàn toàn phụ thuộc vào nhiệt độ nước biển xung quanh.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nhưng khi dùng kỹ thuật đo đồng vị kết tụ trong men răng công bố trên tạp chí khoa học danh tiếng, cả phòng lab phải tròn mắt kinh ngạc! Hóa ra Bá Chủ Hóa Thạch thực chất là sinh vật MÁU ẤM vùng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Nó duy trì thân nhiệt cơ thể luôn ấm hơn nước biển lạnh xung quanh khoảng bảy độ C! Nhờ bộ sưởi nội bộ đó mà nó có thể bơi lội săn mồi suốt ngày đêm ở vận tốc hành trình năm ki-lô-mét mỗi giờ qua khắp các vùng biển từ nhiệt đới đến ôn đới!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ủa giáo sư ơi, cơ thể ấm hơn nước biển thì càng khỏe mạnh chứ sao lại thành điểm yếu khiến nó tuyệt chủng được ạ?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Câu trả lời nằm ngay ở hóa đơn tiền điện đấy anh bạn ngơ ngác ơi! Duy trì lò sưởi cho khối thịt nặng sáu mươi tấn nóng hơn nước biển bảy độ C đòi hỏi mức tiêu thụ calo khổng lồ mỗi ngày!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Khi Trái Đất bước vào thời kỳ lạnh giá làm mực nước biển hạ thấp và nguồn mồi cá voi cổ đại di cư dạt hết về hai cực băng giá, chiếc lò sưởi siêu sang kia lập tức trở thành quả bom ngốn năng lượng khiến kẻ khổng lồ lâm vào cảnh đói lả!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thêm vào đó, nghiên cứu mới về kích thước cá thể con non càng cho thấy áp lực sinh tồn khắc nghiệt ngay từ lúc mới chào đời! Cá mập Megalodon sơ sinh đã dài tới khoảng hai mét — to ngang một người lớn trưởng thành!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Các nhà khoa học phát hiện nhiều bằng chứng cho thấy các bà mẹ sinh con ở các vùng vịnh nông ấm áp để tránh bị những kẻ săn mồi khổng lồ khác xơi tái con non! Khi mực nước biển tụt xuống làm hàng loạt vùng vịnh nông biến mất thành đất liền khô ráo, những nhà trẻ đại dương an toàn của Bá Chủ Hóa Thạch cũng bốc hơi theo!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thế hệ con non mất chỗ trú ẩn, còn thế hệ cha mẹ lại mất nguồn thức ăn dồi dào gần bờ, tạo thành gọng kìm kép khóa chặt đường sống của loài quái thú vĩ đại từng ngự trị mọi đại dương!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Mỗi cú hạ nhiệt độ đại dương chỉ vài độ cũng đủ làm sụp đổ mạng lưới sinh sản ven bờ mà loài cá mập khổng lồ này đã phụ thuộc suốt hàng triệu năm!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "THỬ THÁCH CẤP 3",
+    "banner_title": "NGHI PHẠM HẠ SÁT TỪ ĐỒNG VỊ KẼM",
+    "chapter_title": "Cấp độ 3: Đấu tay đôi tổ tiên Cá Mập Trắng",
+    "hook": "PHÁT HIỆN ĐỒNG VỊ KẼM NĂM 2022",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Cấp độ ba mới thực sự là cú nổ chấn động hồ sơ pháp y năm hai ngàn không trăm hai mươi hai! Trước giờ nhiều phim ảnh vẫn vẽ cảnh Megalodon bất khả chiến bại, chẳng con nào dám hó hé.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nhưng khi nhóm chuyên gia phân tích tỷ lệ đồng vị KẼM bên trong men răng hóa thạch để soi xem ai ăn món gì ở thời kỳ đó, một nghi phạm cực kỳ bất ngờ đã lộ diện!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-wa] Hóa ra kẻ đẩy Bá Chủ Hóa Thạch vào bước đường cùng không phải quái vật ngoài hành tinh nào, mà chính là... TỔ TIÊN CÁ MẬP TRẮNG nhỏ bé hơn nhiều lần!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Dù chỉ nhỏ xíu với cân nặng khoảng hai tấn so với quái vật sáu mươi tấn, nhưng kết quả phổ đồng vị kẽm chứng minh hai loài này đã săn TRÙNG HỆT một nhóm con mồi cá voi và hải cẩu cỡ vừa trong suốt thời kỳ biển cạn!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thử tưởng tượng trên cùng một bàn tiệc ngày càng vơi thức ăn: một gã khổng lồ chậm chạp cần nạp hàng tạ thịt mỗi ngày để nuôi cái lò sưởi sáu mươi tấn, đối đầu với bầy cá mập trắng gọn nhẹ nhanh nhẹn tốn ít cơm hơn gấp mấy chục lần!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Không cần cắn nhau tay đôi sinh tử, chỉ riêng việc nhanh chân cướp sạch mồi của đàn con mới sinh cũng đủ khiến gã trùm nặng sáu mươi tấn hết sạch thức ăn và biến mất vĩnh viễn!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Ngoài ra, kết cấu giải phẫu cơ thể thực sự của Bá Chủ Hóa Thạch mới đây cũng khiến giới cổ sinh học tranh luận sôi nổi! Thay vì hình dáng mập tròn hệt cá mập trắng phóng đại như phim Hollywood từng vẽ, phân tích cột sống hóa thạch cho thấy thân hình thật của nó có thể thon dài hơn một chút để giảm sức cản nước khi bơi đường dài!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thậm chí các nhà nghiên cứu còn ví von sự thất thế của Bá Chủ Hóa Thạch giống hệt một chiếc xe tăng hạng nặng tốn xăng giữa thời kỳ khan hiếm nhiên liệu: trong khi đối thủ chạy chiếc xe máy gọn nhẹ lạng lách hớt hết mọi miếng mồi béo bở quanh rạn san hô!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Lịch sử tự nhiên thật trớ trêu: những gã khổng lồ ăn tạp quá cỡ thường sụp đổ đầu tiên khi hệ sinh thái rung lắc, nhường lại sân chơi đại dương cho họ hàng cỡ trung nhanh nhẹn linh hoạt hơn hẳn!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "THỬ THÁCH CẤP 4",
+    "banner_title": "BÓC PHỐT ĐÁY RÃNH MARIANA",
+    "chapter_title": "Cấp độ 4: Sự thật rãnh Mariana & Livyatan",
+    "hook": "VÌ SAO KHÔNG THỂ TRỐN DƯỚI BIỂN SÂU",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Này cháu ơi, trên mạng ông thấy đầy video bảo con cá mập khổng lồ này vẫn đang trốn dưới rãnh biển sâu nhất thế giới chưa chết đâu, thật không cháu?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Cụ ơi, kết quả thí nghiệm cấp độ bốn xin phép bóc phốt sạch sẽ tin đồn lãng mạn đó ạ! Để con quái vật sáu mươi tấn duy trì thân nhiệt ấm hơn nước biển bảy độ C mà trốn dưới đáy vực tối đen lạnh buốt quanh năm thiếu vắng cá voi béo để ăn, nó sẽ chết đói và đóng băng chỉ trong vài tuần!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Hơn nữa, nếu một đàn cá mập dài mười tám mét còn sống, hàng ngàn cái răng thay thế mỗi con dài gần một gang tay đã phải dạt lên bãi biển suốt ba triệu năm qua rồi! Thêm nữa, những loài cá biển sâu thật sự đều phải tiến hóa kích thước cực gọn và trao đổi chất siêu chậm để sống sót qua cơn đói triền miên.",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thực tế là từ ba triệu sáu trăm ngàn năm trở lại đây, tầng địa chất hoàn toàn vắng bóng dấu răng mới của nó! Và ngoài cá mập trắng ra, thời đại đó nó còn từng phải chia sẻ đại dương với kỳ phùng địch thủ có răng dài tới ba mươi sáu xăng-ti-mét mang tên cá nhà táng cổ đại Livyatan nữa đấy!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Cả hai siêu quái thú đều sở hữu lực cắn hủy diệt nhưng cuối cùng đều ngã gục trước cuộc đại thay máu của đại dương thời băng hà! Riêng dấu vết răng nanh của Livyatan dài gần gấp đôi răng Megalodon nhưng cũng không cứu nổi vị vua cá nhà táng ấy trước biến động khí hậu.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nếu đứng trên boong tàu nhìn xuống mặt nước khi Bá Chủ Hóa Thạch còn sống, riêng chiếc vây lưng hình tam giác nhô lên khỏi sóng biển của nó đã cao tới gần hai mét — cao ngang ngửa một vận động viên bóng rổ chuyên nghiệp đang đứng thẳng trên mặt biển vậy!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí giới khoa học ngày nay còn tìm thấy những chiếc răng hóa thạch có dấu vết bị san hô bám đầy dưới đáy biển cổ đại, trở thành manh mối quý giá giúp lập bản đồ đường di cư xuyên lục địa của gã sát thủ khổng lồ này trước khi tuyệt chủng!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "CẤP ĐỘ TỐI THƯỢNG",
+    "banner_title": "TO LỚN KHÔNG ĐỒNG NGHĨA BẤT TỬ",
+    "chapter_title": "Bài học tuyệt chủng & Bóng đen Tập 56",
+    "hook": "BÓNG ĐEN VẢY MÓNG TAY TẬP 56",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Khép lại năm cấp độ thí nghiệm pháp y hóa thạch, Bá Chủ Hóa Thạch để lại một bài học sinh tồn sâu sắc cho mọi sinh vật trên hành tinh: to lớn nhất và mạnh nhất KHÔNG bao giờ đồng nghĩa với bất tử!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khi biến đổi khí hậu ập đến làm thay đổi nhiệt độ đại dương, chính sự linh hoạt gọn nhẹ và tiết kiệm năng lượng như tổ tiên cá mập trắng mới giúp sinh vật trụ vững tới tận ngày hôm nay!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Theo bạn, nếu Megalodon đối đầu với Cá Voi Sát Thủ thời hiện đại thì bên nào sẽ chiếm ưu thế? Hãy bình luận suy luận của bạn nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã! Chuông báo động phóng viên hiện trường vừa reo inh ỏi tại khu rừng Cúc Phương ở Việt Nam cho bản tin hai mươi bốn giờ Tập năm mươi sáu! Dưới ánh đèn pin ban đêm xuất hiện một BÓNG ĐEN kỳ dị mặc bộ giáp vảy xếp chồng lấp lánh như áo giáp rồng — thứ từng bị săn lùng làm 'thần dược' giá hàng chục triệu đồng nhưng sự thật khoa học lại cấu tạo từ...",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "chất keratin giống hệt MÓNG TAY của bạn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Sinh vật nhỏ bé hiền lành này không hề có răng nhưng nuốt tới bảy mươi triệu con côn trùng mỗi năm nhờ chiếc lưỡi dài bốn mươi xăng-ti-mét có gốc cắm tận xuống... xương chậu! Bạn đoán xem bóng đen quý hiếm đang có mặt ngay tại Việt Nam tập sau là ai? Bình luận ngay đáp án nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Sát thủ đại dương lớn nhất mọi thời đại dài mười tám mét nặng sáu mươi tấn — nhưng lại bị đánh bại và đẩy tới tuyệt chủng bởi một con cá mập... nhỏ bé hơn nhiều lần! Kẻ khổng lồ đó chính là Cá Mập Megalodon với hai trăm bảy mươi sáu chiếc răng dài tới mười tám xăng-ti-mét! Nhưng tại sao con quái vật cắn nát cá voi ấy lại biến mất khoảng ba triệu sáu trăm ngàn năm trước? [laughter] Hai phát hiện chấn động năm hai ngàn không trăm hai mươi hai và hai ngàn không trăm hai mươi ba đã tìm ra sự thật! Hóa ra Megalodon có thân nhiệt MÁU ẤM hơn nước biển bảy độ C nên mỗi ngày tốn gần một trăm ngàn calo để sưởi ấm cái thân sáu mươi tấn! Khi đại dương lạnh dần, chính tổ tiên Cá Mập Trắng nhỏ hơn nhiều lần đã cạnh tranh trực tiếp cùng nguồn mồi cá voi! Nhờ cơ thể gọn nhẹ ít tốn cơm hơn, tổ tiên Cá Mập Trắng đã thắng cuộc đua sinh tồn và tiễn gã khổng lồ vào bảo tàng hóa thạch!"
+ },
+ "seo": {
+  "title": "Megalodon: Ai Đã Hạ Sát Quái Vật Biển 60 Tấn?! | Tập 55",
+  "title_alternatives": [
+   "Pháp Y Hóa Thạch Megalodon: Thua Tổ Tiên Cá Mập Trắng Vì... Tốn Cơm?! | Tập 55",
+   "Sự Thật Về Cá Mập Megalodon: Có Còn Sống Dưới Rãnh Biển Sâu Không?! | Tập 55"
+  ],
+  "en_title": "Megalodon Forensics: How a Smaller Shark Outcompeted the 60-Ton Monster?! | Ep 55",
+  "en_hook": "Forensic isotope tests from 2022 and 2023 unlock how 18-meter warm-blooded Megalodon ran out of fuel when ancestral Great White Sharks competed for the exact same whale dinner!",
+  "en_chapters": [
+   "Fossil Forensics: The 18-Meter Colossus",
+   "Level 1: 18cm Teeth vs Modern Great White",
+   "Level 2: Warm-Blooded Energy Crisis (PNAS 2023)",
+   "Level 3: Zinc Isotope Suspect — Great White Ancestor",
+   "Level 4: Debunking the Deep-Sea Survival Myth",
+   "Survival Lesson & Mystery Armor Silhouette Ep 56"
+  ],
+  "en_shorts_title": "How a Smaller Shark Defeated the 60-Ton Megalodon?! #Megalodon",
+  "hook_paragraph": "Cá Mập Megalodon dài tới 18m nặng 60 tấn với hàm răng 18cm cắn nát cá voi — nhưng hai nghiên cứu đột phá năm 2022 và 2023 vừa chứng minh thủ phạm góp phần tiễn sát thủ tiền sử này vào tuyệt chủng lại chính là tổ tiên... Cá Mập Trắng nhỏ bé hơn nhiều lần!",
+  "bullets": [
+   "Thông số kỷ lục: dài 15-18m, nặng 50-60 tấn, 276 chiếc răng cưa dài 18cm",
+   "Nghiên cứu PNAS (2023): Megalodon máu ấm hơn nước biển 7°C nên ngốn calo khổng lồ",
+   "Đồng vị kẽm (2022): cạnh tranh trực tiếp cùng nguồn mồi với tổ tiên Cá Mập Trắng",
+   "Giải mã khoa học vì sao Megalodon không thể trốn sống dưới đáy rãnh sâu Mariana"
+  ],
+  "question": "Bạn nghĩ sao: nếu Megalodon đối đầu Cá Voi Sát Thủ hoặc Mosasaurus thì ai thắng? Và bạn đoán bóng đen Tập 56 có vảy làm từ chất giống móng tay sống ở Cúc Phương Việt Nam là loài nào?",
+  "next_teaser": "Tập 56: Phóng sự 24h về loài thú có bộ giáp vảy bị đồn là 'thần dược' giá chục triệu... nhưng sự thật chỉ là keratin như móng tay người!",
+  "tags": [
+   "megalodon",
+   "cá mập megalodon",
+   "ca map megalodon",
+   "cá mập tiền sử",
+   "tuyệt chủng megalodon",
+   "động vật tiền sử",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "khoa học động vật",
+   "tập 55"
+  ],
+  "shorts_title": "Sát thủ 60 tấn bị đánh bại bởi... một con cá mập nhỏ hơn?! 🦈🔬 #độngvật #megalodon",
+  "shorts_desc": "Phân tích hóa thạch 2022-2023 tiết lộ: Cá Mập Megalodon 60 tấn thân nhiệt máu ấm quá tốn năng lượng nên đã thua cuộc đua nguồn mồi trước tổ tiên Cá Mập Trắng nhỏ gọn hơn!",
+  "shorts_tags": [
+   "megalodon",
+   "cá mập megalodon",
+   "cá mập trắng",
+   "động vật tiền sử",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

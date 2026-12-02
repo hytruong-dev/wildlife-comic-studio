@@ -1,0 +1,438 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "BẮT GẶP ĐẶC VỤ GIÁP VẢY",
+   "hook": "LOÀI THÚ BỊ BUÔN LẬU SỐ 1 HÀNH TINH",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [
+      {
+       "at": "24 giờ",
+       "side": "L",
+       "y": 320,
+       "value": "LIVE 00:00",
+       "label": "bản tin đêm Cúc Phương",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhìn qua màn",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Xin trân trọng",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu nhìn lướt",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trên thế giới",
+     "image": "assets/long/L05.png",
+     "stickers": [
+      {
+       "at": "20%",
+       "side": "R",
+       "y": 330,
+       "value": "GIÁP 20%",
+       "label": "8 loài tê tê thế giới",
+       "target": [
+        0.62,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Anh phóng viên",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bé con tinh",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng xót xa",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "TIN KHẨN 0 GIỜ"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "THỰC ĐƠN 70 TRIỆU CÔN TRÙNG",
+   "hook": "KHÔNG RĂNG NHƯNG NUỐT 200.000 KIẾN/ĐÊM",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi khoang tổ",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy nhìn chiếc",
+     "image": "assets/long/L11.png",
+     "stickers": [
+      {
+       "at": "40cm",
+       "side": "L",
+       "y": 330,
+       "value": "LƯỠI 40CM",
+       "label": "dài hơn cả thân mình",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã! Cả",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bọc đầy chất",
+     "image": "assets/long/L13.png",
+     "stickers": [
+      {
+       "at": "70 triệu",
+       "side": "R",
+       "y": 340,
+       "value": "70 TRIỆU",
+       "label": "kiến mối ăn mỗi năm",
+       "target": [
+        0.65,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "mối trong một",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa anh phóng",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi cực",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Còn nếu vài",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và bí mật",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "TIN ĐÊM 02 GIỜ"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "QUẢ BÓNG GIÁP THÉP & BOM MÙI",
+   "hook": "CHIẾN GIÁP CẠO MỎNG ĐẾN SƯ TỬ PHẢI BÓ TAY",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không chạy trốn",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tin nổi không",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết đâu",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi gặp nguy",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài lớp áo",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí nhờ",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ấy thế mà",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CẢNH BÁO 06 GIỜ"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "VẢY TRIỆU ĐÔ CHỈ LÀ... MÓNG TAY!",
+   "hook": "SỰ THẬT KHOA HỌC ĐÁNH SẬP TIN ĐỒN",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trên thị trường",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cô trợ lý",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Có ngay rồi",
+     "image": "assets/long/L29.png",
+     "stickers": [
+      {
+       "at": "KERATIN",
+       "side": "L",
+       "y": 330,
+       "value": "100% SỪNG",
+       "label": "y hệt móng tay người",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Quý vị không",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu so với",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa kể việc",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Việt Nam cùng",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "PHÓNG SỰ 12 GIỜ"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "TRUNG TÂM CỨU HỘ CÚC PHƯƠNG",
+   "hook": "LÚC MỚI SINH VẢY MỀM NHƯ CAO SU",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi vừa mới",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhìn lên phần",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Này phóng viên",
+     "image": "assets/long/L37.png",
+     "stickers": [
+      {
+       "at": "một bé con",
+       "side": "R",
+       "y": 330,
+       "value": "1 CON/NĂM",
+       "label": "sinh sản cực kỳ chậm",
+       "target": [
+        0.65,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chính vì tốc",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thật đáng tự",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chính ánh đèn",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "khỏe mạnh khi",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "GÓC ẤM ÁP 18 GIỜ"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "KẾT THÚC 24H & BÓNG ĐEN ĐẠI DƯƠNG TẬP 57",
+   "hook": "HUNG THẦN ĐẠI DƯƠNG PHẢI CHẠY TRỐN",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chuyện của loài",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu gặp bài",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHOAN ĐÃ! Cáp",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Farallon và bờ",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng cú",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "trắng khổng lồ",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BÌNH MINH 24 GIỜ"
+  }
+ }
+}

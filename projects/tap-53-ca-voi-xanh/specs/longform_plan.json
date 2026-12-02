@@ -1,0 +1,600 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "KHÁM SINH VẬT LỚN NHẤT LỊCH SỬ",
+   "hook": "CHIẾC LƯỠI NẶNG BẰNG CẢ CON VOI",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Xin trân trọng",
+     "image": "assets/long/L02.png",
+     "stickers": [
+      {
+       "at": "30m",
+       "side": "L",
+       "y": 320,
+       "value": "30M - 150T",
+       "label": "lớn hơn mọi khủng long",
+       "target": [
+        0.38,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong y bạ",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chỉ riêng chiếc",
+     "image": "assets/long/L04.png",
+     "stickers": [
+      {
+       "at": "2,5 tấn",
+       "side": "R",
+       "y": 350,
+       "value": "2,5 TẤN",
+       "label": "lưỡi nặng bằng con voi",
+       "target": [
+        0.65,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Báo cáo bác",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đúng đấy cô",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi mở rộng",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi gắn cảm",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngay cả tuổi",
+     "image": "assets/long/L09.png",
+     "stickers": [
+      {
+       "at": "90 tuổi",
+       "side": "L",
+       "y": 330,
+       "value": "90 TUỔI",
+       "label": "tuổi thọ gần 1 thế kỷ",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ BỆNH ÁN"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "KIỂM TRA TIM VÀ LỜI ĐỒN ĐỘNG MẠCH",
+   "hook": "BÓC PHỐT TRUYỀN THUYẾT TIM TO BẰNG Ô TÔ",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi bệnh nhân",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhịp tim của",
+     "image": "assets/long/L12.png",
+     "stickers": [
+      {
+       "at": "2 nhịp/phút",
+       "side": "R",
+       "y": 330,
+       "value": "2 NHỊP/P",
+       "label": "tiết kiệm khi lặn sâu",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Đừng hoảng loạn",
+     "image": "assets/long/L13.png",
+     "stickers": [
+      {
+       "at": "37 nhịp/phút",
+       "side": "L",
+       "y": 350,
+       "value": "37 NHỊP/P",
+       "label": "nhịp tim lúc trồi thở",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Bác sĩ ơi",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vào năm 2014",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "180kg",
+     "image": "assets/long/L16.png",
+     "stickers": [
+      {
+       "at": "180kg",
+       "side": "L",
+       "y": 320,
+       "value": "TIM 180KG",
+       "label": "cỡ chiếc xe golf",
+       "target": [
+        0.35,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "23cm",
+     "image": "assets/long/L17.png",
+     "stickers": [
+      {
+       "at": "23cm",
+       "side": "R",
+       "y": 360,
+       "value": "RỘNG 23CM",
+       "label": "bằng chiếc đĩa ăn cơm",
+       "target": [
+        0.65,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ],
+   "badge": "ĐO ĐIỆN TÂM ĐỒ"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "THỰC ĐƠN 4 TẤN NHUYỄN THỂ MỖI NGÀY",
+   "hook": "TẤM LỌC SỪNG THAY CHO HÀM RĂNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "tưởng đâu mỗi",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "bệnh nhân nặng",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi cú há",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "4 tấn nhuyễn",
+     "image": "assets/long/L22.png",
+     "stickers": [
+      {
+       "at": "4 tấn",
+       "side": "L",
+       "y": 330,
+       "value": "4 TẤN/NGÀY",
+       "label": "40 triệu con tép biển",
+       "target": [
+        0.35,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nghe thì giống",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa bác sĩ ơi",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi khám nghiệm",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "hẹp bất ngờ",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thiết kế cổ",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "NỘI SOI DẠ DÀY"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "MÁY PHÁT SÓNG ÂM 188 DECIBEL",
+   "hook": "CÁ VOI CON BÚ 380 LÍT SỮA MỖI NGÀY",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tiếng gọi bầy",
+     "image": "assets/long/L28.png",
+     "stickers": [
+      {
+       "at": "188 dB",
+       "side": "R",
+       "y": 330,
+       "value": "188 DB",
+       "label": "hơn máy bay phản lực",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ sóng âm",
+     "image": "assets/long/L29.png",
+     "stickers": [
+      {
+       "at": "800km",
+       "side": "L",
+       "y": 330,
+       "value": "XA 800KM",
+       "label": "trò chuyện xuyên biển",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí ở",
+     "image": "assets/long/L30.png",
+     "stickers": [
+      {
+       "at": "380 lít",
+       "side": "R",
+       "y": 340,
+       "value": "380 LÍT",
+       "label": "tăng 90kg mỗi ngày",
+       "target": [
+        0.68,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tại sao sữa",
+     "image": "assets/long/L31.png",
+     "stickers": [
+      {
+       "at": "50%",
+       "side": "L",
+       "y": 340,
+       "value": "50% BÉO",
+       "label": "sữa đặc như phô mai",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Điều này giúp",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Này bác sĩ ơi",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cụ già hỏi",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cột hơi trắng",
+     "image": "assets/long/L35.png",
+     "stickers": [
+      {
+       "at": "9m",
+       "side": "R",
+       "y": 320,
+       "value": "CAO 9M",
+       "label": "hơi ngưng tụ nóng ẩm",
+       "target": [
+        0.65,
+        0.4
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "chỉ là hơi",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đôi phổi khổng",
+     "image": "assets/long/L36.png",
+     "stickers": [
+      {
+       "at": "90%",
+       "side": "L",
+       "y": 350,
+       "value": "90% KHÍ",
+       "label": "đổi khí gấp 5 lần",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ],
+   "badge": "ĐO THÍNH LỰC"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "CUỘC CHẠM TRÁN VỚI 75 CÁ VOI SÁT THỦ",
+   "hook": "VÌ SAO KHÔNG THỂ LẶN SÂU MÃI MÃI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "từ Tập 35",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cá voi xanh",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "phải trồi lên",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tuy nhiên, trong",
+     "image": "assets/long/L39.png",
+     "stickers": [
+      {
+       "at": "75 con",
+       "side": "R",
+       "y": 340,
+       "value": "75 SÁT THỦ",
+       "label": "vây kín suốt 3 giờ",
+       "target": [
+        0.65,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thêm một bí",
+     "image": "assets/long/L40.png",
+     "stickers": [
+      {
+       "at": "50km/h",
+       "side": "L",
+       "y": 330,
+       "value": "50 KM/H",
+       "label": "bứt tốc đại dương",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "gộp lại, Gã",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và điều đáng",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt nửa năm",
+     "image": "assets/long/L42.png",
+     "stickers": [
+      {
+       "at": "30cm",
+       "side": "R",
+       "y": 350,
+       "value": "MỠ 30CM",
+       "label": "bơm 400 lít sữa/ngày",
+       "target": [
+        0.55,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi bản",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BỆNH ÁN NGUY HIỂM"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "BÀI HỌC BẢO VỆ ĐẠI DƯƠNG & TẬP 54",
+   "hook": "BÓNG ĐEN BÍ ẨN NƯỚC DÃI ĐỘC TẬP 54",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "tấn tép nhỏ",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "tiếng ồn tàu",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong ba phát",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã! Vừa",
+     "image": "assets/long/L47.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng bằng chứng",
+     "image": "assets/long/L48.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "ĐỘC thực thụ",
+     "image": "assets/long/L48.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy ghi tên",
+     "image": "assets/long/L49.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "KẾT LUẬN Y KHOA"
+  }
+ }
+}

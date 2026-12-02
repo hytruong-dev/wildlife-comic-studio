@@ -1,0 +1,395 @@
+{
+ "episode": "tap-53-ca-voi-xanh",
+ "title_lines": [
+  "TIM NẶNG 180KG",
+  "ĐẬP CHỈ 2 NHỊP/PHÚT?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 40.92,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-53-ca-voi-xanh_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  7.01,
+  12.15,
+  15.71,
+  19.49,
+  20.81,
+  23.49,
+  27.03,
+  31.03,
+  32.99,
+  34.77,
+  37.99
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 6.9,
+     "side": "L",
+     "y": 580,
+     "value": "TIM 180KG",
+     "label": "lớn nhất Trái Đất",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.68,
+     "text": "Tin nổi không:"
+    },
+    {
+     "t": 1.7,
+     "text": "sinh vật lớn"
+    },
+    {
+     "t": 2.2,
+     "text": "nhất lịch sử"
+    },
+    {
+     "t": 2.7,
+     "text": "Trái Đất dài"
+    },
+    {
+     "t": 3.34,
+     "text": "30m nặng 150 tấn"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 5.11,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 5.36,
+     "text": "lại sở hữu"
+    },
+    {
+     "t": 5.88,
+     "text": "một trái tim"
+    },
+    {
+     "t": 6.4,
+     "text": "nặng tới 180kg"
+    },
+    {
+     "t": 7.733,
+     "text": "— nhưng có"
+    },
+    {
+     "t": 8.9,
+     "text": "lúc chỉ đập"
+    },
+    {
+     "t": 9.32,
+     "text": "2 nhịp/phút!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 10.35,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 17.2,
+     "side": "R",
+     "y": 600,
+     "value": "2 NHỊP/P",
+     "label": "lặn sâu tiết kiệm oxy",
+     "target": [
+      0.52,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 10.6,
+     "text": "Bệnh nhân khổng"
+    },
+    {
+     "t": 11.24,
+     "text": "lồ này chính"
+    },
+    {
+     "t": 11.88,
+     "text": "là Cá Voi"
+    },
+    {
+     "t": 12.38,
+     "text": "Xanh! Khi lặn sâu"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 13.81,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S02b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 13.88,
+     "text": "săn mồi dưới"
+    },
+    {
+     "t": 14.46,
+     "text": "đáy biển tối,"
+    },
+    {
+     "t": 15.46,
+     "text": "nhịp tim của"
+    },
+    {
+     "t": 15.88,
+     "text": "nó tự động"
+    },
+    {
+     "t": 16.4,
+     "text": "tụt xuống chỉ"
+    },
+    {
+     "t": 17.04,
+     "text": "còn 2 nhịp/phút"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 17.69,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 17.94,
+     "text": "để tiết kiệm oxy,"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 19.01,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 19.16,
+     "text": "cứ 30 giây"
+    },
+    {
+     "t": 19.84,
+     "text": "mới đập một"
+    },
+    {
+     "t": 20.3,
+     "text": "tiếng thình thịch!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 21.69,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 21.94,
+     "text": "Thú vị hơn"
+    },
+    {
+     "t": 22.4,
+     "text": "nữa, nhiều người"
+    },
+    {
+     "t": 23.64,
+     "text": "hay đồn tim"
+    },
+    {
+     "t": 24.24,
+     "text": "cá voi to"
+    },
+    {
+     "t": 24.84,
+     "text": "bằng ô"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 25.13,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 25.2,
+     "text": "tô và người"
+    },
+    {
+     "t": 25.98,
+     "text": "bơi lọt động"
+    },
+    {
+     "t": 26.52,
+     "text": "mạch — nhưng"
+    },
+    {
+     "t": 27.22,
+     "text": "khám nghiệm thực"
+    },
+    {
+     "t": 27.78,
+     "text": "tế chỉ to"
+    },
+    {
+     "t": 28.52,
+     "text": "bằng chiếc xe"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 29.23,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 30.76,
+     "side": "L",
+     "y": 620,
+     "value": "RỘNG 23CM",
+     "label": "bằng đĩa ăn cơm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 29.26,
+     "text": "golf, còn động"
+    },
+    {
+     "t": 30.34,
+     "text": "mạch rộng 23cm"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 31.19,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 31.44,
+     "text": "chỉ vừa chiếc"
+    },
+    {
+     "t": 32.17,
+     "text": "đĩa ăn cơm!"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start_s": 32.97,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 33.22,
+     "text": "Và gã khổng"
+    },
+    {
+     "t": 33.82,
+     "text": "lồ 150 tấn"
+    },
+    {
+     "t": 34.86,
+     "text": "này không hề"
+    },
+    {
+     "t": 35.54,
+     "text": "có răng,"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start_s": 36.19,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": [
+    {
+     "t": 37.88,
+     "side": "R",
+     "y": 620,
+     "value": "4 TẤN TÉP",
+     "label": "ăn qua tấm lược sừng",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 36.44,
+     "text": "sống hoàn toàn"
+    },
+    {
+     "t": 37.24,
+     "text": "bằng cách lọc"
+    },
+    {
+     "t": 37.88,
+     "text": "4 tấn tép"
+    },
+    {
+     "t": 38.44,
+     "text": "biển tí hon"
+    },
+    {
+     "t": 39.06,
+     "text": "mỗi ngày qua"
+    },
+    {
+     "t": 39.64,
+     "text": "tấm lược sừng"
+    },
+    {
+     "t": 40.28,
+     "text": "khổng lồ!"
+    }
+   ]
+  }
+ ]
+}

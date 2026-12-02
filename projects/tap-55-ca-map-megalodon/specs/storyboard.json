@@ -1,0 +1,595 @@
+{
+ "_doc": "Storyboard cho Tập 55: Cá Mập Megalodon — Bá Chủ Hóa Thạch (F5 Phòng Thí Nghiệm 5 Cấp Độ). Phong cách: Prehistoric Fossil Forensics.",
+ "visual_style": "tỉ lệ {AR}; phong cách Pháp Y Hóa Thạch Cổ Sinh Học & Phòng Thí Nghiệm Đen-Tím Neon (Prehistoric Fossil Forensics & Bio-Lab Spectrometer): nét vẽ kỹ thuật sắc bén kết hợp mô hình khung xương sụn 3D phát quang, biểu đồ phổ đồng vị kẽm và nhiệt ảnh hồng ngoại đại dương cổ đại; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Pháp Y Hóa Thí Nghiệm Cổ Sinh Học Đen-Tím Neon (Prehistoric Fossil Forensics)",
+ "characters": {
+  "HERO": "chú cá mập Megalodon cổ đại hoạt hình khổng lồ màu xám xanh sẫm, đeo kính bảo hộ phòng thí nghiệm màu tím neon trên trán và tấm thẻ mẫu vật hóa thạch mã vạch cài bên mang",
+  "HERO_S": "chú cá mập Megalodon hoạt hình đeo kính bảo hộ tím neon",
+  "NO_HERO": "KHÔNG có chú cá mập Megalodon đeo kính bảo hộ trong cảnh này",
+  "ASSISTANT": "cô trợ lý phòng pháp y cổ sinh vật học mặc áo blouse cầm chiếc răng hóa thạch lớn",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội nón thí nghiệm tròn mắt hỏi ngạc nhiên",
+  "ELDER": "cụ già thủy thủ râu trắng đeo kính tròn cầm máy tính bảng đọc tin đồn biển sâu"
+ },
+ "side_characters": [
+  "ASSISTANT",
+  "NAIVE",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "SÁT THỦ 60 TẤN",
+  "THUA CÁ MẬP NHỎ HƠN?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Phòng thí nghiệm pháp y cổ sinh vật học tối tân màu tím-neon: nhà khoa học hoạt hình đặt một chiếc RĂNG HÓA THẠCH màu đen bóng khổng lồ to bằng cả bàn tay người lên kính hiển vi phát sáng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "chiếc răng hóa",
+   "layout": "So sánh kích thước cận cảnh: chiếc răng hóa thạch màu đen bóng đặt gọn trên lòng bàn tay mở rộng phát sáng tím neon làm người xem kinh ngạc. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đây là chứng",
+   "layout": "Bản đồ kỷ nguyên 20 triệu năm trải rộng ở GIỮA có {HERO} dài 18m bơi tuần tra đỉnh chuỗi thức ăn đại dương cổ đại.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hồ sơ tái",
+   "layout": "Màn hình tái dựng 3D phát quang trên lưới xanh tím hiển thị dáng vóc khổng lồ dài 15-18m của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "nặng từ",
+   "layout": "Cân thăng bằng phòng thí nghiệm: BÊN TRÁI {HERO} 50-60 tấn đặt cân thăng bằng ngang ngửa với đúng 10 chú voi châu Phi đứng xếp hàng ở BÊN PHẢI.",
+   "stickers": [
+    {
+     "at": "50-60 tấn",
+     "side": "L",
+     "y": 320,
+     "value": "50-60 TẤN",
+     "label": "bằng 10 con voi",
+     "target": [
+      0.35,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "276 chiếc răng",
+   "layout": "Cận cảnh hàm răng 3D phát quang của {HERO}: 276 chiếc răng cưa 18cm gắn máy đo lực ép bật lên con số kỷ lục 180.000 N đủ cắn đôi cá voi cổ đại.",
+   "stickers": [
+    {
+     "at": "180.000 N",
+     "side": "R",
+     "y": 340,
+     "value": "180.000 N",
+     "label": "cắn đứt đôi cá voi",
+     "target": [
+      0.62,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thưa giáo sư",
+   "layout": "BÊN TRÁI là {ASSISTANT} giơ ống nghiệm rỗng hỏi ngơ ngác; BÊN PHẢI là khung ảnh biển cổ đại trống không sau mốc thời gian 3,6 triệu năm. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "3,6 triệu năm",
+     "side": "R",
+     "y": 330,
+     "value": "3,6 TRIỆU",
+     "label": "biến mất bí ẩn",
+     "target": [
+      0.68,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Câu hỏi triệu",
+   "layout": "Trong phòng thí nghiệm neon tím: giáo sư bật máy phân tích đồng vị hiện 5 cấp độ thí nghiệm phát sáng để truy tìm hung thủ ẩn mặt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hơn thế nữa",
+   "layout": "Bản đồ cổ sinh thế giới đánh dấu các điểm phát hiện răng {HERO} từ châu Mỹ sang châu Âu tới châu Á đầy rẫy ký hiệu định vị tím neon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Trên bàn cân so sánh cấp độ 1: TRÁI là chiếc răng cá mập trắng hiện đại 6cm đặt cạnh chiếc răng hóa thạch đen bóng 18cm khổng lồ bên PHẢI. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "18cm",
+     "side": "R",
+     "y": 330,
+     "value": "DÀI 18CM",
+     "label": "gấp 3 cá mập trắng",
+     "target": [
+      0.65,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Dài gấp 3",
+   "layout": "Bộ khung hàm sụn khổng lồ dựng đứng ở GIỮA khung: hai người đàn ông hoạt hình đội mũ bảo hộ đứng thẳng cạnh nhau bên trong vòng hàm mà đầu vẫn chưa chạm răng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhưng tại sao",
+   "layout": "Sơ đồ cắt lớp giải phẫu: bộ xương SỤN mềm của {HERO} tan biến trong cát biển thời gian, chỉ còn lại những chiếc răng men cứng màu đen hóa thạch còn nguyên vẹn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thú vị hơn",
+   "layout": "Cơ chế dây chuyền băng đạn tự động 5 hàng răng dự bị bên trong hàm {HERO}: một chiếc răng gãy rơi ra thì răng mới phía sau lập tức trượt lên thế chỗ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "40.000 chiếc",
+   "layout": "Núi hóa thạch khổng lồ chất cao tới 40.000 chiếc răng đen bóng tượng trưng cho cả cuộc đời săn mồi không ngừng nghỉ của {HERO}.",
+   "stickers": [
+    {
+     "at": "40.000 chiếc răng",
+     "side": "L",
+     "y": 330,
+     "value": "40K RĂNG",
+     "label": "thay mới suốt cuộc đời",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và tốc độ",
+   "layout": "Bữa tiệc năng lượng: trước mặt {HERO} 60 tấn chất đống thịt cá voi nặng 0,5 tấn cùng đồng hồ calo phát sáng mức 100.000 mỗi ngày.",
+   "stickers": [
+    {
+     "at": "100.000",
+     "side": "L",
+     "y": 350,
+     "value": "100K CALO",
+     "label": "nửa tấn thịt mỗi ngày",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí các",
+   "layout": "Bản đồ cổ sinh Nam Mỹ với các mẫu xương cá voi in hằn vết răng cưa sâu hoắm của {HERO} đánh dấu vùng đuôi và lồng ngực con mồi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chưa hết đâu",
+   "layout": "Nhà cổ sinh học hoạt hình cầm thước cặp đo chiều rộng chân răng cửa hàm rồi phóng chiếu thành đường nét chiều dài toàn thân {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Máy đo nhiệt độ đồng vị năm 2023 chiếu tia laser tím vào chiếc răng hóa thạch đặt trên bệ thí nghiệm cấp độ 2, làm màn hình phổ kế sáng rực. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "năm 2023",
+     "side": "L",
+     "y": 330,
+     "value": "NĂM 2023",
+     "label": "đo đồng vị men răng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhưng khi dùng",
+   "layout": "Chia đôi so sánh: TRÁI cuốn sách cũ vẽ cá mập máu lạnh xanh băng; PHẢI kết quả quét tia hồng ngoại rực đỏ cam từ tạp chí khoa học. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nó duy trì",
+   "layout": "Ảnh nhiệt hồng ngoại cực đẹp của {HERO}: phần lõi thân thể phát sáng màu đỏ cam rực rỡ ấm hơn nước biển xung quanh tới 7°C khi bơi 5km/h.",
+   "stickers": [
+    {
+     "at": "7°C",
+     "side": "R",
+     "y": 330,
+     "value": "ẤM +7°C",
+     "label": "sinh vật máu ấm vùng",
+     "target": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ủa giáo sư ơi",
+   "layout": "BÊN TRÁI là {NAIVE} giơ hai tay thắc mắc trước biểu tượng ngọn lửa ấm áp bên trong hình bóng cá mập ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Câu trả lời",
+   "layout": "Cảnh bi hài: {HERO} ngồi run rẩy nhìn hóa đơn tiền điện dài ngoằng và chiếc lò sưởi khổng lồ gắn trên lưng giữa biển lạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi Trái Đất",
+   "layout": "Bản đồ Trái Đất phủ băng trắng xóa: đàn cá voi cổ đại bơi di cư tản về hai cực làm {HERO} ở vùng giữa đói meo nhìn đĩa trống không.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thêm vào đó",
+   "layout": "Chú cá mập Megalodon con mới chào đời đã dài tới 2m đứng sánh vai đo chiều cao ngang một người đàn ông trưởng thành trong phòng lab. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2m",
+     "side": "R",
+     "y": 330,
+     "value": "CON NON 2M",
+     "label": "bằng cả người lớn",
+     "target": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Các nhà khoa học",
+   "layout": "Vịnh biển nông ấm áp hóa thành bãi cát khô ráo khi mực nước biển tụt xuống, khiến nhà trẻ đại dương của cá thể con non bốc hơi mất dấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thế hệ con non",
+   "layout": "Gọng kìm kép khổng lồ màu tím-đỏ siết chặt biểu tượng chuỗi thức ăn: một bên mất nhà trẻ con non, một bên mất nguồn cá voi trưởng thành.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mỗi cú hạ",
+   "layout": "Nhiệt kế đại dương trượt mạnh xuống vạch xanh lạnh băng làm hệ thống sinh sản ven bờ của {HERO} rung chuyển tắt đèn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Cấp độ 3 năm 2022: trên màn hình phổ khối tím neon, chuyên gia cho chạy phân tích đồng vị KẼM bên trong men răng hóa thạch để lộ dấu vết nghi phạm mới. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "năm 2022",
+     "side": "L",
+     "y": 330,
+     "value": "KẼM 2022",
+     "label": "soi bậc dinh dưỡng",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhưng khi nhóm",
+   "layout": "Biểu đồ phổ đồng vị kẽm phát sáng chớp đỏ trên kính hiển vi, nối hai đường dữ liệu trùng khớp nhau làm chuyên gia giật nảy mình. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hóa ra kẻ",
+   "layout": "Ánh đèn pha sân khấu chiếu thẳng vào tổ tiên Cá Mập Trắng nhỏ gọn nở nụ cười tinh quái giữa vòng kính lúp pháp y. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Dù chỉ nhỏ",
+   "layout": "Đối chiếu cân nặng: BÊN TRÁI {HERO} 60 tấn giật mình trố mắt nhìn BÊN PHẢI là tổ tiên Cá Mập Trắng nhỏ bé nặng 2 tấn đang giành cùng một chú hải cẩu.",
+   "stickers": [
+    {
+     "at": "2 tấn",
+     "side": "R",
+     "y": 340,
+     "value": "2T VS 60T",
+     "label": "tranh cùng nguồn mồi",
+     "target": [
+      0.68,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thử tưởng tượng",
+   "layout": "Bàn tiệc biển ngày càng cạn đĩa: đàn cá mập trắng nhỏ nhẹ nhanh nhẹn ăn sạch phần cá trên bàn trước mũi gã khổng lồ {HERO} chậm chạp đói bụng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Không cần cắn",
+   "layout": "Đàn cá mập trắng lanh lợi lạng lách ăn hết con mồi quanh rạn biển, bỏ lại {HERO} mồ hôi nhễ nhại ôm bụng đói meo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ngoài ra, kết",
+   "layout": "So sánh giải phẫu thân hình mới: TRÁI là dáng mập tròn kiểu phim cũ, PHẢI là dáng thon dài thủy động lực học chuẩn xác theo cột sống hóa thạch của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thậm chí các",
+   "layout": "Ẩn dụ hài hước: {HERO} giống chiếc xe tăng cổ đại cồng kềnh cạn bình xăng giữa lúc bầy cá mập trắng phóng xe máy gọn nhẹ vượt mặt hớt sạch cá.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "BÊN TRÁI là {ELDER} cầm máy tính bảng đọc tin đồn trên mạng; BÊN PHẢI là bóng đen cá mập bơi trong bức ảnh giả dưới rãnh biển sâu Mariana. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cụ ơi, kết",
+   "layout": "Thí nghiệm cấp độ 4 bóc phốt: {HERO} máu ấm 60 tấn đặt dưới đáy vực tối đen lạnh buốt không có cá voi béo lập tức hóa khối băng lạnh run cầm cập.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hơn nữa, nếu",
+   "layout": "Bãi biển trống trơn suốt 3 triệu năm: hàng ngàn chiếc răng hóa thạch đen sẫm nằm trong đá cổ, hoàn toàn không có chiếc răng trắng mới nào dạt vào bờ cát. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thực tế là",
+   "layout": "Màn đụng độ lịch sử thời cổ đại: TRÁI là {HERO} đối mặt PHẢI là kỳ phùng địch thủ cá nhà táng cổ đại Livyatan có hàm răng dài tới 36cm.",
+   "stickers": [
+    {
+     "at": "36cm",
+     "side": "R",
+     "y": 340,
+     "value": "RĂNG 36CM",
+     "label": "địch thủ Livyatan",
+     "target": [
+      0.68,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cả hai siêu",
+   "layout": "Hai biểu tượng huyền thoại Megalodon và Livyatan cùng mờ dần hóa thành tấm bảng hóa thạch trong viện bảo tàng khi kỷ băng hà kéo tới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nếu đứng trên",
+   "layout": "Trên boong tàu biển nhìn xuống: chiếc vây lưng hình tam giác nhô lên khỏi sóng nước của {HERO} cao tới gần 2m — cao ngang ngửa một vận động viên bóng rổ đứng bên cạnh.",
+   "stickers": [
+    {
+     "at": "2m",
+     "side": "L",
+     "y": 330,
+     "value": "VÂY ~2M",
+     "label": "cao ngang người lớn",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thậm chí giới",
+   "layout": "Chiếc răng hóa thạch {HERO} nằm dưới đáy đại dương phủ đầy san hô cổ đại được đèn quét laser lập bản đồ di cư xuyên lục địa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Cấp độ tối thượng: cán cân tiến hóa đặt {HERO} 60 tấn bên cạnh chú Cá Mập Trắng nhỏ gọn nhanh nhẹn, chứng minh linh hoạt tiết kiệm năng lượng mới là chìa khóa sống sót.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Theo bạn",
+   "layout": "Đấu trường giả tưởng đối đầu giữa Cá Voi Sát Thủ đen trắng sắc sảo và {HERO} giữa đại dương cùng dấu hỏi bình luận lơ lửng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khoan đã! Chuông",
+   "layout": "Cảnh teaser Tập 56 cực kỳ bí ẩn: giữa rừng Cúc Phương Việt Nam ban đêm dưới ánh đèn pin hiện ra BÓNG ĐEN nhỏ nhắn bọc vảy xếp lớp lấp lánh giống áo giáp rồng kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Sinh vật nhỏ",
+   "layout": "Cảnh teaser Tập 56: bên cạnh bộ vảy keratin giống hệt MÓNG TAY người đặt kính lúp soi, BÓNG ĐEN bí ẩn thè chiếc lưỡi siêu dài 40cm có gốc cắm xuống tận xương chậu hút 70 triệu con côn trùng kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} dài 18m nặng 60 tấn lao giữa đại dương cổ đại đầy uy phong trên lưới xanh tím.",
+   "stickers": [
+    {
+     "at": "18m",
+     "side": "L",
+     "y": 580,
+     "value": "18M - 60T",
+     "label": "sát thủ đại dương",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "nhưng lại bị",
+   "layout": "{HERO} trố mắt nhìn chú Cá Mập Trắng nhỏ gọn giơ bảng thắng cuộc trước mặt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Kẻ khổng lồ",
+   "layout": "{HERO} há miệng khoe hàng 276 chiếc răng cưa khổng lồ dài 18cm trắng sáng sắc bén.",
+   "stickers": [
+    {
+     "at": "18cm",
+     "side": "R",
+     "y": 600,
+     "value": "276 RĂNG",
+     "label": "mỗi chiếc dài 18cm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Nhưng tại sao",
+   "layout": "Kính lúp phòng pháp y soi mốc thời gian 3,6 triệu năm trước dưới đáy biển tối kèm dấu hỏi chấm tím neon. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "cắn nát cá voi",
+   "layout": "Bóng dáng {HERO} ngoạm hàm răng 18cm đầy uy lực rồi mờ dần vào dấu vết đá cổ đại màu tím neon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Hai phát hiện",
+   "layout": "Máy quét phổ kế từ năm 2022 và năm 2023 chớp đèn tím xác nhận dấu vết đồng vị trong men răng hóa thạch. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Hóa ra Megalodon",
+   "layout": "Máy quét hồng ngoại phủ ánh sáng đỏ rực cho thấy cơ thể {HERO} ấm hơn nước biển tới 7°C cần 100.000 calo mỗi ngày.",
+   "stickers": [
+    {
+     "at": "7°C",
+     "side": "L",
+     "y": 620,
+     "value": "ẤM +7°C",
+     "label": "tốn 100K calo mỗi ngày",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Khi đại dương",
+   "layout": "Đại dương lạnh dần đóng băng khiến cá voi di cư, đẩy {HERO} và tổ tiên Cá Mập Trắng tranh giành cùng nguồn mồi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Nhờ cơ thể",
+   "layout": "Tổ tiên Cá Mập Trắng đeo huy chương vàng vẫy vây chiến thắng cuộc đua sinh tồn trong khi {HERO} hóa thạch bước vào bảo tàng, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

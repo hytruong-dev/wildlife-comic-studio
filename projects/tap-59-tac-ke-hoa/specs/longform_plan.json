@@ -1,0 +1,444 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "MINH OAN CHO BỊ CÁO ĐỔI MÀU",
+   "hook": "KHÔNG HỀ ĐỔI MÀU ĐỂ NGỤY TRANG?!",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tội danh giả",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hôm nay ban",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thưa thẩm phán",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bé con bị",
+     "image": "assets/long/L05.png",
+     "stickers": [
+      {
+       "at": "năm 2015",
+       "side": "L",
+       "y": 320,
+       "value": "NĂM 2015",
+       "label": "bóc phốt giả thuyết cũ",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nó đổi màu",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa kể ngài",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hầu hết các",
+     "image": "assets/long/L07.png",
+     "stickers": [
+      {
+       "at": "68cm",
+       "side": "R",
+       "y": 330,
+       "value": "68CM MAX",
+       "label": "loài nhỏ chỉ 22mm",
+       "target": [
+        0.65,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "22mm đứng vừa",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "KHAI MẠC PHIÊN TÒA"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "NHẮN TIN & CHỈNH NHIỆT",
+   "hook": "KHÔNG DÙNG MỰC MÀ DÙNG TINH THỂ NANO",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trước đây ai",
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bí mật thực",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng chỉ cần",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngay tức khắc",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa tòa ơi",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sai luôn rồi",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "tia hồng ngoại",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế còn câu",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cũng vì sự",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí giới",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "NHÂN CHỨNG 2015"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "CÚ BẮN 1/100 GIÂY & KEO BỌT 400 LẦN",
+   "hook": "GIA TỐC KỶ LỤC & ĐẦU HÚT CHÂN KHÔNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhiều người tưởng",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chiếc lưỡi của",
+     "image": "assets/long/L20.png",
+     "stickers": [
+      {
+       "at": "chiều dài",
+       "side": "L",
+       "y": 330,
+       "value": "DÀI GẤP 2",
+       "label": "vượt cả chiều dài thân",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và tốc độ",
+     "image": "assets/long/L21.png",
+     "stickers": [
+      {
+       "at": "1/100 giây",
+       "side": "R",
+       "y": 330,
+       "value": "1/100 GIÂY",
+       "label": "nhanh hơn cả siêu xe",
+       "target": [
+        0.65,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Gia tốc ấy",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa dừng lại",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bởi vì phần",
+     "image": "assets/long/L24.png",
+     "stickers": [
+      {
+       "at": "400 lần",
+       "side": "L",
+       "y": 340,
+       "value": "DÍNH X400",
+       "label": "siêu keo + giác hút",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ siêu keo",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí vào",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi thu chiếc",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "VẬT CHỨNG TỐC ĐỘ"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "KINH NGẠC ĐÔI MẮT ĐA NHIỆM & BÀN TAY KÌM",
+   "hook": "NHÌN HAI HƯỚNG RỒI KHÓA MỤC TIÊU",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi cực",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đôi mắt hình",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong chế độ",
+     "image": "assets/long/L30.png",
+     "stickers": [
+      {
+       "at": "360°",
+       "side": "R",
+       "y": 320,
+       "value": "XOAY 360°",
+       "label": "nhìn 2 hướng cùng lúc",
+       "target": [
+        0.58,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng ngay",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Lúc đó nó",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và nhìn xuống",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cái dáng đi",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa dừng lại",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ QUAN SÁT"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "BÓC PHỐT ẢNH GHÉP & CHUYỆN NUÔI NHỐT",
+   "hook": "ĐỪNG ÉP TẮC KÈ LÊN VẢI CA-RÔ NỮA!",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cụ ơi, hàng",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bảng màu tự",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn nữa, việc",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thật kỳ diệu",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đặc biệt hơn",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một số loài",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "ĐỐI CHẤT LỜI ĐỒN"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "BẢN ÁN VÔ TỘI & BÓNG ĐEN TẬP 60 CUỐI MÙA",
+   "hook": "ĐẾ CHẾ NỮ QUYỀN ĐỒNG CỎ CHÂU PHI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "hình theo hình",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bạn ấn tượng",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHOAN ĐÃ! Chuông",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bóng đen bí",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "săn tới 60",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "TUYÊN ÁN MINH OAN"
+  }
+ }
+}

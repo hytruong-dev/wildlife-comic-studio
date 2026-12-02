@@ -1,0 +1,546 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "MỞ HỒ SƠ PHÁP Y ĐẠI DƯƠNG CỔ ĐẠI",
+   "hook": "CHIẾC RĂNG TO BẰNG CẢ BÀN TAY",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chiếc răng hóa",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đây là chứng",
+     "image": "assets/long/L03.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hồ sơ tái",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "nặng từ",
+     "image": "assets/long/L05.png",
+     "stickers": [
+      {
+       "at": "50-60 tấn",
+       "side": "L",
+       "y": 320,
+       "value": "50-60 TẤN",
+       "label": "bằng 10 con voi",
+       "target": [
+        0.35,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "276 chiếc răng",
+     "image": "assets/long/L06.png",
+     "stickers": [
+      {
+       "at": "180.000 N",
+       "side": "R",
+       "y": 340,
+       "value": "180.000 N",
+       "label": "cắn đứt đôi cá voi",
+       "target": [
+        0.62,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thưa giáo sư",
+     "image": "assets/long/L07.png",
+     "stickers": [
+      {
+       "at": "3,6 triệu năm",
+       "side": "R",
+       "y": 330,
+       "value": "3,6 TRIỆU",
+       "label": "biến mất bí ẩn",
+       "target": [
+        0.68,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi triệu",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa",
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "PHÁP Y HÓA THẠCH"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "GIẢI MÃ HÀM RĂNG 18CM",
+   "hook": "SO SÁNH RĂNG MEGALODON VS CÁ MẬP TRẮNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L10.png",
+     "stickers": [
+      {
+       "at": "18cm",
+       "side": "R",
+       "y": 330,
+       "value": "DÀI 18CM",
+       "label": "gấp 3 cá mập trắng",
+       "target": [
+        0.65,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "mập trắng trưởng",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dài gấp 3",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng tại sao",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thú vị hơn",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "40.000 chiếc",
+     "image": "assets/long/L14.png",
+     "stickers": [
+      {
+       "at": "40.000 chiếc răng",
+       "side": "L",
+       "y": 330,
+       "value": "40K RĂNG",
+       "label": "thay mới suốt cuộc đời",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và tốc độ",
+     "image": "assets/long/L15.png",
+     "stickers": [
+      {
+       "at": "100.000",
+       "side": "L",
+       "y": 350,
+       "value": "100K CALO",
+       "label": "nửa tấn thịt mỗi ngày",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí các",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết đâu",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "dép vậy! Tuy",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỬ THÁCH CẤP 1"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "BÍ MẬT CƠ THỂ ẤM HƠN NƯỚC BIỂN",
+   "hook": "ĐIỂM YẾU TỪ CHÍNH CỖ MÁY SƯỞI ẤM",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L18.png",
+     "stickers": [
+      {
+       "at": "năm 2023",
+       "side": "L",
+       "y": 330,
+       "value": "NĂM 2023",
+       "label": "đo đồng vị men răng",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng khi dùng",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nó duy trì",
+     "image": "assets/long/L20.png",
+     "stickers": [
+      {
+       "at": "7°C",
+       "side": "R",
+       "y": 330,
+       "value": "ẤM +7°C",
+       "label": "sinh vật máu ấm vùng",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Ủa giáo sư ơi",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu trả lời",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi Trái Đất",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thêm vào đó",
+     "image": "assets/long/L24.png",
+     "stickers": [
+      {
+       "at": "2m",
+       "side": "R",
+       "y": 330,
+       "value": "CON NON 2M",
+       "label": "bằng cả người lớn",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà khoa học",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi mực nước",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế hệ con non",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi cú hạ",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỬ THÁCH CẤP 2"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "ĐẤU TAY ĐÔI TỔ TIÊN CÁ MẬP TRẮNG",
+   "hook": "PHÁT HIỆN ĐỒNG VỊ KẼM NĂM 2022",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L28.png",
+     "stickers": [
+      {
+       "at": "năm 2022",
+       "side": "L",
+       "y": 330,
+       "value": "KẼM 2022",
+       "label": "soi bậc dinh dưỡng",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng khi nhóm",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hóa ra kẻ",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dù chỉ nhỏ",
+     "image": "assets/long/L31.png",
+     "stickers": [
+      {
+       "at": "2 tấn",
+       "side": "R",
+       "y": 340,
+       "value": "2T VS 60T",
+       "label": "tranh cùng nguồn mồi",
+       "target": [
+        0.68,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thử tưởng tượng",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không cần cắn",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài ra, kết",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "phóng đại như",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí các",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "quanh rạn san",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỬ THÁCH CẤP 3"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "SỰ THẬT RÃNH MARIANA & LIVYATAN",
+   "hook": "VÌ SAO KHÔNG THỂ TRỐN DƯỚI BIỂN SÂU",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cụ ơi, kết",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "hơn nước biển",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn nữa, nếu",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "năm qua rồi",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thực tế là",
+     "image": "assets/long/L39.png",
+     "stickers": [
+      {
+       "at": "36cm",
+       "side": "R",
+       "y": 340,
+       "value": "RĂNG 36CM",
+       "label": "địch thủ Livyatan",
+       "target": [
+        0.68,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Cả hai siêu",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu đứng trên",
+     "image": "assets/long/L41.png",
+     "stickers": [
+      {
+       "at": "2m",
+       "side": "L",
+       "y": 330,
+       "value": "VÂY ~2M",
+       "label": "cao ngang người lớn",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí giới",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỬ THÁCH CẤP 4"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "BÀI HỌC TUYỆT CHỦNG & BÓNG ĐEN TẬP 56",
+   "hook": "BÓNG ĐEN VẢY MÓNG TAY TẬP 56",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "tử! Khi biến",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Theo bạn",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã! Chuông",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "bộ giáp vảy",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sinh vật nhỏ",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CẤP ĐỘ TỐI THƯỢNG"
+  }
+ }
+}

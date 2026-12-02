@@ -1,0 +1,128 @@
+{
+ "title_lines": [
+  "TIM NẶNG 180KG",
+  "ĐẬP CHỈ 2 NHỊP/PHÚT?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "180kg",
+     "side": "L",
+     "y": 580,
+     "value": "TIM 180KG",
+     "label": "lớn nhất Trái Đất",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "lại sở hữu",
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Bệnh nhân khổng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "2 nhịp/phút",
+     "side": "R",
+     "y": 600,
+     "value": "2 NHỊP/P",
+     "label": "lặn sâu tiết kiệm oxy",
+     "target": [
+      0.52,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mồi dưới đáy",
+   "image": "assets/shorts/S02b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "để tiết kiệm",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "30 giây",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "Thú vị hơn",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "và người bơi",
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "còn động mạch",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "23cm",
+     "side": "L",
+     "y": 620,
+     "value": "RỘNG 23CM",
+     "label": "bằng đĩa ăn cơm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "chỉ vừa chiếc",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  },
+  {
+   "at": "Và gã khổng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  },
+  {
+   "at": "sống hoàn toàn",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": [
+    {
+     "at": "4 tấn",
+     "side": "R",
+     "y": 620,
+     "value": "4 TẤN TÉP",
+     "label": "ăn qua tấm lược sừng",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
+  }
+ ]
+}

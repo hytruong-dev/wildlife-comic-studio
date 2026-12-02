@@ -849,3 +849,51 @@
   2. Xử lý chia part VoiceStudio cho kịch bản dài: Với các scene dài có nhiều thẻ `@cast`, bắt buộc phải kẹp thẻ `@ mood` hợp lệ (`hao_hung`, `don_dap`, `tram_bi_an`, `nghiem_trang_gia`, `bi_hai`, `am_ap`) để chia nhỏ part $\le 1200$ ký tự sạch, tránh tình trạng dồn part vượt quá giới hạn tổng hợp giọng.
   3. Quản lý đồng bộ Whisper và audio part: Khi sửa hoặc chèn part vào kịch bản DSL, cần xóa sạch các file part wav cũ của scene đó trước khi chạy lại TTS để tránh lệch thứ tự ghép file wav; đồng thời xóa file align JSON trung gian để Whisper nhận diện lại đồng bộ.
   4. Chuẩn hóa thời lượng Shorts: Sử dụng mốc thời gian tuyệt đối `at_s` cho 11 beats trong `shorts_plan.json` khi tên loài có phát âm đặc thù (như Cò Mỏ Giày) để đảm bảo 100% beats $\le 7.0\text{s}$ (chuẩn TASTE-56) với tổng thời lượng 53.4s (chuẩn 45-55s).
+
+### Video: tap-52-ca-sau-nuoc-man - "Tập 52: Cá Sấu Nước Mặn — Cỗ Máy Hàm Sắt 3.700 PSI" (2026-11-28 07:32)
+- **Thời lượng:** 550.7s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, long 09:10, shorts 41.9s, blueprint theme
+
+### Video: tap-53-ca-voi-xanh - "Tập 53: Cá Voi Xanh — Trái Tim 180kg & Bí Ẩn Đại Dương" (2026-11-28 08:58)
+- **Thời lượng:** 528.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, medical theme
+
+### Video: tap-51-ran-ho-mang-chua - "Tập 51: Rắn Hổ Mang Chúa — Bố Già Rừng Rậm & Liều Nọc 500mg" (2026-11-28 11:18)
+- **Thời lượng:** 609.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, syndicate theme
+
+### Video: tap-54-rong-komodo - "Tập 54: Rồng Komodo — Vụ Án Trinh Sản & Hàm Răng Bọc Sắt" (2026-11-28 13:01)
+- **Thời lượng:** 559.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, detective theme
+
+### Video: tap-55-ca-map-megalodon - "Tập 55: Cá Mập Megalodon — Giải Mã Hóa Thạch 18cm" (2026-11-28 14:46)
+- **Thời lượng:** 537.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, biolab theme
+
+### Video: tap-56-te-te - "Tập 56: Tê Tê — Đặc Vụ Giáp Vảy 100% Keratin" (2026-11-28 16:29)
+- **Thời lượng:** 544.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, news24h theme
+
+### Video: tap-57-ca-map-trang - "Tập 57: Cá Mập Trắng — Đấu Trường Đại Dương & Cú Bỏ Chạy" (2026-11-28 18:41)
+- **Thời lượng:** 539.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, rpg theme
+
+### Video: tap-58-dai-bang-harpy - "Tập 58: Đại Bàng Harpy — Chiến Đấu Cơ Rừng Amazon" (2026-11-29 00:35)
+- **Thời lượng:** 540.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, blueprint theme
+
+### Video: tap-59-tac-ke-hoa - "Tập 59: Tắc Kè Hoa — Phiên Tòa Minh Oan & Tinh Thể Quang Tử" (2026-11-29 03:34)
+- **Thời lượng:** 537.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, detective theme
+
+### Video: tap-60-linh-cau-dom - "Tập 60: Linh Cẩu Đốm — Đế Chế Nữ Quyền & Lực Cắn 1.100 PSI" (2026-11-29 04:18)
+- **Thời lượng:** 534.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** QA PASS, syndicate theme
+
+### Video: mega-06-chuyen-tau-toc-hanh-bi-an - "10 Sinh Vật Nguy Hiểm Nhất Hành Tinh Bị Nhốt Chung Trên Chuyến Tàu Lúc Nửa Đêm?!" (2026-12-01 01:23)
+- **Thời lượng:** 3602.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** Mega 06 (Type A, 100% original, Ep 51-60), Art Deco Noir 1930s, detective theme, tham_tu_co_dien persona, 14 chapters, 506 long + 12 shorts images, QA PASS (long 60:02 -15.3 LUFS, shorts 00:54 -15.3 LUFS)
+
+### Video: mega-06-chuyen-tau-toc-hanh-bi-an - "Chuyen Tau Toc Hanh Bi An (Tap 51-60)" (2026-12-01 15:27)
+- **Thời lượng:** 3737.5s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** Type A 100% moi, Art Deco Noir 1930s, tham_tu_co_dien, 524 anh dai + 12 Shorts, 0 trung n-gram, QA PASS (long 62:17, shorts 00:54)

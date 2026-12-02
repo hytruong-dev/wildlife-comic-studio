@@ -1,0 +1,557 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "KHỞI TỐ QUÁI THÚ NẶNG 90KG",
+   "hook": "KHỨU GIÁC ĐÁNH HƠI XA 11 KILÔMÉT",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đây không phải",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "3m",
+     "image": "assets/long/L03.png",
+     "stickers": [
+      {
+       "at": "3m",
+       "side": "L",
+       "y": 320,
+       "value": "3M - 90KG",
+       "label": "thằn lằn lớn nhất",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Với chiếc lưỡi",
+     "image": "assets/long/L04.png",
+     "stickers": [
+      {
+       "at": "11km",
+       "side": "R",
+       "y": 330,
+       "value": "XA 11KM",
+       "label": "đánh hơi theo gió",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Rồng Komodo, đứng",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã thưa",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "bộ tập hồ",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "VỤ ÁN ĐẢO RỒNG"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "30 NĂM ĐỔ OAN CHO VI KHUẨN MIỆNG",
+   "hook": "PHÁT HIỆN TUYẾN NỌC ĐỘC NĂM 2009",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngày xưa, các",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "người vội vàng",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "năm 2009!",
+     "image": "assets/long/L09.png",
+     "stickers": [
+      {
+       "at": "năm 2009",
+       "side": "L",
+       "y": 330,
+       "value": "NĂM 2009",
+       "label": "chụp MRI thấy nọc độc",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "hai tuyến NỌC",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trời ơi, thế",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Con nai bị",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Còn vũ khí",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa, lực",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "cú giật kéo",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẰNG CHỨNG #1"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "VŨ KHÍ THÉP SẮC LẸM PHÁT HIỆN 2024",
+   "hook": "BỘ GIÁP XƯƠNG MẮC LƯỚI DƯỚI DA",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L15.png",
+     "stickers": [
+      {
+       "at": "năm 2024",
+       "side": "L",
+       "y": 330,
+       "value": "SẮT 2024",
+       "label": "tráng lớp sắt giữ bén",
+       "target": [
+        0.5,
+        0.48
+       ]
+      },
+      {
+       "at": "60 chiếc răng",
+       "side": "R",
+       "y": 330,
+       "value": "60 RĂNG",
+       "label": "răng thay liên tục",
+       "target": [
+        0.52,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Các bạn có",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không phải nó",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Lớp sắt màu",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không dừng lại",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chặt như áo",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn nữa, những",
+     "image": "assets/long/L20.png",
+     "stickers": [
+      {
+       "at": "2cm",
+       "side": "L",
+       "y": 330,
+       "value": "DÀI 2CM",
+       "label": "răng mới thay liên tục",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "bị sứt hoặc",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết đâu",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ một cú",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các chuyên gia",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chiếc lưỡi vàng",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẰNG CHỨNG #2"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "VỤ ÁN FLORA SINH SẢN VÔ TÍNH 2006",
+   "hook": "100% TRỨNG NỞ RA CON ĐỰC",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng một",
+     "image": "assets/long/L25.png",
+     "stickers": [
+      {
+       "at": "25 quả trứng",
+       "side": "R",
+       "y": 340,
+       "value": "25 TRỨNG",
+       "label": "tự đẻ không cần chồng",
+       "target": [
+        0.55,
+        0.58
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã cô",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "100%",
+     "image": "assets/long/L27.png",
+     "stickers": [
+      {
+       "at": "100%",
+       "side": "L",
+       "y": 330,
+       "value": "100% ĐỰC",
+       "label": "trinh sản nở toàn đực",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và điều thú",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nghĩa là nếu",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thử tưởng tượng",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng đừng vội",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chính nhờ bản",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa dừng lại",
+     "image": "assets/long/L32.png",
+     "stickers": [
+      {
+       "at": "300m",
+       "side": "R",
+       "y": 330,
+       "value": "TẦM 300M",
+       "label": "nhìn rõ ban ngày",
+       "target": [
+        0.6,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "bào nón. Đổi",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẰNG CHỨNG #3"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "CHẠY 20KM/H VÀ TRÈO CÂY KHI NHỎ",
+   "hook": "CHẾ ĐỘ TIÊU HÓA KỲ DỊ ĐẢO HOANG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L33.png",
+     "stickers": [
+      {
+       "at": "20km/h",
+       "side": "L",
+       "y": 330,
+       "value": "20 KM/H",
+       "label": "bứt tốc ngang người",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí lúc",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "choáng váng phòng",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "80% trọng lượng",
+     "image": "assets/long/L35.png",
+     "stickers": [
+      {
+       "at": "80%",
+       "side": "R",
+       "y": 340,
+       "value": "ĂN 80%",
+       "label": "bằng 80% cơ thể",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tức là giống",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí nếu",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và bạn có",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "đấy! Dù dáng",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Điểm kỳ dị",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "xương, còn những",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài ra, tuổi",
+     "image": "assets/long/L40.png",
+     "stickers": [
+      {
+       "at": "30-50 năm",
+       "side": "L",
+       "y": 330,
+       "value": "30-50 NĂM",
+       "label": "tuổi thọ tự nhiên",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thú vị nhất",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẰNG CHỨNG #4"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "ĐỔI VAI BÀO CHỮA & BÓNG ĐEN TẬP 55",
+   "hook": "BÓNG ĐEN HÓA THẠCH ĐẠI DƯƠNG TẬP 55",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nó là một",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "xem bằng chứng",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã, trước",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "lớn! Bị cáo",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng nghiên",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "vào chỗ tuyệt",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "PHÁN QUYẾT TÒA"
+  }
+ }
+}

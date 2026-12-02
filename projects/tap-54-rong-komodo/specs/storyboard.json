@@ -1,0 +1,595 @@
+{
+ "_doc": "Storyboard cho Tập 54: Rồng Komodo — Bị Cáo Rồng Đảo Hoang (F3 Phiên Tòa). Phong cách: Volcanic Forensic Trial.",
+ "visual_style": "tỉ lệ {AR}; phong cách Hồ Sơ Pháp Y Đảo Núi Lửa & Cáo Trạng Tòa Án Cổ Điển (Volcanic Forensic Trial & Iron-Age Bestiary Ink): nét mực đen sắc bén kết hợp giấy da hồ sơ vụ án, băng cảnh báo hiện trường vàng-đen, mảng màu cam gỉ sắt núi lửa và xanh rêu đảo hoang Indonesia; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Hồ Sơ Pháp Y Đảo Núi Lửa & Cáo Trạng (Volcanic Forensic Trial)",
+ "characters": {
+  "HERO": "chú rồng Komodo hoạt hình to khỏe màu nâu xám cổ điển, đeo chiếc cà vạt đỏ nhỏ của bị cáo và tấm bảng hồ sơ vụ án treo ở cổ, hàm răng cưa ánh cam đặc trưng",
+  "HERO_S": "chú rồng Komodo hoạt hình đeo cà vạt đỏ của bị cáo",
+  "NO_HERO": "KHÔNG có chú rồng Komodo đeo cà vạt đỏ trong cảnh này",
+  "JUDGE": "ngài thẩm phán rùa biển già đeo kính tròn và tóc giả trắng cầm búa tòa án gỗ",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội nón bảo hộ soi kính lúp hỏi",
+  "ASSISTANT": "cô trợ lý phòng xét nghiệm ADN cầm ống nghiệm phát sáng màu xanh",
+  "ELDER": "cụ già thám hiểm râu trắng cầm đèn pin soi ổ trứng trên đảo"
+ },
+ "side_characters": [
+  "JUDGE",
+  "NAIVE",
+  "ASSISTANT",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "OAN ÁN NƯỚC DÃI 30 NĂM",
+  "NỌC ĐỘC VÀ RĂNG BỌC SẮT?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Phòng xử án dã chiến dựng trên bãi cát đảo núi lửa sương mù Indonesia: {JUDGE} giơ cao chiếc búa gỗ gõ mạnh lên bàn cân công lý màu vàng đồng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đây không phải",
+   "layout": "Chia khung so sánh kích thước: TRÁI là chú thằn lằn nhỏ xíu trên lá cây bị gạch dấu X; PHẢI là bục vành móng ngựa khổng lồ chuẩn bị đón loài thằn lằn lớn nhất Trái Đất.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "3m",
+   "layout": "{HERO} lừng lững bước lên vành móng ngựa cạnh thước đo chiều dài 3m và bàn cân chỉ số 90kg đến kỷ lục 150kg.",
+   "stickers": [
+    {
+     "at": "3m",
+     "side": "L",
+     "y": 320,
+     "value": "3M - 90KG",
+     "label": "thằn lằn lớn nhất",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Với chiếc lưỡi",
+   "layout": "Ở GIỮA {HERO} thè chiếc lưỡi vàng chẻ đôi rung rung như chiếc ăng-ten radar dò theo luồng sóng mùi hương màu cam bay dọc từ khoảng cách xa tới 11km.",
+   "stickers": [
+    {
+     "at": "11km",
+     "side": "R",
+     "y": 330,
+     "value": "XA 11KM",
+     "label": "đánh hơi theo gió",
+     "target": [
+      0.65,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Rồng Komodo, đứng",
+   "layout": "BÊN TRÁI {JUDGE} chỉ búa tòa án vào tờ lệnh truy tố viết 30 năm tội ở bẩn; BÊN PHẢI {HERO} giơ tay chắp trước ngực lắc đầu oan ức.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khoan đã thưa",
+   "layout": "Ở GIỮA công tố viên hoạt hình đeo kính chạy tới giơ cao tập hồ sơ pháp y niêm phong vàng-đen chặn tay thẩm phán chuẩn bị đóng dấu án phạt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Vật chứng số một đặt trên bàn tòa: cuốn sách khoa học cũ bám bụi thời gian suốt 30 năm vẽ hình minh họa vi khuẩn màu xanh nhạt bao quanh miệng một con thằn lằn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ngày xưa, các",
+   "layout": "Cảnh tái hiện giả thuyết cũ: bên TRÁI là chú nai hoạt hình bị trầy nhẹ chân rồi chạy đi; bên PHẢI hình ảnh phóng đại bàn chải đánh răng khổng lồ gạch chéo đỏ kiểu ở bẩn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "năm 2009!",
+   "layout": "Cú bẻ lái năm 2009: trong bệnh viện công nghệ cao, giáo sư Bryan Fry đưa đầu mô hình {HERO} vào máy chụp cộng hưởng từ MRI màu xanh cyan.",
+   "stickers": [
+    {
+     "at": "năm 2009",
+     "side": "L",
+     "y": 330,
+     "value": "NĂM 2009",
+     "label": "chụp MRI thấy nọc độc",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "hai tuyến NỌC",
+   "layout": "Ảnh chụp MRI cắt lớp hộp sọ ở GIỮA làm lộ rõ hai túi tuyến NỌC ĐỘC phát sáng màu xanh lục bảo nằm gọn dưới xương hàm dưới của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Trời ơi, thế",
+   "layout": "BÊN TRÁI là {NAIVE} giơ bàn chải đánh răng to tướng ngỡ ngàng; BÊN PHẢI là {HERO} nhăn răng cười hớn hở vì được minh oan sạch miệng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Con nai bị",
+   "layout": "Giải thích khoa học hiện trường: TRÁI chú nai đứng ngâm chân vào vũng nước bùn tù đọng có vi khuẩn ao; PHẢI sơ đồ nọc độc của {HERO} làm kim đồng hồ huyết áp tụt dốc mạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Còn vũ khí",
+   "layout": "Biểu đồ đồng hồ huyết áp tụt mạnh cùng các biểu tượng giọt nọc chống đông màu xanh lục bảo chảy ra từ hàm dưới {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hơn thế nữa, lực",
+   "layout": "So sánh lực giật hộp sọ: cặp hàm {HERO} kéo ngược ra sau kết hợp hàm răng cưa giúp nọc độc thấm nhanh qua vết rách.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Vật chứng số hai năm 2024: {HERO} há to miệng khoe hàng 60 chiếc răng cưa cong vút xếp đều như hàng lưỡi dao rọc giấy sắc bén.",
+   "stickers": [
+    {
+     "at": "năm 2024",
+     "side": "L",
+     "y": 330,
+     "value": "SẮT 2024",
+     "label": "tráng lớp sắt giữ bén",
+     "target": [
+      0.5,
+      0.48
+     ]
+    },
+    {
+     "at": "60 chiếc răng",
+     "side": "R",
+     "y": 330,
+     "value": "60 RĂNG",
+     "label": "răng thay liên tục",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Các bạn có",
+   "layout": "Phóng đại một chiếc răng cưa của {HERO} ở GIỮA khung: đường viền bên ngoài rực sáng màu cam rỉ sắt óng ánh bên cạnh thỏi nam châm thí nghiệm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Không phải nó",
+   "layout": "Cảnh hài hước ở TRÁI là ly trà sữa màu cam và củ nghệ tươi bị gạch chéo đỏ X; ở PHẢI là ống kính hiển vi điện tử soi thấy các hạt tinh thể SẮT bám chặt cạnh răng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Lớp sắt màu",
+   "layout": "Thí nghiệm so sánh độ bền: lưỡi dao thông thường mẻ cạnh trên da trâu rừng, còn răng bọc sắt cam của {HERO} vẫn sắc bén nguyên vẹn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Không dừng lại",
+   "layout": "Sơ đồ giải phẫu lớp da của {HERO}: dưới lớp vảy sần là hàng ngàn mảnh xương đan xen thành tấm áo giáp xích lưới trung cổ màu vàng đồng lấp lánh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hơn nữa, những",
+   "layout": "Mặt cắt nướu răng của {HERO}: mỗi chiếc răng cưa 2cm có sẵn hàng ngũ răng mới dự bị chồi lên từ bên dưới thay thế chỉ trong vài tuần.",
+   "stickers": [
+    {
+     "at": "2cm",
+     "side": "L",
+     "y": 330,
+     "value": "DÀI 2CM",
+     "label": "răng mới thay liên tục",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chưa hết đâu",
+   "layout": "{HERO} vung chiếc đuôi thép khổng lồ dài bằng nửa thân quất ngang làm chú hươu hoạt hình trượt chân ngã lăn giữa bãi cát.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Các chuyên gia",
+   "layout": "Hóa thạch khủng long ăn thịt đứng song hành cùng {HERO} để đối chiếu lớp viền men răng phủ sắt cam qua hàng triệu năm. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "chiếc lưỡi vàng",
+   "layout": "Sơ đồ la bàn hai kênh màu cam: {HERO} thè chiếc lưỡi chẻ đôi chỉ hướng rẽ trái và rẽ phải chính xác trên không trung.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Hồ sơ bí ẩn năm 2006 tại sở thú Chester nước Anh: cô rồng cái {HERO} đội vương miện công chúa ngồi một mình đọc sách suốt 2 năm trong ngôi nhà kính yên tĩnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thế nhưng một",
+   "layout": "Nhân viên sở thú mặc đồng phục xanh rơi cả xô thức ăn xuống sàn khi nhìn thấy trong ổ của cô rồng cô đơn xuất hiện hẳn 25 quả trứng trắng tròn.",
+   "stickers": [
+    {
+     "at": "25 quả trứng",
+     "side": "R",
+     "y": 340,
+     "value": "25 TRỨNG",
+     "label": "tự đẻ không cần chồng",
+     "target": [
+      0.55,
+      0.58
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khoan đã cô",
+   "layout": "BÊN TRÁI là {ASSISTANT} giơ ảnh chụp ADN; BÊN PHẢI là hình tưởng tượng hài hước một anh rồng đội mũ trộm đào đường hầm nhưng bị gạch chéo đỏ X. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "100%",
+   "layout": "Phòng thí nghiệm di truyền hài hước: chiếc máy xét nghiệm ADN hiện kết quả 100% tự nhân bản không cần tinh trùng, và tất cả 25 chú rồng con nở ra đều đội mũ con trai màu xanh dương.",
+   "stickers": [
+    {
+     "at": "100%",
+     "side": "L",
+     "y": 330,
+     "value": "100% ĐỰC",
+     "label": "trinh sản nở toàn đực",
+     "target": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nghĩa là nếu",
+   "layout": "Cô rồng {HERO} đội vương miện công chúa đứng trên hòn đảo hoang dựng nên cả vương quốc rồng con khỏe mạnh không cần ai giúp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thử tưởng tượng",
+   "layout": "BÊN TRÁI là {ELDER} cười hóm hỉnh; BÊN PHẢI hai anh rồng đực ngồi thẫn thờ trên mỏm đá nhìn tấm biển mất giá trị vì chị em tự đẻ được. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhưng đừng vội",
+   "layout": "Cô rồng mẹ {HERO} thông minh đào sẵn nhiều hố cát giả xung quanh để đánh lạc hướng kẻ trộm trứng trong khi canh giữ cửa hang thật.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chính nhờ bản",
+   "layout": "Hình ảnh ấm áp của cô rồng mẹ {HERO} đứng canh trước cửa hang cát bảo vệ ổ trứng suốt nhiều tuần.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa dừng lại",
+   "layout": "Mắt kính phóng đại ngày đêm trên nền hồ sơ: ban ngày {HERO} nhìn rõ tới 300m, kết hợp đôi tai và lưỡi chẻ đôi lập thể.",
+   "stickers": [
+    {
+     "at": "300m",
+     "side": "R",
+     "y": 330,
+     "value": "TẦM 300M",
+     "label": "nhìn rõ ban ngày",
+     "target": [
+      0.6,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Trên bãi cát đảo núi lửa: {HERO} đeo giày chạy bộ thể thao bứt tốc vọt lên phía trước khiến đồng hồ bắn tốc độ bên cạnh báo 20km/h.",
+   "stickers": [
+    {
+     "at": "20km/h",
+     "side": "L",
+     "y": 330,
+     "value": "20 KM/H",
+     "label": "bứt tốc ngang người",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thậm chí lúc",
+   "layout": "Cảnh hài hước trên ngọn cây: đàn rồng Komodo con đeo ba lô bé tí leo tót lên cành cây cao tít để trốn anh rồng bố bụng đói đứng nhìn dưới gốc cây.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "80% trọng lượng",
+   "layout": "Bàn cân tiêu hóa kỳ dị ở GIỮA: chiếc dạ dày co giãn thần kỳ của {HERO} chứa gọn phần thức ăn lớn bằng 80% cơ thể giống người ăn hết 48kg trong một bữa rồi nằm phơi nắng cả tháng.",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "R",
+     "y": 340,
+     "value": "ĂN 80%",
+     "label": "bằng 80% cơ thể",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Tức là giống",
+   "layout": "So sánh hài hước: một chú nhân vật hoạt hình 60kg ngồi trước núi thịt 48kg khổng lồ to ngang người thật rồi lăn ra ngủ kỹ tiêu hóa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thậm chí nếu",
+   "layout": "Cảnh hài hước: {HERO} vội vã bấm nút xả tải khẩn cấp trên bụng để nhẹ cân lại rồi co 4 chân chạy vọt đi như gió trước đối thủ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và bạn có",
+   "layout": "Bản đồ quần đảo Indonesia: {HERO} đeo kính bơi rẽ sóng nước xoáy bơi khỏe khoắn từ đảo núi lửa này sang đảo núi lửa kia.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Điểm kỳ dị",
+   "layout": "Phòng xét nghiệm dạ dày: chiếc dạ dày phát sáng của {HERO} nén phần lông và sừng khó tiêu thành một viên tròn gọn gàng như chú cú mèo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngoài ra, tuổi",
+   "layout": "Tấm lịch mừng 30-50 năm: {HERO} đeo kính râm nằm phơi nắng trên tảng đá núi lửa ấm áp để nạp pin sưởi nóng cơ bắp.",
+   "stickers": [
+    {
+     "at": "30-50 năm",
+     "side": "L",
+     "y": 330,
+     "value": "30-50 NĂM",
+     "label": "tuổi thọ tự nhiên",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thú vị nhất",
+   "layout": "Luồng gió biển thổi qua hẻm núi đưa mùi hương cam rực tới mũi của {HERO} ở khoảng cách xa tới 11km.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Khoảnh khắc minh oan trước tòa: luật sư bào chữa giơ chiếc dấu mộc xanh lá 'VÔ TỘI' đóng rầm lên cuốn hồ sơ vụ án 30 năm của {HERO} đang mỉm cười rạng rỡ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nó là một",
+   "layout": "Bức chân dung tôn vinh {HERO} tỏa hào quang giữa bốn huy hiệu biểu tượng: tuyến nọc độc, răng tráng sắt màu cam, áo giáp xích và 25 quả trứng kỳ tích.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khoan đã, trước",
+   "layout": "Cảnh teaser Tập 55 cực kỳ bí ẩn: trên bàn thí nghiệm hóa thạch hiện lên chiếc RĂNG CÁ MẬP HÓA THẠCH khổng lồ to bằng cả bàn tay người, phía sau là BÓNG ĐEN dài 18m nặng 50 tấn lướt giữa biển cổ đại kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế nhưng nghiên",
+   "layout": "Cảnh teaser Tập 55: bên trong BÓNG ĐEN KHỔNG LỒ 18m hiện lên chiếc nhiệt kế nóng màu đỏ chứng minh thân nhiệt ẤM hơn nước biển, đối diện một bóng đen cá mập nhỏ hơn bí ẩn 3,6 triệu năm trước kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} đứng trước vành móng ngựa tòa án, cạnh bên là cuộn hồ sơ 30 năm ghi chữ gạch chéo đỏ X xóa bỏ tội danh ở bẩn.",
+   "stickers": [
+    {
+     "at": "30 năm",
+     "side": "L",
+     "y": 580,
+     "value": "30 NĂM OAN",
+     "label": "giả thuyết sai lầm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "loài thằn lằn",
+   "layout": "{HERO} bước lên cân đo chiều dài 3m đứng sừng sững trên bãi cát đảo núi lửa Indonesia.",
+   "stickers": [
+    {
+     "at": "3m",
+     "side": "R",
+     "y": 580,
+     "value": "DÀI 3 MÉT",
+     "label": "thằn lằn lớn nhất",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "máy chụp MRI",
+   "layout": "Hình chụp X-quang MRI hàm dưới của {HERO} phát sáng hai túi tuyến NỌC ĐỘC màu xanh lục bảo rực rỡ.",
+   "stickers": [
+    {
+     "at": "máy chụp MRI",
+     "side": "L",
+     "y": 600,
+     "value": "NỌC 2009",
+     "label": "tuyến nọc thật sự",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "chống đông máu",
+   "layout": "Biểu đồ tụt huyết áp và máu không đông cảnh báo đỏ rực bên dưới màn hình X-quang của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "năm 2024",
+   "layout": "Phóng đại 60 chiếc răng cưa của {HERO} được phủ một lớp SẮT màu cam lấp lánh như lưỡi cưa thép.",
+   "stickers": [
+    {
+     "at": "60 chiếc răng",
+     "side": "R",
+     "y": 600,
+     "value": "RĂNG SẮT",
+     "label": "60 răng cưa tráng sắt",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Thậm chí cô",
+   "layout": "Cô rồng {HERO} tự hào ngồi cạnh ổ 25 quả trứng trắng tinh không cần bạn đời.",
+   "stickers": [
+    {
+     "at": "25 quả trứng",
+     "side": "L",
+     "y": 620,
+     "value": "25 TRỨNG",
+     "label": "tự sinh không cần đực",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "nở thành đàn",
+   "layout": "25 chú rồng con đội mũ con trai màu xanh dương chui ra từ vỏ trứng trắng trước nụ cười rạng rỡ của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là quái",
+   "layout": "{HERO} đeo kính râm đóng dấu 'VÔ TỘI' màu xanh lá tự hào trên bục tòa án, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

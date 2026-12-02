@@ -437,6 +437,41 @@
     "tiên lượng"
    ],
    "closer": "Giao ban ca trực kết thúc. Toàn viện... thở phào nhẹ nhõm."
+  },
+  "tham_tu_co_dien": {
+   "format": "F_SPECIAL",
+   "label": "Thám tử cổ điển phá án trên chuyến tàu xuyên đêm (Poirot x Knives Out)",
+   "default_mood": "tram_bi_an",
+   "mood_mix": {
+    "tram_bi_an": 0.4,
+    "nghiem_trang_gia": 0.25,
+    "bi_hai": 0.2,
+    "hao_hung": 0.15
+   },
+   "cast_hint": [
+    "ong_gia_ke",
+    "ba_trum",
+    "co_tro_ly",
+    "phat_thanh_vien"
+   ],
+   "address": "xưng 'tôi', người xem là 'quý vị hành khách' / 'bạn đồng hành', các con vật là 'nghi phạm' / 'hành khách'",
+   "openers": [
+    "Đoàn tàu vừa chui vào đường hầm... và Viên Ngọc Tiến Hóa đã biến mất.",
+    "Quý vị có nhận ra điểm bất thường trên vé tàu của kẻ tình nghi số một không?"
+   ],
+   "lexicon": [
+    "nghi phạm",
+    "chứng cứ ngoại phạm",
+    "toa tàu",
+    "manh mối",
+    "thẩm vấn",
+    "hiện trường",
+    "suy luận",
+    "kính lúp",
+    "bất khả thi",
+    "sự thật chỉ có một"
+   ],
+   "closer": "Vụ án khép lại trước khi bình minh ló dạng. Chuyến tàu... tiếp tục lăn bánh."
   }
  },
  "rotation_rules": {

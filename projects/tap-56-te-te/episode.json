@@ -1,0 +1,394 @@
+{
+ "episode_no": 56,
+ "animal": "Tê Tê",
+ "slug": "tap-56-te-te",
+ "format": "F4",
+ "persona": "phong_vien_24h",
+ "_angle_from_roadmap": "24h của loài thú bị buôn lậu nhiều nhất thế giới: đêm săn 70 triệu côn trùng/năm, lưỡi dài hơn cả thân gốc nằm gần xương chậu, cuộn tròn sư tử cắn không thủng — và sự thật 'thần dược' vảy tê tê chỉ là keratin như móng tay. Có ở Việt Nam (cứu hộ Cúc Phương).",
+ "_shorts_idea_from_roadmap": "Vảy 'thần dược' giá chục triệu... thật ra giống hệt móng tay của bạn!",
+ "nickname": "Đặc Vụ Giáp Vảy",
+ "sources": [
+  "Save Vietnam's Wildlife (SVW) & Vườn Quốc gia Cúc Phương — Hồ sơ bảo tồn Tê tê Java (Manis javanica) và Tê tê vàng (Manis pentadactyla) tại Việt Nam",
+  "IUCN Pangolin Specialist Group — Thống kê hơn 70 triệu kiến/mối tiêu thụ mỗi năm (~200.000 con/đêm) và mức độ buôn lậu động vật có vú cao nhất hành tinh",
+  "Giải phẫu học Manidae — Lưỡi dài ~40cm nối qua khoang ngực gắn gần xương ức/xương chậu, dạ dày nghiền cơ học có gai keratin và sỏi nuốt",
+  "Sinh hóa vật liệu sinh học — Lớp vảy chiếm ~20% trọng lượng cơ thể cấu tạo hoàn toàn từ protein keratin giống hệt móng tay và tóc người"
+ ],
+ "whisper_prompt": "Tê Tê, Đặc Vụ Giáp Vảy, Cúc Phương, Manis javanica, keratin, móng tay, xương chậu, 40cm, 70 triệu, 200 ngàn, 20 phần trăm, sư tử",
+ "display_fix": {
+  "Tập năm mươi sáu": "Tập 56",
+  "Tập năm mươi bảy": "Tập 57",
+  "năm mươi bảy": "57",
+  "năm mươi sáu": "56",
+  "hai mươi bốn giờ": "24 giờ",
+  "Hai mươi bốn giờ": "24 giờ",
+  "0 giờ": "0 giờ",
+  "không giờ": "0 giờ",
+  "hai mươi phần trăm": "20%",
+  "bốn mươi xăng-ti-mét": "40cm",
+  "bảy mươi triệu": "70 triệu",
+  "hai trăm ngàn": "200.000",
+  "hai trăm năm mươi ngàn": "250.000",
+  "tám loài": "8 loài",
+  "hai loài": "2 loài",
+  "một năm": "1 năm",
+  "một con": "1 con",
+  "chín mươi lăm": "95",
+  "ba trăm": "300",
+  "một ngàn": "1.000",
+  "hai ngàn": "2.000",
+  "năm ki-lô-mét": "5km",
+  "ba mươi lăm": "35",
+  "Tập ba mươi lăm": "Tập 35",
+  "hàng chục triệu": "hàng chục triệu",
+  "hàng triệu năm": "hàng triệu năm",
+  "không một": "không 1",
+  "Mười hai giờ": "12 giờ",
+  "mười hai giờ": "12 giờ",
+  "hàng trăm ngàn": "hàng trăm ngàn",
+  "Một trăm phần trăm": "100%",
+  "một trăm phần trăm": "100%",
+  "Mười tám giờ": "18 giờ",
+  "mười tám giờ": "18 giờ",
+  "Mỗi năm một": "Mỗi năm 1",
+  "năm hai ngàn không trăm lẻ chín": "năm 2009",
+  "hai ngàn không trăm lẻ chín": "2009",
+  "Tám loài": "8 loài",
+  "Bảy mươi triệu": "70 triệu"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12
+ },
+ "art": {
+  "sticker_style": "news24h",
+  "visual_style": "tỉ lệ {AR}; phong cách Bản Tin Hiện Trường Đêm Rừng Cúc Phương & Kính Hồng Ngoại 24h (Nocturnal Wildlife 24h Field Report & Keratin Armor Ink): nét vẽ minh họa báo chí điều tra sắc bén kết hợp tông xanh rêu đêm rừng Cúc Phương, ánh đèn pin hổ phách, ống kính máy quay 24h và hiển thị kính hồng ngoại xanh lá; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Bản Tin Đêm Hiện Trường 24h & Kính Hồng Ngoại Cúc Phương (Nocturnal 24h Report)",
+  "decor": "glowing night-vision amber viewfinder brackets, ceramic field microphone icons, overlapping brown keratin scales, flashlight beam accents",
+  "banner_bar_style": "on the left is a dark emerald field-reporter LIVE badge with a small brass microphone icon containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a sleek midnight slate broadcast bar with glowing amber corner brackets containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Nocturnal 24h Broadcast Studio board isolated on a pure solid white background: a dark forest-green armored slate plaque with night-vision lime-green scope borders, spotlight beam and overlapping keratin scale trim, a top crimson LIVE press badge containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom cyber-amber news ticker ribbon containing bold cyan uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Nocturnal 24h Broadcast breaking-news header bar isolated on a pure solid white background: a dark slate press plaque with glowing red-amber live light beacons, overlapping keratin scale pattern on left, and tiny field camera lens on right",
+  "shorts_mascot": "a cute funny cartoon pangolin wearing a tiny field reporter vest and yellow headlamp looking shocked while examining a manicure nail file next to its own armored scales",
+  "thumb_bg": "Atmospheric dark misty Cuc Phuong tropical forest at night lit by dramatic golden reporter flashlight beams and night-vision teal highlights",
+  "thumb_title": [
+   "VẢY TRIỆU ĐÔ GIỐNG HỆT",
+   "MÓNG TAY BẠN?!"
+  ],
+  "thumb_scene": "Dramatic close-up cartoon scaly Pangolin in an upright T-Rex stance holding up its shiny overlapping brown keratin armor scales on the right while wearing a yellow reporter headlamp, shocked at an oversized manicure nail buffer comparing scale armor to human fingernails",
+  "thumb_gag": "A tiny funny cartoon soldier ant carrying a tiny protest sign standing baffled next to a human hand fingernail at bottom right",
+  "thumb_prop": "giũa móng tay khổng lồ và đèn pin phóng viên đêm"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "TIN KHẨN 0 GIỜ",
+    "banner_title": "ĐÊM TUẦN TRA Ở RỪNG CÚC PHƯƠNG",
+    "chapter_title": "0 giờ: Bắt gặp Đặc Vụ Giáp Vảy",
+    "hook": "LOÀI THÚ BỊ BUÔN LẬU SỐ 1 HÀNH TINH",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Chào mừng quý vị đến với bản tin điều tra đặc biệt hai mươi bốn giờ từ Vườn Quốc gia Cúc Phương lúc không giờ đêm! Hôm nay tổ phóng viên hiện trường chúng tôi mang theo đèn pin hồng ngoại để bám theo một nhân vật cực kỳ kín tiếng chỉ hoạt động khi mặt trời lặn!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Nhìn qua màn hình máy quay ban đêm kìa quý vị: đó là một sinh vật mặc bộ áo giáp vảy xếp chồng lên nhau lấp lánh như... một trái thông biết đi bằng hai chân sau giống hệt khủng long bạo chúa tí hon!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Xin trân trọng giới thiệu nhân vật chính của chiến dịch truyền hình trực tiếp hôm nay: Tê Tê, hay còn được tổ phóng viên chúng tôi đặt mật danh là Đặc Vụ Giáp Vảy!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nếu nhìn lướt qua, nhiều người cứ tưởng Đặc Vụ Giáp Vảy là họ hàng gần của loài bò sát như thằn lằn hay cá sấu! Thế nhưng hồ sơ phân loại khoa học lại gây ngã ngửa: nó là ĐỘNG VẬT CÓ VÚ chính hiệu và là loài thú duy nhất trên Trái Đất khoác áo giáp vảy phủ kín toàn thân!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trên thế giới hiện có tám loài tê tê sinh sống rải rác ở châu Á và châu Phi, trong đó ngay tại Việt Nam của chúng ta có tới hai loài quý hiếm là tê tê Java và tê tê vàng! Bộ áo giáp vảy màu nâu vàng kia nặng tới khoảng hai mươi phần trăm tổng trọng lượng cơ thể!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Anh phóng viên ơi, sao chú tê tê kia cứ chắp hai tay trước ngực bước bằng hai chân sau nhìn như con khủng long mi-ni ngộ nghĩnh thế kia ạ?",
+      "cast": "be_con"
+     },
+     {
+      "text": "[laughter] Bé con tinh mắt ghê! Khi đi tuần tra ban đêm, Đặc Vụ Giáp Vảy giữ chiếc đuôi mập mạp dài phía sau làm đối trọng thăng bằng, còn hai tay trước co gọn lên ngực để bảo vệ bộ móng vuốt đào đất siêu bén không bị cùn!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nhưng xót xa thay, đằng sau vẻ ngoài hiền khô lù đù đáng yêu ấy lại là một bi kịch chấn động toàn cầu: Đặc Vụ Giáp Vảy đang giữ kỷ lục buồn là loài thú hoang dã bị săn bắt và buôn lậu nhiều nhất trên thế giới!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hơn thế nữa, khả năng đào hầm của Đặc Vụ Giáp Vảy ấn tượng tới mức chúng có thể kiến tạo những đường hầm sâu nhiều mét dưới lòng đất rừng chỉ trong một đêm để làm phòng ngủ an toàn tránh nắng và kẻ thù ban ngày!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "TIN ĐÊM 02 GIỜ",
+    "banner_title": "LƯỠI DÀI CẮM TẬN XƯƠNG CHẬU",
+    "chapter_title": "02 giờ: Thực đơn 70 triệu côn trùng",
+    "hook": "KHÔNG RĂNG NHƯNG NUỐT 200.000 KIẾN/ĐÊM",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Đồng hồ điểm hai giờ sáng tại hiện trường rừng Cúc Phương, mời quý vị theo dõi Đặc Vụ Giáp Vảy bước vào bữa tiệc đêm khổng lồ! Đầu tiên, nó dùng cặp móng vuốt trước cứng như xà beng đào tung một ụ mối kiên cố chỉ trong vài nhát!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Khi khoang tổ mối vừa nứt toác, hàng vạn con kiến và mối nhốn nháo tràn ra, cũng là lúc siêu vũ khí giải phẫu học kỳ dị bậc nhất hành tinh được kích hoạt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-wa] Hãy nhìn chiếc LƯỠI của Đặc Vụ Giáp Vảy phóng ra từ chiếc miệng nhỏ xíu không một chiếc răng nào: nó dài tới bốn mươi xăng-ti-mét — thậm chí ở nhiều loài tê tê còn dài hơn cả chiều dài thân mình cộng với đầu!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Khoan đã! Cả ống kính quay phim gần như nín thở khi soi bản vẽ X-quang: vì quá dài nên gốc lưỡi của tê tê KHÔNG nằm trong miệng đâu mà chạy xuyên qua khoang ngực, cắm sâu tận xuống gần vùng XƯƠNG ỨC và XƯƠNG CHẬU!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bọc đầy chất nhầy dính như keo, chiếc lưỡi dẻo quẹo đó thò thụt liên tục với tốc độ tia chớp, quét sạch tới hai trăm ngàn con kiến và mối trong một đêm duy nhất! Tính cả một năm, mỗi chú Đặc Vụ Giáp Vảy đóng vai công nhân diệt sâu bọ cần mẫn nuốt trọn tới bảy mươi triệu con côn trùng!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ủa anh phóng viên ơi, nếu trong miệng không có răng mà cứ nuốt chửng kiến sống thế, mấy con kiến kia chui vào kẽ vảy cắn đau hoặc bò vào tai vào mũi thì sao ạ?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Câu hỏi cực kỳ sắc sảo từ khán giả luôn! Trước khi chọc mũi vào tổ kiến hung hãn, Đặc Vụ Giáp Vảy kích hoạt chế độ đóng cửa pháo đài tự động: đôi mí mắt dày như da thuộc kéo sập xuống, còn các vòng cơ đặc biệt ở lỗ tai và lỗ mũi LẬP TỨC khép chặt kín mít như van tàu ngầm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Còn nếu vài chú kiến lỡ chui lọt xuống khe vảy thì sao? Nó chỉ cần ép sát các lớp vảy cứng khít lại kẹp bẹp lũ kiến lì lợm hoặc rung nhẹ lớp giáp vảy là rũ sạch bong không sót con nào!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Và bí mật nhai thức ăn không cần răng nằm ngay ở dạ dày: Đặc Vụ Giáp Vảy chủ động nuốt thêm những viên sỏi nhỏ vào bụng để cùng lớp gai sừng cứng trong dạ dày xay nát lũ côn trùng thành sinh tố dinh dưỡng!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "CẢNH BÁO 06 GIỜ",
+    "banner_title": "CUỘN TRÒN SƯ TỬ CẮN KHÔNG THỦNG",
+    "chapter_title": "06 giờ: Quả bóng giáp thép & bom mùi",
+    "hook": "CHIẾN GIÁP CẠO MỎNG ĐẾN SƯ TỬ PHẢI BÓ TAY",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Sáu giờ sáng chuẩn bị rút quân về hang ngủ thì bất ngờ báo động hiện trường reo lên: một kẻ săn mồi to lớn đang rình mò tiếp cận Đặc Vụ Giáp Vảy giữa khu rừng tối!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Không chạy trốn cũng chẳng gầm gừ hù dọa, Đặc Vụ Giáp Vảy lập tức thu đầu, cuộn tròn đuôi ôm lấy bụng và khóa chặt cơ thể thành một QUẢ BÓNG BỌC THÉP kín bưng không lộ bất kỳ điểm yếu nào!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-oh] Tin nổi không quý vị: quả bóng vảy xếp lớp đan xen đó cứng tới mức ngay cả sư tử hay báo hoa mai châu Phi dùng hết sức cắn ngập răng cũng trượt lăn lông lốc chứ không thể mở nổi một khe hở!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chưa hết đâu nhé, ai dại dột thò chân hay mõm chạm vào mép quả bóng đang co giật kia sẽ lập tức lĩnh đủ! Toàn bộ mép dưới của những chiếc vảy tê tê được mài sắc bén như lưỡi dao cạo!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khi gặp nguy hiểm, Đặc Vụ Giáp Vảy đột ngột xoay nhẹ cơ bắp khiến hàng trăm lưỡi dao sừng sắc lẹm cùng lúc khứa mạnh vào mũi hoặc bàn chân kẻ tấn công, biến phòng thủ thụ động thành đòn phản công khiến đối thủ chảy máu mặt mà bỏ chạy!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Ngoài lớp áo giáp cơ học đáng sợ, ngài còn giấu thêm một tuyệt chiêu sinh học mùi vị cực gắt nữa: giống hệt loài chồn hôi, dưới gốc đuôi của Đặc Vụ Giáp Vảy có hai tuyến tiết ra loại chất lỏng bốc mùi nồng nặc kinh khủng để xua đuổi những kẻ săn mồi quá lì lợm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thậm chí nhờ khứu giác nhạy bén gấp nhiều lần thị giác yếu ớt, loài thú đêm này còn đánh dấu bản đồ lãnh thổ bằng nước tiểu và mùi hương đặc trưng trên thân cây, biến cả khu rừng đêm thành mạng lưới liên lạc ngầm không cần phát ra một tiếng động nào!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ấy thế mà trớ trêu thay: chiêu cuộn tròn bất khả chiến bại trước nanh vuốt sư tử suốt hàng triệu năm qua... lại hóa thành điểm yếu chết người khi đối mặt với những kẻ săn trộm mang bao tải!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "PHÓNG SỰ 12 GIỜ",
+    "banner_title": "BÓC PHỐT TIN ĐỒ VẢY THẦN DƯỢC",
+    "chapter_title": "12 giờ: Vảy triệu đô chỉ là... móng tay!",
+    "hook": "SỰ THẬT KHOA HỌC ĐÁNH SẬP TIN ĐỒN",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Mười hai giờ trưa, bản tin chuyển sang phòng xét nghiệm hóa sinh để điều tra câu hỏi nhức nhối nhất khiến hàng trăm ngàn cá thể Đặc Vụ Giáp Vảy phải bỏ mạng oan uổng mỗi năm!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trên thị trường chợ đen, người ta thổi phồng bộ vảy tê tê như một thứ 'thần dược' chữa bách bệnh giá lên tới hàng chục triệu đồng một ký! Vì lòng tham vô đáy đó mà những kẻ săn trộm chỉ việc nhặt nguyên quả bóng tê tê đang cuộn tròn bỏ vào bao tải đi bán!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Cô trợ lý ơi, kết quả phân tích phổ phân tử của mẫu vảy tê tê trên bàn cân đã có chưa ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Có ngay rồi anh phóng viên ơi — đọc xong mà vừa buồn cười vừa xót xa! Một trăm phần trăm bộ vảy đắt đỏ kia cấu tạo hoàn toàn từ chất đạm KERATIN... y hệt thành phần cấu tạo nên TÓC và MÓNG TAY của con người chúng ta!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Quý vị không nghe nhầm đâu: không hề có một nguyên tố ma thuật hay hoạt chất chữa ung thư nào ẩn trong lớp vảy đó cả! Bỏ hàng chục triệu đồng ra mua vảy tê tê về sắc uống về mặt khoa học chẳng khác gì bạn đang đi... nhai lại phần MÓNG TAY vừa cắt của chính mình!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Hơn thế nữa, y học hiện đại và hàng loạt hiệp hội y học cổ truyền chân chính trên thế giới đã chính thức gạch bỏ vảy tê tê khỏi danh mục dược liệu, đồng thời cảnh báo nguy cơ lây nhiễm mầm bệnh nguy hiểm khi tiêu thụ động vật hoang dã trái phép!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nếu so với những liều thuốc giả mạo vô giá trị kia, giá trị thật sự của Đặc Vụ Giáp Vảy khi sống ngoài rừng xanh còn to lớn gấp ngàn lần: mỗi con ăn sạch bảy mươi triệu con mối mỗi năm, giúp bảo vệ miễn phí cả cánh rừng già khỏi nạn mối mọt tàn phá!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa kể việc đào hang sâu giúp Đặc Vụ Giáp Vảy trở thành đội ngũ máy xới đất tự nhiên đưa oxy xuống tận tầng rễ cây cổ thụ!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Các chiến dịch giải cứu và tuyên truyền bảo tồn tại Việt Nam cùng quốc tế hiện đang kêu gọi chấm dứt hoàn toàn việc tiêu thụ sản phẩm từ tê tê để trả lại bầu trời bình yên cho những sinh vật hiền lành nhất cánh rừng đêm!",
+      "mood": "am_ap"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "GÓC ẤM ÁP 18 GIỜ",
+    "banner_title": "BÉ TÊ TÊ CƯỠI ĐUÔI MẸ XUYÊN ĐÊM",
+    "chapter_title": "18 giờ: Trung tâm cứu hộ Cúc Phương",
+    "hook": "LÚC MỚI SINH VẢY MỀM NHƯ CAO SU",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Mười tám giờ chiều buông xuống trên trạm cứu hộ động vật quý hiếm tại Vườn Quốc gia Cúc Phương, cũng là lúc bản tin ghi lại khoảnh khắc ngọt ngào nhất trong hành trình hai mươi bốn giờ hôm nay!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khi vừa mới chào đời, bé Đặc Vụ Giáp Vảy trông cực kỳ mong manh với đôi mắt chưa mở và bộ vảy còn mềm oặt trắng hồng như cao su non để không làm đau mẹ! Chỉ sau vài ngày tiếp xúc không khí, lớp vảy mềm ấy mới dần hóa sừng cứng cáp!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nhìn lên phần gốc đuôi của tê tê mẹ kìa quý vị ơi: bé tê tê con bám chặt hai chân trước lên gốc đuôi rộng bản của mẹ để đi 'chuyến xe buýt miễn phí' xuyên rừng ban đêm! Nếu gặp nguy hiểm, mẹ lập tức cuộn tròn ôm gọn đứa con nhỏ vào chính giữa lõi an toàn!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Này phóng viên ơi, sao ở Việt Nam mình bảo vệ tê tê vất vả thế, bộ loài này sinh sản chậm lắm à cháu?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[sigh] Dạ đúng rồi cụ ơi! Mỗi năm một cô tê tê mẹ thường chỉ sinh đúng một bé con duy nhất sau khoảng vài tháng mang thai, nuôi con bú tận bốn tháng trời mới bắt đầu tập ăn kiến!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chính vì tốc độ đẻ chậm rì mà nuôi dưỡng vô cùng vất vả như thế nên chỉ một đợt săn trộm đi qua cũng khiến quần thể tê tê mất nhiều chục năm mới hồi phục nổi! Đặc biệt tê tê rất nhạy cảm với stress nên nuôi nhốt trong điều kiện kém thường rất khó sống sót!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thật đáng tự hào khi ngay tại Việt Nam, đội ngũ kiểm lâm và các bác sĩ thú y tại Trung tâm Bảo tồn Động vật Hoang dã ở Cúc Phương đã ngày đêm chăm sóc, điều trị thương tích và tái thả thành công hàng trăm cá thể tê tê trở lại rừng tự nhiên xanh thẳm!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chính ánh đèn pin nhỏ bé của những con người thầm lặng ấy đang giữ lại nhịp thở cho Đặc Vụ Giáp Vảy trên chính quê hương Việt Nam!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Mỗi chú tê tê khỏe mạnh khi được trả về rừng già Cúc Phương đều được gắn chíp theo dõi khoa học nhẹ tênh nhằm bảo đảm chúng hòa nhập an toàn với ngôi nhà thiên nhiên rộng lớn!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "BÌNH MINH 24 GIỜ",
+    "banner_title": "TẠM BIỆT ĐẶC VỤ GIÁP VẢY",
+    "chapter_title": "Kết thúc 24h & Bóng đen đại dương Tập 57",
+    "hook": "HUNG THẦN ĐẠI DƯƠNG PHẢI CHẠY TRỐN",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Ánh bình minh khép lại bản tin hai mươi bốn giờ tại Vườn Quốc gia Cúc Phương khi Đặc Vụ Giáp Vảy chui gọn vào hang ngủ sau một đêm dọn sạch hai trăm ngàn con mối! Câu chuyện của loài thú khoác giáp móng tay dạy ta hiểu rằng: thiên nhiên không tạo ra 'thần dược' để con người tàn sát, mà tạo ra những mắt xích kỳ diệu giữ cân bằng cho cả cánh rừng!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nếu gặp bài đăng rao bán động vật hoang dã trái phép trên mạng xã hội, bạn sẵn sàng bấm báo cáo hay gọi đường dây nóng bảo vệ thiên nhiên chứ? Hãy chia sẻ suy nghĩ của bạn ở phần bình luận để lan tỏa thông điệp bảo tồn tại Việt Nam nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[surprise-oh] KHOAN ĐÃ! Cáp tín hiệu truyền hình thể thao ngoài khơi vừa cắt ngang sóng trường quay để chuẩn bị tường thuật trận cầu sinh tử Tập năm mươi bảy! Dưới làn nước xanh thẫm ngoài đảo Farallon và bờ biển Nam Phi đang nổi lên một BÓNG ĐEN SÁT THỦ ĐẠI DƯƠNG nổi tiếng đáng sợ nhất màn ảnh với hai hàng răng tam giác khổng lồ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thế nhưng cú sốc lịch sử từng ghi nhận bằng thiết bị định vị năm hai ngàn không trăm lẻ chín cho thấy hung thần nặng hàng tấn này đã lập tức BỎ CHẠY BIỆT TĂM nhiều tháng trời... chỉ vì thoáng thấy đôi vây lưng đen trắng khổng lồ của đội quân Tập ba mươi lăm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thậm chí ở Nam Phi còn có cặp sát thủ tinh ranh biết lật ngửa nó để moi đúng lá gan giàu năng lượng! Bạn đoán xem bị cáo vây tam giác Tập năm mươi bảy là ai? Bình luận ngay nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Chiếc vảy từng bị săn lùng làm thần dược giá hàng chục triệu đồng một ký... hóa ra lại giống hệt MÓNG TAY của chính bạn! Kẻ đang giữ kỷ lục bị buôn lậu nhiều nhất hành tinh ấy chính là Tê Tê — loài thú có vú duy nhất mặc áo giáp vảy phủ kín người! Điều điên rồ là dù không có một chiếc răng nào, Tê Tê vẫn nuốt tới bảy mươi triệu con kiến mối mỗi năm nhờ chiếc lưỡi dài bốn mươi xăng-ti-mét có gốc cắm sâu tận... xương chậu! [laughter] Khi gặp sư tử đói, nó chỉ cần cuộn tròn thành quả bóng giáp thép bén như dao cạo khiến chúa sơn lâm phải gãy nanh bỏ cuộc! Còn xét nghiệm khoa học xác nhận bộ vảy đắt đỏ kia cấu tạo một trăm phần trăm từ chất sừng keratin y hệt móng tay và tóc người — chẳng hề có phép màu thần dược nào cả đâu! Hãy chung tay nói không với buôn bán tê tê để bảo vệ báu vật rừng xanh Việt Nam nhé!"
+ },
+ "seo": {
+  "title": "Tê Tê: Vảy Triệu Đô Thực Chất Là... Móng Tay?! | Tập 56",
+  "title_alternatives": [
+   "24h Với Loài Thú Bị Săn Lùng Nhất Việt Nam: Tê Tê Giáp Thép! | Tập 56",
+   "Sự Thật Về Vảy Tê Tê: Sư Tử Cắn Không Thủng Nhưng Thua Tin Đồn! | Tập 56"
+  ],
+  "en_title": "Pangolin 24h: The Most Trafficked Mammal Whose 'Miracle' Scales Are Just Fingernails?! | Ep 56",
+  "en_hook": "A 24h midnight field report inside Vietnam's Cuc Phuong National Park reveals how pangolins eat 70 million ants a year with a 40cm pelvis-anchored tongue — and why their poached scales are chemically identical to human fingernails!",
+  "en_chapters": [
+   "00:00 Live: Midnight Patrol at Cuc Phuong National Park",
+   "02:00 Toothless 40cm Tongue Anchored Near Pelvis (70M Ants/Year)",
+   "06:00 Lion-Proof Armor Ball & Razor-Sharp Scales",
+   "12:00 Forensic Lab Busts the Fake 'Miracle' Keratin Scale Myth",
+   "18:00 Piggyback Rides & Rescuing Pangolins in Vietnam",
+   "24:00 Dawn Conservation Message & Ocean Predator Silhouette Ep 57"
+  ],
+  "en_shorts_title": "These 'Miracle' Armor Scales Are Identical to Human Fingernails?! #Pangolin",
+  "hook_paragraph": "Theo chân phóng viên hiện trường 24h tại Vườn Quốc gia Cúc Phương (Việt Nam) giải mã Tê Tê — loài thú bị buôn lậu nhiều nhất hành tinh: ăn 70 triệu côn trùng mỗi năm bằng chiếc lưỡi dài 40cm cắm tận xương chậu, cuộn tròn khiến sư tử cắn không thủng, nhưng sự thật khoa học khiến tin đồn 'thần dược' sụp đổ hoàn toàn!",
+  "bullets": [
+   "Loài thú có vú duy nhất mặc áo giáp vảy keratin chiếm 20% trọng lượng cơ thể",
+   "Lưỡi dài 40cm xuyên qua khoang ngực cắm gần xương ức/xương chậu, ăn 200.000 kiến mối/đêm",
+   "Cách Tê Tê đóng van tai mũi mí mắt chặn đứng kiến cắn và cuộn tròn sắc như dao cạo",
+   "Phân tích hóa sinh: vảy Tê Tê = 100% keratin giống hệt móng tay & tóc người, không có thần dược"
+  ],
+  "question": "Bạn có bất ngờ khi biết vảy tê tê thực chất là chất keratin y hệt móng tay người không? Và bạn đoán bóng đen sát thủ đại dương từng bỏ chạy mất dép khi gặp Cá Voi Sát Thủ ở Tập 57 là ai?",
+  "next_teaser": "Tập 57: Bình luận trực tiếp trận đấu đại dương vì sao hung thần vây tam giác nổi tiếng nhất biển cả lại bỏ chạy biệt tăm nhiều tháng khi thấy đôi vây đen trắng Tập 35!",
+  "tags": [
+   "tê tê",
+   "con tê tê",
+   "te te",
+   "tê tê ăn gì",
+   "vảy tê tê",
+   "bảo vệ tê tê cúc phương",
+   "động vật quý hiếm việt nam",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "tập 56"
+  ],
+  "shorts_title": "Vảy 'thần dược' triệu đô thật ra giống hệt MÓNG TAY bạn?! 😱 #độngvật #têtê",
+  "shorts_desc": "Tê Tê nuốt 70 triệu côn trùng mỗi năm bằng chiếc lưỡi 40cm cắm tận xương chậu và cuộn tròn sư tử cắn không thủng — nhưng bộ vảy bị săn lùng thực chất là 100% keratin như móng tay người!",
+  "shorts_tags": [
+   "tê tê",
+   "vảy tê tê",
+   "động vật quý hiếm",
+   "thế giới động vật",
+   "cúc phương",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

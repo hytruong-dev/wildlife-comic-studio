@@ -1,0 +1,495 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "QUÁI THÚ ĐẦM LẦY DÀI 6 MÉT",
+   "hook": "ÁP LỰC RĂNG TẬP TRUNG 350.000 PSI",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "máy thủy lực",
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy nhìn ra",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các đồng nghiệp",
+     "image": "assets/long/L03.png",
+     "stickers": [
+      {
+       "at": "6m",
+       "side": "L",
+       "y": 330,
+       "value": "DÀI 6-7M",
+       "label": "bò sát lớn nhất",
+       "target": [
+        0.35,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Năm 2012",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tin khẩn từ",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kết quả khiến",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "3.700 PSI",
+     "image": "assets/long/L07.png",
+     "stickers": [
+      {
+       "at": "3.700 PSI",
+       "side": "R",
+       "y": 330,
+       "value": "3.700 PSI",
+       "label": "cú cắn kỷ lục thế giới",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Để dễ hình",
+     "image": "assets/long/L08.png",
+     "stickers": [
+      {
+       "at": "1.000 PSI",
+       "side": "L",
+       "y": 360,
+       "value": "X2 SƯ TỬ",
+       "label": "gấp 20 lần người",
+       "target": [
+        0.75,
+        0.35
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "còn gã cục",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đỉnh cao hơn",
+     "image": "assets/long/L09.png",
+     "stickers": [
+      {
+       "at": "350.000 PSI",
+       "side": "R",
+       "y": 350,
+       "value": "350K PSI",
+       "label": "áp lực ngay đầu răng",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ VŨ KHÍ"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "ĐIỂM YẾU TỪ MỘT CUỘN BĂNG KEO",
+   "hook": "MẠNH NHẤT KHI CẮN NHƯNG YẾU KHI HÁ",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "ơi! Bây giờ",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu chỉ nhìn",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Để đạt được",
+     "image": "assets/long/L12.png",
+     "stickers": [
+      {
+       "at": "80%",
+       "side": "L",
+       "y": 340,
+       "value": "80-90% CƠ",
+       "label": "dồn hết cho đóng hàm",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "hệt hai khối",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhóm cơ mở",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa anh kỹ",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chính vì động",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí, các",
+     "image": "assets/long/L16.png",
+     "stickers": [
+      {
+       "at": "1 cuộn băng keo",
+       "side": "R",
+       "y": 340,
+       "value": "1 BĂNG KEO",
+       "label": "khóa hàm 3.700 PSI",
+       "target": [
+        0.55,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "dây thun bản",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đúng là nghịch",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không chỉ có",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "xương cứng dưới",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí ngay",
+     "image": "assets/long/L19.png",
+     "stickers": [
+      {
+       "at": "32°C",
+       "side": "L",
+       "y": 350,
+       "value": "32°C",
+       "label": "nhiệt độ ổ trứng",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ],
+   "badge": "CƠ CHẾ NẠP ĐẠN"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "XOAY TRÒN 360° VÌ RĂNG KHÔNG BIẾT NHAI",
+   "hook": "ĐỘNG LỰC HỌC XOAY TRÒN TRONG NƯỚC",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "thật ngỡ ngàng",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hàm răng hình",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy lùi ra",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mồi to quá",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi hàm răng",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ lực mô-men",
+     "image": "assets/long/L25.png",
+     "stickers": [
+      {
+       "at": "360°",
+       "side": "L",
+       "y": 330,
+       "value": "XOAY 360°",
+       "label": "tách thức ăn vừa miệng",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong thí nghiệm",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "THỰC CHIẾN 360"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "VAN TIM ĐẶC BIỆT & CẢM BIẾN DA MẶT",
+   "hook": "CẢM BIẾN SÓNG NƯỚC ISO TRÊN HÀM",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "đêm! Dưới mặt",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Báo cáo chỉ",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "4.000 chấm đen",
+     "image": "assets/long/L29.png",
+     "stickers": [
+      {
+       "at": "4.000",
+       "side": "R",
+       "y": 330,
+       "value": "4.000 ĐIỂM",
+       "label": "dò gợn sóng từ xa",
+       "target": [
+        0.52,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ cần một",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết đâu",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "lặn săn mồi",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "giúp dạ dày",
+     "image": "assets/long/L32.png",
+     "stickers": [
+      {
+       "at": "2 giờ",
+       "side": "L",
+       "y": 350,
+       "value": "LẶN 2 GIỜ",
+       "label": "nhờ van mạch máu tim",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thêm một chi",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "lưỡi! Dọc bề",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và đôi mắt",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "nét dưới đáy",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BỌC GIÁP TÀNG HÌNH"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "SO KÈ VỚI HÀ MÃ VÀ BÓNG ĐEN 180KG",
+   "hook": "BÀI HỌC KỸ THUẬT & BÓNG ĐEN TẬP 53",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí suốt",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và đó cũng",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "châu Phi, nhưng",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng nhớ nhé:",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "PSI trên từng",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan đã! Cả",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bên trong lồng",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "hai lần mỗi",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ BẢO TRÌ"
+  }
+ }
+}

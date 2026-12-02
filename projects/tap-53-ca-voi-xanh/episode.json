@@ -1,0 +1,394 @@
+{
+ "episode_no": 53,
+ "animal": "Cá Voi Xanh",
+ "slug": "tap-53-ca-voi-xanh",
+ "format": "F1",
+ "persona": "bac_si",
+ "_angle_from_roadmap": "Khám sức khỏe sinh vật lớn nhất mọi thời đại: tim ≈180 kg đập chỉ 2 lần/phút khi lặn (Goldbogen 2019), lời đồn 'tim to bằng ô tô' và 'chui lọt động mạch' — đúng sai thế nào? Nặng 150 tấn mà sống nhờ sinh vật bé bằng đốt ngón tay.",
+ "_shorts_idea_from_roadmap": "Trái tim 180 kg nhưng có lúc chỉ đập 2 lần mỗi phút!",
+ "nickname": "Gã Khổng Lồ Trầm Lặng",
+ "sources": [
+  "Goldbogen et al. (2019), PNAS — Đo điện tâm đồ ECG trực tiếp trên cá voi xanh hoang dã: nhịp tim giảm xuống kỷ lục 2 nhịp/phút khi lặn sâu và vọt lên 37 nhịp/phút khi trồi lên thở",
+  "Royal Ontario Museum (2015) — Khám nghiệm bảo tồn trái tim cá voi xanh nặng 180 kg (400 lbs) kích thước ~1,5x1,5x1,5m và động mạch chủ đường kính ~23cm (bác bỏ lời đồn người bơi lọt động mạch)",
+  "Goldbogen et al. (2011), Journal of Experimental Biology — Tiêu thụ tới 3,6-4 tấn nhuyễn thể (krill) mỗi ngày qua tấm lọc sừng baleen của cá voi xanh",
+  "Cummings & Thompson (1971), Journal of the Acoustical Society of America — Tín hiệu âm thanh tần số thấp đạt tới 188 dB truyền xa hơn 800 km dưới đại dương"
+ ],
+ "whisper_prompt": "Cá Voi Xanh, Balaenoptera musculus, Gã Khổng Lồ Trầm Lặng, Goldbogen, ECG, một trăm tám mươi ki-lô-gam, hai lần mỗi phút, nhuyễn thể, một trăm năm mươi tấn, Rồng Komodo",
+ "display_fix": {
+  "Tập năm mươi ba": "Tập 53",
+  "năm mươi ba": "53",
+  "năm mươi tư": "54",
+  "Tập ba mươi lăm": "Tập 35",
+  "ba mươi lăm": "35",
+  "một trăm năm mươi tấn": "150 tấn",
+  "Một trăm năm mươi tấn": "150 tấn",
+  "ba mươi mét": "30m",
+  "Ba mươi mét": "30m",
+  "một trăm tám mươi ki-lô-gam": "180kg",
+  "Một trăm tám mươi ki-lô-gam": "180kg",
+  "hai lần mỗi phút": "2 nhịp/phút",
+  "hai nhịp mỗi phút": "2 nhịp/phút",
+  "bốn đến tám nhịp mỗi phút": "4-8 nhịp/phút",
+  "ba mươi bảy nhịp mỗi phút": "37 nhịp/phút",
+  "bảy mươi nhịp mỗi phút": "70 nhịp/phút",
+  "Ba mươi giây": "30 giây",
+  "ba mươi giây": "30 giây",
+  "hai mươi ba xăng-ti-mét": "23cm",
+  "một phẩy năm mét": "1,5m",
+  "bốn tấn": "4 tấn",
+  "Bốn tấn": "4 tấn",
+  "bốn mươi triệu con": "40 triệu con",
+  "tám trăm ki-lô-mét": "800km",
+  "tám trăm cây số": "800km",
+  "một trăm tám mươi tám đê-xi-ben": "188 dB",
+  "ba trăm tám mươi lít": "380 lít",
+  "chín mươi ki-lô-gam": "90kg",
+  "hai tấn rưỡi": "2,5 tấn",
+  "bảy mét": "7m",
+  "hai mươi đến ba mươi phút": "20-30 phút",
+  "ba mươi phút": "30 phút",
+  "ba mươi năm": "30 năm",
+  "ba giờ": "3 giờ",
+  "hai mươi bốn giờ": "24 giờ",
+  "bảy mươi lăm con": "75 con",
+  "hai ngàn không trăm mười chín": "2019",
+  "năm hai ngàn không trăm mười chín": "năm 2019",
+  "hai ngàn không trăm mười bốn": "2014",
+  "năm hai ngàn không trăm mười bốn": "năm 2014",
+  "năm hai ngàn không trăm lẻ chín": "năm 2009",
+  "năm mươi": "50",
+  "năm mươi phần trăm": "50%",
+  "chín mươi phần trăm": "90%",
+  "chín mươi tuổi": "90 tuổi",
+  "chín mét": "9m",
+  "ba mươi xăng-ti-mét": "30cm",
+  "năm mươi cây số": "50km/h",
+  "bốn đến sáu tháng": "4-6 tháng",
+  "bốn trăm lít": "400 lít",
+  "hai mươi lăm con voi": "25 con voi",
+  "bốn đến năm lần": "4-5 lần",
+  "hai trăm": "200",
+  "ba trăm": "300",
+  "một trăm": "100",
+  "Gôn-bô-ghen": "Goldbogen"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Phim Chụp X-Quang Y Khoa Đại Dương & Hồ Sơ Bệnh Án Biển Sâu (Oceanic Clinical X-Ray & Marine Anatomy Illustration): nét mực đen sắc nét kết hợp phim chụp X-quang xanh cyan phát sáng, đường nhịp tim ECG xanh ngọc và mảng màu xanh biển thẫm tinh tế; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Hồ Sơ X-Quang Y Khoa Đại Dương (Oceanic Clinical X-Ray)",
+  "decor": "medical teal stethoscopes, glowing cyan ECG pulse lines, krill jars, tiny medical crosses",
+  "banner_bar_style": "on the left is a medical teal waterproof clinical clipboard badge with silver clamp and whale fluke icon containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a glowing dark cyan X-ray ocean film horizontal bar with ECG heartbeat line frame containing bold cyan-white uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Oceanic Clinical X-Ray medical monitor plaque isolated on a pure solid white background: a sleek dark teal underwater X-ray screen frame with silver surgical clamps and glowing cyan ECG pulse waves, a top red medical cross emblem containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom ocean depth gauge ribbon containing bold white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Oceanic Clinical X-Ray title board isolated on a pure solid white background: a dark teal clinical monitor plaque with glowing cyan ECG heartbeat lines, a silver clipboard clasp on top, and red medical cross badges on both ends",
+  "shorts_mascot": "a colossal friendly cartoon blue whale wearing a doctor head mirror holding an oversized glowing stethoscope listening to its own chest",
+  "thumb_bg": "Pitch dark abyssal ocean with dramatic cyan glowing X-ray grid beams and a booming heartbeat wave behind the massive whale",
+  "thumb_title": [
+   "TIM NẶNG 180KG",
+   "ĐẬP 2 NHỊP/PHÚT?!"
+  ],
+  "thumb_scene": "Giant cartoon blue whale opening its huge mouth on the right swallowing a tiny shrimp while a glowing cyan X-ray window on its chest reveals an enormous 180kg heart connected to an ECG monitor reading 2 BPM",
+  "thumb_gag": "A bewildered cartoon doctor wearing glasses holding a tiny stethoscope looking up in sheer disbelief at the whale's giant tongue",
+  "thumb_prop": "phim chụp X-quang lồng ngực 180kg và màn hình ECG"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "HỒ SƠ BỆNH ÁN",
+    "banner_title": "BỆNH NHÂN DÀI 30M NẶNG 150 TẤN",
+    "chapter_title": "Khám sinh vật lớn nhất lịch sử",
+    "hook": "CHIẾC LƯỠI NẶNG BẰNG CẢ CON VOI",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Chào mừng các đồng nghiệp đến với ca khám bệnh ngoại cỡ nhất trong sự nghiệp y khoa của tôi! Hôm nay phòng khám của chúng ta không tiếp đón bệnh nhân nhỏ bé nằm vừa trên giường bệnh nữa, mà phải thuê hẳn một vịnh biển sâu làm phòng cấp cứu!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Xin trân trọng giới thiệu bệnh nhân số năm mươi ba: dài ba mươi mét và nặng tới một trăm năm mươi tấn — lớn hơn tất cả mọi loài khủng long từng bước đi trên Trái Đất!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trong y bạ đại dương, chúng tôi gọi ngài là Gã Khổng Lồ Trầm Lặng, còn thế giới biết đến với tên Cá Voi Xanh! Hãy xem qua vài con số khám tổng quát khiến bác sĩ trưởng khoa như tôi cũng phải tháo kính lau mồ hôi: chỉ riêng chiếc lưỡi mềm mại trong miệng bệnh nhân đã nặng ngang một con voi châu Phi trưởng thành khoảng hai tấn rưỡi!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Báo cáo bác sĩ ơi, bệnh nhân vừa há miệng cho chúng ta chụp ảnh họng... mà hình như chứa lọt nguyên một đội bóng đá luôn ạ!",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Đúng đấy cô trợ lý, mở đèn nội soi thật sáng vào nào! Miệng của Gã Khổng Lồ Trầm Lặng khi căng phồng lên như quả bóng bay khổng lồ có thể chứa hàng chục tấn nước biển cùng lúc! Khi mở rộng hết cỡ, phần túi họng xếp nếp dưới cằm nó dãn rộng ra như một chiếc dù khổng lồ chứa lượng nước tương đương với thể tích của toàn bộ cơ thể nó cộng lại!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nhưng khoan vội kết luận đây là một con quái vật khỏe mạnh bình thường. Khi gắn cảm biến y tế lên lồng ngực bệnh nhân, tôi phát hiện ba chỉ số sinh tồn vô lý đến mức... tưởng như sách giáo khoa bị in nhầm!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Ngay cả tuổi thọ tối đa của bệnh nhân này cũng khiến giới y khoa nể phục: các vòng sáp trong ống tai tiết lộ cá voi xanh có thể sống tới hơn chín mươi tuổi, bơi ngang dọc suốt gần một thế kỷ qua mọi đại dương!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "ĐO ĐIỆN TÂM ĐỒ",
+    "banner_title": "TIM 180KG ĐẬP 2 NHỊP MỖI PHÚT",
+    "chapter_title": "Kiểm tra tim và lời đồn động mạch",
+    "hook": "BÓC PHỐT TRUYỀN THUYẾT TIM TO BẰNG Ô TÔ",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Mời cả phòng khám nhìn thẳng lên màn hình điện tâm đồ ngay bây giờ! Vào năm hai ngàn không trăm mười chín, nhóm nghiên cứu dẫn đầu bởi giáo sư Gôn-bô-ghen đã lần đầu tiên gắn thành công giác hút đo nhịp tim lên một chú cá voi xanh hoang dã giữa biển khơi.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khi bệnh nhân bắt đầu lặn sâu xuống đáy biển tối thẫm để tìm thức ăn, đường biểu đồ ECG làm tất cả bác sĩ suýt ngừng thở theo!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-wa] Nhịp tim của sinh vật một trăm năm mươi tấn ấy bỗng tụt dốc không phanh xuống còn bốn đến tám nhịp mỗi phút, thậm chí ở đáy sâu kỷ lục chỉ còn đập đúng hai lần mỗi phút! Ba mươi giây đồng hồ trôi qua mới nghe thấy một tiếng thình thịch!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Đừng hoảng loạn nhấn máy sốc tim nhé đồng nghiệp: đó là chế độ tiết kiệm pin sinh học siêu đỉnh để giữ oxy trong vòng ba mươi phút lặn sâu, trước khi tim vọt lên ba mươi bảy nhịp mỗi phút lúc nổi lên hít thở!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Bác sĩ ơi, cháu đọc sách thấy bảo tim cá voi xanh to bằng chiếc xe ô tô, còn con người có thể bơi lọt thỏm qua động mạch chủ của nó có đúng không ạ?",
+      "cast": "be_con"
+     },
+     {
+      "text": "[laughter] Cảm ơn cháu đã hỏi trúng một huyền thoại truyền miệng suốt hàng chục năm nay! Vào năm hai ngàn không trăm mười bốn, khi các nhà khoa học bảo quản trái tim thật của một chú cá voi xanh, kết quả khám nghiệm đã bóc phốt sạch sẽ lời đồn kia!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trái tim thật nặng một trăm tám mươi ki-lô-gam, kích thước khoảng một phẩy năm mét mỗi chiều — tức là cỡ một chiếc xe golf nhỏ hoặc bàn ăn gia đình, chứ không to bằng chiếc ô tô bốn chỗ đâu!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Còn đường kính động mạch chủ thực tế đo được là hai mươi ba xăng-ti-mét — rộng ngang chiếc đĩa ăn cơm, bạn thò đầu hay thò cánh tay vào thử thì được chứ tuyệt đối không ai bơi lọt qua nổi đâu nhé!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "NỘI SOI DẠ DÀY",
+    "banner_title": "150 TẤN CHỈ ĂN TÉP BIỂN TÍ HON",
+    "chapter_title": "Thực đơn 4 tấn nhuyễn thể mỗi ngày",
+    "hook": "TẤM LỌC SỪNG THAY CHO HÀM RĂNG",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Chuyển sang hạng mục khám tiêu hóa, đây mới là phần khiến tôi bất lực nhất với Gã Khổng Lồ Trầm Lặng! Thân hình dài ba mươi mét, nặng một trăm năm mươi tấn, tưởng đâu mỗi bữa ngài phải nhai nuốt vài con cá mập hay cá ngừ khổng lồ cho bõ công mang thân xác vĩ đại. [sigh] Nhưng khi luồn ống nội soi vào dạ dày bệnh nhân, kết quả lại toàn là...",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "những con tép biển tí hon bé bằng đốt ngón tay gọi là nhuyễn thể!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Trời đất ơi, bệnh nhân nặng nhất Trái Đất nhưng lại hoàn toàn KHÔNG có lấy một chiếc răng nào trong miệng! Thay vào đó, vòm miệng trên của nó gắn hàng trăm tấm sừng lược dày đặc màu nâu vàng giống hệt chiếc lược chải tóc khổng lồ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Mỗi cú há miệng táp nước, cái cổ họng xếp nếp đàn hồi phình ra như chiếc túi khổng lồ, rồi cái lưỡi hai tấn rưỡi ép sạch nước biển ra ngoài qua kẽ lược, giữ lại nguyên cả một mẻ tép biển!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Trong mùa cao điểm kiếm ăn, một chú cá voi xanh phải xơi tới bốn tấn nhuyễn thể mỗi ngày — tương đương khoảng bốn mươi triệu con tép tí hon chui vào bụng chỉ trong một ngày trời!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nghe thì giống ăn cơm từng hạt vậy, nhưng thực chất mỗi cú đớp nước một ngụm gọn ơ của ngài có thể thu về hàng trăm ký tép biển giàu năng lượng, biến thức ăn nhỏ bé nhất đại dương thành khối cơ bắp lớn nhất lịch sử!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ủa bác sĩ ơi, thế tại sao cái con to đùng dài ba mươi mét này không ăn cá thu, cá ngừ hay hải cẩu cho nhanh no mà cứ phải đi lọc từng con tép nhỏ xíu thế ạ?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Câu hỏi cực kỳ thông minh đấy anh bạn tò mò! Khi khám nghiệm đường thực quản của Gã Khổng Lồ Trầm Lặng, tôi phát hiện một bí mật giải phẫu hết sức ngộ nghĩnh: cổ họng của nó tuy nối với chiếc miệng khổng lồ nhưng thực chất đường kính thực quản lại... hẹp bất ngờ chỉ to hơn quả bưởi một chút mà thôi!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Nghĩa là ngay cả khi muốn nuốt chửng một con cá lớn hay một thợ lặn xấu số nào đó, cổ họng của cá voi xanh cũng hoàn toàn không thể nuốt trôi nổi! Thiết kế cổ họng nhỏ kết hợp với tấm lọc lược sừng là chìa khóa giúp nó ăn thẳng vào tầng sinh vật đông đúc và dồi dào bậc nhất đại dương mà chẳng cần mất sức rượt đuổi bất kỳ con mồi nhanh nhẹn nào!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "ĐO THÍNH LỰC",
+    "banner_title": "TIẾNG HÁT VANG XA 800 KILÔMÉT",
+    "chapter_title": "Máy phát sóng âm 188 decibel",
+    "hook": "CÁ VOI CON BÚ 380 LÍT SỮA MỖI NGÀY",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Cẩn thận bịt tai lại nhé các đồng nghiệp khi chúng ta bước vào phòng đo thính lực! Gã Khổng Lồ Trầm Lặng không chỉ là loài to xác nhất mà còn sở hữu giọng hát trầm rung chuyển đáy biển thuộc hàng lớn nhất giới sinh vật!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Tiếng gọi bầy đàn tần số cực thấp của cá voi xanh đạt cường độ tới một trăm tám mươi tám đê-xi-ben — lớn hơn cả động cơ máy bay phản lực đang cất cánh!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Nhờ sóng âm tần số thấp truyền cực tốt trong nước biển lạnh, hai con cá voi xanh cách nhau xa tới tám trăm cây số vẫn nghe rõ mồn một tiếng trò chuyện của nhau giữa lòng đại dương mênh mông!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí ở khoa nhi bên cạnh, chú cá voi con mới chào đời đã nặng tới hai tấn rưỡi và dài bảy mét — lớn bằng một con hà mã trưởng thành — và mỗi ngày bé con bú gần ba trăm tám mươi lít sữa béo đặc sệt để tăng tới chín mươi ki-lô-gam cân nặng mỗi hai mươi bốn giờ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Tại sao sữa của cá voi xanh mẹ lại làm con tăng cân nhanh chóng mặt như thổi bong bóng vậy? Khi phân tích mẫu sữa trong phòng thí nghiệm, cả khoa nhi phải tròn mắt kinh ngạc: sữa cá voi xanh có độ đặc quánh như kem đánh răng hoặc phô mai lỏng, chứa tới gần năm mươi phần trăm là chất béo!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Điều này giúp dòng sữa không bị tan loãng trong nước biển mặn khi cá voi con bú dưới nước, đồng thời nhanh chóng đắp cho bé con lớp mỡ dày giữ ấm trước khi di cư tới những vùng biển lạnh giá!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Này bác sĩ ơi, hồi xưa ông đi biển thấy cột nước nó phun lên cao bằng cả tòa nhà ba tầng, có phải nó phun nước biển từ trong phổi ra không?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Cụ già hỏi đúng lỗi hiểu lầm kinh điển trên phim hoạt hình luôn đấy ạ! Cột hơi trắng xóa cao gần chín mét phun thẳng lên bầu trời từ đỉnh đầu Gã Khổng Lồ Trầm Lặng hoàn toàn KHÔNG phải nước biển lấy từ dạ dày hay phổi đâu nhé!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Đó thực chất chỉ là hơi thở nóng ẩm đầy áp suất thoát ra từ hai lỗ mũi trên đỉnh đầu gặp không khí lạnh ngoài biển nên ngưng tụ thành cột sương trắng giống hệt hơi thở của chúng ta vào sáng mùa đông giá rét! Đôi phổi khổng lồ của nó cho phép thay mới gần chín mươi phần trăm lượng khí trong một hơi thở, gấp bốn đến năm lần hiệu suất lá phổi con người!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "BỆNH ÁN NGUY HIỂM",
+    "banner_title": "KHI SÁT THỦ VÂY CÁ VOI SÁT THỦ",
+    "chapter_title": "Cuộc chạm trán với 75 cá voi sát thủ",
+    "hook": "VÌ SAO KHÔNG THỂ LẶN SÂU MÃI MÃI",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Khán giả trên kênh từng thắc mắc trong hồ sơ cấp cứu: to lớn gấp hàng chục lần như vậy tại sao Gã Khổng Lồ Trầm Lặng thỉnh thoảng vẫn bị bầy Cá Voi Sát Thủ từ Tập ba mươi lăm rượt đuổi nhiều giờ liền mà không lặn xuống đáy vực trốn cho xong? Là bác sĩ theo dõi sinh lý hô hấp, tôi xin giải thích ngay cho các đồng nghiệp hiểu!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Cá voi xanh tuy khổng lồ nhưng lại là động vật thở bằng phổi như chúng ta! Chỉ cần không khí hết dần sau khoảng hai mươi đến ba mươi phút, nó bắt buộc phải trồi lên mặt nước để lấy oxy — và bầy sát thủ thông minh kia biết thừa quy luật đó nên luôn bơi vây kín bên trên suốt ba giờ đồng hồ ép đối thủ kiệt sức!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Tuy nhiên, trong thế giới tự nhiên, chỉ những cá thể non yếu hoặc bị bầy đàn cực lớn tới bảy mươi lăm con quây kín mới lâm nguy, chứ một chú cá voi trưởng thành khỏe mạnh vẫn là tượng đài sừng sững ít kẻ dám đụng vào.",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thêm một bí mật thể lực cực đỉnh ở khoa tim mạch đại dương: mặc dù nặng tới một trăm năm mươi tấn tương đương hai mươi lăm con voi châu Phi gộp lại, Gã Khổng Lồ Trầm Lặng lại có thể bứt tốc đạt vận tốc gần năm mươi cây số một giờ trong những chặng ngắn khi gặp nguy hiểm!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Và điều đáng nể hơn cả là khả năng nhịn ăn siêu phàm suốt bốn đến sáu tháng trời mỗi mùa đông khi bơi hàng ngàn cây số từ vùng cực giàu tép biển về vùng biển nhiệt đới ấm áp để sinh con!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Suốt nửa năm di cư sinh sản ở vùng nước ấm nghèo thức ăn đó, cá voi xanh mẹ sống hoàn toàn bằng lượng mỡ dự trữ khổng lồ tích tụ dưới lớp da dày tới ba mươi xăng-ti-mét!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Trong khi bản thân không ăn lấy một con tép nào, bà mẹ vĩ đại ấy vẫn bơm đều đặn gần bốn trăm lít sữa siêu béo mỗi ngày để nuôi con lớn như thổi, chấp nhận sụt mất hàng chục tấn trọng lượng cơ thể trước khi dẫn con quay trở về vùng cực kiếm ăn!",
+      "mood": "bi_hai"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "KẾT LUẬN Y KHOA",
+    "banner_title": "GÃ KHỔNG LỒ ĐẦY TỔN THƯƠNG",
+    "chapter_title": "Bài học bảo vệ đại dương & Tập 54",
+    "hook": "BÓNG ĐEN BÍ ẨN NƯỚC DÃI ĐỘC TẬP 54",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Bệnh án số năm mươi ba xin khép lại với một kết luận vừa diệu kỳ vừa đáng suy ngẫm: trái tim một trăm tám mươi ki-lô-gam đập chỉ hai lần mỗi phút khi lặn sâu, ăn bốn tấn tép nhỏ bằng tấm lọc lược sừng, và hát vang tám trăm cây số — Gã Khổng Lồ Trầm Lặng là kiệt tác sống của đại dương cần được chúng ta chung tay giữ gìn vùng biển xanh sạch khỏi tiếng ồn tàu thủy và rác thải nhựa!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Trong ba phát hiện y khoa hôm nay — tim hai nhịp một phút, bóc phốt động mạch hai mươi ba xăng-ti-mét hay ăn bốn tấn tép nhỏ — điều gì làm bạn kinh ngạc nhất? Hãy chia sẻ ở phần bình luận bên dưới nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã! Vừa có giấy triệu tập gửi khẩn cấp từ tòa án hòn đảo núi lửa nhiệt đới cho phiên tòa Tập năm mươi tư! Bị cáo mang chiếc BÓNG ĐEN dài ba mét giống một con rồng cổ đại đang bị kết tội oan suốt ba mươi năm qua rằng vết cắn của nó chỉ gây nhiễm trùng bằng nước dãi bẩn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nhưng bằng chứng mới nhất năm hai ngàn không trăm lẻ chín lại phanh phui một sự thật rùng mình: bên dưới hàm răng phủ lớp sắt màu cam sắc lẹm ấy ẩn giấu tuyến NỌC ĐỘC thực thụ — thậm chí con cái còn có khả năng sinh con mà chẳng cần bạn đời! Bạn đoán xem bóng đen 'rồng sống' bị đổ oan ba thập kỷ ấy là loài sinh vật nào?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hãy ghi tên dự đoán vào phần bình luận chờ phiên tòa tập sau nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "hao_hung",
+  "text": "[surprise-oh] Tin nổi không: sinh vật lớn nhất lịch sử Trái Đất dài ba mươi mét nặng một trăm năm mươi tấn lại sở hữu một trái tim nặng tới một trăm tám mươi ki-lô-gam — nhưng có lúc chỉ đập hai lần mỗi phút! Bệnh nhân khổng lồ này chính là Cá Voi Xanh! Khi lặn sâu săn mồi dưới đáy biển tối, nhịp tim của nó tự động tụt xuống chỉ còn hai nhịp mỗi phút để tiết kiệm oxy, cứ ba mươi giây mới đập một tiếng thình thịch! [laughter] Thú vị hơn nữa, nhiều người hay đồn tim cá voi to bằng ô tô và người bơi lọt động mạch — nhưng khám nghiệm thực tế chỉ to bằng chiếc xe golf, còn động mạch rộng hai mươi ba xăng-ti-mét chỉ vừa chiếc đĩa ăn cơm! Và gã khổng lồ một trăm năm mươi tấn này không hề có răng, sống hoàn toàn bằng cách lọc bốn tấn tép biển tí hon mỗi ngày qua tấm lược sừng khổng lồ!"
+ },
+ "seo": {
+  "title": "Cá Voi Xanh: Trái Tim 180kg Nhưng Chỉ Đập 2 Lần Mỗi Phút?! | Tập 53",
+  "title_alternatives": [
+   "Sự Thật Y Khoa Về Cá Voi Xanh: Có Bơi Lọt Động Mạch Chủ Không?! | Tập 53",
+   "Khám Bệnh Cá Voi Xanh 150 Tấn: Ăn Tép Tí Hon & Tim 2 Nhịp/Phút! | Tập 53"
+  ],
+  "en_title": "Blue Whale Medical Exam: 180kg Heart That Beats Just 2 Times a Minute?! | Ep 53",
+  "en_hook": "Inside the biggest checkup in natural history: measuring a 180kg heart slowing down to 2 beats per minute, debunking the 'swim-through artery' myth, and seeing how 150 tons thrive on tiny shrimp!",
+  "en_chapters": [
+   "Medical Dossier: 150-Ton Ocean Giant",
+   "ECG Check: 180kg Heart at 2 BPM & Artery Myth",
+   "Endoscopy: Eating 4 Tons of Tiny Krill Daily",
+   "Hearing Test: 188 dB Song Across 800km",
+   "Respiratory Limit vs 75 Orcas",
+   "Diagnosis & Mystery Dragon Silhouette Ep 54"
+  ],
+  "en_shorts_title": "A 180kg Heart That Beats Only 2 Times a Minute?! #BlueWhale",
+  "hook_paragraph": "Cá Voi Xanh dài 30m nặng 150 tấn nhưng bên trong lồng ngực là trái tim 180kg đập vỏn vẹn 2 lần/phút khi lặn sâu! Bác sĩ sẽ dùng X-quang giải mã vì sao gã khổng lồ không có răng lại sống bằng 4 tấn tép biển mỗi ngày và bóc phốt lời đồn người bơi lọt động mạch chủ!",
+  "bullets": [
+   "Đo ECG trực tiếp (Goldbogen 2019): tim tụt xuống 2 nhịp/phút khi lặn sâu, tăng 37 nhịp/phút khi thở",
+   "Bóc phốt lời đồn: tim nặng 180kg cỡ xe golf (1,5m) và động mạch chủ rộng 23cm bằng đĩa ăn",
+   "Không có răng, ăn 4 tấn (~40 triệu con) nhuyễn thể mỗi ngày qua tấm lược sừng",
+   "Tiếng hát 188 dB truyền xa 800km, cá voi con bú 380 lít sữa tăng 90kg/ngày"
+  ],
+  "question": "Sự thật nào về Cá Voi Xanh khiến bạn ngỡ ngàng nhất: tim đập 2 nhịp/phút khi lặn hay chuyện người KHÔNG thể bơi lọt động mạch chủ 23cm? Bạn đoán bóng đen Rồng cổ đại Tập 54 là ai?",
+  "next_teaser": "Tập 54: Phiên tòa minh oan vụ án nước dãi bẩn kéo dài 30 năm — thủ phạm thật là tuyến nọc độc và bộ răng bọc sắt!",
+  "tags": [
+   "cá voi xanh",
+   "ca voi xanh",
+   "blue whale",
+   "trái tim cá voi xanh",
+   "sinh vật lớn nhất thế giới",
+   "động vật biển",
+   "vẽ chuyện hoang dã",
+   "khoa học động vật",
+   "thế giới động vật",
+   "tập 53"
+  ],
+  "shorts_title": "Trái tim 180kg nhưng có lúc chỉ đập 2 lần mỗi phút?! 🐋🩺 #độngvật #cávoixanh",
+  "shorts_desc": "Cá Voi Xanh nặng 150 tấn mang trái tim 180kg đập chỉ 2 nhịp/phút khi lặn sâu, không thể bơi lọt động mạch chủ 23cm và sống bằng 4 tấn tép biển tí hon mỗi ngày!",
+  "shorts_tags": [
+   "cá voi xanh",
+   "blue whale",
+   "trái tim cá voi xanh",
+   "động vật biển",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

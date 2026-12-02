@@ -1,0 +1,406 @@
+{
+ "episode": "tap-54-rong-komodo",
+ "title_lines": [
+  "OAN ÁN NƯỚC DÃI 30 NĂM",
+  "NỌC ĐỘC VÀ RĂNG BỌC SẮT?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "voice_end_s": 40.34,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-54-rong-komodo_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  6.15,
+  10.81,
+  15.11,
+  21.03,
+  23.43,
+  27.41,
+  32.09,
+  35.77,
+  38.63
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 0.68,
+     "side": "L",
+     "y": 580,
+     "value": "30 NĂM OAN",
+     "label": "giả thuyết sai lầm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.52,
+     "text": "Suốt 30 năm"
+    },
+    {
+     "t": 1.16,
+     "text": "qua, cả thế"
+    },
+    {
+     "t": 1.9,
+     "text": "giới đều đổ"
+    },
+    {
+     "t": 2.4,
+     "text": "oan cho Rồng"
+    },
+    {
+     "t": 3.0,
+     "text": "Komodo tội ở bẩn"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 4.25,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 4.28,
+     "text": "dùng nước dãi"
+    },
+    {
+     "t": 4.98,
+     "text": "đầy vi khuẩn"
+    },
+    {
+     "t": 5.54,
+     "text": "để hạ gục"
+    },
+    {
+     "t": 6.06,
+     "text": "con mồi!"
+    },
+    {
+     "t": 6.88,
+     "text": "Nhưng phiên tòa"
+    },
+    {
+     "t": 7.44,
+     "text": "khoa học mới"
+    },
+    {
+     "t": 7.92,
+     "text": "nhất đã minh"
+    },
+    {
+     "t": 8.48,
+     "text": "oan hoàn toàn"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 9.01,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 10.82,
+     "side": "R",
+     "y": 580,
+     "value": "DÀI 3 MÉT",
+     "label": "thằn lằn lớn nhất",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 9.14,
+     "text": "cho loài thằn"
+    },
+    {
+     "t": 9.56,
+     "text": "lằn lớn nhất"
+    },
+    {
+     "t": 10.12,
+     "text": "hành tinh dài"
+    },
+    {
+     "t": 10.82,
+     "text": "3m này!"
+    },
+    {
+     "t": 11.84,
+     "text": "Năm 2009,"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 13.31,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "t": 13.56,
+     "side": "L",
+     "y": 600,
+     "value": "NỌC 2009",
+     "label": "tuyến nọc thật sự",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 13.56,
+     "text": "máy chụp MRI"
+    },
+    {
+     "t": 14.34,
+     "text": "đã phanh phui"
+    },
+    {
+     "t": 15.02,
+     "text": "thủ phạm thật"
+    },
+    {
+     "t": 15.58,
+     "text": "sự nằm dưới"
+    },
+    {
+     "t": 16.4,
+     "text": "hàm dưới của"
+    },
+    {
+     "t": 16.88,
+     "text": "nó: hai tuyến"
+    },
+    {
+     "t": 17.88,
+     "text": "NỌC ĐỘC tinh"
+    },
+    {
+     "t": 18.34,
+     "text": "vi làm tụt"
+    },
+    {
+     "t": 18.96,
+     "text": "huyết áp"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 19.23,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 19.34,
+     "text": "và chống đông"
+    },
+    {
+     "t": 19.8,
+     "text": "máu cực mạnh!"
+    },
+    {
+     "t": 20.94,
+     "text": "Chưa hết,"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 21.63,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "t": 25.1,
+     "side": "R",
+     "y": 600,
+     "value": "RĂNG SẮT",
+     "label": "60 răng cưa tráng sắt",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 21.88,
+     "text": "năm 2024"
+    },
+    {
+     "t": 23.84,
+     "text": "các nhà khoa"
+    },
+    {
+     "t": 24.34,
+     "text": "học còn phát"
+    },
+    {
+     "t": 24.92,
+     "text": "hiện 60"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 25.51,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 25.6,
+     "text": "chiếc răng cưa"
+    },
+    {
+     "t": 26.18,
+     "text": "của Rồng Komodo"
+    },
+    {
+     "t": 27.0,
+     "text": "được tráng hẳn"
+    },
+    {
+     "t": 27.7,
+     "text": "một lớp SẮT"
+    },
+    {
+     "t": 28.18,
+     "text": "màu cam siêu"
+    },
+    {
+     "t": 28.9,
+     "text": "cứng để không"
+    },
+    {
+     "t": 29.5,
+     "text": "bao giờ bị cùn!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 30.29,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 33.34,
+     "side": "L",
+     "y": 620,
+     "value": "25 TRỨNG",
+     "label": "tự sinh không cần đực",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 30.54,
+     "text": "Thậm chí cô"
+    },
+    {
+     "t": 31.16,
+     "text": "rồng cái sống"
+    },
+    {
+     "t": 31.74,
+     "text": "cô đơn một"
+    },
+    {
+     "t": 32.26,
+     "text": "mình còn tự"
+    },
+    {
+     "t": 32.9,
+     "text": "đẻ ra 25 quả"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 33.97,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 34.0,
+     "text": "trứng nở thành"
+    },
+    {
+     "t": 34.6,
+     "text": "đàn con đực"
+    },
+    {
+     "t": 35.14,
+     "text": "mà chẳng cần"
+    },
+    {
+     "t": 35.74,
+     "text": "gặp bạn đời"
+    },
+    {
+     "t": 36.3,
+     "text": "nào hết!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 36.83,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 37.08,
+     "text": "Đúng là quái"
+    },
+    {
+     "t": 37.68,
+     "text": "thú tiến hóa"
+    },
+    {
+     "t": 38.28,
+     "text": "đỉnh cao chứ"
+    },
+    {
+     "t": 38.96,
+     "text": "chẳng hề ở"
+    },
+    {
+     "t": 39.42,
+     "text": "bẩn chút nào đâu!"
+    }
+   ]
+  }
+ ]
+}

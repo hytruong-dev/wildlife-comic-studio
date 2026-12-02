@@ -1,0 +1,387 @@
+{
+ "episode": "tap-56-te-te",
+ "title_lines": [
+  "VẢY TRIỆU ĐÔ GIỐNG HỆT",
+  "MÓNG TAY BẠN?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 40.64,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-56-te-te_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  5.65,
+  8.09,
+  14.51,
+  18.49,
+  22.67,
+  25.97,
+  29.79,
+  33.85,
+  38.29
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.68,
+     "text": "Chiếc vảy từng"
+    },
+    {
+     "t": 1.24,
+     "text": "bị săn lùng"
+    },
+    {
+     "t": 1.8,
+     "text": "làm thần dược"
+    },
+    {
+     "t": 2.48,
+     "text": "giá hàng chục"
+    },
+    {
+     "t": 2.94,
+     "text": "triệu đồng một ký..."
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 3.85,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 5.14,
+     "side": "L",
+     "y": 580,
+     "value": "KERATIN",
+     "label": "giống hệt móng tay bạn",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 4.1,
+     "text": "hóa ra lại"
+    },
+    {
+     "t": 4.8,
+     "text": "giống hệt MÓNG"
+    },
+    {
+     "t": 5.38,
+     "text": "TAY của chính bạn!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 6.29,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 6.54,
+     "text": "Kẻ đang giữ"
+    },
+    {
+     "t": 7.12,
+     "text": "kỷ lục bị"
+    },
+    {
+     "t": 7.68,
+     "text": "buôn lậu nhiều"
+    },
+    {
+     "t": 8.2,
+     "text": "nhất hành tinh"
+    },
+    {
+     "t": 8.7,
+     "text": "ấy chính là"
+    },
+    {
+     "t": 9.24,
+     "text": "Tê Tê —"
+    },
+    {
+     "t": 10.06,
+     "text": "loài thú có"
+    },
+    {
+     "t": 10.6,
+     "text": "vú duy nhất"
+    },
+    {
+     "t": 11.08,
+     "text": "mặc áo giáp"
+    },
+    {
+     "t": 11.6,
+     "text": "vảy phủ kín người!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 12.71,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "t": 18.64,
+     "side": "R",
+     "y": 600,
+     "value": "LƯỠI 40CM",
+     "label": "ăn 70 triệu côn trùng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 12.96,
+     "text": "Điều điên rồ"
+    },
+    {
+     "t": 13.64,
+     "text": "là dù không"
+    },
+    {
+     "t": 14.26,
+     "text": "có một chiếc"
+    },
+    {
+     "t": 14.7,
+     "text": "răng nào,"
+    },
+    {
+     "t": 15.44,
+     "text": "Tê Tê vẫn"
+    },
+    {
+     "t": 15.88,
+     "text": "nuốt tới 70 triệu"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 16.59,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 16.72,
+     "text": "con kiến mối"
+    },
+    {
+     "t": 17.16,
+     "text": "mỗi năm"
+    },
+    {
+     "t": 17.86,
+     "text": "nhờ chiếc lưỡi"
+    },
+    {
+     "t": 18.44,
+     "text": "dài 40cm có"
+    },
+    {
+     "t": 19.68,
+     "text": "gốc cắm sâu"
+    },
+    {
+     "t": 20.22,
+     "text": "tận... xương chậu!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 20.87,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 21.12,
+     "text": "Khi gặp sư"
+    },
+    {
+     "t": 22.18,
+     "text": "tử đói,"
+    },
+    {
+     "t": 22.7,
+     "text": "nó chỉ cần"
+    },
+    {
+     "t": 23.58,
+     "text": "cuộn tròn"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 24.07,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 24.18,
+     "text": "thành quả bóng"
+    },
+    {
+     "t": 24.82,
+     "text": "giáp thép bén"
+    },
+    {
+     "t": 25.4,
+     "text": "như dao cạo"
+    },
+    {
+     "t": 26.22,
+     "text": "khiến chúa sơn"
+    },
+    {
+     "t": 26.76,
+     "text": "lâm phải gãy"
+    },
+    {
+     "t": 27.28,
+     "text": "nanh bỏ cuộc!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 27.99,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 28.24,
+     "text": "Còn xét nghiệm"
+    },
+    {
+     "t": 28.84,
+     "text": "khoa học xác"
+    },
+    {
+     "t": 29.28,
+     "text": "nhận bộ vảy"
+    },
+    {
+     "t": 29.84,
+     "text": "đắt đỏ kia"
+    },
+    {
+     "t": 30.26,
+     "text": "cấu tạo 100%"
+    },
+    {
+     "t": 31.64,
+     "text": "từ chất"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 31.95,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 32.02,
+     "text": "sừng keratin y"
+    },
+    {
+     "t": 32.94,
+     "text": "hệt móng tay"
+    },
+    {
+     "t": 33.5,
+     "text": "và tóc người"
+    },
+    {
+     "t": 34.1,
+     "text": "— chẳng hề"
+    },
+    {
+     "t": 34.88,
+     "text": "có phép màu"
+    },
+    {
+     "t": 35.44,
+     "text": "thần dược nào"
+    },
+    {
+     "t": 35.88,
+     "text": "cả đâu!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 36.49,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 36.74,
+     "text": "Hãy chung tay"
+    },
+    {
+     "t": 37.24,
+     "text": "nói không với"
+    },
+    {
+     "t": 37.78,
+     "text": "buôn bán tê"
+    },
+    {
+     "t": 38.46,
+     "text": "tê để bảo"
+    },
+    {
+     "t": 38.96,
+     "text": "vệ báu vật"
+    },
+    {
+     "t": 39.5,
+     "text": "rừng xanh Việt"
+    },
+    {
+     "t": 40.0,
+     "text": "Nam nhé!"
+    }
+   ]
+  }
+ ]
+}

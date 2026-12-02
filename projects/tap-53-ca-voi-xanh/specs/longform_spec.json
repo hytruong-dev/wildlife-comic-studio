@@ -1,0 +1,748 @@
+{
+ "episode": "tap-53-ca-voi-xanh",
+ "words": "audio/long_words_fixed.json",
+ "n_chapters": 6,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "intro": "assets/branding/intro_ve_chuyen_hoang_da.mp4",
+ "outro": "assets/branding/outro_ve_chuyen_hoang_da.mp4",
+ "intro_mode": "full_first",
+ "output": "renders/tap-53-ca-voi-xanh_long.mp4",
+ "scenes": [
+  {
+   "id": "scene01",
+   "voice": "audio/scene01.wav",
+   "duration_s": 80.825,
+   "chapter_no": 1,
+   "badge": "HỒ SƠ BỆNH ÁN",
+   "header_image": "assets/banners/chapter_01.png",
+   "title": "KHÁM SINH VẬT LỚN NHẤT LỊCH SỬ",
+   "card_hook": "CHIẾC LƯỠI NẶNG BẰNG CẢ CON VOI",
+   "chapter_card": false,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene01_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L01.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b02",
+     "start_s": 11.27,
+     "image": "assets/long/L02.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 14.53,
+       "side": "L",
+       "y": 320,
+       "value": "30M - 150T",
+       "label": "lớn hơn mọi khủng long",
+       "target": [
+        0.38,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b03",
+     "start_s": 19.71,
+     "image": "assets/long/L03.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b04",
+     "start_s": 31.53,
+     "image": "assets/long/L04.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 36.35,
+       "side": "R",
+       "y": 350,
+       "value": "2,5 TẤN",
+       "label": "lưỡi nặng bằng con voi",
+       "target": [
+        0.65,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b05",
+     "start_s": 37.25,
+     "image": "assets/long/L05.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b06",
+     "start_s": 44.13,
+     "image": "assets/long/L06.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b07",
+     "start_s": 52.69,
+     "image": "assets/long/L07.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b08",
+     "start_s": 63.96,
+     "image": "assets/long/L08.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b09",
+     "start_s": 70.68,
+     "image": "assets/long/L09.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 77.36,
+       "side": "L",
+       "y": 330,
+       "value": "90 TUỔI",
+       "label": "tuổi thọ gần 1 thế kỷ",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene02",
+   "voice": "audio/scene02.wav",
+   "duration_s": 80.795,
+   "chapter_no": 2,
+   "badge": "ĐO ĐIỆN TÂM ĐỒ",
+   "header_image": "assets/banners/chapter_02.png",
+   "title": "KIỂM TRA TIM VÀ LỜI ĐỒN ĐỘNG MẠCH",
+   "card_hook": "BÓC PHỐT TRUYỀN THUYẾT TIM TO BẰNG Ô TÔ",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene02_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L10.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b02",
+     "start_s": 12.67,
+     "image": "assets/long/L11.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b03",
+     "start_s": 20.26,
+     "image": "assets/long/L12.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 27.8,
+       "side": "R",
+       "y": 330,
+       "value": "2 NHỊP/P",
+       "label": "tiết kiệm khi lặn sâu",
+       "target": [
+        0.55,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b04",
+     "start_s": 32.28,
+     "image": "assets/long/L13.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 40.8,
+       "side": "L",
+       "y": 350,
+       "value": "37 NHỊP/P",
+       "label": "nhịp tim lúc trồi thở",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b05",
+     "start_s": 43.33,
+     "image": "assets/long/L14.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b06",
+     "start_s": 55.2,
+     "image": "assets/long/L15.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b07",
+     "start_s": 63.44,
+     "image": "assets/long/L16.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 63.74,
+       "side": "L",
+       "y": 320,
+       "value": "TIM 180KG",
+       "label": "cỡ chiếc xe golf",
+       "target": [
+        0.35,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b08",
+     "start_s": 73.53,
+     "image": "assets/long/L17.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 73.83,
+       "side": "R",
+       "y": 360,
+       "value": "RỘNG 23CM",
+       "label": "bằng chiếc đĩa ăn cơm",
+       "target": [
+        0.65,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene03",
+   "voice": "audio/scene03.wav",
+   "duration_s": 100.741,
+   "chapter_no": 3,
+   "badge": "NỘI SOI DẠ DÀY",
+   "header_image": "assets/banners/chapter_03.png",
+   "title": "THỰC ĐƠN 4 TẤN NHUYỄN THỂ MỖI NGÀY",
+   "card_hook": "TẤM LỌC SỪNG THAY CHO HÀM RĂNG",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene03_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L18.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b02",
+     "start_s": 7.56,
+     "image": "assets/long/L19.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b03",
+     "start_s": 21.24,
+     "image": "assets/long/L20.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b04",
+     "start_s": 31.36,
+     "image": "assets/long/L21.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b05",
+     "start_s": 43.65,
+     "image": "assets/long/L22.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 43.95,
+       "side": "L",
+       "y": 330,
+       "value": "4 TẤN/NGÀY",
+       "label": "40 triệu con tép biển",
+       "target": [
+        0.35,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b06",
+     "start_s": 49.84,
+     "image": "assets/long/L23.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b07",
+     "start_s": 61.28,
+     "image": "assets/long/L24.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b08",
+     "start_s": 73.15,
+     "image": "assets/long/L25.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b09",
+     "start_s": 82.03,
+     "image": "assets/long/L25.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b10",
+     "start_s": 91.77,
+     "image": "assets/long/L26.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene04",
+   "voice": "audio/scene04.wav",
+   "duration_s": 99.551,
+   "chapter_no": 4,
+   "badge": "ĐO THÍNH LỰC",
+   "header_image": "assets/banners/chapter_04.png",
+   "title": "MÁY PHÁT SÓNG ÂM 188 DECIBEL",
+   "card_hook": "CÁ VOI CON BÚ 380 LÍT SỮA MỖI NGÀY",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene04_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L27.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b02",
+     "start_s": 10.6,
+     "image": "assets/long/L28.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 13.9,
+       "side": "R",
+       "y": 330,
+       "value": "188 DB",
+       "label": "hơn máy bay phản lực",
+       "target": [
+        0.65,
+        0.45
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b03",
+     "start_s": 18.43,
+     "image": "assets/long/L29.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 23.35,
+       "side": "L",
+       "y": 330,
+       "value": "XA 800KM",
+       "label": "trò chuyện xuyên biển",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b04",
+     "start_s": 28.17,
+     "image": "assets/long/L30.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 37.07,
+       "side": "R",
+       "y": 340,
+       "value": "380 LÍT",
+       "label": "tăng 90kg mỗi ngày",
+       "target": [
+        0.68,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b05",
+     "start_s": 41.91,
+     "image": "assets/long/L31.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 53.95,
+       "side": "L",
+       "y": 340,
+       "value": "50% BÉO",
+       "label": "sữa đặc như phô mai",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b06",
+     "start_s": 55.52,
+     "image": "assets/long/L32.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b07",
+     "start_s": 64.66,
+     "image": "assets/long/L33.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b08",
+     "start_s": 72.46,
+     "image": "assets/long/L34.png",
+     "entrance": "draw_fast",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b09",
+     "start_s": 75.64,
+     "image": "assets/long/L35.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 77.3,
+       "side": "R",
+       "y": 320,
+       "value": "CAO 9M",
+       "label": "hơi ngưng tụ nóng ẩm",
+       "target": [
+        0.65,
+        0.4
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b10",
+     "start_s": 83.76,
+     "image": "assets/long/L35.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b11",
+     "start_s": 92.4,
+     "image": "assets/long/L36.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 95.26,
+       "side": "L",
+       "y": 350,
+       "value": "90% KHÍ",
+       "label": "đổi khí gấp 5 lần",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene05",
+   "voice": "audio/scene05.wav",
+   "duration_s": 85.2,
+   "chapter_no": 5,
+   "badge": "BỆNH ÁN NGUY HIỂM",
+   "header_image": "assets/banners/chapter_05.png",
+   "title": "CUỘC CHẠM TRÁN VỚI 75 CÁ VOI SÁT THỦ",
+   "card_hook": "VÌ SAO KHÔNG THỂ LẶN SÂU MÃI MÃI",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene05_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L37.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b02",
+     "start_s": 7.72,
+     "image": "assets/long/L37.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b03",
+     "start_s": 16.02,
+     "image": "assets/long/L38.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b04",
+     "start_s": 22.91,
+     "image": "assets/long/L38.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b05",
+     "start_s": 30.4,
+     "image": "assets/long/L39.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 34.9,
+       "side": "R",
+       "y": 340,
+       "value": "75 SÁT THỦ",
+       "label": "vây kín suốt 3 giờ",
+       "target": [
+        0.65,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b06",
+     "start_s": 40.71,
+     "image": "assets/long/L40.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 51.89,
+       "side": "L",
+       "y": 330,
+       "value": "50 KM/H",
+       "label": "bứt tốc đại dương",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b07",
+     "start_s": 47.65,
+     "image": "assets/long/L40.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b08",
+     "start_s": 55.08,
+     "image": "assets/long/L41.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b09",
+     "start_s": 65.03,
+     "image": "assets/long/L42.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 72.29,
+       "side": "R",
+       "y": 350,
+       "value": "MỠ 30CM",
+       "label": "bơm 400 lít sữa/ngày",
+       "target": [
+        0.55,
+        0.55
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b10",
+     "start_s": 73.43,
+     "image": "assets/long/L43.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene06",
+   "voice": "audio/scene06.wav",
+   "duration_s": 60.991,
+   "chapter_no": 6,
+   "badge": "KẾT LUẬN Y KHOA",
+   "header_image": "assets/banners/chapter_06.png",
+   "title": "BÀI HỌC BẢO VỆ ĐẠI DƯƠNG & TẬP 54",
+   "card_hook": "BÓNG ĐEN BÍ ẨN NƯỚC DÃI ĐỘC TẬP 54",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene06_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L44.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b02",
+     "start_s": 7.96,
+     "image": "assets/long/L44.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b03",
+     "start_s": 16.46,
+     "image": "assets/long/L45.png",
+     "entrance": "draw_fast",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b04",
+     "start_s": 18.65,
+     "image": "assets/long/L46.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b05",
+     "start_s": 28.42,
+     "image": "assets/long/L47.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b06",
+     "start_s": 41.92,
+     "image": "assets/long/L48.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b07",
+     "start_s": 49.5,
+     "image": "assets/long/L48.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b08",
+     "start_s": 57.57,
+     "image": "assets/long/L49.png",
+     "entrance": "draw_fast",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  }
+ ]
+}

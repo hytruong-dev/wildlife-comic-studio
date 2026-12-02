@@ -1,0 +1,128 @@
+{
+ "title_lines": [
+  "OAN ÁN NƯỚC DÃI 30 NĂM",
+  "NỌC ĐỘC VÀ RĂNG BỌC SẮT?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "30 năm",
+     "side": "L",
+     "y": 580,
+     "value": "30 NĂM OAN",
+     "label": "giả thuyết sai lầm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "dãi đầy vi",
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "loài thằn lằn",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "3m",
+     "side": "R",
+     "y": 580,
+     "value": "DÀI 3 MÉT",
+     "label": "thằn lằn lớn nhất",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "máy chụp MRI",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "at": "máy chụp MRI",
+     "side": "L",
+     "y": 600,
+     "value": "NỌC 2009",
+     "label": "tuyến nọc thật sự",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "chống đông máu",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "năm 2024",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "at": "60 chiếc răng",
+     "side": "R",
+     "y": 600,
+     "value": "RĂNG SẮT",
+     "label": "60 răng cưa tráng sắt",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "răng cưa của",
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Thậm chí cô",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "25 quả trứng",
+     "side": "L",
+     "y": 620,
+     "value": "25 TRỨNG",
+     "label": "tự sinh không cần đực",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "at": "nở thành đàn",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  },
+  {
+   "at": "Đúng là quái",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  }
+ ]
+}

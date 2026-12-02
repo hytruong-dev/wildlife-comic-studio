@@ -1,0 +1,389 @@
+{
+ "episode": "tap-55-ca-map-megalodon",
+ "title_lines": [
+  "SÁT THỦ 60 TẤN",
+  "THUA CÁ MẬP NHỎ HƠN?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 43.73,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-55-ca-map-megalodon_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  5.85,
+  10.41,
+  15.83,
+  16.99,
+  21.13,
+  26.03,
+  29.83,
+  33.71,
+  39.11,
+  42.37
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 2.5,
+     "side": "L",
+     "y": 580,
+     "value": "18M - 60T",
+     "label": "sát thủ đại dương",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.7,
+     "text": "Sát thủ đại"
+    },
+    {
+     "t": 1.1,
+     "text": "dương lớn nhất"
+    },
+    {
+     "t": 1.68,
+     "text": "mọi thời đại"
+    },
+    {
+     "t": 2.28,
+     "text": "dài 18m nặng"
+    },
+    {
+     "t": 3.44,
+     "text": "60 tấn"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 4.05,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 4.0,
+     "text": "— nhưng lại"
+    },
+    {
+     "t": 4.68,
+     "text": "bị đánh bại"
+    },
+    {
+     "t": 5.2,
+     "text": "và đẩy tới"
+    },
+    {
+     "t": 5.6,
+     "text": "tuyệt chủng bởi"
+    },
+    {
+     "t": 6.24,
+     "text": "một con cá"
+    },
+    {
+     "t": 6.72,
+     "text": "mập... nhỏ bé"
+    },
+    {
+     "t": 7.74,
+     "text": "hơn nhiều lần!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 8.61,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "t": 12.98,
+     "side": "R",
+     "y": 600,
+     "value": "276 RĂNG",
+     "label": "mỗi chiếc dài 18cm",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 8.86,
+     "text": "Kẻ khổng lồ"
+    },
+    {
+     "t": 9.44,
+     "text": "đó chính là"
+    },
+    {
+     "t": 9.86,
+     "text": "Cá Mập Megalodon"
+    },
+    {
+     "t": 11.16,
+     "text": "với 276 chiếc"
+    },
+    {
+     "t": 12.38,
+     "text": "răng dài tới 18cm!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 14.03,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 14.28,
+     "text": "Nhưng tại sao con"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 15.19,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 15.14,
+     "text": "quái vật cắn"
+    },
+    {
+     "t": 15.58,
+     "text": "nát cá voi"
+    },
+    {
+     "t": 16.14,
+     "text": "ấy lại biến"
+    },
+    {
+     "t": 16.98,
+     "text": "mất khoảng 3,6"
+    },
+    {
+     "t": 17.634,
+     "text": "triệu năm trước?"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 19.33,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 19.58,
+     "text": "Hai phát hiện"
+    },
+    {
+     "t": 20.08,
+     "text": "chấn động năm"
+    },
+    {
+     "t": 20.58,
+     "text": "2022 và 2023"
+    },
+    {
+     "t": 22.78,
+     "text": "đã tìm ra"
+    },
+    {
+     "t": 23.76,
+     "text": "sự thật!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 24.23,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [
+    {
+     "t": 26.98,
+     "side": "L",
+     "y": 620,
+     "value": "ẤM +7°C",
+     "label": "tốn 100K calo mỗi ngày",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 24.48,
+     "text": "Hóa ra Megalodon"
+    },
+    {
+     "t": 25.52,
+     "text": "có thân nhiệt"
+    },
+    {
+     "t": 26.0,
+     "text": "MÁU ẤM hơn"
+    },
+    {
+     "t": 26.64,
+     "text": "nước biển 7°C nên"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 27.93,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S07b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 28.18,
+     "text": "mỗi ngày tốn"
+    },
+    {
+     "t": 28.86,
+     "text": "gần 100.000 calo"
+    },
+    {
+     "t": 29.94,
+     "text": "để sưởi ấm"
+    },
+    {
+     "t": 30.62,
+     "text": "cái thân 60 tấn!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 31.91,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 32.16,
+     "text": "Khi đại dương"
+    },
+    {
+     "t": 32.64,
+     "text": "lạnh dần,"
+    },
+    {
+     "t": 33.34,
+     "text": "chính tổ tiên"
+    },
+    {
+     "t": 33.88,
+     "text": "Cá Mập Trắng"
+    },
+    {
+     "t": 34.46,
+     "text": "nhỏ hơn nhiều"
+    },
+    {
+     "t": 35.1,
+     "text": "lần đã cạnh"
+    },
+    {
+     "t": 35.62,
+     "text": "tranh trực tiếp"
+    },
+    {
+     "t": 36.18,
+     "text": "cùng nguồn mồi"
+    },
+    {
+     "t": 36.76,
+     "text": "cá voi!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 37.31,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S09.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 37.56,
+     "text": "Nhờ cơ thể"
+    },
+    {
+     "t": 38.04,
+     "text": "gọn nhẹ ít"
+    },
+    {
+     "t": 38.64,
+     "text": "tốn cơm hơn,"
+    },
+    {
+     "t": 39.62,
+     "text": "tổ tiên Cá"
+    },
+    {
+     "t": 40.16,
+     "text": "Mập Trắng"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start_s": 40.47,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S09b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 40.58,
+     "text": "đã thắng cuộc"
+    },
+    {
+     "t": 41.06,
+     "text": "đua sinh tồn"
+    },
+    {
+     "t": 41.8,
+     "text": "và tiễn gã"
+    },
+    {
+     "t": 42.28,
+     "text": "khổng lồ vào"
+    },
+    {
+     "t": 42.76,
+     "text": "bảo tàng hóa thạch!"
+    }
+   ]
+  }
+ ]
+}

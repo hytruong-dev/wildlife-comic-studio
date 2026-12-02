@@ -1,0 +1,390 @@
+{
+ "episode_no": 59,
+ "animal": "Tắc Kè Hoa",
+ "slug": "tap-59-tac-ke-hoa",
+ "format": "F3",
+ "persona": "phien_toa",
+ "_angle_from_roadmap": "Phiên tòa minh oan: tắc kè hoa KHÔNG đổi màu để ngụy trang — nó đổi màu để 'nói chuyện' và chỉnh nhiệt, bằng tinh thể nano trong da (Teyssier 2015); lưỡi phóng nhanh gấp mấy lần xe đua trong 1/100 giây, hai mắt xoay độc lập.",
+ "_shorts_idea_from_roadmap": "Bạn đã bị lừa: tắc kè hoa KHÔNG đổi màu để ngụy trang!",
+ "nickname": "Bị Cáo Đổi Màu",
+ "sources": [
+  "Teyssier et al. (2015), Nature Communications (Univ. Geneva) — Tắc kè hoa (Furcifer pardalis) đổi màu nhờ điều chỉnh khoảng cách giữa các tinh thể quang tử guanine ở lớp tế bào iridophore nông (tín hiệu xã hội, tán tỉnh, xung đột) và lớp iridophore sâu phản xạ hồng ngoại điều nhiệt",
+  "Anderson (2016), Scientific Reports — Tắc kè hoa cỡ nhỏ phóng lưỡi đàn hồi collagen đạt gia tốc kỷ lục (~264 G), vươn xa hơn gấp đôi chiều dài thân trong dưới 1/100 giây (~0,02-0,07s) với nước bọt dính gấp 400 lần nước bọt người",
+  "Giải phẫu mắt tháp pháo — Hai mắt xoay độc lập gần 360° quan sát hai hướng cùng lúc rồi hội tụ hai mắt đo khoảng cách chuẩn từng mi-li-mét trước khi bắn lưỡi",
+  "Phân bố kích thước Madagascar & Brookesia — Từ loài khổng lồ Parson dài gần 68 cm đến Brookesia nana nhỏ như đầu ngón tay dài chỉ ~22 mm"
+ ],
+ "whisper_prompt": "Tắc Kè Hoa, Bị Cáo Đổi Màu, Teyssier 2015, tinh thể na-nô, iridophore, 360 độ, 1/100 giây, nước bọt, 400 lần, Madagascar, Linh Cẩu Đốm",
+ "display_fix": {
+  "Tập năm mươi chín": "Tập 59",
+  "Tập sáu mươi": "Tập 60",
+  "sáu mươi": "60",
+  "năm mươi chín": "59",
+  "năm hai ngàn không trăm mười lăm": "năm 2015",
+  "hai ngàn không trăm mười lăm": "2015",
+  "một trăm năm": "100 năm",
+  "hàng trăm năm": "hàng trăm năm",
+  "ba trăm sáu mươi độ": "360°",
+  "một phần trăm giây": "1/100 giây",
+  "bốn trăm lần": "400 lần",
+  "hai lần": "2 lần",
+  "hai hướng": "2 hướng",
+  "mười lăm": "15",
+  "sáu mươi tám xăng-ti-mét": "68cm",
+  "hai mươi hai mi-li-mét": "22mm",
+  "sáu mươi phần trăm": "60%",
+  "tám mươi phần trăm": "80%",
+  "một ngàn một trăm PSI": "1.100 PSI",
+  "sáu mươi ki-lô-mét mỗi giờ": "60km/h",
+  "hai trăm": "200",
+  "ba trăm": "300",
+  "một trăm": "100",
+  "hai trăm năm mươi ngàn": "250.000",
+  "hàng triệu năm": "hàng triệu năm",
+  "BỐN TRĂM LẦN": "400 lần",
+  "hàng trăm triệu": "hàng trăm triệu",
+  "SÁU MƯƠI": "60",
+  "HAI LẦN": "2 lần",
+  "một năm": "1 năm",
+  "trăm năm": "trăm năm",
+  "năm mươi": "50",
+  "MỘT PHẦN TRĂM GIÂY": "1/100 giây"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12,
+  "tempo_shorts_min": 0.96
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Phiên Tòa Minh Oan Quang Tử Lăng Kính & Hồ Sơ Sắc Tố Nano (Prismatic Photonics Trial & Nano-Crystal Sketch): nét vẽ hoạt hình điều tra sắc sảo phối ánh sắc cầu vồng lăng kính, lưới tinh thể lục giác guanine lấp lánh trên giấy hồ sơ kem ấm và bục tòa án gỗ gụ cổ điển; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Phiên Tòa Lăng Kính Quang Tử & Tinh Thể Nano (Prismatic Photonics Trial)",
+  "decor": "glowing prismatic diamond nanocrystals, court evidence tags, rainbow spectrum arcs, brass justice scales",
+  "banner_bar_style": "on the left is a warm burgundy courtroom wax stamp seal badge with golden scale icon containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a dark mahogany court evidence plaque with rainbow crystal borders containing bold bright yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Prismatic Photonics Courtroom Plaque isolated on a pure solid white background: a dark burgundy mahogany legal bench plaque with gleaming rainbow guanine crystal border trims, prism refraction arcs and balance scales, a top crimson court-evidence seal badge containing bold white uppercase Vietnamese text \"{badge}\", center large glowing yellow uppercase Vietnamese headline \"{title}\", and a bottom vibrant emerald ticker bar containing bold white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Prismatic Photonics Courtroom title plaque isolated on a pure solid white background: a mahogany courtroom header bar with glowing rainbow crystal corners, prism light refraction triangle on left, and brass justice gavel on right",
+  "shorts_mascot": "a hilarious cartoon Chameleon wearing a tiny black lawyer tie rotating its two turret eyes in completely opposite directions while glowing with rainbow nano-crystal spots",
+  "thumb_bg": "Dramatic courtroom beam lighting hitting a rainbow prism crystal split against emerald jungle greens",
+  "thumb_title": [
+   "BẠN ĐÃ BỊ LỪA:",
+   "TẮC KÈ ĐỔI MÀU ĐỂ..."
+  ],
+  "thumb_scene": "Dramatic cartoon glowing rainbow-spotted Chameleon standing behind a wooden witness podium pointing sharply at a shattered camouflage wallpaper myth on the left while floating glowing guanine nano-crystals reveal its mood emoji speech bubble on the right",
+  "thumb_gag": "A tiny cartoon chameleon judge holding a brass gavel dropping its monocle in total disbelief at the bottom right",
+  "thumb_prop": "búa thẩm phán và mạng tinh thể lăng kính na-nô"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "KHAI MẠC PHIÊN TÒA",
+    "banner_title": "LỜI ĐỒN TRĂM NĂM VỀ TẮC KÈ HOA",
+    "chapter_title": "Minh oan cho Bị Cáo Đổi Màu",
+    "hook": "KHÔNG HỀ ĐỔI MÀU ĐỂ NGỤY TRANG?!",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Gõ búa khai mạc phiên tòa minh oan thế kỷ! Hôm nay vành móng ngựa phòng xử án không tiếp một sát thủ hung tợn nào nữa, mà đứng trước hội đồng xét xử là bị cáo sặc sỡ nhất vương quốc bò sát — kẻ mang oan án suốt hàng trăm năm mang tên Tắc Kè Hoa!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-oh] Tội danh giả tạo từng in trắng đen trong hàng tá sách vở cũ chính là: 'đổi màu da như tắc kè hoa để tàng hình ngụy trang theo mọi đồ vật xung quanh'! Nhưng xin lỗi quý vị — toàn bộ nhân loại đã bị một cú lừa ngoạn mục!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hôm nay ban luật sư bào chữa xin đặt mật danh thân thương cho ngài là Bị Cáo Đổi Màu! Và ngay bây giờ chúng tôi sẽ trình lên ba tập bằng chứng khoa học rúng động khiến cả phòng xử án phải mắt tròn mắt dẹt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thưa thẩm phán ơi, hồi nhỏ cháu đọc truyện thấy bảo đặt con tắc kè hoa lên tấm vải kẻ ca-rô hay cái bánh chưng là nó biến hình y hệt luôn mà ạ?!",
+      "cast": "be_con"
+     },
+     {
+      "text": "[laughter] Bé con bị mấy bức ảnh ghép ngày xưa lừa rồi cháu ơi! Công trình nghiên cứu chấn động năm hai ngàn không trăm mười lăm vừa bóc phốt sạch sẽ: Bị Cáo Đổi Màu đổi sắc tố chủ yếu KHÔNG phải để bắt chước màu tường hay tấm vải ca-rô đâu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Nó đổi màu như một chiếc màn hình cảm xúc sống để 'nói chuyện' với đồng loại, khoe sắc tán tỉnh, cảnh báo đối thủ và điều chỉnh nhiệt độ cơ thể! Chưa kể ngài còn giấu hai món siêu công nghệ đỉnh cao: chiếc lưỡi tên lửa bắn nhanh hơn siêu xe và đôi mắt tháp pháo xoay ba trăm sáu mươi độ độc lập!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Hầu hết các loài của gia đình Bị Cáo Đổi Màu đều có xuất xứ từ hòn đảo thần tiên Madagascar — nơi sinh sống của cả loài khổng lồ dài gần sáu mươi tám xăng-ti-mét lẫn loài tí hon nhỏ xíu chỉ dài hai mươi hai mi-li-mét đứng vừa trên đầu móng tay người lớn!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Hơn thế nữa, hơn một nửa số loài tắc kè hoa quý hiếm nhất hành tinh hiện chỉ sinh sống độc quyền trên những khu rừng nhiệt đới ở đảo Madagascar xa xôi!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "NHÂN CHỨNG 2015",
+    "banner_title": "TINH THỂ QUANG TỬ DƯỚI LÀN DA",
+    "chapter_title": "Sự thật đổi màu: Nhắn tin & chỉnh nhiệt",
+    "hook": "KHÔNG DÙNG MỰC MÀ DÙNG TINH THỂ NANO",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Mời hội đồng xét xử mời ngay nhân chứng số một bước lên bục: công trình công bố năm hai ngàn không trăm mười lăm của nhóm nhà sinh vật học Đại học Geneva!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trước đây ai cũng tưởng Bị Cáo Đổi Màu đổi sắc giống cách họa sĩ đổ từng xô sơn màu đỏ xanh lên da. Nhưng khi soi kính hiển vi điện tử cực mạnh vào lớp da trong suốt của ngài, cả hội đồng lập tức bật ngửa!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-wa] Bí mật thực sự nằm ở hai tầng tế bào chứa hàng tỷ TINH THỂ QUANG TỬ hình học siêu nhỏ xếp ngăn nắp như mạng tinh thể na-nô! Ở trạng thái bình tĩnh thư giãn, các tinh thể tầng trên xếp khít chặt vào nhau nên chỉ phản xạ bước sóng ánh sáng xanh lam dịu mắt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nhưng chỉ cần một gã đối thủ đực láo xược bước lại gần lãnh thổ hay gặp cô nàng xinh đẹp muốn làm quen, Bị Cáo Đổi Màu lập tức kéo giãn khoảng cách giữa các tinh thể na-nô ra chỉ vài phần tỷ mét!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Ngay tức khắc, mạng lưới tinh thể nới rộng đó bẻ gãy tia sáng theo bước sóng dài hơn, biến cả lớp da xanh ngọc thành rực vàng, cam cháy hoặc đỏ rực như chiếc bảng hiệu đèn LED đang hét lớn: 'Coi chừng tao đấy!'",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ủa tòa ơi, vậy còn lớp tinh thể tầng sâu hơn dưới da thì làm nhiệm vụ gì thế ạ, bộ dự phòng khi lớp trên hỏng ạ?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Sai luôn rồi anh bạn ngơ ngác ơi! Lớp tinh thể tầng sâu ấy đóng vai trò như tấm phim cách nhiệt chống nắng thông minh! Khi trời nắng gắt, nó phản xạ tia hồng ngoại giúp Bị Cáo Đổi Màu giữ mát cơ thể; còn sáng sớm trời lạnh thì nó chuyển sang gam tối thẫm để hấp thụ nhanh từng giọt nắng sưởi ấm!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Thế còn câu chuyện ngụy trang sao ạ? Thực ra màu mặc định bình thường của tắc kè hoa vốn đã tiệp với lá cây xanh hoặc cành cây khô sẵn rồi, nên chẳng cần đổi theo phông nền sặc sỡ nào hết — nó chỉ bật đèn màu khi cần giao tiếp cảm xúc thật mạnh thôi!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Cũng vì sự nhạy cảm tâm lý này mà các bác sĩ thú y chỉ cần nhìn màu da của Bị Cáo Đổi Màu là đoán ngay được nó đang vui, đang buồn ngủ, đang bị stress hay đang hừng hực khí thế chiến đấu!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thậm chí giới khoa học còn khám phá ra ở nhiều loài tắc kè hoa sống tại sa mạc Namibia, phản xạ nhiệt sâu của lớp tinh thể thứ hai giúp chúng sống sót dưới cái nắng gay gắt mà các loài thằn lằn khác phải chui xuống hang trốn nóng!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "VẬT CHỨNG TỐC ĐỘ",
+    "banner_title": "LƯỠI LÒ XO NHANH HƠN SIÊU XE",
+    "chapter_title": "Cú bắn 1/100 giây & keo bọt 400 lần",
+    "hook": "GIA TỐC KỶ LỤC & ĐẦU HÚT CHÂN KHÔNG",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Chuyển sang vật chứng số hai khiến mọi kỹ sư chế tạo máy bắn tên lửa phải ngả mũ chào thua: cơ cấu chiếc LƯỠI LÒ XO siêu thanh của Bị Cáo Đổi Màu!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Nhiều người tưởng tắc kè hoa thè lưỡi ra là dùng cơ bắp đẩy từ từ như các loài thằn lằn bình thường. Thế nhưng khi bật camera quay chậm siêu tốc lên kiểm chứng trước tòa, sự thật làm tất cả nín thở!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "[surprise-oh] Chiếc lưỡi của Bị Cáo Đổi Màu có thể phóng dài vượt gấp HAI LẦN chiều dài thân mình — tức là giống như một người trưởng thành bỗng bắn lưỡi ra xa qua cả nửa căn phòng khách trong chớp mắt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Và tốc độ phóng của nó mới thực sự phi thực tế: nhờ hệ thống các ống mô đàn hồi cuộn chặt lên một xương sụn như dây thun súng cao su kéo căng hết cỡ, chỉ cần tháo chốt là chiếc lưỡi tăng tốc từ không lên gần một trăm cây số giờ chỉ trong khoảng MỘT PHẦN TRĂM GIÂY!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Gia tốc ấy mạnh hơn cả phi công lái máy bay phản lực lúc phóng ghế thoát hiểm, đặc biệt ở những loài tắc kè hoa nhỏ bé nhất!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chưa dừng lại ở tốc độ tia chớp, đầu chiếc lưỡi kia tại sao con châu chấu hay bọ ngựa bám vào lại không bao giờ giãy thoát nổi?",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bởi vì phần chóp lưỡi của Bị Cáo Đổi Màu tích hợp hai cơ chế song kiếm hợp bích: vừa co lõm vào ngay khoảnh khắc chạm mồi biến thành chiếc CỐC HÚT CHÂN KHÔNG cực mạnh, vừa phủ lớp nước bọt đặc quánh dính gấp BỐN TRĂM LẦN nước bọt con người!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Nhờ siêu keo sinh học kết hợp lực hút chân không ấy, Bị Cáo Đổi Màu nhẹ nhàng kéo gọn con mồi nặng tới gần bằng một phần ba trọng lượng cơ thể mình vào miệng trong nháy mắt!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí vào những ngày đông lạnh giá khiến loài bò sát máu lạnh khác lờ đờ chậm chạp, hệ thống bắn lò xo đàn hồi của Bị Cáo Đổi Màu gần như chẳng bị suy giảm tốc độ tẹo nào — đúng là vũ khí cơ học vượt qua thời tiết!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Khi thu chiếc lưỡi dài hàng chục xăng-ti-mét vào khoang miệng trong tích tắc, xương móng đàn hồi tự động xếp gọn trở lại vào vị trí ban đầu sẵn sàng cho phát bắn tiếp theo ngay sau vài giây!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "HỒ SƠ QUAN SÁT",
+    "banner_title": "HAI MẮT THÁP PHÁO XOAY 360 ĐỘ",
+    "chapter_title": "Kinh ngạc đôi mắt đa nhiệm & bàn tay kìm",
+    "hook": "NHÌN HAI HƯỚNG RỒI KHÓA MỤC TIÊU",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Cô trợ lý ơi, khi bị cáo đang xoay mắt trái ra sau lưng mà mắt phải vẫn liếc thẳng về phía trước thế kia thì làm sao mà não bộ không bị rối tung lên vậy ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Câu hỏi cực hay luôn cô trợ lý ơi! Hãy đưa vật chứng số ba lên màn hình quét não: ĐÔI MẮT THÁP PHÁO ĐỘC LẬP xoay gần ba trăm sáu mươi độ của Bị Cáo Đổi Màu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Đôi mắt hình nón đặc biệt ấy được bọc gọn trong lớp mí mắt vảy kín chỉ chừa một lỗ con ngươi nhỏ xíu ở đỉnh, cho phép hai con mắt hoạt động như hai chiếc camera an ninh chạy hoàn toàn tách rời nhau trên hai trục!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong chế độ tuần tra an ninh, Bị Cáo Đổi Màu cùng lúc quét trọn vẹn gần ba trăm sáu mươi độ xung quanh mình: mắt phải canh chừng con chim săn mồi phía sau cành lá, còn mắt trái dò tìm chú dế mèn bò bên dưới!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thế nhưng ngay khoảnh khắc phát hiện bữa trưa ngon lành, một phép màu thần kinh lập tức xảy ra: CẢ HAI CON MẮT đồng loạt xoay hướng về phía trước hội tụ vào ĐÚNG MỘT ĐIỂM DUY NHẤT!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Lúc đó nó chuyển sang chế độ đo khoảng cách ba chiều chuẩn xác tới từng mi-li-mét bằng giác mạc phóng đại như ống kính máy ảnh chuyên nghiệp — tính đúng cự ly từng mi-li-mét trước khi bóp cò chiếc lưỡi lò xo!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Và nhìn xuống bốn bàn chân của ngài kìa: năm ngón chân được hàn dính tự nhiên thành hai chiếc kìm càng cua đối xứng cực khéo léo để kẹp chặt mọi cành cây trơn trượt, cộng thêm chiếc đuôi cuộn xoắn ốc hoạt động hệt cánh tay thứ năm giúp ngài đứng yên lắc lư hệt chiếc lá trong gió!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Cái dáng đi giật cục tiến hai bước lùi một bước trông ngồ ngộ buồn cười ấy hóa ra lại là chiến thuật giả làm cành lá rung rinh trước gió rừng cực kỳ thông minh!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Chưa dừng lại ở đôi mắt xoay tròn, Bị Cáo Đổi Màu còn có mí mắt hàn kín chỉ để lộ lỗ đồng tử tí hon giúp giảm chói nắng và tập trung ánh sáng như ống ngắm của thợ săn chuyên nghiệp!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "ĐỐI CHẤT LỜI ĐỒN",
+    "banner_title": "SỰ THẬT VỀ CÚ LỪA MÀU SẮC",
+    "chapter_title": "Bóc phốt ảnh ghép & chuyện nuôi nhốt",
+    "hook": "ĐỪNG ÉP TẮC KÈ LÊN VẢI CA-RÔ NỮA!",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Này cháu ơi, trên mạng ông thấy đầy video con tắc kè hoa leo lên cây bút màu xanh đỏ tím vàng rồi đổi đúng cái màu vỏ bút đó trong nháy mắt, chả lẽ toàn đồ dựng kỹ xảo à cháu?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Cụ ơi, hàng trăm triệu người từng tin sái cổ mấy đoạn clip dựng kỹ xảo máy tính nổi tiếng đó đấy ạ! Thực tế ngoài đời, nếu cụ đặt Bị Cáo Đổi Màu lên một chiếc hộp sơn màu hồng cánh sen hay bàn cờ vua kẻ ô vuông, nó sẽ đứng ngơ ngác nhìn cụ chứ không bao giờ biến thành hình ca-rô đâu!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Bảng màu tự nhiên của mỗi loài tắc kè hoa bị giới hạn bởi chính cấu trúc tinh thể na-nô di truyền sẵn trong gen của loài đó! Ví dụ loài tắc kè hoa báo có thể chuyển tông xanh sang đỏ cam rực rỡ, còn nhiều loài khác chỉ xoay quanh tông xanh lá, vàng nâu và đen sẫm!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hơn nữa, việc cố tình đặt Bị Cáo Đổi Màu lên những vật thể lạ màu sặc sỡ để ép nó đổi màu liên tục thực ra khiến nó bị căng thẳng hoảng sợ tột độ — lúc nó chuyển sang màu đen thẫm hoặc đốm sẫm không phải 'ngụy trang thất bại' đâu mà là đang la hét xin tha đấy!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thật kỳ diệu khi biết điều nhỏ nhoi này đúng không quý vị: hiểu đúng ngôn ngữ màu sắc của Bị Cáo Đổi Màu giúp chúng ta tôn trọng bản chất tự nhiên tuyệt vời thay vì biến nó thành đồ chơi mua vui cho những tin đồn sai lệch!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Đặc biệt hơn nữa, khi đứng trước gương tự nhìn thấy hình ảnh phản chiếu của chính mình, chú tắc kè hoa đực ngây thơ tưởng đó là kẻ thù xâm chiếm cành cây nên lập tức bật ngay bộ đèn led đỏ rực để dọa 'đối thủ trong gương' cực kỳ hài hước!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Một số loài ở đảo Madagascar thậm chí chỉ có vòng đời ngắn ngủi kéo dài chưa đầy một năm — sống cực nhanh, đẻ trứng an toàn dưới đất ẩm trước mùa khô rồi để thế hệ tiếp theo tự nở ra đón mùa mưa mới!",
+      "mood": "am_ap"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "TUYÊN ÁN MINH OAN",
+    "banner_title": "CHUNG KẾT TRẢ LẠI SỰ THẬT",
+    "chapter_title": "Bản án vô tội & Bóng đen Tập 60 cuối mùa",
+    "hook": "ĐẾ CHẾ NỮ QUYỀN ĐỒNG CỎ CHÂU PHI",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Hội đồng xét xử xin tuyên bố đóng hồ sơ vụ án Tập năm mươi chín: Bị Cáo Đổi Màu Tắc Kè Hoa hoàn toàn VÔ TỘI trước lời đồn trăm năm! Nó không phải chuyên gia tàng hình theo hình vẽ nhân tạo, mà là bậc thầy truyền thông bằng tinh thể quang tử na-nô, pháo thủ lưỡi lò xo một phần trăm giây và sở hữu camera kép xoay ba trăm sáu mươi độ!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Bạn ấn tượng nhất với điều nào hôm nay: tinh thể quang tử nói chuyện, chiếc lưỡi bắn một phần trăm giây hay đôi mắt nhìn hai hướng cùng lúc? Hãy bình luận suy nghĩ của bạn nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "[surprise-oh] KHOAN ĐÃ! Chuông khép mùa của bộ sưu tập mười tập từ năm mươi mốt đến sáu mươi vừa đổ dồn trên đồng cỏ hoang dã châu Phi để đón BÀ TRÙM TỐI THƯỢNG CỦA TẬP SÁU MƯƠI!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bóng đen bí ẩn đang bước lên ngai vàng đế chế nữ quyền kia sở hữu luật lệ khiến cả châu Phi sững sờ: con cái to lớn cầm quyền tối thượng, còn con đực trưởng thành địa vị THẤP HƠN CẢ CON NON mới đẻ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Kẻ từng bị phim hoạt hình vu oan chỉ biết ăn trộm xác thối này thực ra tự đi săn tới sáu mươi đến tám mươi phần trăm bữa ăn, hàm răng nghiền nát cả xương với lực cắn trên một ngàn một trăm PSI... và tiếng cười khanh khách nổi tiếng hóa ra là tín hiệu báo căng thẳng! Bạn đoán xem BÀ TRÙM ĐẾ CHẾ NỮ QUYỀN Tập sáu mươi là loài nào?",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bình luận đáp án ngay nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "nghiem_trang_gia",
+  "text": "[surprise-oh] Bạn đã bị lừa suốt bao năm qua: tắc kè hoa KHÔNG hề đổi màu để ngụy trang biến hình theo bức tường hay tấm vải ca-rô đâu! Nghiên cứu đột phá năm hai ngàn không trăm mười lăm vừa minh oan hoàn toàn cho sinh vật kỳ diệu này! Hóa ra dưới lớp da tắc kè hoa chứa hàng tỷ tinh thể quang tử na-nô xếp như mạng lưới gương! [laughter] Khi muốn 'nói chuyện' tán tỉnh hoặc cảnh báo đối thủ, nó kéo giãn các tinh thể đó để đổi ánh sáng xanh sang đỏ rực hệt như bật bảng đèn LED cảm xúc! Không chỉ vậy, tắc kè hoa còn bắn chiếc lưỡi lò xo dài gấp đôi cơ thể trong đúng một phần trăm giây với lớp nước bọt dính gấp bốn trăm lần nước bọt người! Đúng là bậc thầy công nghệ nano của tự nhiên chứ chẳng phải ảo thuật tàng hình như tin đồn đâu nhé!"
+ },
+ "seo": {
+  "title": "Tắc Kè Hoa: Sự Thật Cú Lừa Đổi Màu Trăm Năm?! | Tập 59",
+  "title_alternatives": [
+   "Bạn Đã Bị Lừa: Tắc Kè Hoa KHÔNG Đổi Màu Để Ngụy Trang! | Tập 59",
+   "Phiên Tòa Tắc Kè Hoa: Tinh Thể Nano Nói Chuyện & Lưỡi 1/100 Giây! | Tập 59"
+  ],
+  "en_title": "Chameleon Myth Busted: Why They REALLY Change Color (Not Camouflage?!) | Ep 59",
+  "en_hook": "A landmark courtroom myth-busting episode proves chameleons tune guanine photonic nanocrystals primarily to communicate mood and regulate heat — plus fire spring-loaded tongues at 1/100th of a second!",
+  "en_chapters": [
+   "Trial Opens: The 100-Year Camouflage Myth",
+   "Exhibit 1 (2015): Guanine Photonic Nanocrystals in Skin",
+   "Exhibit 2: 1/100s Spring Tongue & 400x Sticky Saliva",
+   "Exhibit 3: 360° Independent Turret Eyes & Pincer Feet",
+   "Cross-Examining Viral Checkerboard Hoaxes",
+   "Acquittal Verdict & Matriarchy Queen Silhouette Ep 60"
+  ],
+  "en_shorts_title": "You've Been Lied To: Chameleons DON'T Change Color to Camouflage?! #Chameleon",
+  "hook_paragraph": "Phiên tòa minh oan cho lời đồn trăm năm về Tắc Kè Hoa: công trình năm 2015 chứng minh nó dùng tinh thể quang tử guanine dưới da để giao tiếp cảm xúc và điều chỉnh nhiệt độ chứ không bắt chước vải ca-rô, kết hợp chiếc lưỡi lò xo bắn nhanh trong 1/100 giây và đôi mắt tháp pháo xoay 360° độc lập!",
+  "bullets": [
+   "Nghiên cứu 2015 (Univ. Geneva): tinh thể quang tử nano guanine đổi bước sóng ánh sáng để 'nói chuyện'",
+   "Tầng tinh thể sâu hơn phản xạ tia hồng ngoại điều hòa thân nhiệt nắng nóng",
+   "Chiếc lưỡi đàn hồi dài gấp 2 thân bắn ra trong 1/100 giây với nước bọt dính gấp 400 lần người",
+   "Đôi mắt tháp pháo xoay độc lập 360° rồi hội tụ lấy nét 3D trước khi bắn"
+  ],
+  "question": "Bạn bất ngờ nhất với sự thật nào của Tắc Kè Hoa: đổi màu bằng tinh thể nano để giao tiếp, lưỡi bắn 1/100 giây hay đôi mắt nhìn hai hướng cùng lúc? Và bạn đoán BÀ TRÙM ĐẾ CHẾ NỮ QUYỀN Tập 60 châu Phi là loài nào?",
+  "next_teaser": "Tập 60 (Cuối chùm 51-60): Biệt đội Đế Chế Nữ Quyền đồng cỏ châu Phi — nơi con cái cầm quyền tối thượng, tự săn 60-80% bữa ăn và nghiền xương 1.100 PSI!",
+  "tags": [
+   "tắc kè hoa",
+   "tac ke hoa",
+   "tắc kè hoa đổi màu",
+   "vì sao tắc kè hoa đổi màu",
+   "sự thật tắc kè hoa",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "khoa học động vật",
+   "tập 59"
+  ],
+  "shorts_title": "Tắc kè hoa KHÔNG đổi màu để ngụy trang — sự thật gây sốc?! 🦎🌈 #độngvật #tắckè",
+  "shorts_desc": "Nghiên cứu 2015 chứng minh Tắc Kè Hoa điều chỉnh tinh thể quang tử nano trong da để giao tiếp cảm xúc và giữ nhiệt chứ không phải để bắt chước đồ vật — cộng lưỡi bắn nhanh 1/100 giây!",
+  "shorts_tags": [
+   "tắc kè hoa",
+   "đổi màu",
+   "tinh thể nano",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

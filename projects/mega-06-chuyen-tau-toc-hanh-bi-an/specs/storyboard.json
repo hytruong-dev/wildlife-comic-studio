@@ -1,0 +1,4173 @@
+{
+ "_doc": "SINH BỞI src/mega/build_from_content.py từ content/*.md — sửa content rồi chạy lại, KHÔNG sửa file này.",
+ "characters": {
+  "HERO": "ngài Thám Tử Cổ Điển hoạt hình mặc áo choàng măng-tô dạ nâu thập niên 1930, đội mũ phớt fedora viền vàng, hàng ria mép cong tỉa gọn tinh tế, tay cầm kính lúp viền đồng thau và tẩu gỗ cổ điển, ánh mắt sắc sảo như tia X",
+  "HERO_S": "ngài Thám Tử Cổ Điển áo măng-tô đội mũ phớt cùng 10 hành khách động vật kỳ dị trên chuyến tàu hơi nước sang trọng",
+  "DETECTIVE": "ngài Thám Tử Cổ Điển mặc áo măng-tô dạ nâu thập niên 1930, đội mũ phớt fedora viền vàng, tay cầm kính lúp đồng thau soi manh mối",
+  "CONDUCTOR": "chú cú mèo trưởng tàu hoạt hình mặc đồng phục xanh thẫm cài khuy đồng thau sáng bóng, đội mũ kê-pi trưởng tàu, tay cầm kìm đục vé và đồng hồ quả quýt vàng, vẻ mặt hốt hoảng",
+  "BOARD": "bảng sơ đồ mười toa tàu hơi nước Art Deco khung mạ vàng treo trên giá đồng thau, gắn mười thẻ hồ sơ hành khách và sợi chỉ đỏ nối manh mối (không có chữ, không có số)",
+  "NO_HERO": "KHÔNG có ngài Thám Tử trong cảnh này",
+  "COBRA": "ngài Rắn Hổ Mang Chúa hoạt hình khoác áo choàng nhung đỏ ruby viền vàng kim, đội chiếc vương miện vàng nhỏ trên đầu, ánh mắt sắc lạnh ngẩng cao cổ đầy uy quyền quý tộc",
+  "CROC": "gã Cá Sấu Nước Mặn hoạt hình mặc áo giáp thép đinh tán màu xanh rêu quân đội, đeo cặp kính bảo hộ đồng thau trên trán, hàm răng sắc nhọn nhe ra vẻ mặt bất cần",
+  "WHALE": "quý ngài Cá Voi Xanh hoạt hình khổng lồ màu xanh lam thẫm có đường sóng điện tâm đồ phát sáng dọc sườn, đeo gương soi y khoa trên trán và thẻ tên hành khách VIP bên vây",
+  "KOMODO": "tên Rồng Komodo hoạt hình da sần sùi màu nâu xám khoác áo vest thám tử và thắt cà vạt đỏ sậm, đeo thẻ số 16 trước ngực, lưỡi vàng thè nhẹ dò xét xung quanh",
+  "MEGALODON": "bá chủ Cá Mập Megalodon hoạt hình thân xám xanh đồ sộ đầy sẹo cổ đại, đeo kính bảo hộ thợ lặn màu tím phát sáng trên trán và kẹp mã vạch bảo tàng hóa thạch ở vây ngực",
+  "PANGOLIN": "đặc vụ Tê Tê hoạt hình toàn thân phủ vảy sừng nâu óng ánh, mặc áo gilet kiểm lâm nhiều túi, đội chiếc đèn pin mỏ trên trán, dáng vẻ rụt rè hay cuộn mình vào góc toa",
+  "SHARK": "võ sĩ Cá Mập Trắng hoạt hình cơ bắp, quấn băng đô vải đỏ ngang trán và đeo chiếc đai vô địch mạ vàng sáng loáng quanh bụng, ánh mắt hay liếc dáo dác cảnh giác",
+  "HARPY": "phi công Đại Bàng Harpy hoạt hình lông xám trắng vạm vỡ với chỏm lông mào dựng đứng, đội mũ da phi công và kính bay gọng đồng trên trán, móng vuốt sắc lẻm",
+  "CHAMELEON": "công tử Tắc Kè Hoa hoạt hình da đổi màu óng ánh bảy sắc, thắt cà vạt đen công sở ngay ngắn, hai mắt tháp pháo xoay độc lập hai hướng ngó nghiêng đầy lo âu",
+  "HYENA": "bà trùm Linh Cẩu Đốm hoạt hình lông vàng đốm đen sắc sảo, đội vương miện vàng nhỏ lệch một bên và đeo chuỗi vòng cổ ngọc trai trắng, ánh mắt kiêu kỳ quyền lực"
+ },
+ "side_characters": [
+  "CONDUCTOR",
+  "DETECTIVE"
+ ],
+ "shorts_side_characters": [
+  "CONDUCTOR"
+ ],
+ "shorts_title_lines": [
+  "CHUYẾN TÀU XUYÊN ĐÊM",
+  "10 TOA BÍ ẨN TẬP 51-60"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Đoàn tàu hơi nước cổ điển phong cách Art Deco thập niên 1930 rẽ tuyết lao đi trong đêm bão xanh thẫm, đèn pha vàng rực, khói trắng cuồn cuộn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trên tấm vé",
+   "layout": "Cận cảnh tấm vé tàu cổ điển bằng giấy kem viền vàng Art Deco đục lỗ trang trọng nằm trên khay đồng thau sáng bóng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tôi là Thám",
+   "layout": "{DETECTIVE} đứng ở hành lang toa hạng nhất bọc gỗ gụ, tay khẽ vuốt hàng ria mép cong, ánh mắt sắc sảo nhìn qua khung kính mờ hơi nước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thế nhưng, khi",
+   "layout": "{DETECTIVE} cầm tập hồ sơ bằng da đen soi dưới ánh đèn lồng đồng thau ấm áp, hàng lông mày hơi nhíu lại đầy suy tư.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Toàn bộ con",
+   "layout": "Mặt cắt ngang đoàn tàu mười toa lộng lẫy như bảo tàng thu nhỏ với khung hình học Art Deco vàng ánh kim; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và nằm trang",
+   "layout": "Chiếc lồng kính pha lê đặt trên bệ nhung đỏ ruby, bên trong là viên ngọc phát sáng rực rỡ tia sáng vàng kim; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ngài thám tử",
+   "layout": "{CONDUCTOR} hớt hải chạy dọc hành lang thảm đỏ, chiếc đồng hồ quả quýt vàng trên tay lắc lư dữ dội, vẻ mặt tái xanh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Bình tĩnh nào",
+   "layout": "{DETECTIVE} rút chiếc tẩu gỗ cổ điển gõ nhẹ vào thành đồng thau, nụ cười điềm tĩnh lạ thường hiện lên dưới vành mũ phớt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Rầm! Còi tàu",
+   "layout": "Cả đoàn tàu chìm vào bóng tối đặc quánh của cửa hầm đá đồ sộ, chỉ còn vệt khói trắng và tia lửa bánh sắt lóe lên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Suốt 30 giây",
+   "layout": "Bóng tối bao trùm hành lang gỗ tối thẫm, những cặp mắt phát sáng mờ ảo ẩn hiện sau các cánh cửa khoang hé mở; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khi đoàn tàu",
+   "layout": "Ánh đèn chùm pha lê bừng sáng trở lại rọi thẳng vào chiếc bệ nhung đỏ trống trơn, mảnh kính vỡ vương vãi trên sàn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Báo động khẩn",
+   "layout": "Chiếc loa đồng thau cổ điển trên trần toa tàu rung lên bần bật, đèn báo động đỏ chớp nháy dọc hành lang; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Chà, một màn",
+   "layout": "{DETECTIVE} bước tới bên chiếc bệ nhung trống rỗng, dùng kính lúp soi kỹ từng mảnh pha lê nhỏ li ti trên tấm thảm đỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thưa ngài thám",
+   "layout": "{CONDUCTOR} vỗ cánh rối rít chỉ tay về phía tấm {BOARD} treo sơ đồ mười toa tàu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Không ai được",
+   "layout": "{DETECTIVE} xoay người nhìn dọc hành lang dài hun hút, ánh mắt quét qua mười cánh cửa gỗ sồi đóng kín.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy điểm mặt",
+   "layout": "{DETECTIVE} giơ ngón tay trỏ gõ nhẹ lên {BOARD}, từng hồ sơ chân dung mười hành khách lần lượt sáng lên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số",
+   "layout": "{COBRA} ngồi vắt vẻo trên ghế bành bọc nhung đỏ, cổ dựng cao kiêu hãnh, ánh mắt sắc lẹm liếc qua kính lúp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 2",
+   "layout": "{CROC} nằm tựa lưng vào ghế da đinh tán, một mắt nhắm nghiền còn mắt kia mở to trừng trừng đầy cảnh giác; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 3",
+   "layout": "{WHALE} chiếm trọn cả một toa bể kính khổng lồ, dải điện tâm đồ xanh lam nhấp nháy dọc sườn đầy bí ẩn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 4",
+   "layout": "{KOMODO} ngồi khoanh tay trên ghế bọc da, lưỡi vàng thè nhẹ dò xét không khí xung quanh đầy tính toán; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 5",
+   "layout": "{MEGALODON} lừ đừ bơi sau lớp kính cường lực dày cộp của toa bể cổ đại, cặp kính tím lóe sáng lạnh lùng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 6",
+   "layout": "{PANGOLIN} thu mình ngồi sát góc ghế, hai tay ôm chặt chiếc ba lô kiểm lâm, đèn pin trên trán hắt sáng yếu ớt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 7",
+   "layout": "{SHARK} đứng khoanh vây trước khung cửa kính, ánh mắt đảo liên hồi đầy vẻ lo âu cảnh giác; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 8",
+   "layout": "{HARPY} đậu uy nghi trên giá đồng thau, đôi cánh xám khép gọn, kính phi công phản chiếu ánh đèn lồng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nghi phạm số 9",
+   "layout": "{CHAMELEON} đảo hai mắt hai hướng ngược nhau, màu da chuyển liên tục từ xanh lam sang tím thẫm đầy hồi hộp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và nghi phạm",
+   "layout": "{HYENA} ung dung vắt chân trên ghế nhung, chuỗi ngọc trai trắng lấp lánh dưới ánh đèn chùm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trời đất ơi,",
+   "layout": "{CONDUCTOR} ôm đầu ngồi thụp xuống bậc cầu thang gỗ, chiếc mũ kê-pi rơi lệch sang một bên đầy thảm hại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ngược lại đấy",
+   "layout": "{DETECTIVE} mỉm cười đầy tự tin, nhặt một sợi chỉ đỏ dài trên bàn và ghim lên điểm đầu tiên của tấm {BOARD}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tôi không cần",
+   "layout": "{DETECTIVE} đẩy gọng kính lúp lên sát mắt, ánh mắt bừng sáng nét hóm hỉnh sắc sảo của bậc thầy phá án.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trước khi bước",
+   "layout": "{DETECTIVE} cúi thấp người dùng nhíp đồng thau gắp mẫu vật cho vào lọ thủy tinh nhỏ trong suốt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Không chỉ vậy,",
+   "layout": "Cận cảnh chiếc lông vũ xám vắt vẻo trên khung lưới thông gió đồng thau trần toa tàu dưới ánh đèn vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ngoài ra, khi",
+   "layout": "Kính lúp đồng thau soi cận cảnh chiếc ổ khóa đồng có vết bột trắng mịn bám trên phần thân kim loại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và điều kỳ",
+   "layout": "Chiếc đồng hồ cổ mặt số La Mã mạ vàng dừng kim đúng thời điểm mất điện giữa tiếng gió tuyết rít bên ngoài; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ngài thám tử ơi, hay",
+   "layout": "{CONDUCTOR} ôm chặt chiếc đèn lồng đồng thau run lập cập, hai tai cú dựng thẳng đứng vì hoảng sợ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trên đời này",
+   "layout": "{DETECTIVE} khẽ bật cười vỗ nhẹ lên vai chú cú mèo trưởng tàu, ánh mắt đầy tự tin và điềm tĩnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Mảnh ghép manh",
+   "layout": "{DETECTIVE} cất cẩn thận chiếc lọ thủy tinh vào túi trong áo choàng dạ nâu, chỉnh lại mũ phớt ngay ngắn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Quý vị hành",
+   "layout": "Khung cảnh toàn đoàn tàu chạy xuyên đêm giữa vùng núi tuyết trắng xóa, ánh đèn vàng ấm áp hắt qua từng ô cửa sổ toa tàu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Bởi vì sau",
+   "layout": "Cánh cửa gỗ sồi chạm khắc biểu tượng rắn hổ mang bằng đồng thau khẽ hé mở trong làn khói trắng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nào, hãy cùng",
+   "layout": "{DETECTIVE} đặt tay lên nắm đấm cửa bằng đồng thau sáng bóng, đẩy mạnh cánh cửa tiến vào toa thứ nhất.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Khoang tàu hạng nhất trang trí rèm nhung đỏ ruby, chiếc ly pha lê trên bàn gỗ rung nhẹ bởi sóng âm trầm lan tỏa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ngài Rắn Hổ",
+   "layout": "{COBRA} ngồi vắt vẻo trên ghế nhung đỏ, vương miện vàng lấp lánh, ánh mắt lạnh lùng nhìn thẳng vào cửa toa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chào ngài bá",
+   "layout": "{DETECTIVE} bước tới kéo ghế ngồi đối diện, nhẹ nhàng đặt chiếc đồng hồ quả quýt lên mặt bàn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ngài đừng vội",
+   "layout": "{DETECTIVE} giơ kính lúp soi sát phần cổ họng của ngài rắn, nhướng mày chờ đợi câu trả lời.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thám tử quả",
+   "layout": "{COBRA} khẽ bật cười khẩy, dùng đầu gậy gỗ chỉ nhẹ vào phần cổ bành rộng đầy kiêu hãnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hầu hết mọi",
+   "layout": "Bức tranh sơ đồ âm học cổ điển thập niên 1930 so sánh sóng âm cao chót vót của rắn thường với sóng trầm rộng của hổ mang chúa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khác hẳn họ",
+   "layout": "Sơ đồ giải phẫu phần cổ và phổi của {COBRA} phát sáng vàng kim, biểu đồ sóng âm chạy ngang dải tần thấp; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2.500 Hz",
+     "side": "L",
+     "y": 340,
+     "value": "2.500 HZ",
+     "label": "tiếng gầm tần số thấp",
+     "target": [
+      0.48,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khoan đã, không",
+   "layout": "{DETECTIVE} nghiêng đầu đầy tò mò, tay ghi nhanh câu hỏi vào cuốn sổ tay bìa da nhỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Rất đơn giản!",
+   "layout": "Hình ảnh cắt lớp khí quản của {COBRA} với các khoang túi khí phụ rung động cộng hưởng như hộp đàn gỗ cổ điển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Mỗi khi luồng",
+   "layout": "{COBRA} phồng nhẹ phần cổ dưới tạo thành âm vang trầm rung chuyển cả những ngọn nến trên bàn ăn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Vậy là ngài",
+   "layout": "{DETECTIVE} gõ nhẹ tẩu gỗ lên bàn, ánh mắt sắc bén xoáy sâu vào chiếc áo choàng nhung đỏ của nghi phạm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Quý vị hành",
+   "layout": "{COBRA} rút từ túi áo nhung ra một tập bản đồ cổ châu Á có đóng bốn con dấu sáp đỏ khác nhau; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Công trình phân",
+   "layout": "Bản đồ Đông Nam Á và Ấn Độ cổ điển chia làm bốn vùng màu Art Deco riêng biệt tương ứng bốn quần thể rắn độc lập; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2021",
+     "side": "R",
+     "y": 360,
+     "value": "NĂM 2021",
+     "label": "tách 4 loài riêng",
+     "target": [
+      0.55,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Từ quần thể",
+   "layout": "Bốn mẫu DNA xoắn kép phát sáng bốn sắc màu vàng, đỏ, lục và lam đặt trong ống nghiệm thủy tinh viền đồng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nếu bắt tôi",
+   "layout": "{COBRA} khoanh đuôi bình thản nhấp một ngụm trà nóng từ tách sứ viền vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chà chà, một",
+   "layout": "{DETECTIVE} đứng dậy đi vòng quanh ghế, mắt liếc xuống phần thân giữa hơi phình lên của ngài rắn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chẳng lẽ ngài",
+   "layout": "{DETECTIVE} đưa kính lúp rà dọc thân chiếc áo choàng đỏ, vẻ mặt nửa đùa nửa thật đầy thách thức.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nếu tôi thật",
+   "layout": "{COBRA} bật cười lớn, khẽ vươn người để lộ khung xương sườn linh hoạt tuyệt đối dưới lớp vảy vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khác với động",
+   "layout": "Bản vẽ X-quang đối chiếu lồng ngực khép kín của người với khung sườn mở tự do của {COBRA}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Toàn bộ các",
+   "layout": "Khung xương sườn của {COBRA} mở rộng ra hai bên một cách uyển chuyển, không gian bên trong giãn nở gấp ba lần; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Kèm theo đó,",
+   "layout": "Cận cảnh hộp sọ {COBRA} với dây chằng hàm dưới kéo giãn linh hoạt nuốt một chiếc hộp đồng lớn tưởng tượng; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "3 lần",
+     "side": "L",
+     "y": 340,
+     "value": "GẤP 3 LẦN",
+     "label": "nuốt vật to hơn đầu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chưa hết đâu,",
+   "layout": "{DETECTIVE} ghé sát kính lúp vào đôi mắt vàng sắc lạnh của ngài rắn, phát hiện con ngươi tròn xoe khác hẳn loài rắn lục.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khác với các",
+   "layout": "Đối chiếu đôi mắt đồng tử tròn ban ngày của {COBRA} với đôi mắt đồng tử dọc ban đêm của rắn lục; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhờ thủy tinh",
+   "layout": "Tầm nhìn tia sáng vàng từ mắt {COBRA} quét xuyên qua khu rừng tre xanh rậm rạp tới tận một trăm mét phía xa; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "100m",
+     "side": "R",
+     "y": 360,
+     "value": "NHÌN 100M",
+     "label": "đồng tử tròn săn ngày",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thế nhưng, điều",
+   "layout": "Bóng tối đường hầm bao trùm khiến {COBRA} nheo mắt dùng đèn lồng tìm đường, không nhìn rõ vật nhỏ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khoan đã bá",
+   "layout": "{DETECTIVE} chỉ tay vào cuốn hồ sơ hành vi rắn hổ mang đặt trên bàn trà, nhướng mày đầy ẩn ý.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ồ, thám tử",
+   "layout": "Hình minh họa {COBRA} lướt êm qua bụi tre xanh rậm rạp với tốc độ cao thoát khỏi kẻ thù trong rừng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Còn khi hoàn",
+   "layout": "{COBRA} tinh nghịch nằm lật ngửa bụng trên thảm nhung đỏ thè nhẹ đầu lưỡi giả vờ ngất xỉu hài hước; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhưng tối nay",
+   "layout": "{COBRA} ngồi thẳng dậy chỉnh lại chiếc vương miện vàng nhỏ trên đầu, ánh mắt kiêu hãnh nhìn thẳng vào kính lúp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hơn nữa, hãy",
+   "layout": "Kính lúp phóng đại mảnh kính vỡ sắc cạnh nằm trên thảm, hoàn toàn khô ráo không một dấu vết trườn bò; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thêm một chi tiết nữa:",
+   "layout": "{COBRA} khẽ gật đầu đồng tình, kéo vạt áo choàng nhung đỏ che kín phần cổ trước làn gió lùa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Vậy là ngài Rắn",
+   "layout": "{CONDUCTOR} ló đầu qua khe cửa toa số một, run rẩy chỉ tay về phía toa kế tiếp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khoan kết luận",
+   "layout": "{DETECTIVE} nhét tẩu vào túi áo dạ, bước dứt khoát ra hành lang tiến về phía Toa Số Hai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Quý vị hãy",
+   "layout": "Cánh cửa sắt đinh tán màu xanh rêu của Toa Số Hai hé mở trong làn hơi ẩm ấm nóng bốc lên nghi ngút; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và quan trọng",
+   "layout": "Hình ảnh bóng tối mờ ảo trong toa số hai với một con mắt vàng rực của {CROC} mở to sáng quắc giữa đêm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "{DETECTIVE} đẩy cửa bước vào toa tàu thiết kế như một khoang tàu ngầm bọc đồng thau xen kẽ đầm lầy nhân tạo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nằm dài trên",
+   "layout": "{CROC} nằm vắt đuôi trên ghế dài, bộ giáp thép ánh lên dưới ngọn đèn lồng vàng, vẻ mặt bất cần đời; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chào anh bạn",
+   "layout": "{DETECTIVE} rút kính lúp chỉ thẳng vào bên mắt trái đang mở sáng quắc của gã cá sấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chứng cứ rành",
+   "layout": "{DETECTIVE} khoanh tay đứng tựa khung cửa, ánh mắt lạnh lùng đầy uy lực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thám tử ơi",
+   "layout": "{CROC} ngáp một cái rõ dài để lộ hàm răng trắng ởn, một bên mắt vẫn mở còn bên mắt kia nhắm tịt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nói thật nhé,",
+   "layout": "Hình minh họa mặt cắt bộ não {CROC} chia làm hai bán cầu: một bên tối sẫm có chữ Z ngủ say, một bên sáng rực thức tỉnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khoan đã, ngủ",
+   "layout": "Tranh minh họa phòng thí nghiệm điện não đồ thập niên 1930 đo sóng não hai bán cầu của {CROC} phát sáng khác biệt; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2015",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2015",
+     "label": "ngủ nửa bán cầu não",
+     "target": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hiện tượng này",
+   "layout": "{CROC} nằm nửa chìm trong nước ấm dưới ánh trăng, một bên mắt mở tròn phản chiếu ánh đèn đường tàu; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1/2",
+     "side": "R",
+     "y": 360,
+     "value": "1/2 NÃO",
+     "label": "1 mắt mở canh gác đêm",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Con mắt nối",
+   "layout": "Sơ đồ dây thần kinh chéo nối từ mắt mở tới bán cầu não sáng đèn của {CROC}, ánh sáng vàng đồng Art Deco; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đó là lý",
+   "layout": "{CROC} nháy nhẹ con mắt đang mở rồi vươn vai làm bộ giáp thép kêu lên ken két; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Lập luận khá",
+   "layout": "{DETECTIVE} bước ra sau lưng ghế, dùng đầu tẩu gỗ chạm nhẹ vào những tấm vảy sần sùi dọc sống lưng cá sấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "À, mấy tấm",
+   "layout": "{CROC} vỗ bộp bộp vào hàng vảy lưng gồ ghề tạo ra tiếng vang đanh thép đầy tự hào; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngay từ 5",
+   "layout": "Bản vẽ giải phẫu tấm vảy xương osteoderms của {CROC} dưới kính lúp đồng thau với mạng lưới mạch máu dày đặc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ẩn sâu bên",
+   "layout": "Mặt cắt phóng đại lớp vảy xương lưng {CROC} rực sáng những đường ống mạch máu đỏ tươi dẫn nhiệt vào cơ thể; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mỗi khi nằm",
+   "layout": "Tia nắng vàng ấm áp chiếu thẳng xuống sống lưng {CROC}, chuyển thành dòng nhiệt lượng màu cam chảy dọc thân thể; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngược lại khi",
+   "layout": "{CROC} nhắm mắt tận hưởng làn hơi ấm dịu nhẹ trong khoang đầm lầy, mỉm cười khoan khoái; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chà, vừa là",
+   "layout": "{DETECTIVE} cúi xuống soi kính lúp vào một giọt chất lỏng đỏ sẫm trên khung cửa sắt, vẻ mặt trở nên căng thẳng hơn bao giờ hết.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nếu có ẩu",
+   "layout": "{DETECTIVE} quay ngoắt lại nhìn chằm chằm vào hai cánh tay vạm vỡ của gã cá sấu tìm kiếm vết xước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thưa ngài thám",
+   "layout": "{CROC} bật cười ha hả chỉ tay ra hành lang, nơi chú {CONDUCTOR} đang lấp ló gãi đầu ngượng ngùng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nước đầm lầy",
+   "layout": "{CROC} giơ cánh tay thép lành lặn bóng loáng, xung quanh là hàng loạt vi khuẩn hoạt hình sợ hãi bỏ chạy tán loạn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khoa học 5",
+   "layout": "Hình minh họa phòng thí nghiệm thập niên 1930 với ống nghiệm chứa huyết thanh phát sáng xanh vàng của {CROC} tiêu diệt vi khuẩn; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2005",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2005",
+     "label": "huyết thanh diệt khuẩn",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Bên trong máu",
+   "layout": "Các phân tử khiên vàng crocodilin bay ra từ giọt máu cá sấu đánh bật sạch tụ cầu vàng và mầm bệnh trên đĩa thí nghiệm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thậm chí trong",
+   "layout": "Đĩa petri thủy tinh trong suốt sạch bóng hoàn toàn dưới ánh đèn lúp của {DETECTIVE} đầy kinh ngạc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Sống qua 200",
+   "layout": "{CROC} đứng thẳng dậy vỗ ngực tự hào, ánh đèn Art Deco chiếu rọi bóng dáng uy nghi như chiến binh bất tử; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khoan đã anh",
+   "layout": "{DETECTIVE} rọi đèn pin nhỏ vào lúc {CROC} há miệng ngáp dài, phát hiện một nắp thịt dày màu hồng đóng kín cuống họng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đó là van",
+   "layout": "Sơ đồ giải phẫu phần họng {CROC} với chiếc van vòm miệng đóng kín khít như cửa sập tàu ngầm ngăn nước tràn vào khí quản; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhờ vậy tôi",
+   "layout": "{CROC} ngâm nửa đầu dưới mặt nước bể đầm lầy, miệng vẫn há nhẹ tự tin tuyệt đối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngoài ra, trong",
+   "layout": "Cận cảnh hàm răng {CROC} với chiếc răng mới mọc từ bên dưới đẩy chiếc răng cũ bật ra ngoài như dây chuyền nhà máy; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "3.000",
+     "side": "R",
+     "y": 360,
+     "value": "3.000 RĂNG",
+     "label": "thay răng suốt đời",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ấy thế mà",
+   "layout": "Ánh đèn vàng ấm áp chiếu xuống góc bể đầm lầy nhân tạo, nơi mô phỏng một ụ đất cát ấm áp bên bờ sông; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngay từ khi",
+   "layout": "Hình minh họa cắt lớp ụ đất có những quả trứng trắng tròn phát ra các vòng sóng âm nhỏ xinh xắn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhờ thính giác",
+   "layout": "{CROC} mỉm cười dịu dàng nâng niu một chú cá sấu con bé xíu trên lòng bàn tay thép đầy ấm áp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Có lẽ đó",
+   "layout": "{DETECTIVE} khẽ gật đầu mỉm cười cảm động trước bức ảnh tư liệu treo trên vách thép toa tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Một hệ miễn",
+   "layout": "{DETECTIVE} dùng khăn tay trắng lau nhẹ giọt si-rô trên khung cửa rồi gật đầu mỉm cười với gã cá sấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Anh được minh",
+   "layout": "{DETECTIVE} chạm nhẹ vành mũ phớt chào tạm biệt, rồi quay người bước về phía Toa Số Ba.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thông báo từ",
+   "layout": "Chiếc loa đồng thau vang lên tiếng rè rè báo hiệu, đèn hành lang chuyển sang sắc xanh lam lạnh lẽo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Phía sau cánh",
+   "layout": "Cánh cửa toa kính cường lực khổng lồ hiện ra với ánh sáng xanh lam huyền ảo hắt ra từ mặt nước bên trong; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngài ấy to",
+   "layout": "{DETECTIVE} áp sát tai lên mặt kính lạnh buốt của Toa Số Ba, đôi mắt nheo lại đầy nghi hoặc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hãy bước vào",
+   "layout": "{DETECTIVE} kéo cần gạt đồng thau mở cửa bước vào khoang quan sát bên cạnh bể kính cá voi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Toàn cảnh toa thủy cung Art Deco sang trọng với khung đồng thau lớn, bên trong {WHALE} đang lơ lửng bình thản trong làn nước xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Quý ngài Cá",
+   "layout": "{WHALE} mang gương soi y khoa trên trán và thẻ VIP bên vây, chậm rãi vẫy chiếc đuôi khổng lồ nhìn ra phía cửa kính; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Xin lỗi đã",
+   "layout": "{DETECTIVE} đứng trước lớp kính trong suốt, khẽ ngả mũ phớt chào đầy lịch lãm trước quý ông đại dương.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thế nhưng hệ",
+   "layout": "{DETECTIVE} giơ máy đo tần số sóng âm bằng đồng thau hướng về phía mặt kính bể nước, kim đồng hồ rung bần bật.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thám tử đừng",
+   "layout": "{WHALE} khẽ mỉm cười hiền hậu, thổi lên một chuỗi bọt khí tròn lấp lánh hướng về phía micro thủy âm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Các nhà khoa",
+   "layout": "Bảng biểu đồ sóng âm đại dương thập niên 1960 so với hiện đại cho thấy đường tần số đi xuống rõ rệt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chính xác! Nghiên",
+   "layout": "Đồ thị âm thanh Art Deco mạ vàng minh họa tiếng hát {WHALE} hạ thấp dần từ thập niên 1960 tới hiện đại; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "31%",
+     "side": "L",
+     "y": 340,
+     "value": "GIẢM 31%",
+     "label": "giọng trầm dần từ 1960",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tại sao giọng",
+   "layout": "Hình ảnh chiếc tàu thủy cổ đại đi ngang qua mặt biển tạo vòng sóng ồn, bên dưới {WHALE} điều chỉnh tần số phát sóng trầm hơn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cứ mỗi thập",
+   "layout": "{WHALE} nhắm mắt cất lên những vòng sóng âm xanh lam sâu thẳm lan tỏa khắp mặt kính toa tàu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Quả là một",
+   "layout": "{DETECTIVE} soi kính lúp thẳng vào vùng tai ẩn sau mắt của ngài cá voi, đôi mắt lóe lên tia sáng thích thú.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "À, ngài thám",
+   "layout": "{WHALE} nghiêng nhẹ đầu, chiếu một lát cắt X-quang cổ điển lên mặt kính để thám tử quan sát rõ cấu trúc bên trong; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Năm 2013, Trumble",
+   "layout": "Cận cảnh nút sáp tai hình thuôn dài xếp nhiều lớp sáp sáng tối xen kẽ như vòng gỗ thân cây dưới kính lúp {DETECTIVE}.",
+   "stickers": [
+    {
+     "at": "2013",
+     "side": "R",
+     "y": 360,
+     "value": "NĂM 2013",
+     "label": "sáp tai ghi nhật ký",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Mỗi 5 trôi",
+   "layout": "Sơ đồ mặt cắt phóng đại nút sáp tai gồm hàng chục vòng tròn đồng tâm đánh dấu từng năm tháng tuổi đời; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Điều kỳ diệu",
+   "layout": "Các phân tử hormone và chất hóa học màu hổ phách nằm kẹt gọn gàng bên trong từng lớp sáp tai phát sáng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhờ cuốn băng",
+   "layout": "Một nhà khoa học cầm kính lúp đọc từng lớp sáp tai như đang lật từng trang sách lịch sử đại dương cổ xưa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tức là nếu",
+   "layout": "{CONDUCTOR} há hốc mồm ghé sát mặt vào bể kính nhìn chăm chăm vào đầu ngài cá voi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chính xác anh",
+   "layout": "{WHALE} mỉm cười hiền từ, vẫy nhẹ chiếc vây khổng lồ làm làn nước gợn sóng lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ít ai biết",
+   "layout": "Toàn cảnh đại dương xanh thẳm với ánh nắng mặt trời rọi xuống đàn sinh vật phù du li ti phát sáng lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Công trình 5",
+   "layout": "Sơ đồ Bơm Sinh Học: {WHALE} lặn sâu ăn mồi rồi trồi lên mặt nước thải ra luồng dưỡng chất nuôi tảo biển xanh rì; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2010",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2010",
+     "label": "bơm sinh học đại dương",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khi lặn xuống",
+   "layout": "Những đám mây dưỡng chất màu ngọc bích lan tỏa trên tầng mặt biển đầy ánh nắng, thu hút hàng tỷ vi tảo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nguồn phân bón",
+   "layout": "Thực vật phù du xanh tươi tỏa ra hàng loạt bong bóng oxy tinh khiết bay lên bầu trời xanh ngắt; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "hàng trăm ngàn tấn",
+     "side": "R",
+     "y": 360,
+     "value": "OXY BIỂN",
+     "label": "nuôi phù du tạo oxy",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa dừng lại",
+   "layout": "{WHALE} xoay nhẹ sườn để lộ ánh sáng X-quang đỏ thẫm rực rỡ dọc theo những bó cơ bắp vĩ đại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Bí mật nằm",
+   "layout": "Cận cảnh thớ cơ {WHALE} chứa hàng triệu phân tử myoglobin phát sáng màu đỏ ngọc tích trữ oxy; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "10 lần",
+     "side": "L",
+     "y": 340,
+     "value": "GẤP 10 LẦN",
+     "label": "oxy dự trữ trong cơ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Lượng oxy dự",
+   "layout": "Bản đồ hải trình cổ điển vẽ đường di cư dài mười sáu ngàn cây số của {WHALE} từ vùng cực tới xích đạo; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "16.000km",
+     "side": "R",
+     "y": 360,
+     "value": "16.000KM",
+     "label": "hải trình xuyên biển",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cộng thêm hàng",
+   "layout": "Cận cảnh hàng tấm sừng hàm keratin của {WHALE} xếp thẳng tắp như chiếc lược vàng khổng lồ lọc dòng nước biển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khoan đã quý",
+   "layout": "{DETECTIVE} lật sang trang cuối hồ sơ bệnh án của ngài cá voi, chỉ kính lúp vào bản vẽ bộ xương màu xanh phát quang.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khi 1 con",
+   "layout": "Bộ xương khổng lồ của cá voi nằm yên bình dưới đáy đại dương tối thẫm, phát sáng rực rỡ hệ sinh thái sinh vật biển sâu xung quanh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Giới khoa học",
+   "layout": "Hàng chục loài cua, giun biển và cá đáy sâu tụ tập quanh khung xương cá voi tạo thành khu vườn đại dương rực rỡ sắc màu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ngay cả trong",
+   "layout": "{WHALE} nhắm mắt mỉm cười thanh thản trong làn nước xanh thẫm ấm áp, ánh đèn chùm hắt xuống lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Không chỉ hiền",
+   "layout": "{DETECTIVE} ghi chép nhanh vào sổ tay rồi gạch chéo nhẹ nhàng bên cạnh hồ sơ của ngài Cá Voi Xanh trên {BOARD}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhưng khoan đã...",
+   "layout": "{DETECTIVE} chợt khựng lại, xoay đầu lắng nghe những tiếng la hét và tiếng đĩa sứ rơi loảng xoảng phía cuối hành lang.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chết rồi thám",
+   "layout": "{CONDUCTOR} vỗ cánh bay loạn xạ dọc hành lang thảm đỏ, tay giữ chặt chiếc mũ kê-pi trên đầu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ngài Thám Tử còn",
+   "layout": "Biểu đồ nhịp tim Art Deco vàng kim đập chậm rãi bên cạnh hình ảnh {WHALE} lặn sâu trong làn nước xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cơ chế tiết",
+   "layout": "{WHALE} nhắm mắt thư thái trong khoang nước kính, bong bóng khí nhỏ xíu bay lên chậm rãi dưới ánh đèn vàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nghe vậy, bác",
+   "layout": "{CONDUCTOR} ôm ngực thở phào cười tít mắt, làm chiếc cúc áo đồng thau lấp lánh dưới ánh đèn toa tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tuyệt vời! Trong",
+   "layout": "{DETECTIVE} đẩy gọng kính lúp, sải bước dài lao thẳng về phía cánh cửa mạ vàng của Toa Ăn Uống!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Ăn Uống sang trọng thập niên 1930 với đèn chùm pha lê, bàn trải khăn trắng, các loài vật đang tranh cãi ầm ĩ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thay vì thưởng",
+   "layout": "{DETECTIVE} đứng ngay ngưỡng cửa, một tay giữ vành mũ phớt, ánh mắt nửa ngạc nhiên nửa thích thú quan sát đám đông.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Trưởng tàu đâu",
+   "layout": "{HYENA} đứng hẳn lên chiếc ghế nhung, vương miện vàng lệch sang một bên, tay gõ thìa bạc xuống bàn đầy uy quyền; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bà trùm Linh",
+   "layout": "Tất cả các con vật cùng quay đầu nhìn chằm chằm về phía góc bàn, nơi {CHAMELEON} đang ngồi cứng đờ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Mỗi khi một",
+   "layout": "{CHAMELEON} toát mồ hôi hột, hai mắt tháp pháo xoay vòng vòng hai hướng khác nhau, da phát sáng bảy sắc cầu vồng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Tôi không có",
+   "layout": "{CHAMELEON} giơ hai bàn tay kìm lên phân trần đầy oan ức, chiếc cà vạt đen công sở xộc xệch sang một bên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khoan đã! Có",
+   "layout": "{SHARK} chỉ vây xuống gầm bàn trải khăn trắng, nơi một khối cầu tròn xoe đang lăn lóc qua lại giữa các chân ghế; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hóa ra là",
+   "layout": "{PANGOLIN} cuộn tròn kín mít thành quả bóng vảy nâu bóng loáng lăn lông lốc trên sàn thảm đỏ né tránh ánh nhìn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Xin lỗi... tôi",
+   "layout": "{PANGOLIN} thò nhẹ cái đầu đội đèn pin mỏ ra khỏi lớp vảy, ánh mắt rụt rè liếc nhìn mọi người rồi lại rụt vào; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đúng lúc đó,",
+   "layout": "{SHARK} giật bắn người nhìn tờ giấy rơi vào tách trà, vây ngực ôm chặt chiếc đai vô địch vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chỉ một câu",
+   "layout": "Cận cảnh mảnh giấy nhắn có vẽ bóng hai chú cá voi sát thủ hài hước, khiến {SHARK} mắt trợn tròn kinh hãi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cái gì?! Cho",
+   "layout": "{SHARK} nhảy dựng lên ôm vội chiếc va-li da đòi lao ra cửa toa, khiến bàn ăn nghiêng ngả chao đảo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chưa kịp dứt",
+   "layout": "{COBRA} dựng cổ lườm {KOMODO} đang ngồi khoanh tay cạnh đĩa bít-tết, không khí căng như dây đàn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Này gã thằn",
+   "layout": "{COBRA} giơ chiếc gậy vàng chỉ vào chiếc đĩa sứ trắng tinh còn nguyên vẹn trước mặt {KOMODO}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khinh thường cái",
+   "layout": "{KOMODO} nhếch mép đáp trả đầy châm biếm, chiếc thẻ số 16 trước ngực lắc nhẹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cả 2 bên",
+   "layout": "Tiếng sóng âm vàng rực phát ra từ chiếc còi đồng thau khiến mọi hành khách lập tức đứng sững lại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đủ rồi! Toàn",
+   "layout": "{DETECTIVE} rút chiếc còi đồng thau thổi một hồi dài đanh thép, âm thanh vang dội khiến cả toa ăn uống lập tức nín lặng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Mọi người tưởng",
+   "layout": "{DETECTIVE} chậm rãi đi dọc lối đi giữa hai dãy bàn, gõ nhẹ đầu tẩu gỗ lên mép bàn trải khăn trắng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thứ nhất: Tên",
+   "layout": "{KOMODO} thắt cà vạt đỏ sậm ngồi khoanh tay bình thản ở đầu bàn, đĩa thức ăn trước mặt vẫn còn nguyên vẹn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thứ 2: Ngài",
+   "layout": "{MEGALODON} lơ lửng sau khung cửa kính tròn cuối toa ăn uống, ánh sáng tím từ cặp kính quét qua bàn ăn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và thứ 3:",
+   "layout": "{HARPY} đậu trên thanh đồng thau gần trần toa, mũ phi công kéo sụp xuống, ánh mắt sắc lạnh nhìn xuống bàn ăn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "À, tôi biết",
+   "layout": "{HYENA} nhếch mép cười khẩy chỉ thẳng ngón tay về phía {KOMODO} đang đeo thẻ số 16 trước ngực; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Quý bà đừng",
+   "layout": "{DETECTIVE} quay sang nhìn thẳng vào {KOMODO}, ra hiệu mời gã rời khỏi bàn ăn để bước sang Toa Số Năm thẩm vấn riêng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Vua Rồng vừa",
+   "layout": "{KOMODO} khoanh tay trước ngực, hơi ưỡn chiếc áo vest da nâu với nụ cười nhếch mép đầy tự tin.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Là động vật",
+   "layout": "Mặt cắt ngang một chiếc hang đất sâu dưới rễ cây nhiệt đới nơi chú Rồng cuộn tròn ngủ ấm áp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nhờ chiếc hang",
+   "layout": "Sơ đồ nhiệt kế màu cam ấm áp bên trong lòng hang đối lập với bầu trời đêm xanh thẫm bên ngoài; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chưa dừng ở",
+   "layout": "Cận cảnh chiếc lưỡi vàng dài chẻ đôi chạm nhẹ vào cơ quan Jacobson trên vòm miệng để phân tích hướng gió; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngài Hổ Mang",
+   "layout": "{COBRA} nhướng mày nâng tách trà đen, liếc sang {KOMODO} với vẻ mặt vừa nể phục vừa hơi e dè.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thám Tử Cáo",
+   "layout": "{DETECTIVE} nheo mắt nhìn xoáy vào {KOMODO}, tay gõ nhịp nhẹ trên mặt bàn gỗ sồi bóng loáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Không chỉ có",
+   "layout": "Hình minh họa Rồng Komodo lao nhanh trên bãi cát vàng đảo núi lửa với bụi đất tung mù mịt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đáng nể hơn,",
+   "layout": "Sơ đồ kính hiển vi Art Deco mô phỏng các tế bào miễn dịch ánh vàng bảo vệ cơ thể bò sát khổng lồ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nghe vậy, Vua",
+   "layout": "{KOMODO} giật mình suýt đánh rơi thìa súp bạc khi {CONDUCTOR} lúng túng nhặt chiếc mũ vừa trượt tay.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thám Tử Cáo Đỏ mỉm",
+   "layout": "{DETECTIVE} khép cuốn sổ tay bọc da nâu, đứng bật dậy chỉnh lại cổ áo vest kẻ sọc tinh tế.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Mời quý vị",
+   "layout": "{DETECTIVE} khẽ cúi người mở cánh cửa nối sang Toa Số Năm, nơi làn hơi nóng khô hắt ra rực rỡ sắc cam vàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Những bí mật",
+   "layout": "Cánh cửa Toa Số Năm khép lại, bên trong khung cảnh vùng đảo núi lửa khô nóng thu nhỏ hiện ra mờ ảo dưới ánh đèn vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Khoang tàu thiết kế mô phỏng đảo đá núi lửa với đèn sưởi màu hổ phách ấm áp, {KOMODO} nằm dài trên tảng đá nhân tạo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Tên Rồng Komodo",
+   "layout": "{DETECTIVE} rút chiếc khăn tay lau nhẹ mồ hôi trên trán, kéo ghế ngồi xuống đối diện nghi phạm số bốn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nào anh bạn",
+   "layout": "{DETECTIVE} gõ nhẹ kính lúp lên mặt bàn đá, ánh mắt dò xét chuyển động chậm rãi của chiếc lưỡi vàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Có phải vì",
+   "layout": "{DETECTIVE} nghiêng người về phía trước, giọng nói trầm thấp đầy chất vấn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thám tử quá",
+   "layout": "{KOMODO} khẽ nhếch mép cười, vỗ nhẹ vào cái bụng phẳng lì đầy tự tin; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Chính xác là",
+   "layout": "Cuốn sổ ghi chép thực địa cổ điển bìa da nâu mở ra bản đồ đảo Komodo cùng biểu đồ bữa ăn thưa thớt theo năm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nhờ tốc độ",
+   "layout": "Lịch năm gồm mười hai trang tháng hiện lên, mỗi tháng chỉ đánh dấu đúng một biểu tượng bữa ăn cho {KOMODO}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "12 bữa",
+     "side": "L",
+     "y": 340,
+     "value": "12 BỮA/NĂM",
+     "label": "siêu tiết kiệm calo",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Tức là trung",
+   "layout": "{KOMODO} nằm khoanh tay phơi mình dưới ánh đèn sưởi hổ phách, đồng hồ đo năng lượng chỉ mức tiêu thụ cực thấp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "So với các",
+   "layout": "Đồ thị so sánh cột năng lượng khổng lồ của hổ sư tử với cột năng lượng nhỏ xíu tiết kiệm của {KOMODO}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "90%",
+     "side": "R",
+     "y": 360,
+     "value": "GIẢM 90%",
+     "label": "ít calo hơn thú săn",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nghe hợp lý",
+   "layout": "{DETECTIVE} đứng dậy, dùng đầu tẩu gỗ gõ nhẹ lên lớp da sần sùi ở bả vai và đầu của tên rồng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Cốp! Cốp! Tiếng",
+   "layout": "Cận cảnh đầu ngón tay và chiếc kính lúp đồng thau của {DETECTIVE} chạm vào lớp da vảy nổi u cứng cáp của {KOMODO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Quý vị hành",
+   "layout": "Hình ảnh quét cắt lớp 3D cổ điển hộp sọ và cổ {KOMODO} hiện lên hàng ngàn mảnh xương nhỏ hình hoa thị đan kín; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2019",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2019",
+     "label": "giáp xương dưới da",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bên dưới lớp",
+   "layout": "Phóng đại lớp da của {KOMODO} tách làm hai tầng: lớp vảy ngoài và lớp áo giáp xích xương dày đặc bên dưới; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Các mảnh xương",
+   "layout": "Hai chú {KOMODO} hoạt hình đang đùa giỡn húc vào nhau, các mảnh giáp xương phát sáng vàng bảo vệ an toàn tuyệt đối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Điều kỳ lạ",
+   "layout": "So sánh chú rồng con da trơn nhẵn bên trái và gã {KOMODO} trưởng thành bọc giáp xích xương lấp lánh bên phải; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Chà, không có",
+   "layout": "{CONDUCTOR} ló đầu qua ô cửa kính tròn trên cánh cửa toa, đôi mắt cú mèo tròn xoe tò mò; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Ồ, câu hỏi",
+   "layout": "{KOMODO} bật cười khà khà, chỉ tay xuống bức ảnh hồ sơ thời thơ ấu của mình treo trên tường toa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khi chưa kịp",
+   "layout": "Chú rồng con hoạt hình tinh nghịch nhảy ùm vào bãi bùn nâu có biển cảnh báo mùi hôi, che mũi lén nhìn xung quanh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Mùi hôi thối",
+   "layout": "Gã {KOMODO} trưởng thành bịt mũi quay đi vẻ mặt chê bai, giúp chú rồng con thở phào nhẹ nhõm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khoan đã! Tôi",
+   "layout": "{DETECTIVE} chỉ kính lúp vào góc phòng toa năm, nơi nằm lăn lóc mấy món đồ chơi kỳ lạ chẳng hợp phong cách rồng đảo chút nào.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "À, các nhà",
+   "layout": "{KOMODO} vui vẻ đẩy nhẹ quả bóng vải bằng mũi, ánh mắt lộ vẻ thông minh tinh nghịch hiếm thấy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Kèm theo đó,",
+   "layout": "Sơ đồ đầu lưỡi chẻ đôi của {KOMODO} bắt hai luồng sóng mùi hương bên trái và bên phải dẫn vào cơ quan Jacobson trên vòm miệng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Đúng là nghệ",
+   "layout": "{DETECTIVE} mở cuốn sổ tay lật lại bản phác họa dấu chân tại hiện trường toa trung tâm để đối chiếu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Vết trầy trên",
+   "layout": "Hình đối chiếu dấu chân xòe rộng của {KOMODO} bên cạnh vết cắt tam giác sắc lẹm trên mặt gỗ hiện trường; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thêm nữa, nhiệt",
+   "layout": "{KOMODO} khẽ gật đầu đồng tình, kéo lại chiếc cà vạt đỏ rồi tựa lưng vào tảng đá sưởi ấm áp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Vậy là hung",
+   "layout": "{DETECTIVE} nhíu mày gõ nhẹ lên mặt kính đồng hồ quả quýt, ánh mắt hướng thẳng về phía Toa Số Sáu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Vết răng cưa hình tam giác dày",
+   "layout": "{DETECTIVE} bật dậy khỏi ghế đá, sải bước ra hành lang hướng về phía Toa Bảo Tàng Hóa Thạch!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Trong ánh sáng",
+   "layout": "{DETECTIVE} dùng găng tay trắng nâng chiếc răng tam giác màu xám đen đặt dưới kính lúp đồng thau soi sáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Các nhà cổ",
+   "layout": "Biểu đồ đường nét Art Deco vàng kim hiển thị các mức đồng vị oxy bên cạnh lát cắt men răng hóa thạch; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Kết quả cho",
+   "layout": "Hình minh họa cắt lớp cơ thể Megalodon với vùng lõi cơ bơi rực đỏ ấm áp giữa làn nước đại dương xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nhờ cơ thể",
+   "layout": "Bóng dáng khổng lồ của {MEGALODON} lướt vút qua làn nước sâu tối thẫm với vệt bọt khí bạc lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Vị khách khổng",
+   "layout": "{MEGALODON} cười vang làm sóng nước tràn nhẹ qua thành bể, khiến {CONDUCTOR} giật mình lấy khăn tay thấm áo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế nhưng gã",
+   "layout": "{DETECTIVE} mỉm cười chỉ tay vào chiếc đĩa rỗng khổng lồ trên bàn ăn toa tàu bên cạnh {MEGALODON}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Phía sau cánh",
+   "layout": "Cánh cửa Toa Số Sáu chạm khắc hình chiếc răng cá mập khổng lồ từ từ mở ra trong ánh sáng tím huyền bí; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Bảo Tàng Hóa Thạch Art Deco với cột trụ đồng thau, các tủ trưng bày mẫu vật cổ sinh và bể kính tím sâu thẳm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Bơi lượn chậm",
+   "layout": "{MEGALODON} bơi lừ đừ ngang qua tấm kính bảo tàng, hàm răng tam giác khổng lồ ánh lên sắc lạnh dưới ánh đèn tím; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Chào ngài bá",
+   "layout": "{DETECTIVE} đặt bản vẽ dấu vết hiện trường áp sát lên mặt kính bể nước, dùng kính lúp soi thẳng vào hàm răng của ngài Megalodon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "0 con dao",
+   "layout": "{DETECTIVE} nheo mắt chất vấn đầy nghiêm nghị, chiếc tẩu gỗ gõ nhịp đều đặn trên tay vịn đồng thau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thám tử ơi",
+   "layout": "{MEGALODON} nhếch mép cười khẩy để lộ hàng răng tam giác khổng lồ dày cộp, chỉ vây vào mẫu tiêu bản răng trưng bày bên cạnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Cá mập thời",
+   "layout": "Hình so sánh cận cảnh chiếc răng nhọn mảnh của cá mập hiện đại với chiếc răng tam giác dày nặng của {MEGALODON}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Chính xác! Nghiên",
+   "layout": "Bản vẽ kỹ thuật Art Deco 1930s minh họa lực cắt của chiếc răng tam giác {MEGALODON} bổ thẳng xuyên qua đốt xương sườn khổng lồ; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2021",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2021",
+     "label": "răng cắt xương cá voi",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Lớp men răng",
+   "layout": "Cận cảnh chiếc răng tam giác cắt ngọt qua khối xương cứng trong phòng thí nghiệm cổ sinh vật học, tia lửa vàng tóe nhẹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Cùng 5 đó,",
+   "layout": "Bộ khung cột sống hóa thạch dài mười một mét trưng bày trang trọng dọc trần kính Toa Bảo Tàng dưới ánh đèn vàng; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "46 đốt sống",
+     "side": "R",
+     "y": 360,
+     "value": "46 ĐỐT",
+     "label": "cột sống dài 11m ở Bỉ",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Kích thước đốt",
+   "layout": "Hình minh họa giải phẫu cơ đuôi vạm vỡ của {MEGALODON} lướt êm trên bản đồ đại dương cổ đại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Sức mạnh hủy",
+   "layout": "{DETECTIVE} đưa kính lúp soi sát vào tấm thẻ mã vạch gắn trên vây ngực cá mập cổ đại, nét mặt thoáng vẻ kinh ngạc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thông thường những",
+   "layout": "{DETECTIVE} lật mở cuốn hồ sơ niên đại cổ sinh vật học trên bàn, đối chiếu các vòng tròn đồng tâm trên sụn đốt sống.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Năm 2021, nhà",
+   "layout": "Nhà khoa học cổ điển cầm kính lúp đếm từng vòng tròn tăng trưởng trên lát cắt đốt sống hóa thạch phát sáng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Giống như vòng",
+   "layout": "Sơ đồ lát cắt đốt sống {MEGALODON} hiện rõ hàng loạt vòng tròn tăng trưởng đánh dấu mốc gần một thế kỷ; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "88-100 5",
+     "side": "L",
+     "y": 340,
+     "value": "88-100 NĂM",
+     "label": "tuổi thọ ngang người",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nhưng bí mật",
+   "layout": "Ánh đèn trong Toa Bảo Tàng đột ngột dịu xuống sắc tím sẫm, tạo bầu không khí bí ẩn rợn người; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Khoa học gọi",
+   "layout": "Sơ đồ giải phẫu mờ ảo bên trong bụng cá mập mẹ, nơi một chú cá mập con to lớn đang bơi giữa nhiều quả trứng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Con cá mập",
+   "layout": "Chú {MEGALODON} sơ sinh tý hon nhưng đã có hàm răng sắc nhọn bơi vờn quanh những quả trứng phát sáng trong bụng mẹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nhờ cuộc thanh",
+   "layout": "Chú {MEGALODON} con mới sinh bơi kiêu hãnh bên cạnh hình bóng một thợ lặn cổ điển để so sánh kích thước khổng lồ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Chưa hết đâu,",
+   "layout": "{DETECTIVE} trải một tấm bản đồ hàng hải cổ xưa lên mặt bàn đồng thau, chỉ tay vào vùng eo biển Pa-na-ma và bờ biển Tây Ban Nha.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Tại những vùng",
+   "layout": "Đàn {MEGALODON} nhỏ tung tăng bơi lội trong vùng vịnh cổ đại ngập nắng vàng, tránh xa kẻ săn mồi biển khơi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thế nhưng khi",
+   "layout": "Hình ảnh mực nước biển hạ thấp dần làm khô cạn vùng vịnh cổ đại, bóng {MEGALODON} lặng lẽ bơi ra vùng biển tối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Trời đất ơi,",
+   "layout": "{CONDUCTOR} ôm chặt chiếc kìm đục vé trước ngực, rùng mình nhìn qua lớp kính dày của bể nước tím; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thế mới xứng",
+   "layout": "{MEGALODON} dừng lại sát mặt kính, vây ngực khẽ gõ nhẹ vào lớp kính cường lực dày hàng tấc không một vết nứt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Quả thật vậy.",
+   "layout": "{DETECTIVE} gật gù kiểm tra chốt đồng thau vẫn còn nguyên tem niêm phong giấy đỏ của nhà ga, rồi ghi chép vào sổ tay.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Khoan đã... nếu",
+   "layout": "{DETECTIVE} chợt cúi xuống xem lại mẫu vật bụi nhỏ đựng trong ống thủy tinh, đôi mắt nheo lại suy luận.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Hạt cát và",
+   "layout": "{DETECTIVE} xoay người bước nhanh ra khỏi Toa Bảo Tàng, hướng thẳng về Toa Số Bảy!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Bước vào vùng",
+   "layout": "{DETECTIVE} cúi xuống soi kính lúp vào tay nắm cửa đồng thau, nơi có lớp phấn trắng mờ phản chiếu ánh tím.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Trong thế giới",
+   "layout": "Hình minh họa chú Tê Tê đi dạo dưới ánh trăng rừng rậm, đánh dấu mùi nhẹ lên gốc cây cổ thụ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thậm chí khi",
+   "layout": "{PANGOLIN} rụt cổ lại ngượng ngùng giơ hai tay xua xua khi cả toa tàu đồng loạt bịt mũi cười ồ lên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Ít ai ngờ",
+   "layout": "Minh họa chú Tê Tê nổi bồng bềnh trên mặt sông đêm tĩnh lặng, vẫy đôi chân trước bơi nhẹ nhàng qua dòng nước; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Chính chiếc phao",
+   "layout": "{PANGOLIN} vỗ nhẹ lên chiếc bụng tròn trịa với vẻ tự hào, chiếc ống nghe cổ điển đung đưa trước ngực áo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nhưng ngài Thám",
+   "layout": "{DETECTIVE} ghi nhanh vào cuốn sổ da nhỏ, ánh mắt sắc bén hướng thẳng về phía {PANGOLIN} đang đứng cạnh cửa sổ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thêm vào đó,",
+   "layout": "Hình minh họa giải phẫu chiếc lưỡi dài màu hồng của Tê Tê vươn vào ổ kiến sâu trong thân gỗ mục; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Hiệp sĩ Tê",
+   "layout": "{PANGOLIN} rụt rụt hai bàn tay có móng vuốt dài lại, mặt đỏ bừng cười trừ trước ánh mắt trêu chọc của {CONDUCTOR}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Đúng lúc đó,",
+   "layout": "Cánh cửa gỗ màu xanh lá đậm của Toa Số Bảy mang phù hiệu kiểm lâm khẽ mở toang trước bước chân ngài Thám Tử.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": 0,
+   "layout": "Khoang tàu thiết kế như trạm kiểm lâm thu nhỏ thập niên 1930, {PANGOLIN} đang cuộn nửa mình dưới ánh đèn lồng dịu nhẹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Đặc vụ Tê",
+   "layout": "{PANGOLIN} vội vàng nép sát vào góc ghế, hai tay ôm chặt chiếc ba lô vải bạt đầy vẻ rụt rè lo âu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Xin đừng căng",
+   "layout": "{DETECTIVE} nhẹ nhàng tháo mũ phớt đặt lên bàn, giơ ống thủy tinh chứa mấy hạt sỏi nhỏ li ti ra trước ánh đèn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chẳng lẽ anh",
+   "layout": "{DETECTIVE} hỏi bằng giọng trầm ấm nhưng sắc bén, ánh mắt không rời khỏi biểu cảm bối rối của chú Tê Tê.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Ôi không! Xin",
+   "layout": "{PANGOLIN} vội xua tay rối rít, đèn pin trên trán lắc lư chiếu loạn xạ khắp trần toa tàu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Tôi có hàm",
+   "layout": "{PANGOLIN} mở nhẹ khóa kéo một ngăn túi áo gilet, bên trong là vài viên sỏi tròn nhẵn sạch sẽ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Khoan đã, nuốt",
+   "layout": "Bản vẽ giải phẫu dạ dày của {PANGOLIN} phong cách Art Deco với lớp thành dạ dày dày sừng hóa và các viên sỏi sáng bóng bên trong; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Vì tiến hóa",
+   "layout": "{PANGOLIN} dùng đầu ngón tay chỉ lên sơ đồ dạ dày có hàng loạt gai sừng nhỏ li ti đang nghiền nát thức ăn cùng những viên sỏi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Lớp niêm mạc",
+   "layout": "Cận cảnh cối xay sinh học bên trong dạ dày {PANGOLIN} hoạt động nhịp nhàng như cối xay bột bằng đá cổ điển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Nói một cách",
+   "layout": "{PANGOLIN} mỉm cười hiền lành vỗ nhẹ lên cái bụng bọc vảy nâu, làm những viên sỏi bên trong khẽ kêu lách cách; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Thật là một",
+   "layout": "{DETECTIVE} bước tới gần, dùng kính lúp soi dọc phần hàm dưới mảnh mai không hề có góc hàm phình to của chú Tê Tê.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Theo logic giải",
+   "layout": "{DETECTIVE} nhíu mày lật trang sổ tay vẽ phác thảo khung xương đầu Tê Tê đầy thắc mắc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chính xác là",
+   "layout": "Sơ đồ giải phẫu toàn thân {PANGOLIN} phát sáng vàng kim trên nền xanh thẫm, lộ rõ đường dây cơ lưỡi kéo dài tới tận ngực; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Lưỡi của Tê",
+   "layout": "Cận cảnh dải cơ lưỡi của {PANGOLIN} uốn cong qua cổ họng nối trực tiếp xuống phần mỏm ức sâu trong khoang ngực; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Khi nghỉ ngơi,",
+   "layout": "Hình minh họa chiếc lưỡi thu gọn như cuộn dây thừng thám hiểm nằm ngay ngắn trong khoang ngực {PANGOLIN}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Thiết kế táo",
+   "layout": "{PANGOLIN} thè nhẹ đầu lưỡi mảnh mai chạm tới miệng lọ thủy tinh nhỏ đặt trên bàn rồi thu lại chớp nhoáng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chà, giấu cả",
+   "layout": "{CONDUCTOR} chớp đôi mắt cú mèo to tròn ghé sát vào mặt chú Tê Tê để kiểm tra; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Ồ không đâu",
+   "layout": "{PANGOLIN} khẽ nháy đôi mắt nhỏ với lớp mí dày cộp như tấm khiên da sừng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Ngay trước khi",
+   "layout": "Cận cảnh đầu {PANGOLIN} với cơ chế đóng kín hoàn toàn lỗ tai và lỗ mũi như nắp tàu ngầm chống nước; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Đồng thời đôi",
+   "layout": "Hàng chục chú mối lính hoạt hình cố cắn vào mí mắt và lớp vảy mũi {PANGOLIN} nhưng đều bật nảy ra vô hại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Bịt tai, nhắm",
+   "layout": "{PANGOLIN} kéo sụp chiếc đèn pin mỏ xuống như một điệp viên đêm thực thụ, ánh sáng vàng rọi xuống sàn gỗ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chưa hết đâu",
+   "layout": "{DETECTIVE} cúi xuống soi kính lúp vào bàn chân trước của {PANGOLIN}, nơi những chiếc móng cong dài được gập gọn lên trên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Đúng thế ạ!",
+   "layout": "{PANGOLIN} khẽ bước nhẹ trên sàn gỗ gụ bằng hai mu bàn chân trước trông hệt như một vận động viên tập chống đẩy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Thậm chí khi",
+   "layout": "Hình minh họa {PANGOLIN} bụng phồng tròn như chiếc phao bơi lướt êm qua dòng sông đêm dưới ánh trăng vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Khoan đã! Nếu",
+   "layout": "{DETECTIVE} đột ngột đứng bật dậy, ánh mắt sắc lạnh chiếu thẳng vào chiếc đèn pin trên trán chú Tê Tê!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Hơn nữa, tại",
+   "layout": "{DETECTIVE} dùng nhíp đồng thau gắp nhẹ một sợi chỉ đỏ li ti bám trên mép túi áo của {PANGOLIN} giơ lên trước ánh đèn!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Á! Cái đó...",
+   "layout": "{PANGOLIN} hoảng hốt rụt cổ lại, chuẩn bị cuộn tròn thành quả bóng lăn xuống gầm ghế; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Bình tĩnh nào",
+   "layout": "{DETECTIVE} cất cẩn thận sợi chỉ đỏ vào túi áo, gật đầu đầy ẩn ý rồi bước ra khỏi Toa Số Bảy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Ngồi trong Toa",
+   "layout": "{DETECTIVE} trải bản đồ hải lưu màu xanh dương cổ điển lên mặt bàn gỗ xanh lá đậm, đặt thước đồng thau đo khoảng cách.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Vào mỗi mùa",
+   "layout": "Hình minh họa đáy biển với rừng tảo bẹ cao vút và bóng cá mập lướt êm ở tầng nước sâu tối màu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Không chỉ là",
+   "layout": "Sơ đồ chuỗi thức ăn biển phong cách Art Deco với biểu tượng cá mập ở đỉnh tháp vàng kim cân bằng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Ấy thế mà",
+   "layout": "{SHARK} khoanh tay tựa lưng vào khung cửa, hai hàm răng trắng bóng nghiến nhẹ đầy sốt ruột.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Điều kỳ lạ",
+   "layout": "Cận cảnh vết rách hình tam giác đều trên nền vải nhung đỏ thẫm soi dưới ánh đèn vàng ấm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Nhưng ngài Thám",
+   "layout": "{DETECTIVE} chống cằm suy tư, một tay gõ nhẹ cây bút máy lên hồ sơ của {SHARK} trước khi đứng dậy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Sợi chỉ đỏ ở",
+   "layout": "{DETECTIVE} đẩy cửa tiến về Toa Đấu Trường Kính, nơi tiếng sóng nước vỗ ầm ào sau vách ngăn đồng thau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Đấu Trường Kính Art Deco với khung sắt mạ vàng, võ sĩ {SHARK} đang bơi tuần tra vòng tròn đầy cảnh giác; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Võ sĩ Cá",
+   "layout": "{SHARK} áp sát vào thành kính bể nước, giơ vây ngực lên thủ thế như một tay đấm quyền anh sắp lên sàn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Chào nhà vô",
+   "layout": "{DETECTIVE} đứng tựa lan can đồng thau, khoanh tay nhìn thẳng vào đôi mắt đen nhánh của gã võ sĩ đại dương.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Nhưng điều tôi",
+   "layout": "{DETECTIVE} giơ chiếc đèn pin nhỏ tắt ngóm để chứng minh màn đêm đặc quánh lúc mất điện, ánh mắt dò xét.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ngài thám tử ơi,",
+   "layout": "{SHARK} chỉ vây vào hàng loạt lỗ chấm nhỏ li ti màu đen xung quanh phần mõm và hàm dưới đầy kiêu hãnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Mọi người thường",
+   "layout": "Hình minh họa cận cảnh phần đầu {SHARK} phát sáng mạng lưới các chấm cảm biến màu xanh ngọc xung quanh mõm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Khoa học gọi",
+   "layout": "Sơ đồ giải phẫu cổ điển ống Lorenzini phóng đại dưới kính lúp đồng thau gồm hàng trăm ống dẫn nhỏ nối tới dây thần kinh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ngay từ 5",
+   "layout": "Tranh minh họa thí nghiệm thập niên 1970: {SHARK} bơi lướt qua lớp cát đáy biển tìm ra chính xác vị trí chú cá bơn trốn bên dưới; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 1971",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 1971",
+     "label": "dò nhịp tim siêu nhỏ",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ông chôn giấu",
+   "layout": "Chú cá bơn nhỏ nằm vùi sâu dưới lớp cát trắng mịn, hoàn toàn vô hình và không tỏa ra bất kỳ mùi hương nào; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ấy vậy mà",
+   "layout": "Các vòng sóng điện từ phát ra từ nhịp tim chú cá dưới cát truyền thẳng vào hệ thống ống Lorenzini trên mõm {SHARK}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1 phần tỷ",
+     "side": "R",
+     "y": 360,
+     "value": "10^-9 VÔN",
+     "label": "cảm biến điện cực nhạy",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Nói cách khác,",
+   "layout": "{DETECTIVE} gật gù thán phục, tay ghi chú nhanh thông số vào sổ tay thám tử bìa da.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Thật đáng gờm!",
+   "layout": "{DETECTIVE} bất ngờ xoay ngược mũi nhọn câu hỏi lại phía võ sĩ Cá Mập Trắng, khiến gã khựng lại đôi chút.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ơ... lúc đó",
+   "layout": "{SHARK} gãi đầu cười gượng, vây ngực khẽ chỉnh lại chiếc đai vô địch vàng cho bớt lúng túng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Hừm, lấy lý",
+   "layout": "{DETECTIVE} mở bản đồ hải trình Thái Bình Dương trên bàn đồng thau, khoanh tròn một vùng biển trống nằm giữa Hawaii và Bờ Tây nước Mỹ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Năm 2010, công",
+   "layout": "Bản đồ hải trình cổ điển vẽ hàng trăm đường chấm vàng từ bờ biển Mỹ kéo dài bốn ngàn cây số ra vùng biển hoang giữa Thái Bình Dương; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2010",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2010",
+     "label": "hành trình 4.000km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Hàng trăm con",
+   "layout": "Đàn {SHARK} bơi thành từng nhóm hướng ra giữa đại dương xanh thẫm mênh mông có biểu tượng tách cà phê cổ điển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Tại đó, chúng",
+   "layout": "Biểu đồ độ sâu hải dương với bóng {SHARK} lặn thẳng xuống mốc chín trăm mét dưới làn nước xanh thẫm; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "900m",
+     "side": "R",
+     "y": 360,
+     "value": "SÂU 900M",
+     "label": "lặn sâu biển khơi",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Giới khoa học",
+   "layout": "Hai chú {SHARK} bơi song song dưới ánh trăng tròn giữa đại dương mênh mông đầy vẻ bí ẩn lãng mạn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "À, ra là",
+   "layout": "{DETECTIVE} ghé sát tai vào thành bể kính, kinh ngạc trước sự êm ái gần như tàng hình khi gã cá mập quẫy đuôi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Đó là nhờ",
+   "layout": "Cận cảnh làn da {SHARK} phóng đại dưới kính lúp hiện lên hàng loạt vảy răng tí hon xếp khít nhau như ngói lợp nhà có rãnh dọc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Bề mặt da",
+   "layout": "Luồng nước xanh lam lướt êm mượt mà qua bề mặt vảy răng {SHARK}, không hề tạo ra bọt khí hay tiếng động; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Thậm chí các",
+   "layout": "Hình ảnh chiếc tàu ngầm cổ điển lướt êm trong nước bên cạnh bản vẽ vảy da cá mập mạ vàng Art Deco; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Chưa hết đâu,",
+   "layout": "{DETECTIVE} soi kính lúp vào đôi mắt đen bóng của {SHARK}, chỉ lên mạng lưới mạch máu ấm áp bao quanh hốc mắt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Đúng thế! Mạng",
+   "layout": "Sơ đồ giải phẫu đầu {SHARK} với các vòng nhiệt màu cam sưởi ấm trực tiếp đôi mắt và não bộ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Và nếu lỡ",
+   "layout": "{SHARK} khẽ lắc đầu mỉm cười, gõ nhẹ vây vào thành bể chứng minh mình vô hại với con người; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Thám tử thấy",
+   "layout": "{SHARK} vỗ vây cười lớn, chỉ tay lên nắp lưới thép khóa kín bằng ổ khóa đồng thau to tướng trên đỉnh bể; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Đúng thế, anh",
+   "layout": "{DETECTIVE} ngẩng phắt đầu nhìn lên trần toa tàu bằng gỗ sồi, nơi chạy dọc những thanh đồng thau thông gió nối thông các khoang!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Trong Toa Đấu",
+   "layout": "{DETECTIVE} ngước nhìn lên thanh xà đồng thau trên cao, nơi ánh đèn chiếu sáng đôi mắt sắc bén.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Trong tự nhiên,",
+   "layout": "Minh họa tổ đại bàng khổng lồ trên tán cây rừng mưa Amazon với những cành lá xanh tươi đan xen chắc chắn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Đáng nói hơn,",
+   "layout": "Hình vẽ hài hước một chú chim non to xác đội mũ phi công nhõng nhẽo đòi cá từ {HARPY} đang thở dài ngao ngán.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Chính vì phải",
+   "layout": "Biểu đồ thời gian vòng đời đơn giản bằng đường nét Art Deco vàng kim trên nền xanh rừng thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Ngài Thám Tử mỉm",
+   "layout": "{DETECTIVE} chạm nhẹ vành mũ phớt, ánh mắt đầy ẩn ý hướng về phía ô cửa kính tròn trên trần toa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Trên trần toa trung",
+   "layout": "Ô cửa thông gió lưới đồng thau trên trần toa tàu hơi hé mở, một chiếc lông vũ xám nhỏ xíu vương lại trên mép khung; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene09",
+   "at": "Phi công Đại Bàng Harpy ở",
+   "layout": "{DETECTIVE} cầm chiếc lông vũ xám bằng nhíp đồng thau, bước dứt khoát về phía Toa Đài Quan Sát Trên Cao!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Đài Quan Sát mái vòm kính Art Deco ngập tràn cành cây gỗ lớn và ánh trăng xanh rọi xuống; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Trên thanh đồng",
+   "layout": "{HARPY} đội mũ da phi công nhìn xuống lạnh lùng, móng vuốt sắc bén bám chặt lấy thanh đồng thau sáng bóng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Chào ngài phi",
+   "layout": "{DETECTIVE} giơ chiếc lông vũ xám trong ống thủy tinh lên trước mặt {HARPY}, ánh mắt sắc lạnh như tia X.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Đừng nói với",
+   "layout": "{DETECTIVE} khoanh tay nhìn thẳng lên chiếc mũ da phi công, giọng nói trầm đanh thép đầy chất vấn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Thám tử tinh",
+   "layout": "{HARPY} gật đầu thừa nhận nhẹ nhàng rồi duỗi nhẹ đôi cánh xám để lộ hai hàng lông mọc so le đều đặn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Với lại, ngài",
+   "layout": "{HARPY} ưỡn phần ngực vạm vỡ đầy cơ bắp, kính phi công phản chiếu ánh đèn chùm vàng rực; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Công trình nghiên",
+   "layout": "Bản vẽ giải phẫu tỷ lệ cơ ngực khổng lồ màu đỏ hổ phách chiếm gần một phần ba thân {HARPY}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "30%",
+     "side": "L",
+     "y": 340,
+     "value": "30% NGỰC",
+     "label": "cất cánh thẳng đứng",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Nhờ bộ cơ",
+   "layout": "{HARPY} vỗ mạnh một nhịp cánh bay vút thẳng đứng từ dưới sàn gỗ lên tận đỉnh vòm kính toa tàu như trực thăng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Thú vị hơn",
+   "layout": "Biểu đồ tuần tự thay từng chiếc lông cánh đối xứng của {HARPY} qua hai mươi bốn tháng không bị trống cánh; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2 5",
+     "side": "R",
+     "y": 360,
+     "value": "2 NĂM",
+     "label": "thay lông vẫn săn giỏi",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Lông cánh của",
+   "layout": "Một chiếc lông vũ xám rơi nhẹ nhàng xuống nền gỗ gụ, bên cạnh chiếc lông mới mọc lên óng mượt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Và sau khi",
+   "layout": "Hình ảnh {HARPY} bố mẹ mớm mồi chu đáo cho chú chim non lớn bổng trên cành cây cao; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Ngài bay giỏi",
+   "layout": "{DETECTIVE} bước lên bục gỗ quan sát, giơ kính lúp đối chiếu hướng nhìn từ cửa sổ Toa Chín xuống hành lang.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Quả thực đôi",
+   "layout": "Sơ đồ tia nhìn sắc nét từ mắt {HARPY} phóng thẳng qua vòm kính nhìn rõ một vật nhỏ bé hai xăng-ti-mét ở cách hai trăm mét; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "8 lần",
+     "side": "L",
+     "y": 340,
+     "value": "GẤP 8 LẦN",
+     "label": "nhìn rõ 2cm cách 200m",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Tôi có thể",
+   "layout": "{HARPY} kéo nhẹ chiếc kính phi công xuống che mắt, tỏ ý rằng bóng tối đường hầm hoàn toàn vô hiệu hóa tầm nhìn ban ngày; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Chưa hết đâu,",
+   "layout": "{DETECTIVE} dùng đầu tẩu gỗ chỉ vào khớp cổ chân rắn chắc của ngài phi công đang bám trên thanh đồng thau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Đó là cơ",
+   "layout": "Bản vẽ cơ khí Art Deco minh họa hệ thống gân khóa bánh cóc (ratchet tendon) trong chân {HARPY} tự động siết chặt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Nhờ vậy tôi",
+   "layout": "{HARPY} khoanh cánh nhắm mắt bình thản đứng vững như bàn thạch trên thanh đồng lắc lư theo nhịp tàu chạy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Và về đời",
+   "layout": "Đôi {HARPY} đứng cạnh nhau trang trọng bên chiếc tổ khổng lồ bện từ hàng trăm cành cây trên tán rừng cổ thụ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Vậy thì ngài",
+   "layout": "{CONDUCTOR} giơ đèn lồng rọi lên ô cửa thông gió nối giữa Toa Chín và Toa Trung Tâm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Chiếc lông vũ đó đã",
+   "layout": "{HARPY} sải đôi cánh rộng tới hai mét chạm kín hai bên vách kính toa tàu để chứng minh mình không thể chui vừa ống gió hẹp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Vừa bước qua",
+   "layout": "{CHAMELEON} đứng thảnh thơi trên cành cây thủy sinh trong Vườn Kính, màu da ánh lên sắc xanh ngọc bích sang trọng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Các nghiên cứu",
+   "layout": "Sơ đồ tia sáng mặt trời phản xạ ngược lại từ cấu trúc tinh thể nano trên lớp da xanh của tắc kè hoa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Chưa hết, đôi",
+   "layout": "Hình minh họa mặt cắt nhãn cầu tắc kè hoa với tia lấy nét hình học vàng kim đo khoảng cách tới chú dế nhỏ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Nhờ trí nhớ",
+   "layout": "{CHAMELEON} khẽ xoay một mắt nhìn thẳng vào {DETECTIVE}, mắt còn lại vẫn lơ đãng quan sát chiếc lá dương xỉ bên cạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Thế nhưng công",
+   "layout": "{CHAMELEON} vuốt phẳng vạt áo lụa xanh ngọc, hất cằm đầy kiêu hãnh khiến {CONDUCTOR} đứng sau khẽ bật cười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Ngài Thám Tử",
+   "layout": "Tia sáng tím từ đèn pin của {DETECTIVE} quét qua đôi tay sạch bong của {CHAMELEON}, không một hạt bụi phát sáng nào hiện ra.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Bù lại, ánh",
+   "layout": "Cận cảnh chiếc đầu tắc kè hoa phát sáng họa tiết xương huỳnh quang xanh dương dưới ánh đèn tia cực tím; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Các nhà khoa",
+   "layout": "Hai chú tắc kè hoa đậu trên cành cây tối màu, trao đổi tín hiệu phát sáng lấp lánh trên mào đầu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Công tử Tắc Kè Hoa khoái",
+   "layout": "{CHAMELEON} xoay người tạo dáng lịch lãm dưới ánh đèn tím khiến {CONDUCTOR} phải vỗ tay tán thưởng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Thế nhưng nếu",
+   "layout": "{DETECTIVE} tắt đèn pin tia cực tím, nheo mắt nhìn ra hành lang tối dẫn tới toa cuối cùng của đoàn tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Khoan đã! Thám",
+   "layout": "Hình minh họa chiếc tổ đại bàng rộng lớn trên tán cây cao với những cành lá xanh rì nổi bật giữa rừng thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Chính tập tính",
+   "layout": "{HARPY} đứng ở khung cửa nối toa, phủi nhẹ đôi găng tay da phi công với ánh mắt kiêu hãnh đầy tự tin.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Đúng là một",
+   "layout": "{DETECTIVE} gật đầu xác nhận rồi xoay người nhìn về phía cánh cửa kính xanh biếc của Toa Số Mười: Vườn Kính Tắc Kè Hoa!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene10",
+   "at": "Bậc thầy leo",
+   "layout": "{DETECTIVE} rút chiếc đèn pin tia cực tím nhỏ trong túi áo dạ ra, bước nhanh sang khoang Vườn Kính kế bên!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Vườn Kính Art Deco lung linh bảy sắc cầu vồng qua những tấm kính màu, {CHAMELEON} bám chặt cành cây; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Công tử Tắc",
+   "layout": "{CHAMELEON} chuyển màu da xanh lục hòa lẫn vào tán lá, nhưng chiếc cà vạt đen lại lộ rõ mồn một giữa lùm cây; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Thôi nào công",
+   "layout": "{DETECTIVE} bước tới dưới tán cây, chỉ kính lúp thẳng lên vị trí chú tắc kè hoa đang bám lơ lửng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Trần toa thông",
+   "layout": "{DETECTIVE} nhướng mày hỏi bằng giọng trầm ấm nhưng sắc bén, khiến chú tắc kè lập tức đổi sang màu vàng chanh!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Ái chà! Bị",
+   "layout": "{CHAMELEON} giật bắn người rung lắc chiếc cà vạt đen, vội vàng xua hai bàn tay nhỏ nhắn đầy phân trần; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Ngài thám tử",
+   "layout": "{CHAMELEON} giơ cả hai bàn chân trước và sau ra trước mặt thám tử để chứng minh mình vô tội; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Khoa học 5",
+   "layout": "Cận cảnh bàn chân trước và sau của {CHAMELEON} nắm chặt lấy thanh đồng tròn như hai gọng kìm thợ mộc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Ở 2 chân",
+   "layout": "Sơ đồ giải phẫu đối xứng hai ngón và ba ngón kẹp chặt quanh cành cây của {CHAMELEON} cực kỳ chắc chắn; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2 ngón",
+     "side": "L",
+     "y": 340,
+     "value": "KÌM 2-3",
+     "label": "khóa chặt mọi cành cây",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Chưa hết, chiếc",
+   "layout": "{CHAMELEON} buông cả bốn chân ra chỉ dùng chiếc đuôi xoắn ốc treo ngược thân mình lơ lửng dưới thanh đồng thau; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "chi thứ",
+     "side": "R",
+     "y": 360,
+     "value": "CHI THỨ 5",
+     "label": "đuôi giữ thăng bằng",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Chân kìm khóa",
+   "layout": "{DETECTIVE} mỉm cười bí ẩn, rút từ trong túi áo dạ ra một chiếc đèn pin nhỏ phát ánh sáng tím kỳ lạ!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Quý vị hãy",
+   "layout": "{DETECTIVE} bấm công tắc bật luồng sáng tia cực tím chiếu thẳng lên hộp sọ của {CHAMELEON} trong góc tối!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Vụt! Toàn bộ",
+   "layout": "Đầu của {CHAMELEON} phát sáng rực rỡ các đường viền hoa văn xanh lam neon tuyệt đẹp dưới ánh đèn cực tím; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Phát hiện gây",
+   "layout": "Tranh minh họa khoa học gờ xương sọ {CHAMELEON} phát tia sáng huỳnh quang xanh lam dưới đèn UV cổ điển; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2018",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2018",
+     "label": "xương đầu phát sáng UV",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Lớp vảy mỏng",
+   "layout": "Hai chú {CHAMELEON} nhìn nhau phát sáng những chấm huỳnh quang xanh lam lấp lánh giữa tán rừng tối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Chưa dừng lại",
+   "layout": "Lát cắt phóng đại làn da {CHAMELEON} cho thấy tầng tinh thể sâu phản xạ các mũi tên nhiệt hồng ngoại màu đỏ bật ngược trở ra; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Và mỗi buổi",
+   "layout": "{CHAMELEON} chuyển sang màu xám đen đứng sưởi ấm dưới bóng đèn vàng trong toa vườn kính, đồng hồ nhiệt kế tăng dần; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Và đó cũng",
+   "layout": "{DETECTIVE} tắt đèn UV rồi vỗ nhẹ vai {CHAMELEON} đang thở phào nhẹ nhõm chuyển lại màu xanh lá êm dịu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Thêm nữa, với",
+   "layout": "{CHAMELEON} gật đầu liên tục, ôm chặt nhành cây xanh như ôm phao cứu sinh đầy nhẹ nhõm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Vậy là 9",
+   "layout": "{CONDUCTOR} lật vội cuốn sổ đếm tên nghi phạm, cánh rung lên bần bật vì hồi hộp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Sau khi rời",
+   "layout": "{HYENA} ngồi vắt chân trên ghế nhung đỏ của Toa Thảo Nguyên, chiếc trâm cài vàng lấp lánh trên ve áo choàng lông.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Trong thế giới",
+   "layout": "Minh họa đàn linh cẩu chạy bền bỉ qua vùng thảo nguyên vàng rực dưới ánh hoàng hôn châu Phi cổ điển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Điểm kỳ dị",
+   "layout": "Cận cảnh mẫu xương trắng và sơ đồ dạ dày axit mạnh mẽ được vẽ bằng đường nét Art Deco vàng kim; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Không chỉ săn",
+   "layout": "{HYENA} gõ nhẹ chiếc gậy ba toong đầu sư tử xuống sàn gỗ, ra hiệu cho bản đồ ranh giới thảo nguyên hiện ra sau lưng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Bà trùm cười",
+   "layout": "{HYENA} ngửa cổ cười sảng khoái đầy quyền lực, làm ngài {CONDUCTOR} vội lùi lại một bước chỉnh ngay cà vạt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Nghe câu nói",
+   "layout": "{DETECTIVE} khựng lại, đôi tai cáo dựng đứng lên khi liên kết vệt bột trắng ban nãy với chi tiết vừa nghe từ {HYENA}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Xét về cấu",
+   "layout": "Bức tranh Art Deco mô tả nữ hoàng linh cẩu ngồi trên ngai đá cao giữa thảo nguyên, phía dưới là cả đàn cúi chào; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Điều đáng kinh",
+   "layout": "Sơ đồ hộp sọ linh cẩu ánh vàng với phần thùy trán phát sáng rực rỡ kết nối các đường mạng lưới tư duy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Thảo nào bà",
+   "layout": "{HYENA} nhấp ngụm trà hoa cúc thanh tao, khẽ liếc nhìn {DETECTIVE} bằng nụ cười nửa miệng đầy tự tin.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Nhưng chính trí",
+   "layout": "{DETECTIVE} rút chiếc đồng hồ bỏ túi bằng bạc ra đối chiếu kim phút, khuôn mặt thoáng hiện nụ cười hiểu chuyện.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Không chỉ có",
+   "layout": "Hình minh họa cắt lớp hàm răng chắc khỏe của linh cẩu với các đường nét lực cắn vàng kim sắc lẹm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Ấy thế mà",
+   "layout": "{HYENA} khẽ vuốt chiếc trâm cài vàng hình sư tử trên ngực áo, ánh mắt chợt dịu lại đầy tình cảm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Chính sự kết",
+   "layout": "Bức tranh Art Deco mô tả đàn linh cẩu xếp đội hình bán nguyệt dưới ánh trăng vàng rực rỡ trên thảo nguyên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene11",
+   "at": "Đúng thế! Mà",
+   "layout": "{DETECTIVE} đội lại chiếc mũ phớt fedora, bước thẳng tới cánh cửa mạ vàng khắc hình vương miện của Toa Số Mười Một!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Thảo Nguyên Hoàng Gia Art Deco rực rỡ ánh vàng đồng, {HYENA} ngồi vắt chân trên ngai gỗ đầy uy nghi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Bà trùm Linh",
+   "layout": "{HYENA} khẽ xoay chiếc nhẫn vàng trên ngón tay, nhếch mép cười kiêu kỳ khi thấy {DETECTIVE} bước vào.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Chào quý bà",
+   "layout": "{DETECTIVE} đặt chiếc mũ phớt lên bàn trà đồng thau, mở sổ tay đọc rõ lời khai của nhân viên phục vụ toa tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Đừng nói với",
+   "layout": "{DETECTIVE} kéo ghế ngồi đối diện, dùng kính lúp soi thẳng vào ánh mắt tự tin của bà trùm Linh Cẩu Đốm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Thám tử quả",
+   "layout": "{HYENA} bật cười sang sảng, gõ nhẹ chuỗi ngọc trai trắng rồi chỉ tay về phía một chiếc hộp gỗ khóa hai đầu dây đặt trên bàn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Đừng đem mấy",
+   "layout": "{HYENA} đẩy chiếc hộp câu đố có hai sợi dây thừng nhỏ về phía {DETECTIVE}, ánh mắt đầy thách thức.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Không hề nói",
+   "layout": "Tranh minh họa phòng thí nghiệm thực địa: hai chú {HYENA} phối hợp kéo cùng lúc hai đầu dây để mở nắp hộp thức ăn trên cao; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2009",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2009",
+     "label": "giải đố hơn tinh tinh",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Các nhà khoa",
+   "layout": "Sơ đồ chiếc hộp gỗ cơ khí với hai sợi dây thừng kéo song song; một chú {HYENA} chờ đợi bạn đồng hành tới cùng kéo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Kết quả khiến",
+   "layout": "Cặp đôi {HYENA} mỉm cười đập tay ăn mừng khi chiếc hộp mở tung dễ dàng ngay trong lần thử nghiệm đầu tiên; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "100%",
+     "side": "R",
+     "y": 360,
+     "value": "100% ĐÚNG",
+     "label": "phối hợp hơn tinh tinh",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Thậm chí khi",
+   "layout": "Biểu đồ cột so sánh tốc độ giải đố vượt trội của {HYENA} so với các loài linh trưởng trong thí nghiệm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Một bộ óc",
+   "layout": "{DETECTIVE} chắp hai tay sau lưng đi vòng quanh bàn trà, đôi mắt lộ rõ sự thán phục trước trí thông minh của loài linh cẩu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Câu trả lời",
+   "layout": "{HYENA} chạm nhẹ ngón tay lên vương miện vàng, phía sau hiện lên hình ảnh chiếu X-quang hộp sọ phát sáng vùng não trước; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Nghiên cứu 5",
+   "layout": "Hình ảnh cắt lớp não bộ {HYENA} với phần thùy trán phát sáng vàng rực kết nối hàng chục điểm mạng lưới; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "5 2007",
+     "side": "L",
+     "y": 340,
+     "value": "NĂM 2007",
+     "label": "não trước nhớ thứ bậc",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Để sinh tồn",
+   "layout": "Sơ đồ mạng lưới xã hội hình kim tự tháp của bầy {HYENA} nối bằng những sợi chỉ vàng lấp lánh phức tạp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Cứ mỗi lần",
+   "layout": "Hai chú {HYENA} bắt tay bàn bạc chiến lược bên bàn bản đồ thảo nguyên cổ điển dưới ánh đèn lồng vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Chưa hết đâu",
+   "layout": "{DETECTIVE} giơ kính lúp soi một ống nghiệm nhỏ thu thập mùi hương đặc trưng bên cửa toa thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Đúng thế! Mỗi",
+   "layout": "Sơ đồ các phân tử mùi hương lấp lánh và vi khuẩn lên men tạo thành con dấu gia tộc riêng cho từng bầy {HYENA}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Nhờ vậy dù",
+   "layout": "{HYENA} ngẩng cao đầu đánh hơi làn gió đêm, đôi tai dựng đứng nhận diện chính xác mùi quen thuộc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Thêm vào đó,",
+   "layout": "Hình minh họa trái tim khỏe mạnh phát sáng vàng kim trong lồng ngực {HYENA} đang sải bước trên thảo nguyên; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1%",
+     "side": "L",
+     "y": 340,
+     "value": "TIM 1%",
+     "label": "chạy bền bỉ nhiều km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Vậy thì chết",
+   "layout": "{CONDUCTOR} giơ cao kìm đục vé chỉ thẳng vào mặt bà trùm {HYENA}, đôi cánh cú mèo rung bần bật; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Khoan đã anh",
+   "layout": "{HYENA} bật cười khẩy đầy khinh khỉnh, gõ nhẹ móng vuốt lên chiếc bàn gỗ gụ bóng loáng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Rời Toa Thảo",
+   "layout": "{DETECTIVE} trải bản sơ đồ toàn bộ mười một toa tàu lên bàn đèn, dùng bút chì đỏ khoanh tròn các vị trí manh mối.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Một vết răng",
+   "layout": "Bốn ô kính lúp Art Deco xếp hàng ngang, mỗi ô phóng đại một manh mối: vết cắt, sợi chỉ đỏ, lông vũ và bột phấn trắng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Khi ghép 4",
+   "layout": "Mặt đồng hồ quả lắc cổ chỉ đúng nửa đêm với kim giây vàng chạy ngược lại để tái hiện thời gian gây án; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Hóa ra 0",
+   "layout": "{DETECTIVE} khẽ gõ tẩu thuốc vào thái dương, ghép bốn mảnh giấy ghi chú cạnh nhau trên mặt bàn gỗ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Bác Trưởng Tàu",
+   "layout": "{CONDUCTOR} giật mình làm rơi chiếc còi đồng thau xuống sàn, hai tay giơ lên thanh minh rối rít trước {DETECTIVE}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Thám Tử Cáo",
+   "layout": "{DETECTIVE} vỗ nhẹ vai {CONDUCTOR} trấn an rồi ra hiệu về phía cánh cửa cầu thang sắt dẫn xuống khoang dưới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Trên đường bước",
+   "layout": "Hình đồ họa Art Deco chia mười ô vuông vàng kim tượng trưng cho mười siêu năng lực sinh học của mười loài vật; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Từ nọc độc",
+   "layout": "Ba biểu tượng nọc độc, khiên vảy sừng và ngọn lửa tim tỏa sáng nối tiếp nhau trên nền xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Bác Trưởng Tàu Tê Giác nghe",
+   "layout": "{CONDUCTOR} lau mồ hôi trán, tay ôm chặt cuống vé đồng thau bước từng bậc thang sắt xuống tầng hầm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Và cũng chính",
+   "layout": "{DETECTIVE} dừng chân trước cánh cửa sắt nặng nề của Toa Hầm Hàng Hóa, tay đặt lên tay nắm cửa lạnh buốt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Bà trùm nói",
+   "layout": "{DETECTIVE} đột ngột đứng sững lại, hai mắt mở to khi mọi mảnh ghép rời rạc bỗng nhiên khớp lại thành một bức tranh hoàn chỉnh!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene12",
+   "at": "Nhưng trước khi",
+   "layout": "{DETECTIVE} xoay người phất tà áo choàng dạ nâu bước nhanh ra cầu thang xoắn dẫn xuống Toa Hầm Hàng Hóa!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Hầm Hàng Hóa Art Deco với các thùng gỗ sồi cổ điển, ánh đèn lồng đung đưa và làn hơi nước mỏng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Ngài Thám Tử",
+   "layout": "{DETECTIVE} đặt lên bàn mảnh kính pha lê vỡ, sợi chỉ nhung đỏ ruby, vài hạt sỏi nhỏ và chiếc lông vũ màu xám tro.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Nào anh bạn",
+   "layout": "{DETECTIVE} ra hiệu cho {CONDUCTOR} bước lại gần bàn làm việc, tay giơ cao chiếc kính lúp đồng thau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Thú thật là",
+   "layout": "{CONDUCTOR} gãi đầu làm lệch chiếc mũ kê-pi, đôi mắt tròn xoe nhìn chằm chằm vào bốn món đồ vật chứng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Hãy dùng vật",
+   "layout": "{DETECTIVE} mở cuốn sổ tay vẽ sơ đồ hiện trường tủ kính pha lê vỡ tại Toa Trung Tâm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Khi tôi soi",
+   "layout": "Sơ đồ đường bay của các mảnh kính vỡ văng từ trong tủ kính ra ngoài hành lang, trái ngược với cú đập từ bên ngoài; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Khoan đã! Nếu",
+   "layout": "{CONDUCTOR} chớp mắt ngạc nhiên, dùng kìm đục vé chỉ vào hướng mũi tên vẽ trên sơ đồ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Đúng thế! Mảnh",
+   "layout": "{DETECTIVE} gõ nhẹ tẩu gỗ lên bản vẽ, ánh mắt sắc lạnh lóe lên tia sáng của chân lý.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Hãy xâu chuỗi",
+   "layout": "{DETECTIVE} dùng sợi chỉ đỏ nối từng mảnh ghép trên bàn gỗ, từng điểm manh mối sáng lên rực rỡ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Thứ nhất: Rắn",
+   "layout": "Hình minh họa bốn hồ sơ của {COBRA}, {CROC}, {WHALE} và {MEGALODON} được đóng dấu xanh ngoại phạm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Thứ 2: Rồng",
+   "layout": "Ba hồ sơ của {KOMODO}, {SHARK} và {HARPY} lần lượt được đóng dấu xanh ngoại phạm ngay ngắn trên bàn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Thứ 3: Tắc",
+   "layout": "Hồ sơ của {CHAMELEON} và {HYENA} cũng được xác nhận ngoại phạm hoàn toàn bằng chứng cứ khoa học; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Vậy thì chỉ",
+   "layout": "{DETECTIVE} từ từ giơ tấm thẻ hồ sơ cuối cùng còn lại trên bàn lên trước ngọn đèn dầu vàng rực!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Đặc vụ Tê",
+   "layout": "{CONDUCTOR} nhảy dựng lên định bấm còi báo động toàn tàu, nhưng {DETECTIVE} giơ tay ngăn lại kịp thời.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Bình tĩnh nào",
+   "layout": "{DETECTIVE} bật cười hóm hỉnh, thu dọn toàn bộ vật chứng vào chiếc hộp da đen nhỏ gọn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Và điều quan",
+   "layout": "{DETECTIVE} nhướng mày hỏi ngược lại, khiến chú cú mèo trưởng tàu đứng ngẩn người ra suy nghĩ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Dưới ánh đèn",
+   "layout": "{DETECTIVE} thổi nhẹ nhúm bột phấn trắng mịn lên bề mặt ổ khóa két sắt cổ điển, làm lộ ra những vết xước kim loại tinh vi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Kỳ lạ thay,",
+   "layout": "Cận cảnh chiếc ổ khóa đồng thau sáng bóng không một vết trầy xước mạnh, bên cạnh là bóng chiếc chìa khóa vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Chưa hết, lớp",
+   "layout": "Một khay nhung đỏ rỗng không có dấu hằn hình tròn của chiếc đồng hồ quả quýt và vài hạt bụi than đen lấm tấm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Mọi mảnh ghép",
+   "layout": "Sơ đồ liên kết mười biểu tượng động vật bằng các đường kẻ vàng kim nối thẳng tới chiếc đồng hồ ở trung tâm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Bác Trưởng Tàu Tê",
+   "layout": "{CONDUCTOR} rút chùm chìa khóa bên hông lên soi kỹ rồi há hốc mồm kinh ngạc khi thấy lớp sơn vàng bong nhẹ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Thám Tử Cáo Đỏ mỉm",
+   "layout": "{DETECTIVE} cài lại cúc áo dạ nâu, ánh mắt rực sáng sự tự tin chuẩn bị cho buổi đối chất cuối cùng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Ngài Thám Tử chỉ",
+   "layout": "Cận cảnh chiếc đồng hồ treo tường viền đồng thau cổ điển vẫn tích tắc chuyển động dưới ánh đèn dầu vàng ấm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Điều đó có",
+   "layout": "Bức tranh đoàn tàu Hoang Dã Express dừng chân bên tháp nước cổ điển giữa đêm trăng sương mù xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Bác Trưởng Tàu Tê Giác vỗ",
+   "layout": "{CONDUCTOR} đập nhẹ tay lên trán, vẻ mặt bừng tỉnh đầy tiếc nuối dưới ánh đèn dầu vàng vọt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Mọi manh mối",
+   "layout": "{DETECTIVE} giơ ngón tay trỏ lên đầy uy quyền, ra hiệu cho {CONDUCTOR} tiến tới cần gạt chuông báo hiệu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Trước khi rời",
+   "layout": "{DETECTIVE} hơ mẩu giấy trắng nhỏ gần ngọn đèn dầu vàng ấm, những dòng chữ mật mã cổ điển từ từ hiện lên rõ nét.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Trên mảnh giấy",
+   "layout": "Cận cảnh dòng chữ mật mã Art Deco vàng kim lấp lánh trên nền giấy da cũ kỹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Bác Trưởng Tàu Tê Giác đọc",
+   "layout": "{CONDUCTOR} giật mình đánh rơi chiếc kính một tròng, quay sang nhìn {DETECTIVE} với vẻ mặt ngỡ ngàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Đã tới lúc",
+   "layout": "{DETECTIVE} sải bước dứt khoát lên cầu thang gỗ tiến thẳng về Toa Đầu Tàu, nơi ánh bình minh đang rọi xuống.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene13",
+   "at": "Màn phá án",
+   "layout": "Cánh cửa gỗ lớn của Toa Đầu Tàu từ từ mở ra, đón chào ánh sáng vàng rực của buổi bình minh trên vùng núi tuyết.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": 0,
+   "layout": "Toàn cảnh Toa Đầu Tàu sang trọng Art Deco với khung kính lớn phía trước, toàn bộ mười con vật ngồi thành vòng bán nguyệt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Không khí căng",
+   "layout": "{CONDUCTOR} đứng cạnh cánh cửa đồng thau, hai tay nắm chặt chiếc đồng hồ vàng, mồ hôi lấm tấm trên trán; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Ngài Thám Tử",
+   "layout": "{DETECTIVE} đứng thẳng lưng trước tấm {BOARD}, khẽ chỉnh lại vành mũ phớt và giơ chiếc kính lúp đồng thau lên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thưa quý vị",
+   "layout": "{DETECTIVE} đặt tay lên từng hồ sơ chân dung trên {BOARD}, từng tia sáng vàng nối liền các toa tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Quý vị đều",
+   "layout": "{COBRA} và {CROC} ngồi sát bên trái vòng bán nguyệt khẽ gật đầu đầy kiêu hãnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Cho tới cuốn",
+   "layout": "{WHALE} trên màn hình kết nối toa thủy cung, cùng {KOMODO} và {MEGALODON} lắng nghe chăm chú; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Cộng thêm cảm",
+   "layout": "{SHARK}, {HARPY}, {CHAMELEON} và {HYENA} đồng loạt nhìn thẳng lên bục gỗ chờ đợi lời tuyên án; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thế nhưng... tất",
+   "layout": "{DETECTIVE} bất ngờ hạ thấp giọng, xoay người chỉ thẳng mũi kính lúp về phía góc ghế tối nhất cuối hàng!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Mọi ánh mắt",
+   "layout": "Toàn bộ chín con vật cùng quay phắt đầu nhìn về phía {PANGOLIN} đang ôm chặt chiếc ba lô kiểm lâm ở góc toa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Ôi không! Là",
+   "layout": "{CONDUCTOR} hét toáng lên, giơ kìm đục vé chỉ thẳng vào chiếc đèn pin mỏ trên trán chú Tê Tê; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Khoan đã anh",
+   "layout": "{DETECTIVE} mỉm cười nhân hậu, bước tới đặt tay lên vai {PANGOLIN} đang run rẩy trước ánh nhìn của cả toa tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Cái gì cơ?!",
+   "layout": "{CHAMELEON} chuyển màu sang tím ngỡ ngàng, hai mắt tháp pháo chớp liên hồi nhìn ngài Thám Tử; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Hãy mở chiếc",
+   "layout": "{DETECTIVE} ra hiệu cho {PANGOLIN} kéo khóa chiếc ba lô vải bạt màu xanh rêu đặt lên mặt bàn trung tâm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Lách cách! Bên",
+   "layout": "Chiếc hộp nhung đỏ bật nắp, bên trong Viên Ngọc Tiến Hóa tỏa sáng hào quang vàng ấm áp soi rọi cả toa tàu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thưa quý vị, chính",
+   "layout": "{DETECTIVE} vỗ nhẹ vai {PANGOLIN}, giải thích toàn bộ màn kịch phá án khiến cả toa tàu ồ lên kinh ngạc!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Khi phát hiện",
+   "layout": "Tranh hồi tưởng cảnh {DETECTIVE} lặng lẽ trao hộp nhung đỏ cho {PANGOLIN} dưới ánh đèn lồng ga tàu đêm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Khi đèn tàu",
+   "layout": "{PANGOLIN} cuộn tròn thành quả bóng giáp vảy nâu che chở an toàn cho chiếc hộp ngọc báu giữa bóng tối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Sợi chỉ nhung đỏ trên",
+   "layout": "{DETECTIVE} mỉm cười rút chiếc khăn tay lau nhẹ bụi đường trên chiếc đèn pin mỏ của {PANGOLIN}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Trời đất ơi!",
+   "layout": "{HYENA} bật cười sảng khoái, vỗ tay tán thưởng nhiệt liệt khiến cả toa tàu rộn ràng tiếng cười vang; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Và xin lỗi",
+   "layout": "{SHARK} giơ vây vỗ vai {PANGOLIN} làm chú đặc vụ ngượng ngùng gãi đầu chuyển sang nụ cười tươi rói; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Quý vị hành khách thân",
+   "layout": "{DETECTIVE} bước lại gần khung kính đầu tàu nhìn ra bình minh rực rỡ đang nhuộm hồng cả thung lũng tuyết trắng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thực chất, Viên",
+   "layout": "Bức tranh toàn cảnh mười loài vật từ Tập năm mươi mốt tới Tập sáu mươi đứng bên nhau rạng rỡ dưới ánh bình minh vàng kim; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Từ tiếng gầm của",
+   "layout": "Mười khung chân dung Art Deco mạ vàng tỏa sáng hài hòa quanh biểu tượng Viên Ngọc Tiến Hóa lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Và câu hỏi",
+   "layout": "{DETECTIVE} quay lại mỉm cười lịch lãm, khẽ chạm ngón tay lên vành mũ phớt chào toàn thể khán giả.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Khi ánh bình",
+   "layout": "Mười loài vật ngồi quây quần quanh chiếc bàn tròn trong Toa Đầu Tàu ngập tràn nắng sớm vàng óng, ai nấy đều tươi cười vui vẻ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Từ cú đớp",
+   "layout": "Bức tranh ghép mảnh Art Deco trưng bày mười biểu tượng sinh tồn đặc trưng của mười loài vật tỏa sáng rực rỡ trên nền xanh ngọc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Chuyến tàu xuyên",
+   "layout": "{DETECTIVE} nâng chiếc đồng hồ quả quýt vàng đặt trang trọng trên bục gỗ, ánh sáng bình minh phản chiếu lấp lánh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Mười vị khách",
+   "layout": "Quả địa cầu cổ điển xoay nhẹ với các tuyến đường ray vàng kim nối liền rừng rậm, biển sâu và thảo nguyên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Bác Trưởng Tàu",
+   "layout": "{CONDUCTOR} bưng khay ấm trà đồng thau nghi ngút khói đi mời từng vị khách, khuôn mặt rạng rỡ nụ cười hiền hậu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Còn ngài Cá",
+   "layout": "{SHARK} gãi đầu cười ngượng bên khung cửa sổ trong khi {HYENA} và {PANGOLIN} vỗ tay cười vang khoái chí.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Dưới ánh nắng",
+   "layout": "Mười loài vật cùng {DETECTIVE} và {CONDUCTOR} đồng loạt nâng ly thủy tinh lấp lánh ánh nắng vàng trong Toa Đầu Tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Mỗi tập phim",
+   "layout": "Bức tranh tổng hợp mười khung ảnh nhỏ xếp vòng tròn như mặt đồng hồ vàng kim lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Khoan đã... đoàn",
+   "layout": "Còi tàu hơi nước phun ra làn khói trắng muốt uốn lượn bay về phía dãy núi xa xăm rực nắng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Mùa sau, từ",
+   "layout": "Bóng dáng bí ẩn của những sinh vật mới lấp ló sau màn sương bình minh vàng rực phía cuối đường ray; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Hãy nhấn đăng",
+   "layout": "{DETECTIVE} cùng {CONDUCTOR} và cả mười loài vật vẫy tay chào tạm biệt khán giả qua ô cửa kính đoàn tàu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Còn bây giờ,",
+   "layout": "Đoàn tàu Hoang Dã Express lướt êm trên cầu cạn đá cổ điển rực nắng bình minh, để lại dải khói vàng lấp lánh trên bầu trời.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Ấy khoan đã",
+   "layout": "{DETECTIVE} mở chiếc cặp da cổ điển ngay trên bục gỗ đầu tàu, rút ra tập tài liệu dày có dấu sáp đỏ nổi bật.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Trong tập hồ",
+   "layout": "Tập hồ sơ Art Deco mở tung trên bàn gỗ, để lộ mười thẻ bài chân dung vàng kim xếp thành hình quạt rực rỡ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Hãy cùng điểm",
+   "layout": "{CONDUCTOR} tò mò ghé sát vai {DETECTIVE} nhìn vào bảng so sánh kỷ lục được trang trí viền vàng tinh xảo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Kỷ lục đầu",
+   "layout": "Hình minh họa so sánh tỷ lệ giữa {WHALE} khổng lồ màu xanh lam và đoàn tàu hơi nước cổ điển chạy song song; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Trong khi đó,",
+   "layout": "{COBRA} vươn cổ bành mang đầy kiêu hãnh bên cạnh biểu tượng cân tiểu ly vàng kim lấp lánh ánh sáng bình minh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Còn xét về",
+   "layout": "Cặp khiên đồng thau chạm khắc vảy cá sấu và vảy sừng tê tê tỏa sáng rực rỡ trên nền xanh thẫm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Tiếp theo là",
+   "layout": "{HARPY} đậu trên thành cửa sổ toa tàu, đôi mắt sắc lẹm phóng tia nhìn vàng kim xuyên qua khoảng không xa tít.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Không hề kém",
+   "layout": "{CHAMELEON} khẽ xoay tròng mắt một vòng tròn hoàn hảo trong Vườn Kính, hai đường tia nhìn phân kỳ tỏa ra hai hướng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Trong khi đó dưới",
+   "layout": "{SHARK} lướt nhẹ qua tấm kính lớn, xung quanh phần mõm phát sáng các chấm cảm biến điện màu xanh ngọc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Và cuối cùng",
+   "layout": "{KOMODO} ngả lưng trên ghế nhung đỏ vỗ bụng no căng, vẻ mặt thỏa mãn hết nấc khiến {CONDUCTOR} bật cười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Ngược lại hoàn",
+   "layout": "{HYENA} ung dung gõ nhẹ chiếc gậy ba toong, mỉm cười đầy tự hào bên cạnh chiếc đĩa sứ sang trọng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Riêng bạo chúa",
+   "layout": "{MEGALODON} nhún vai cười lớn trong khoang bể kính, bọt nước tung lên lấp lánh dưới ánh nắng sớm mai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Mười loài vật,",
+   "layout": "Quả địa cầu cổ điển xoay tròn giữa bầu trời bình minh vàng rực, bao quanh bởi vòng nguyệt quế Art Deco lấp lánh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Đoàn tàu Hoang Dã Express đã",
+   "layout": "Đoàn tàu hơi nước tiến êm vào sân ga cổ điển ngập tràn nắng vàng rực rỡ, khói trắng bay nhẹ lên nền trời xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Đừng quên để",
+   "layout": "{DETECTIVE} nhấc mũ phớt chào tạm biệt đầy lịch lãm bên cạnh {CONDUCTOR} và cả mười loài vật vẫy tay rạng rỡ!",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "À suýt nữa",
+   "layout": "{CONDUCTOR} giơ cao xấp vé tàu bằng giấy bìa cứng viền vàng Art Deco trước cửa toa tàu ngập tràn nắng sớm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Chỉ cần bình",
+   "layout": "Hộp thư đồng thau cổ điển gắn bên thành toa tàu hơi nước lấp lánh ánh vàng dưới bầu trời xanh trong.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Còn ngài Thám",
+   "layout": "{DETECTIVE} khẽ gật đầu chào lần cuối, đóng cuốn sổ da nâu lại khi màn sương bình minh vàng óng tan dần trên sân ga.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Ấy khoan đã quý vị ơi! Khi",
+   "layout": "{CONDUCTOR} ôm xấp thư tay màu kem chạy vội dọc hành lang gỗ toa tàu, mũ lệch sang một bên đầy hớt hải.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Hóa ra trên",
+   "layout": "{DETECTIVE} mở túi thư da đóng dấu bưu điện vàng kim, rút ra từng lá thư giấy gân cổ điển dưới ánh nắng ban mai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thám Tử Cáo Đỏ bật",
+   "layout": "{DETECTIVE} đeo lại kính một tròng đồng thau, ngồi tựa lưng vào ghế nhung đỏ sẵn sàng giải đáp từng thắc mắc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Câu hỏi đầu",
+   "layout": "Bức tranh Art Deco vẽ bóng người bỏ chạy hài hước trong khi {COBRA} đứng khoanh tay lắc đầu ngán ngẩm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thực tế hoàn",
+   "layout": "{COBRA} khẽ kéo vành mũ phớt che mặt, lặng lẽ rẽ bụi rậm lùi bước thay vì lao ra tấn công vô cớ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Chỉ khi bị",
+   "layout": "Minh họa chú rắn mẹ cuộn tròn bảo vệ gò lá khô ấm áp giữa rừng nhiệt đới rậm rạp ánh vàng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thắc mắc thứ",
+   "layout": "{CROC} ngồi bên bàn trà lau khóe mắt bằng chiếc khăn tay trắng thêu chỉ vàng, vẻ mặt vô cùng oan ức.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Các nhà sinh",
+   "layout": "Sơ đồ giải phẫu tuyến lệ bên khóe mắt cá sấu với những giọt nước muối lấp lánh dưới kính lúp khoa học; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Câu hỏi thứ",
+   "layout": "Hình minh họa so sánh kích thước giữa {WHALE} khổng lồ và đàn nhuyễn thể hồng bé nhỏ lấp lánh dưới biển sâu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Bí mật nằm",
+   "layout": "Cận cảnh tấm sừng lược khổng lồ trong miệng cá voi lọc sạch nước biển, giữ lại đám mây nhuyễn thể dày đặc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Thắc mắc thứ tư",
+   "layout": "{KOMODO} lắc đầu nguầy nguậy, chỉ tay vào bảng sơ đồ giải phẫu hàm dưới đặt trang trọng trên giá gỗ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Các nghiên cứu",
+   "layout": "Hình quét cộng hưởng từ Art Deco màu xanh ngọc hiển thị hai tuyến nọc độc đối xứng dọc theo xương hàm dưới; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Câu hỏi thứ 5",
+   "layout": "{SHARK} nhún vai cười lớn trong khoang kính, xoay nhẹ chiếc đai vô địch vàng kim trước ngực áo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Sự thật là",
+   "layout": "Bức tranh đáy biển sâu nơi chú cá mập nằm thư giãn trên nền cát trắng giữa dòng hải lưu xanh biếc chảy qua mang; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Còn đối với",
+   "layout": "{HARPY} và {CHAMELEON} cùng đứng trên thanh xà gỗ đầu toa tàu, một bên xòe đuôi lái gió còn bên kia dùng đuôi cuộn tròn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Nếu Đại Bàng",
+   "layout": "Bức tranh ghép đôi tinh tế giữa cánh đuôi xòe rộng trên không và chiếc đuôi xoắn ốc bám cành cây vàng kim; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Bác Trưởng Tàu Tê Giác nghe",
+   "layout": "{CONDUCTOR} giơ cao chiếc chuông đồng thau rung vang leng keng giữa toa tàu ngập tràn nắng vàng rực rỡ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene14",
+   "at": "Chuyến tàu Hoang Dã Express giờ",
+   "layout": "Đoàn tàu hơi nước lướt xa dần trên cây cầu đá vòm cổ điển, ánh nắng bình minh nhuộm vàng cả bầu trời rộng lớn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "Đoàn tàu hơi nước Art Deco lao vào đường hầm tối đen, {DETECTIVE} giơ cao kính lúp đồng thau soi hành lang báo động đỏ.",
+   "stickers": []
+  },
+  {
+   "at": "Trên tàu nhốt",
+   "layout": "Đoàn tàu hơi nước Art Deco với mười ô cửa sổ phát sáng chân dung mười quái thú nguy hiểm; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Ngài Rắn Hổ",
+   "layout": "{COBRA} khoác áo choàng nhung đỏ phồng cổ phát sóng âm trầm làm rung ly pha lê; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Cá Sấu Nước",
+   "layout": "{CROC} mặc giáp thép mở một mắt vàng rực lườm ngang hành lang tàu tối thẫm; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Cá Voi Xanh",
+   "layout": "{WHALE} lơ lửng trong toa bể kính xanh thẫm, mặt cắt nút sáp tai xếp tầng như vòng gỗ cổ thụ; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Rồng Komodo mặc",
+   "layout": "{KOMODO} thắt cà vạt đỏ đứng kiêu hãnh trong khoang hơi nóng cam vàng; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "còn Megalodon sống",
+   "layout": "{MEGALODON} răng tam giác dày cộp bơi lượn trong bể kính tím huyền bí; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Cá Mập Trắng",
+   "layout": "{SHARK} quấn băng đô đỏ lướt êm bên cạnh {HARPY} đội mũ phi công vỗ cánh thẳng đứng; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Tắc Kè Hoa",
+   "layout": "{CHAMELEON} phát sáng xanh neon rực rỡ giữa Vườn Kính đêm tối; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Linh Cẩu Đốm",
+   "layout": "{HYENA} đội vương miện đứng cạnh {PANGOLIN} cuộn tròn ôm ba lô; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Ai là kẻ",
+   "layout": "Chiếc bệ nhung đỏ trống trơn với mảnh kính vỡ lấp lánh dưới ánh đèn chùm toa trung tâm; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Bấm ngay vào",
+   "layout": "{DETECTIVE} chỉ tay vào liên kết video dài với nụ cười bí ẩn lịch lãm trước cửa Toa Đầu Tàu.",
+   "stickers": []
+  }
+ ]
+}

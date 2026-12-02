@@ -1,0 +1,743 @@
+{
+ "_doc": "Storyboard cho Tập 51: Rắn Hổ Mang Chúa — Bố Già Rừng Rậm (F6 Hồ Sơ Đế Chế). Phong cách: Imperial Syndicate Ink & Gold Botanical Engraving.",
+ "visual_style": "tỉ lệ {AR}; phong cách Hồ Sơ Đế Chế Rừng Già & Tranh Khắc Mực Vàng Kim (Imperial Syndicate Ink & Gold Botanical Engraving): nét mực đen sắc nét, mảng màu đỏ nhung ruby, vàng kim vương miện, hổ phách và xanh lục bảo rừng rậm cổ điển; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Hồ Sơ Đế Chế Rừng Già nét mực khắc vàng kim (Imperial Syndicate Ink & Gold)",
+ "characters": {
+  "HERO": "chú rắn hổ mang chúa Ophiophagus hoạt hình uy nghi mang chiếc áo choàng nhung đỏ nhỏ có cổ áo mạ vàng và đội vương miện vàng tí hon trên đầu bành rộng",
+  "HERO_S": "chú rắn hổ mang chúa đội vương miện vàng tí hon mặc áo choàng đỏ",
+  "NO_HERO": "KHÔNG có chú rắn hổ mang chúa đội vương miện trong cảnh này",
+  "KID": "bé con hoạt hình ngây thơ đội mũ khám phá rừng tròn mắt ngạc nhiên chỉ tay",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội nón lá tròn gãi đầu tò mò",
+  "ASSISTANT": "cô trợ lý phòng độc chất mặc áo khoác phòng thí nghiệm cầm bảng đo dữ liệu",
+  "ELDER": "cụ già kể chuyện hoạt hình đeo kính tròn cầm gậy tre rừng chỉ về phía lùm lá",
+  "HONEY": "chú lửng mật hoạt hình đeo kính râm đen ngầu lòi đội nón phớt nhỏ từ Tập 1"
+ },
+ "side_characters": [
+  "KID",
+  "NAIVE",
+  "ASSISTANT",
+  "ELDER",
+  "HONEY"
+ ],
+ "shorts_title_lines": [
+  "CHUYÊN ĂN RẮN ĐỘC",
+  "VÀ TỰ XÂY NHÀ HAI TẦNG?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Bàn gỗ gụ cổ điển kiểu bàn làm việc đế chế ở GIỮA khung hình: tấm rèm nhung đỏ hé mở hai bên, chiếc đèn dầu đồng thau tỏa ánh sáng vàng ấm soi vào tập hồ sơ da cổ buộc nơ có dấu sáp đỏ hình vương miện. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy kéo rèm",
+   "layout": "Cận cảnh bàn gỗ cổ: bàn tay họa sĩ hoạt hình mở phong bì sáp đỏ hình vương miện vàng lấp lánh, hé lộ bức ảnh phác họa rừng rậm nhiệt đới Đông Nam Á và Ấn Độ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Bên trong là",
+   "layout": "Bản đồ gia phả cổ điển trải rộng ở GIỮA có hình vương miện vàng phát sáng trên đỉnh kim tự tháp rừng rậm, bóng dáng rắn hổ mang chúa oai phong ở đỉnh tháp trong khi ếch và chuột đồng đứng dưới đáy. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thưa các quý",
+   "layout": "BÊN TRÁI chú rắn đồng cỏ nhỏ bé rình một chú chuột nhắt bên ruộng lúa; BÊN PHẢI là ngai vàng khắc họa tiết rắn hổ mang uy nghi tỏa hào quang vàng kim. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Giới giang hồ",
+   "layout": "Chân dung cận cảnh quyền uy ở GIỮA: {HERO} bành mang rộng lấp lánh họa tiết vàng kim, khoanh tròn đuôi trên chiếc ghế bành gỗ nhung đỏ như một vị vua thực thụ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "5,5m",
+   "layout": "Chia khung so sánh tỷ lệ cực đại: TRÁI là {HERO} trải dài toàn bộ chiều ngang cùng thước dây màu vàng kim 5,5m-5,8m; PHẢI đặt chiếc xe bán tải đồ chơi hoạt hình dài bằng đúng thân rắn.",
+   "stickers": [
+    {
+     "at": "5,5m",
+     "side": "L",
+     "y": 320,
+     "value": "5,5 - 5,8M",
+     "label": "rắn độc dài nhất",
+     "target": [
+      0.35,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tức là nó",
+   "layout": "Đặt ở GIỮA khung: một chiếc xe bán tải hoạt hình màu xanh lá đậu trước sân nhà, bên cạnh là {HERO} trườn song song dài ngang bằng từ đầu xe tới đuôi xe.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Chú ơi, con",
+   "layout": "BÊN TRÁI là {KID} cầm chiếc vợt bắt bướm chỉ tay xuống ao sen; BÊN PHẢI là chú rắn nước bé tí xanh rêu trườn sát lùm cỏ thấp ngang mắt cá chân. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Cháu ơi, suy",
+   "layout": "BÊN PHẢI là {HERO} đột ngột dựng thẳng thân cao vút vượt khỏi lùm tre xanh rì; BÊN TRÁI là một chú khỉ hoạt hình đeo ba lô giật mình ngã ngửa mũ bay lên trời.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "1/3 cơ thể",
+   "layout": "Ở GIỮA là sơ đồ minh họa giải phẫu: {HERO} dựng thẳng đúng 1/3 thân phía trên lên thẳng đứng như chiếc cột đèn, dùng phần thân dưới cuộn làm bệ đỡ vững chắc có mũi tên chỉ tỉ lệ 1/3.",
+   "stickers": [
+    {
+     "at": "1/3",
+     "side": "R",
+     "y": 360,
+     "value": "1/3 THÂN",
+     "label": "dựng thẳng đứng",
+     "target": [
+      0.5,
+      0.42
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "1,8m, ngang tầm",
+   "layout": "Cảnh đối diện trực diện căng thẳng: BÊN TRÁI là chú thám hiểm hoạt hình đội mũ rộng vành đứng thẳng lưng, BÊN PHẢI là {HERO} dựng cổ cao ngang tầm mắt nhìn thẳng mặt chú thám hiểm với thước đo 1,8m ở giữa.",
+   "stickers": [
+    {
+     "at": "1,8m",
+     "side": "L",
+     "y": 320,
+     "value": "CAO 1,8M",
+     "label": "ngang tầm mắt người",
+     "target": [
+      0.52,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy tưởng tượng",
+   "layout": "Con đường mòn xuyên rừng trúc mát mẻ ở GIỮA: {HERO} mặc áo bành cổ đỏ đứng sừng sững ngay giữa đường, bành mang rộng như chiếc quạt mo vàng rực trước mặt một chú thám hiểm ngỡ ngàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Không phải để",
+   "layout": "Ở GIỮA {HERO} giơ chiếc gậy chỉ huy đế chế mạ vàng ra hiệu lịch sự chỉ hướng đi đường vòng vào lối rừng bên cạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Bầu không khí tĩnh lặng trong rừng: BÊN PHẢI đám rắn nhỏ (rắn ráo xanh, rắn cạp nia sọc vàng đen) run rẩy bịt miệng núp sau gốc cây, BÊN TRÁI chỉ thấy chiếc bóng đen khổng lồ có vương miện hắt trên mặt đất. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hãy lật sang",
+   "layout": "Một cuộn giấy da cổ màu vàng nhạt đặt ở GIỮA khung vẽ sơ đồ danh bạ thực đơn đế chế, có biểu tượng con dấu sáp đỏ và kính lúp soi dòng chữ Hy Lạp cổ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "từ Ophiophagus có",
+   "layout": "Đặt ở GIỮA khung: chiếc đĩa ăn sứ trắng vẽ hai cái nĩa và đũa vàng, bên trên đĩa vẽ hình rắn cuộn tròn minh họa nghĩa đen Kẻ ăn thịt rắn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Rắn thông thường",
+   "layout": "Chia đôi so sánh thực đơn: BÊN TRÁI các chú rắn nhỏ ngồi bàn ăn có đĩa ếch xanh và chuột đồng xám ngộ nghĩnh; BÊN PHẢI là khung thực đơn bí mật màu đỏ nhung có dấu hỏi vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Còn Bố Già",
+   "layout": "Ở GIỮA {HERO} ngồi ghế bành sang trọng quấn khăn ăn đỏ chấm bi vàng, mở thực đơn vàng vẽ hình nhiều loài rắn màu xanh, vàng sọc đen đang hoảng hốt bỏ chạy.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Từ rắn nước",
+   "layout": "BÊN TRÁI đến BÊN PHẢI xếp hàng các nhân vật rắn hoạt hình sợ hãi: rắn nước xanh, trăn nhỏ mũm mĩm, rắn hổ mang thường đeo kính và rắn cạp nong sọc vàng đen vác hành lý chạy trốn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chỉ cần chạm",
+   "layout": "Cảnh hài hước ở GIỮA: {HERO} cầm đôi đũa vàng khổng lồ gắp một sợi mì khổng lồ hóa trang hình chú rắn xanh mắt tròn ngơ ngác như chuẩn bị húp một tô phở, phong cách hoạt hình thiếu nhi vui nhộn, tuyệt đối không bạo lực.",
+   "stickers": [],
+   "impacts": [
+    "ngoạm chặt"
+   ]
+  },
+  {
+   "scene": "scene02",
+   "at": "Đúng chuẩn phong",
+   "layout": "Ở GIỮA {HERO} đội vương miện vàng bình tĩnh lau miệng bằng khăn ăn nhung đỏ, tay cầm chổi vàng quét sạch tấm thảm rừng xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Khoan đã, thế",
+   "layout": "BÊN TRÁI là {NAIVE} gãi đầu tròn mắt thắc mắc chỉ sang một cái túi áo vẽ dấu thập đỏ đựng chai thuốc giải nhỏ màu xanh ngọc ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hỏi rất hay",
+   "layout": "Trong không gian bếp hài hước: BÊN TRÁI một chú rắn hổ mang thường lém lỉnh quay đầu định phản đòn; BÊN PHẢI {HERO} đeo găng tay nấu bếp bọc thép bình thản đỡ gạt nhẹ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "cơ thể của",
+   "layout": "Ở GIỮA là mô phỏng vui nhộn cơ chế miễn dịch: {HERO} đeo khiên chắn vàng kim lấp lánh bật nảy những giọt nọc màu xanh lá cây văng tung tóe ra ngoài như hạt mưa rơi trên áo mưa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Tuy vậy, đừng",
+   "layout": "BÊN TRÁI {HERO} giơ tay né một chú rắn lục nhỏ màu xanh lá có hai răng nanh nhấp nháy dấu chấm than vàng ở BÊN PHẢI, nhấn mạnh sự cảnh giác khôn ngoan.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Bản vẽ giải phẫu cận cảnh khoang miệng rắn hổ mang chúa ở GIỮA khung: hai chiếc răng nanh trắng rỗng như ống tiêm gắn nối với hai túi tuyến vàng óng hai bên thái dương, nền nét mực vàng kim. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Có bao giờ",
+   "layout": "Cảnh phóng đại kiểu truyền thuyết: BÊN TRÁI một chú rắn hổ mang chúa hoạt hình nhỏ bé; BÊN PHẢI một chú voi châu Á to lớn màu xám đang giật mình nhảy tót lên hòn đá. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hãy kiểm chứng",
+   "layout": "Thí nghiệm so sánh từng giọt đơn lẻ: BÊN TRÁI một ống nhỏ giọt ghi hình rắn Taipan Úc rơi một giọt màu tím sáng rực; BÊN PHẢI một giọt màu vàng của hổ mang chúa nhỏ hơn đặt cạnh trên cân tiểu ly. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhưng thứ khiến",
+   "layout": "Đồ họa hài hước chỉ bình xăng: BÊN PHẢI {HERO} đứng cạnh một chiếc bình chứa thủy tinh khổng lồ cao ngang người đầy ắp chất lỏng màu vàng hổ phách lấp lánh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "200-500mg",
+   "layout": "Cận cảnh cốc đong phòng thí nghiệm ở GIỮA: tuyến nọc nhỏ từng giọt vào cốc đong thủy tinh có vạch chia từ 200-500mg và vạch kỷ lục kịch trần 1.000mg sáng rực.",
+   "stickers": [
+    {
+     "at": "200-500mg",
+     "side": "L",
+     "y": 330,
+     "value": "500-1000MG",
+     "label": "lượng nọc mỗi cú táp",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Lượng nọc khổng",
+   "layout": "BÊN TRÁI đặt bình nọc 1.000mg khổng lồ màu vàng óng; BÊN PHẢI hiển thị sơ đồ biểu tượng 20 hình bóng người tí hon màu xanh đứng dưới chiếc dù cứu thương dấu thập đỏ. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "20 người",
+     "side": "R",
+     "y": 360,
+     "value": "20 NGƯỜI",
+     "label": "cảnh báo liều 1 cú cắn",
+     "target": [
+      0.7,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Báo cáo tổng",
+   "layout": "BÊN TRÁI là {ASSISTANT} cầm máy tính bảng và kính lúp chỉ về phía mô hình chú voi xám khổng lồ đặt trên bàn cân 4 tấn ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Các nhà độc",
+   "layout": "Cảnh kiểm chứng hài hước: BÊN TRÁI chiếc máy tính cầm tay nảy dấu chéo đỏ X bên cạnh chân con voi to như cột đình; BÊN PHẢI chú voi vẫn đứng thản nhiên vẫy tai ăn chuối vì lớp da dày.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Trừ khi con",
+   "layout": "Cảnh phóng đại mũi vòi voi ở TRÁI có chóp mũi mềm vẽ mạch máu xanh đỏ tỉ mỉ; ở PHẢI chiếc đồng hồ bấm giờ cảnh báo mức độ nhạy cảm của vùng chóp mũi. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Một vết cắn",
+   "layout": "Sơ đồ khoa học đường truyền tín hiệu thần kinh phổi tim màu xanh phát sáng tắt dần bên cạnh đồng hồ cát đếm ngược 30 phút ở PHẢI; ở TRÁI hình chiếc lá phổi và trái tim đang chạy chậm lại. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "30 phút",
+     "side": "R",
+     "y": 350,
+     "value": "30 PHÚT",
+     "label": "tốc độ khóa hô hấp",
+     "target": [
+      0.72,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngoài ra, trong",
+   "layout": "Ở GIỮA một phân tử hình ngôi sao vàng óng ánh nhãn Ohannin đang gắn những chiếc gối bông nhỏ màu xanh dịu lên hình trái tim và đám mây buồn ngủ bay quanh chú chuột thí nghiệm hoạt hình.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Chia đôi tương phản: BÊN TRÁI khung cảnh hoàng gia ấm áp bên chiếc lò sưởi gỗ; BÊN PHẢI trang hồ sơ bí mật mở ra hình những chiếc lá khô xếp lớp giữa rừng tre. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Bạn có biết",
+   "layout": "BÊN TRÁI các cô rắn thông thường đẻ vài quả trứng vào hốc đá rồi đeo kính râm kéo va-li đi du lịch bỏ lại ổ trứng trơ trọi giữa hang lạnh. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Riêng Hoàng hậu",
+   "layout": "Cảnh đáng yêu ở GIỮA: {HERO} đội vương miện hoàng hậu nhỏ xíu màu hồng vàng, đeo mũ bảo hộ công trường màu vàng, đang chuẩn bị bản vẽ thiết kế ngôi nhà 2 tầng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cô rắn mẹ",
+   "layout": "Ở GIỮA {HERO} dùng phần thân trước cuộn tròn như chiếc xe ủi đất mini, cần mẫn hốt từng đống lá khô và cành trúc vun thành gò đất cao vững chãi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tầng dưới là",
+   "layout": "Mặt cắt kiến trúc hai tầng đẹp mắt của chiếc tổ lá ở GIỮA: tầng dưới ủ ấm 20-40 quả trứng trắng muốt có hơi ấm bốc lên từ lá mục màu cam dịu suốt 60-90 ngày.",
+   "stickers": [
+    {
+     "at": "20-40 quả",
+     "side": "L",
+     "y": 330,
+     "value": "40 TRỨNG",
+     "label": "trong tổ lá 2 tầng",
+     "target": [
+      0.5,
+      0.65
+     ]
+    },
+    {
+     "at": "60-90 ngày",
+     "side": "R",
+     "y": 420,
+     "value": "60-90 NGÀY",
+     "label": "nhịn ăn gác tổ",
+     "target": [
+      0.5,
+      0.35
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Còn tầng trên",
+   "layout": "Trên tầng mái vòm sang trọng của tổ lá, {HERO} cuộn tròn nằm gác suốt 2-3 tháng, trừng mắt xua đuổi một chú kỳ đà và một chú lợn rừng tinh nghịch ở bên phải.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Này cháu ơi",
+   "layout": "BÊN TRÁI là {ELDER} chống gậy tre chỉ tay vào ngôi nhà lá bỏ trống vừa có vết vỏ trứng nứt nhẹ ở BÊN PHẢI. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ông cụ hỏi",
+   "layout": "Cảnh hài hước cảm động: BÊN TRÁI {HERO} lặng lẽ xách túi hành lý nhỏ quay lưng bước vào rừng tre xanh mù sương; BÊN PHẢI trong ổ lá bắt đầu có vết nứt trên vỏ trứng trắng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Tại sao lại",
+   "layout": "BONG BÓNG SUY NGHĨ hài hước của {HERO} ở GIỮA: trong bong bóng suy nghĩ hiện hình 30 chú rắn con vàng lục dễ thương bò ngoe nguẩy trông y hệt một bát mì phở tươi khổng lồ khiến mẹ rắn vã mồ hôi lắc đầu quay đi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nếu ở lại",
+   "layout": "Cảnh chốt chương hài hước ấm áp: BÊN TRÁI {HERO} đeo biển cấm vào bếp trước cái tổ ấm; BÊN PHẢI đàn rắn con đáng yêu vừa chui khỏi vỏ trứng vẫy đuôi chào mẹ từ xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Sân khấu đối đầu rừng xanh: BÊN TRÁI {HERO} dựng cao đầu bành mang vàng rực; BÊN PHẢI là {HONEY} khoanh tay cười khẩy cùng một chú cầy mangut nhỏ lanh lợi đứng cạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bố Già Rừng",
+   "layout": "Khoảnh khắc giao chiến hài hước: {HERO} vươn cổ lao xuống táp vào lưng {HONEY}, nhưng lớp da lưng dày 6mm của {HONEY} đàn hồi như chiếc áo giáp cao su làm nanh rắn nảy bật lên kèm tia lửa hoạt hình.",
+   "stickers": [],
+   "impacts": [
+    "cú mổ"
+   ]
+  },
+  {
+   "scene": "scene05",
+   "at": "Hãy tưởng tượng",
+   "layout": "Trên sàn đấu rừng trúc: {HERO} dựng thân bành mang đối đầu trực diện anh chàng Lửng Mật nhỏ bé nhưng lì lợm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Nhưng trớ trêu",
+   "layout": "Cú mổ sấm sét của {HERO} bật ngược lại trên lớp da cao su lỏng lẻo của Lửng Mật khiến cả hai tròn mắt.",
+   "stickers": [
+    {
+     "at": "6mm",
+     "side": "R",
+     "y": 350,
+     "value": "DA 6MM",
+     "label": "giáp cao su Lửng Mật",
+     "target": [
+      0.68,
+      0.55
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Kể cả khi",
+   "layout": "Cảnh kinh điển từ Tập 1: BÊN TRÁI {HONEY} nằm lăn ra ngáy khò khò với cái đồng hồ báo thức 2 tiếng trên bụng; BÊN PHẢI {HERO} giương mắt ngơ ngác không tin nổi vào mắt mình.",
+   "stickers": [
+    {
+     "at": "2 tiếng",
+     "side": "L",
+     "y": 340,
+     "value": "NGỦ 2H",
+     "label": "giải độc dậy ăn tiếp",
+     "target": [
+      0.3,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Gặp phải khách",
+   "layout": "BÊN PHẢI {HERO} dài 5m đeo ba lô lắc đầu ngao ngán quay bước bỏ đi nhẹ nhàng, nhường lại phần đĩa bữa tối cho {HONEY} đang ngáp ngủ thức dậy ở BÊN TRÁI.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ủa thế bình",
+   "layout": "BÊN TRÁI là {NAIVE} giả vờ ôm tim chạy thục mạng bay dép; BÊN PHẢI là tưởng tượng hài hước về một con rắn hoạt hình to tướng rượt theo sau. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thêm một hiểu",
+   "layout": "Cảnh hài hước ở GIỮA: {HERO} đeo cặp kính cận, ngồi đọc sách hướng nội bên tách trà hoa cúc trên chiếc ghế bành đỏ, tỏ vẻ cực kỳ ngại giao tiếp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khi cảm nhận",
+   "layout": "Cảnh khoa học bẻ lái: BÊN TRÁI một người đi rừng dậm chân nhẹ tạo sóng rung động xanh truyền dọc mặt đất; BÊN PHẢI {HERO} áp xương hàm dưới nghe rung rồi chuồn lẹ vào lùm cây rậm.",
+   "stickers": [
+    {
+     "at": "90%",
+     "side": "R",
+     "y": 350,
+     "value": "90% TRỐN",
+     "label": "lùi lại khi gặp người",
+     "target": [
+      0.7,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngài chỉ dựng",
+   "layout": "Ở GIỮA {HERO} bị dồn vào góc vách đá hẹp, đành dựng thân bành mang phát sóng âm gầm gừ trầm đục hình loa phóng thanh để cảnh cáo nhẹ mà không cắn bừa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Cảnh rừng xanh yên bình: ở GIỮA {HERO} đội thêm chiếc mũ cảnh sát trưởng vàng đồng đứng gác trên ngã ba đường mòn rừng, chặn đường không cho bầy rắn nhỏ tràn ra ruộng lúa làng quê.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Sự thật sinh",
+   "layout": "Chia đôi cảnh: BÊN TRÁI một cánh đồng lúa yên bình có hàng rào cảnh sát trưởng bảo vệ; BÊN PHẢI minh họa đám rắn nhỏ tràn xuống ruộng nếu thiếu sự cân bằng tự nhiên. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "điều tiết số",
+   "layout": "Bản đồ ruộng đồng và làng mạc yên bình nhờ {HERO} đeo huy hiệu cảnh sát trưởng tuần tra xua đuổi rắn độc nhỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Chưa hết, hoạt",
+   "layout": "BÊN TRÁI là ống nghiệm thủy tinh chứa tinh thể Ohannin vàng lấp lánh; BÊN PHẢI là nhà khoa học hoạt hình giơ ngón tay cái trước viên thuốc giảm đau thế hệ mới an toàn không gây nghiện. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Vậy là hồ",
+   "layout": "Khung tổng kết trang trọng: ở GIỮA {HERO} đóng cuốn sổ hồ sơ da sáp đỏ lại, một tay đặt lên tổ lá hai tầng ấm áp, nở nụ cười điềm tĩnh uy nghiêm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nếu vô tình",
+   "layout": "BÊN TRÁI người đi bộ đường rừng giơ tay chào lịch sự và đi lùi giữ khoảng cách an toàn; BÊN PHẢI {HERO} khẽ cúi vương miện gật đầu rồi trườn đi vào rừng sâu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Và bạn nghĩ",
+   "layout": "Biển báo cảnh báo lịch sự giữa rừng Đông Nam Á: người đi bộ nhẹ nhàng lùi lại giữ khoảng cách an toàn với {HERO} đang mỉm cười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khoan đã, trước",
+   "layout": "Cảnh teaser Tập 52 cực kỳ bí ẩn: giữa đầm lầy nước mặn sương mù tối thẫm xuất hiện một BÓNG ĐEN KHỔNG LỒ dài hơn 6 mét giống tàu ngầm có sống lưng gai góc nổi lên mặt nước kèm dấu hỏi chấm vàng rực. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Một bóng đen",
+   "layout": "Cảnh teaser Tập 52 cực kỳ bí ẩn: dưới đầm lầy tối đen nổi lên BÓNG ĐEN dài hơn 6m bọc giáp gai nhọn kèm hàm răng khổng lồ và dấu hỏi vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế nhưng điểm",
+   "layout": "Cảnh teaser hài hước Tập 52: chiếc BÓNG ĐEN HÀM KHỦNG có bộ răng lởm chởm bị một cuộn băng keo màu xám bạc quấn đúng một vòng ở đầu mõm làm hai mắt đen ngơ ngác chớp chớp kèm dấu hỏi chấm lớn ở giữa. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bạn đoán xem",
+   "layout": "Cuộn băng keo bạc nhỏ xíu nằm cạnh bóng đen hàm tử thần Tập 52 dưới đầm lầy kèm dấu hỏi lớn mời bình luận. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "Cảnh mở đầu ấn tượng: {HERO} dựng thân oai nghiêm giữa rừng tre mặc áo choàng đỏ, dùng đũa vàng gắp một chú rắn xanh mắt tròn ngơ ngác trên đĩa sứ trắng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Là loài rắn",
+   "layout": "{HERO} đứng thẳng tắp bên thước đo 5,5m với biểu tượng vương miện sáng chói trên đỉnh đầu.",
+   "stickers": [
+    {
+     "at": "5,5m",
+     "side": "L",
+     "y": 580,
+     "value": "5,5 MÉT",
+     "label": "rắn độc dài nhất",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "ngài còn có",
+   "layout": "{HERO} dựng đứng 1/3 thân lên cao 1,8m nhìn ngang thẳng mắt với một chú thám hiểm đội nón đang tròn mắt đứng hình.",
+   "stickers": [
+    {
+     "at": "1,8m",
+     "side": "R",
+     "y": 600,
+     "value": "CAO 1,8M",
+     "label": "nhìn thẳng mắt người",
+     "target": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Tên khoa học",
+   "layout": "Cuộn giấy cổ hiện biểu tượng thực đơn hoàng gia vẽ hàng loạt rắn độc nhỏ đang bỏ chạy tán loạn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "chạm mặt hổ",
+   "layout": "{HERO} há miệng húp gọn sợi mì hóa trang thành rắn hổ mang thường giống húp tô phở, phong cách hoạt hình thiếu nhi vui nhộn, tuyệt đối không bạo lực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Chỉ một cú",
+   "layout": "Ống đong thủy tinh đầy 500mg nọc vàng hổ phách lấp lánh cùng biểu tượng cảnh báo đỏ nguy hiểm.",
+   "stickers": [
+    {
+     "at": "500mg",
+     "side": "L",
+     "y": 620,
+     "value": "500 MG",
+     "label": "đủ hạ 20 người",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Ấy vậy mà",
+   "layout": "{HERO} đội mũ bảo hộ công trường màu vàng chăm chỉ hốt lá khô và cành cây vun thành chiếc tổ 2 tầng ấm áp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "để ấp 40",
+   "layout": "Mặt cắt chiếc tổ 2 tầng: tầng dưới có 40 quả trứng trắng tỏa nhiệt cam ấm, tầng trên {HERO} nằm gác suốt 2 tháng.",
+   "stickers": [
+    {
+     "at": "40 quả",
+     "side": "R",
+     "y": 640,
+     "value": "40 TRỨNG",
+     "label": "ấp trong tổ 2 tầng",
+     "target": [
+      0.5,
+      0.65
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Và đúng lúc",
+   "layout": "{HERO} đeo ba lô nhỏ lặng lẽ rón rén trườn vào rừng sương mù phía trái, ngoái lại nhìn ổ trứng đang khẽ nứt ở góc phải.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "chỉ để tránh",
+   "layout": "Bong bóng suy nghĩ hài hước của {HERO}: 30 chú rắn con bé xíu ngoe nguẩy trông y hệt bát mì tươi khiến mẹ rắn vã mồ hôi lắc đầu quay bước, khép lại câu chuyện trọn vẹn.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

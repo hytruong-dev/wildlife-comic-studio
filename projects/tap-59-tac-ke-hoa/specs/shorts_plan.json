@@ -1,0 +1,98 @@
+{
+ "title_lines": [
+  "BẠN ĐÃ BỊ LỪA:",
+  "TẮC KÈ ĐỔI MÀU ĐỂ..."
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": []
+  },
+  {
+   "at": "hề đổi màu",
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Nghiên cứu đột",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "năm 2015",
+     "side": "L",
+     "y": 580,
+     "value": "MINH OAN",
+     "label": "khám phá năm 2015",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hóa ra dưới",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "Khi muốn",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "thể đó để",
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Không chỉ vậy",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "at": "1/100 giây",
+     "side": "R",
+     "y": 600,
+     "value": "1/100 GIÂY",
+     "label": "lưỡi dài gấp 2 thân",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "nước bọt dính",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "400 lần",
+     "side": "L",
+     "y": 620,
+     "value": "DÍNH X400",
+     "label": "keo sinh học siêu dính",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Đúng là bậc",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  }
+ ]
+}

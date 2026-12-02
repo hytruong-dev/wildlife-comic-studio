@@ -1,0 +1,462 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "MỞ XƯỞNG CHẾ TẠO PHI CƠ SĂN KHỈ",
+   "hook": "CON CÁI NẶNG GẤP ĐÔI CON ĐỰC",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Xin trân trọng",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đừng nhìn cái",
+     "image": "assets/long/L03.png",
+     "stickers": [
+      {
+       "at": "9kg",
+       "side": "L",
+       "y": 320,
+       "value": "MÁI 9 KG",
+       "label": "gấp đôi chim trống",
+       "target": [
+        0.38,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Cô trợ lý",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thiết kế chuẩn",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và trong bản",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí cái",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "cao! Với chiều",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HỒ SƠ PHI CƠ"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "GIẢI MÃ CẶP CÀNG KẸP 530 PSI",
+   "hook": "CHỐT KHÓA BÁNH CÓC BẺ GÃY XƯƠNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy đặt thước",
+     "image": "assets/long/L09.png",
+     "stickers": [
+      {
+       "at": "13cm",
+       "side": "L",
+       "y": 330,
+       "value": "VUỐT 13CM",
+       "label": "lớn hơn móng gấu xám",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ riêng bộ",
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi đặt vào",
+     "image": "assets/long/L11.png",
+     "stickers": [
+      {
+       "at": "530 PSI",
+       "side": "R",
+       "y": 330,
+       "value": "530 PSI",
+       "label": "lực bóp >50kg bẻ xương",
+       "target": [
+        0.62,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chưa hết đâu",
+     "image": "assets/long/L12.png",
+     "stickers": [
+      {
+       "at": "7kg",
+       "side": "L",
+       "y": 340,
+       "value": "TẢI 7 KG",
+       "label": "cơ chế khóa bánh cóc",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "chú khỉ, hệ",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thật sự đáng",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và điểm an",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các kỹ sư giải",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà nghiên",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "VŨ KHÍ SỐ 1"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "VÌ SAO 2 MÉT LẠI GỌI LÀ CÁNH 'NGẮN'?",
+   "hook": "TIÊM KÍCH TÁN RỪNG BAY 80KM/H",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L16.png",
+     "stickers": [
+      {
+       "at": "2m",
+       "side": "R",
+       "y": 320,
+       "value": "CÁNH 2M",
+       "label": "gọn để lạng giữa cây",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi chuẩn",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng giữa khu",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vì thế kỹ",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ cấu trúc",
+     "image": "assets/long/L20.png",
+     "stickers": [
+      {
+       "at": "80km/h",
+       "side": "L",
+       "y": 330,
+       "value": "80 KM/H",
+       "label": "tiêm kích luồn tán cây",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí nó",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa dừng lại",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không phải ngẫu",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mặt khác, nhờ",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "KHÍ ĐỘNG HỌC"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "ĐĨA LÔNG DẪN SÓNG & THỰC ĐƠN KHỈ - LƯỜI",
+   "hook": "NGHE TIẾNG KHỈ NHAI LÁ SAU TÁN CÂY",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi quan sát",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đó thực chất",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kết hợp cùng",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa kể chiếc",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong hồ sơ",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thú vị hơn nữa",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Những chú con",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "bắt gọn tọa",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "xuyên kẽ lá",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "RADAR ÂM THANH"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "TỔ KHỔNG LỒ CAO 40M & BÀI HỌC BẢO TỒN",
+   "hook": "NUÔI CON SUỐT GẦN MỘT NĂM TRỜI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dạ hoàn toàn",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thay vì đẻ",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dù có khi",
+     "image": "assets/long/L35.png",
+     "stickers": [
+      {
+       "at": "2-3 năm",
+       "side": "R",
+       "y": 330,
+       "value": "2-3 NĂM",
+       "label": "chỉ nuôi 1 con non",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Ngay cả khi",
+     "image": "assets/long/L36.png",
+     "stickers": [
+      {
+       "at": "12 tháng",
+       "side": "L",
+       "y": 340,
+       "value": "12 THÁNG",
+       "label": "tiếp tế tập bay",
+       "target": [
+        0.5,
+        0.52
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chính vì chu",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không dừng lại",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hiện nay nhiều",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "thái ngắm chim",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẢO TRÌ PHÁO ĐÀI"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "TỔNG KẾT THÔNG SỐ & PHIÊN TÒA TẬP 59",
+   "hook": "BỊ CÁO ĐỔI MÀU KHÔNG ĐỂ NGỤY TRANG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Theo bạn",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHOAN ĐÃ! Búa",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bị cáo bí",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHÔNG hề đổi",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HẠ CÁNH AN TOÀN"
+  }
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "episode": "tap-59-tac-ke-hoa",
+ "title_lines": [
+  "BẠN ĐÃ BỊ LỪA:",
+  "TẮC KÈ ĐỔI MÀU ĐỂ..."
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 39.05,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-59-tac-ke-hoa_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  5.51,
+  9.03,
+  14.11,
+  19.33,
+  23.05,
+  27.07,
+  32.99,
+  35.65
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.52,
+     "text": "Bạn đã bị"
+    },
+    {
+     "t": 0.94,
+     "text": "lừa suốt bao"
+    },
+    {
+     "t": 1.58,
+     "text": "năm qua:"
+    },
+    {
+     "t": 2.4,
+     "text": "tắc kè hoa KHÔNG"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 3.61,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S01b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 3.86,
+     "text": "hề đổi màu"
+    },
+    {
+     "t": 4.42,
+     "text": "để ngụy trang"
+    },
+    {
+     "t": 4.96,
+     "text": "biến hình theo"
+    },
+    {
+     "t": 5.52,
+     "text": "bức tường hay"
+    },
+    {
+     "t": 6.12,
+     "text": "tấm vải ca-rô đâu!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 7.23,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 8.32,
+     "side": "L",
+     "y": 580,
+     "value": "MINH OAN",
+     "label": "khám phá năm 2015",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 7.48,
+     "text": "Nghiên cứu đột"
+    },
+    {
+     "t": 8.02,
+     "text": "phá năm 2015"
+    },
+    {
+     "t": 9.28,
+     "text": "vừa minh oan"
+    },
+    {
+     "t": 10.14,
+     "text": "hoàn toàn cho"
+    },
+    {
+     "t": 11.02,
+     "text": "sinh vật kỳ"
+    },
+    {
+     "t": 11.58,
+     "text": "diệu này!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 12.31,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 12.56,
+     "text": "Hóa ra dưới"
+    },
+    {
+     "t": 13.2,
+     "text": "lớp da tắc"
+    },
+    {
+     "t": 13.7,
+     "text": "kè hoa chứa"
+    },
+    {
+     "t": 14.4,
+     "text": "hàng tỷ tinh"
+    },
+    {
+     "t": 14.96,
+     "text": "thể quang tử"
+    },
+    {
+     "t": 15.54,
+     "text": "na-nô xếp như"
+    },
+    {
+     "t": 16.28,
+     "text": "mạng lưới gương!"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 17.53,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 17.78,
+     "text": "Khi muốn 'nói"
+    },
+    {
+     "t": 18.42,
+     "text": "chuyện' tán tỉnh"
+    },
+    {
+     "t": 19.18,
+     "text": "hoặc cảnh báo"
+    },
+    {
+     "t": 19.68,
+     "text": "đối thủ,"
+    },
+    {
+     "t": 20.52,
+     "text": "nó kéo giãn"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 21.15,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 21.12,
+     "text": "các tinh thể"
+    },
+    {
+     "t": 21.58,
+     "text": "đó để đổi"
+    },
+    {
+     "t": 22.1,
+     "text": "ánh sáng xanh"
+    },
+    {
+     "t": 22.8,
+     "text": "sang đỏ rực"
+    },
+    {
+     "t": 23.5,
+     "text": "hệt như bật"
+    },
+    {
+     "t": 24.04,
+     "text": "bảng đèn LED"
+    },
+    {
+     "t": 24.68,
+     "text": "cảm xúc!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 25.27,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "t": 30.22,
+     "side": "R",
+     "y": 600,
+     "value": "1/100 GIÂY",
+     "label": "lưỡi dài gấp 2 thân",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 25.52,
+     "text": "Không chỉ vậy,"
+    },
+    {
+     "t": 26.04,
+     "text": "tắc kè hoa"
+    },
+    {
+     "t": 27.3,
+     "text": "còn bắn chiếc"
+    },
+    {
+     "t": 27.96,
+     "text": "lưỡi lò xo"
+    },
+    {
+     "t": 28.6,
+     "text": "dài gấp đôi"
+    },
+    {
+     "t": 29.38,
+     "text": "cơ thể trong"
+    },
+    {
+     "t": 30.02,
+     "text": "đúng 1/100 giây"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 31.19,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 32.36,
+     "side": "L",
+     "y": 620,
+     "value": "DÍNH X400",
+     "label": "keo sinh học siêu dính",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 31.14,
+     "text": "với lớp nước"
+    },
+    {
+     "t": 31.56,
+     "text": "bọt dính gấp"
+    },
+    {
+     "t": 32.36,
+     "text": "400 lần nước"
+    },
+    {
+     "t": 33.14,
+     "text": "bọt người!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 33.85,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 34.1,
+     "text": "Đúng là bậc"
+    },
+    {
+     "t": 34.66,
+     "text": "thầy công nghệ"
+    },
+    {
+     "t": 35.2,
+     "text": "nano của tự"
+    },
+    {
+     "t": 35.86,
+     "text": "nhiên chứ chẳng"
+    },
+    {
+     "t": 36.76,
+     "text": "phải ảo thuật"
+    },
+    {
+     "t": 37.28,
+     "text": "tàng hình như"
+    },
+    {
+     "t": 37.96,
+     "text": "tin đồn đâu nhé!"
+    }
+   ]
+  }
+ ]
+}

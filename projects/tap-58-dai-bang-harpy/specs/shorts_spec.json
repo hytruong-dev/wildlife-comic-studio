@@ -1,0 +1,355 @@
+{
+ "episode": "tap-58-dai-bang-harpy",
+ "title_lines": [
+  "MÓNG VUỐT TO HƠN",
+  "GẤU XÁM BẮC MỸ?!"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 39.12,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-58-dai-bang-harpy_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.8,
+  8.25,
+  12.25,
+  17.91,
+  21.75,
+  25.65,
+  26.67,
+  30.05,
+  34.07,
+  37.79
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 2.82,
+     "side": "L",
+     "y": 580,
+     "value": "VUỐT 13CM",
+     "label": "to hơn móng gấu xám",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.76,
+     "text": "Có một loài"
+    },
+    {
+     "t": 1.16,
+     "text": "chim sở hữu"
+    },
+    {
+     "t": 1.88,
+     "text": "đôi móng vuốt"
+    },
+    {
+     "t": 2.4,
+     "text": "dài tới 13cm"
+    },
+    {
+     "t": 3.78,
+     "text": "— to bằng"
+    },
+    {
+     "t": 4.8,
+     "text": "cả móng vuốt"
+    },
+    {
+     "t": 5.34,
+     "text": "gấu xám Bắc"
+    },
+    {
+     "t": 6.0,
+     "text": "Mỹ —"
+    }
+   ],
+   "start_progress": 0.35
+  },
+  {
+   "id": "s02",
+   "start_s": 6.45,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 6.7,
+     "text": "và nó dùng"
+    },
+    {
+     "t": 7.08,
+     "text": "cặp vuốt đó"
+    },
+    {
+     "t": 7.72,
+     "text": "để nhấc bổng"
+    },
+    {
+     "t": 8.42,
+     "text": "khỉ và con"
+    },
+    {
+     "t": 9.02,
+     "text": "lười ngay trên"
+    },
+    {
+     "t": 9.68,
+     "text": "ngọn cây!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 10.45,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 10.7,
+     "text": "Quái kiệt bầu"
+    },
+    {
+     "t": 11.3,
+     "text": "trời này chính"
+    },
+    {
+     "t": 12.0,
+     "text": "là Đại Bàng"
+    },
+    {
+     "t": 12.54,
+     "text": "Harpy nặng tới"
+    },
+    {
+     "t": 13.46,
+     "text": "9kg ở rừng"
+    },
+    {
+     "t": 14.9,
+     "text": "rậm Amazon!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 16.11,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "t": 18.44,
+     "side": "R",
+     "y": 600,
+     "value": "530 PSI",
+     "label": "lực bóp khóa bánh cóc",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 16.36,
+     "text": "Lực bóp từ"
+    },
+    {
+     "t": 17.0,
+     "text": "cặp chân khổng"
+    },
+    {
+     "t": 17.6,
+     "text": "lồ của nó"
+    },
+    {
+     "t": 18.16,
+     "text": "đạt 530 PSI,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 19.85,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 20.1,
+     "text": "đủ sức bẻ"
+    },
+    {
+     "t": 20.58,
+     "text": "gãy xương sống"
+    },
+    {
+     "t": 21.22,
+     "text": "con mồi chỉ"
+    },
+    {
+     "t": 21.82,
+     "text": "trong tích tắc"
+    },
+    {
+     "t": 22.4,
+     "text": "kèm khóa bánh"
+    },
+    {
+     "t": 23.02,
+     "text": "cóc giữ chặt con"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 23.85,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 23.86,
+     "text": "mồi bay xuyên rừng!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 24.87,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 29.36,
+     "side": "L",
+     "y": 620,
+     "value": "80 KM/H",
+     "label": "cánh 2m luồn tán rừng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 25.12,
+     "text": "Đặc biệt,"
+    },
+    {
+     "t": 25.44,
+     "text": "đôi cánh sải"
+    },
+    {
+     "t": 26.36,
+     "text": "2m bản rộng"
+    },
+    {
+     "t": 27.3,
+     "text": "giúp nó luồn"
+    },
+    {
+     "t": 27.9,
+     "text": "lách như"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 28.15,
+   "draw_s": 1.1,
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 28.22,
+     "text": "tiêm kích"
+    },
+    {
+     "t": 28.94,
+     "text": "ở vận tốc"
+    },
+    {
+     "t": 29.36,
+     "text": "80km/h giữa thân"
+    },
+    {
+     "t": 31.42,
+     "text": "cây rậm rạp,"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 32.27,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 32.52,
+     "text": "cùng vòng lông"
+    },
+    {
+     "t": 33.0,
+     "text": "mặt hoạt động"
+    },
+    {
+     "t": 33.52,
+     "text": "hệt chảo ăng-ten"
+    },
+    {
+     "t": 34.36,
+     "text": "nghe tiếng khỉ"
+    },
+    {
+     "t": 35.0,
+     "text": "ăn lá từ xa!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 35.99,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 36.24,
+     "text": "Đúng là phi"
+    },
+    {
+     "t": 36.68,
+     "text": "cơ săn mồi"
+    },
+    {
+     "t": 37.32,
+     "text": "đỉnh cao của"
+    },
+    {
+     "t": 38.0,
+     "text": "tán rừng Amazon!"
+    }
+   ]
+  }
+ ]
+}

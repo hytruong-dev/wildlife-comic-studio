@@ -1,0 +1,518 @@
+{
+ "_doc": "Storyboard cho Tập 57: Cá Mập Trắng — Vua Biển Trốn Chạy (F7 Bình Luận Trận Đấu Đại Dương). Phong cách: Deep-Sea Arena Sports Broadcast.",
+ "visual_style": "tỉ lệ {AR}; phong cách Bình Luận Trực Tiếp Đấu Trường Biển Sâu & Bảng Điểm Thể Thao Retro (Deep-Sea Arena Sports Broadcast & Scoreboard Ink): nét vẽ thể thao kịch tính sắc sảo kết hợp bảng tỷ số xanh navy - vàng gold, vạch sân vận động đại dương và mũi tên chiến thuật cam rực; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Bình Luận Đấu Trường Thể Thao Biển Sâu (Deep-Sea Arena Broadcast)",
+ "characters": {
+  "HERO": "chú cá mập trắng hoạt hình mạnh mẽ thân trên xanh xám bụng trắng, đeo chiếc đai vô địch vàng và băng đô thể thao đỏ trên đầu, hàm răng tam giác đặc trưng",
+  "HERO_S": "chú cá mập trắng đeo băng đô đỏ và đai vô địch vàng",
+  "NO_HERO": "KHÔNG có chú cá mập trắng đeo băng đô đỏ trong cảnh này",
+  "COMMENTATOR": "anh bình luận viên thể thao đeo tai nghe micro đứng trên bục bình luận đại dương xanh",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác đội mũ cổ động viên giơ cờ hỏi ngạc nhiên",
+  "ELDER": "cụ già khán giả râu trắng cầm cặp kính xem rạp phim hàm cá mập lo lắng"
+ },
+ "side_characters": [
+  "COMMENTATOR",
+  "NAIVE",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "HUNG THẦN ĐẠI DƯƠNG",
+  "BỎ CHẠY VÌ KẺ NÀY?!"
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Sân vận động thể thao đáy biển rực ánh đèn pha vàng xanh: {COMMENTATOR} cầm micro bình luận hào hứng trước bảng tỷ số điện tử lớn ngoài đảo Farallon. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ở góc khán",
+   "layout": "Khán đài góc xanh đón chào {HERO} dài 6m nặng 2 tấn khoe 300 chiếc răng tam giác bén ngót cùng chiếc cúp vô địch phòng vé Hollywood.",
+   "stickers": [
+    {
+     "at": "2 tấn",
+     "side": "L",
+     "y": 320,
+     "value": "6M - 2 TẤN",
+     "label": "300 răng tam giác bén",
+     "target": [
+      0.42,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khoan đã anh",
+   "layout": "BÊN TRÁI là {COMMENTATOR} đồng nghiệp tròn mắt hỏi; BÊN PHẢI là hình bóng võ sĩ cá mập chạy thục mạng rời bỏ chiếc đai vô địch trên sàn đấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Câu hỏi quá",
+   "layout": "Tấm áp phích phim Hollywood vẽ cá mập hung dữ bị mũi tên phân tích thể thao gạch chéo phản bác hài hước. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thế nhưng bảng",
+   "layout": "Màn hình VAR năm 2009 gắn vệ tinh trên đảo Farallon hiện biểu đồ những dấu chấm cá mập lao thẳng ra xa khỏi đấu trường.",
+   "stickers": [
+    {
+     "at": "năm 2009",
+     "side": "R",
+     "y": 330,
+     "value": "NĂM 2009",
+     "label": "dữ liệu chip Farallon",
+     "target": [
+      0.58,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy thắt chặt",
+   "layout": "Trọng tài thổi còi vang dội khai cuộc trận đấu: BÊN TRÁI {HERO} khởi động găng tay đấm bốc; BÊN PHẢI bóng hai vây lưng đen trắng ẩn hiện trong sương nước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Để quý vị dễ",
+   "layout": "{HERO} dài 6m nằm cạnh chiếc xe buýt mini trên nền sân vận động đại dương với bộ vây đuôi trăng khuyết sắc nét.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Bảng chỉ số hiệp 1: {HERO} bước lên sàn kiểm tra sức mạnh với thông số thể lực phát sáng xanh navy và vàng gold.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhìn vào khoang",
+   "layout": "Cận cảnh khoang miệng {HERO}: 300 chiếc răng tam giác dài 7cm xếp tầng như băng chuyền tự động trượt lên thay thế răng gãy.",
+   "stickers": [
+    {
+     "at": "7cm",
+     "side": "R",
+     "y": 330,
+     "value": "300 RĂNG",
+     "label": "dài 7cm thay liên tục",
+     "target": [
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "chiếc mõm nhọn",
+   "layout": "Cận cảnh mũi {HERO} với các chấm cảm biến Lorenzini phát tia radar điện trường màu vàng bắt gọn nhịp tim chú hải cẩu nấp dưới cát.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và cú bứt",
+   "layout": "Ảnh nhiệt cho thấy bó cơ lõi ấm hơn nước biển 14°C giúp {HERO} phóng đi như quả ngư lôi với đồng hồ đo tốc độ 56km/h.",
+   "stickers": [
+    {
+     "at": "56km/h",
+     "side": "L",
+     "y": 340,
+     "value": "56 KM/H",
+     "label": "cơ lõi ấm hơn 14°C",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Với đà lao",
+   "layout": "Cú bật nhảy ngoạn mục của {HERO} nặng 2 tấn vọt lên khỏi mặt sóng cao tới 3m giữa không trung đón ánh đèn sân vận động.",
+   "stickers": [
+    {
+     "at": "3m",
+     "side": "R",
+     "y": 330,
+     "value": "BẬT CAO 3M",
+     "label": "tung cú đớp trên không",
+     "target": [
+      0.6,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí các nhà",
+   "layout": "Núi hóa thạch 20.000 chiếc răng tam giác trắng muốt tượng trưng cho dây chuyền thay răng suốt đời của {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Không dừng lại ở khứu",
+   "layout": "Mũi tàu ngầm cảm biến khứu giác của {HERO} ngửi thấy giọt mùi hương đại dương từ xa hàng cây số.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Bản đồ hải trình đảo Farallon năm 2009: hàng chục con chíp định vị xanh sáng trên lưng bầy cá mập trắng quây quanh bầy hải cẩu voi béo. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mọi ngày khu",
+   "layout": "Cảnh biến cố bất ngờ: hai chiếc vây lưng đen trắng khổng lồ của đội khách Cá Voi Sát Thủ Tập 35 từ tốn tiến vào rìa sân đấu ngoài đảo Farallon. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đoán xem phản",
+   "layout": "Bảng chiến thuật đặt dấu hỏi đỏ giữa sân: liệu {HERO} đứng lại giao chiến hay lập tức quay đầu bỏ chạy?",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chỉ trong vòng",
+   "layout": "Cảnh hài hước: toàn bộ bầy {HERO} đeo đồng hồ bấm giờ đồng loạt nhấn ga bơi thục mạng ra khơi bỏ trống cả bàn tiệc suốt gần một năm.",
+   "stickers": [
+    {
+     "at": "vài giờ",
+     "side": "L",
+     "y": 330,
+     "value": "RÚT CẢ NĂM",
+     "label": "chạy sau đúng vài giờ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ủa bình luận",
+   "layout": "BÊN TRÁI là {NAIVE} đội mũ cổ động viên giơ hai tay thắc mắc; BÊN PHẢI là chiếc cân giữa 2 tấn cá mập trắng và 6 tấn cá voi sát thủ khổng lồ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Bởi vì trong",
+   "layout": "{HERO} ôm va li quay đầu bơi đi với biểu cảm tỉnh táo 'rút lui chiến thuật' thay vì đánh cược mạng sống trước đội khách nặng gấp 3 lần.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Điều khiến giới",
+   "layout": "Sóng âm thanh cảnh báo của Cá Voi Sát Thủ lan trên bản đồ vệ tinh khiến toàn bộ chấm sáng {HERO} dạt hết ra xa khỏi đảo Farallon.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "Bản đồ bờ biển Nam Phi năm 2022: spotlight rọi vào hai chiếc vây lưng đổ sang trái và phải đặc trưng của cặp Port & Starboard. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hai chú Cá",
+   "layout": "Cặp tiền đạo Cá Voi Sát Thủ Port & Starboard giơ nĩa thìa biến hộp cơm hình cá mập thành món đặc sản ngay giữa ban ngày. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hãy nhìn cách",
+   "layout": "Phân tích quay chậm VAR chiến thuật: một chú cá voi sát thủ húc ngang sườn cắt đà bơi rồi lật ngửa bụng {HERO} hướng thẳng lên mặt trời.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Đòn lật ngửa",
+   "layout": "Khi bị lật ngửa bụng lên trên, {HERO} rơi vào trạng thái tê liệt đơ cứng mắt tròn xoe kèm đồng hồ đếm 15 phút bất động hoàn toàn.",
+   "stickers": [
+    {
+     "at": "15 phút",
+     "side": "R",
+     "y": 330,
+     "value": "ĐƠ 15 PHÚT",
+     "label": "bất động khi lật ngửa",
+     "target": [
+      0.58,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Và hành động",
+   "layout": "Giải phẫu Y khoa VAR: cặp Port & Starboard nhắm chuẩn xác vào lá GAN béo giàu năng lượng chiếm gần 1/3 trọng lượng cơ thể {HERO} mà bỏ lại thân.",
+   "stickers": [
+    {
+     "at": "1/3",
+     "side": "L",
+     "y": 340,
+     "value": "GAN 1/3",
+     "label": "giàu dầu năng lượng",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khán giả ngoài",
+   "layout": "Ẩn dụ hài hước trên đĩa: chiếc bánh trung thu khổng lồ bị khoét lấy đúng viên trứng muối vàng ươm ở giữa và để nguyên vỏ bánh. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Vì sao cặp",
+   "layout": "Sơ đồ cắt lớp y khoa làm nổi bật lá gan vàng óng chứa đầy dầu năng lượng squalene bên trong cơ thể {HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thậm chí các",
+   "layout": "Tấm bảng 'TẠM VẮNG MẶT' treo trên lồng lặn thép trống không tại vịnh Gansbaai Nam Phi sau khi cặp Port & Starboard xuất hiện. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Hiệp phụ trên khán đài: {COMMENTATOR} cầm bảng hỏi lớn bóc phốt hình ảnh cá mập 'khát máu' trong phim ảnh cũ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Này bình luận",
+   "layout": "BÊN TRÁI là {ELDER} cầm kính xem phim rạp run rẩy chỉ tay; BÊN PHẢI là khung ảnh giả trong phim lồng sắt thợ lặn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cụ ơi, thống",
+   "layout": "Bảng tỷ số thực tế thế giới làm {ELDER} tròn mắt: dưới 10 người tử vong do cá mập mỗi năm, ít hơn cả tai nạn rơi dừa.",
+   "stickers": [
+    {
+     "at": "10 ca",
+     "side": "L",
+     "y": 330,
+     "value": "<10 CA/NĂM",
+     "label": "ít hơn tai nạn rơi dừa",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Phần lớn các",
+   "layout": "Góc nhìn từ đáy biển lên mặt sóng: người chèo ván lướt sóng trông bóng giống hệt chú hải cẩu khiến {HERO} cắn nhầm rồi vội nhả ra.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Trong khi ngược",
+   "layout": "Bảng tỷ số gây sốc đảo chiều hoàn toàn: 100 triệu con cá mập bị con người đánh bắt mỗi năm khiến {HERO} đứng buồn bên cột bảo tồn.",
+   "stickers": [
+    {
+     "at": "100 triệu",
+     "side": "R",
+     "y": 340,
+     "value": "100 TRIỆU",
+     "label": "cá mập bị bắt mỗi năm",
+     "target": [
+      0.62,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thậm chí các",
+   "layout": "Bản đồ di cư xuyên Thái Bình Dương dẫn tới vùng 'Quán cà phê Cá Mập Trắng' giữa biển khơi nơi {HERO} bơi hàng ngàn cây số kiếm ăn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Ngoài ra, tuổi",
+   "layout": "Tấm bảng kỷ lục 70 năm trên đốt sống của {HERO} bên cạnh chiếc bánh sinh nhật đại dương.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Mỗi cú sinh",
+   "layout": "Chú cá mập trắng con dài 1,5m mới sinh đã bơi độc lập dũng cảm giữa dòng hải lưu đại dương xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Tiếng còi mãn cuộc sân vận động: {HERO} vẫy vây chào khán đài trên nền biển xanh sạch đẹp giữ cân bằng sinh thái đại dương.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Theo bạn",
+   "layout": "Đội hình chiến thuật giả tưởng: hai chú {HERO} trao đổi bảng chiến thuật xem có đối đầu nổi cặp vây lưng Port & Starboard không cùng dấu hỏi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "KHOAN ĐÃ! Bộ",
+   "layout": "Cảnh teaser Tập 58 cực kỳ bí ẩn: giữa ngọn cây cao chót vót rừng rậm Amazon hiện ra BÓNG ĐEN CHIM SĂN MỒI KHỔNG LỒ sải cánh lượn lờ trên tán lá kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bóng đen bí",
+   "layout": "Cảnh teaser Tập 58: cận cảnh BÓNG ĐEN ĐẦU ĐĨA LÔNG như ăng-ten radar cùng cặp MÓNG VUỐT SAU dài 13cm to ngang vuốt gấu xám Bắc Mỹ nhấc bổng bóng dáng khỉ trên tán rừng kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} dài 6m nặng 2 tấn khoe hàng 300 chiếc răng tam giác bén ngót giữa sân vận động đại dương.",
+   "stickers": [
+    {
+     "at": "2 tấn",
+     "side": "L",
+     "y": 580,
+     "value": "6M - 2 TẤN",
+     "label": "300 răng tam giác sắc",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "lại bỏ chạy",
+   "layout": "{HERO} giật mình ngoái nhìn khi thấy bóng dáng hai chiếc vây lưng đen trắng khổng lồ trồi lên mặt biển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Hung thần bị",
+   "layout": "{HERO} đeo băng đô võ sĩ quay ngoắt 180 độ tăng tốc bỏ chạy thục mạng khỏi đấu trường biển sâu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Năm 2009",
+   "layout": "Bản đồ vệ tinh đảo Farallon năm 2009 hiện biểu đồ tất cả cá mập trắng biến mất chỉ sau vài giờ khi Cá Voi Sát Thủ đi ngang. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "vài giờ",
+     "side": "R",
+     "y": 600,
+     "value": "RÚT CẢ NĂM",
+     "label": "chạy sau đúng vài giờ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Thậm chí ở",
+   "layout": "Bờ biển Nam Phi giới thiệu cặp tiền đạo Port & Starboard với hai chiếc vây lưng đổ nghiêng đặc trưng áp sát từ hai bên. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "chúng lật ngửa",
+   "layout": "{HERO} bị lật ngửa bụng lên trên rơi vào trạng thái tê liệt đơ cứng hoàn toàn không nhúc nhích nổi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "lấy đúng",
+   "layout": "Bảng giải phẫu chỉ đúng lá gan béo chiếm gần 1/3 trọng lượng cơ thể được cặp cá voi sát thủ nhắm tới trong khi bỏ lại phần thân.",
+   "stickers": [
+    {
+     "at": "1/3",
+     "side": "L",
+     "y": 620,
+     "value": "GAN 1/3",
+     "label": "nhân giàu năng lượng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là núi",
+   "layout": "Hai chú Cá Voi Sát Thủ chạm vây chiến thắng giữa sân vận động đại dương trong khi {HERO} đeo va li bơi ra xa, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

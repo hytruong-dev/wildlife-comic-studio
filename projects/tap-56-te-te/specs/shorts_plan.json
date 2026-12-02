@@ -1,0 +1,92 @@
+{
+ "title_lines": [
+  "VẢY TRIỆU ĐÔ GIỐNG HỆT",
+  "MÓNG TAY BẠN?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": []
+  },
+  {
+   "at": "hóa ra lại",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "MÓNG TAY",
+     "side": "L",
+     "y": 580,
+     "value": "KERATIN",
+     "label": "giống hệt móng tay bạn",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kẻ đang giữ",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "Điều điên rồ",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "at": "40cm",
+     "side": "R",
+     "y": 600,
+     "value": "LƯỠI 40CM",
+     "label": "ăn 70 triệu côn trùng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "kiến mối mỗi",
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Khi gặp sư",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "quả bóng giáp",
+   "image": "assets/shorts/S05b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Còn xét nghiệm",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "keratin y hệt",
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Hãy chung tay",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  }
+ ]
+}

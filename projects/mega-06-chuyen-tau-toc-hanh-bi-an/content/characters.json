@@ -1,0 +1,28 @@
+{
+  "_doc": "Nhân vật cố định của Chuyến Tàu Tốc Hành Xuyên Đêm (Mega 06). Phong cách Art Deco Noir & Golden Age 1930s Travel Poster. HERO = Thám Tử Cổ Điển lịch lãm (Poirot x Benoit Blanc).",
+  "characters": {
+    "HERO": "ngài Thám Tử Cổ Điển hoạt hình mặc áo choàng măng-tô dạ nâu thập niên 1930, đội mũ phớt fedora viền vàng, hàng ria mép cong tỉa gọn tinh tế, tay cầm kính lúp viền đồng thau và tẩu gỗ cổ điển, ánh mắt sắc sảo như tia X",
+    "HERO_S": "ngài Thám Tử Cổ Điển áo măng-tô đội mũ phớt cùng 10 hành khách động vật kỳ dị trên chuyến tàu hơi nước sang trọng",
+    "DETECTIVE": "ngài Thám Tử Cổ Điển mặc áo măng-tô dạ nâu thập niên 1930, đội mũ phớt fedora viền vàng, tay cầm kính lúp đồng thau soi manh mối",
+    "CONDUCTOR": "chú cú mèo trưởng tàu hoạt hình mặc đồng phục xanh thẫm cài khuy đồng thau sáng bóng, đội mũ kê-pi trưởng tàu, tay cầm kìm đục vé và đồng hồ quả quýt vàng, vẻ mặt hốt hoảng",
+    "BOARD": "bảng sơ đồ mười toa tàu hơi nước Art Deco khung mạ vàng treo trên giá đồng thau, gắn mười thẻ hồ sơ hành khách và sợi chỉ đỏ nối manh mối (không có chữ, không có số)",
+    "NO_HERO": "KHÔNG có ngài Thám Tử trong cảnh này",
+    "COBRA": "ngài Rắn Hổ Mang Chúa hoạt hình khoác áo choàng nhung đỏ ruby viền vàng kim, đội chiếc vương miện vàng nhỏ trên đầu, ánh mắt sắc lạnh ngẩng cao cổ đầy uy quyền quý tộc",
+    "CROC": "gã Cá Sấu Nước Mặn hoạt hình mặc áo giáp thép đinh tán màu xanh rêu quân đội, đeo cặp kính bảo hộ đồng thau trên trán, hàm răng sắc nhọn nhe ra vẻ mặt bất cần",
+    "WHALE": "quý ngài Cá Voi Xanh hoạt hình khổng lồ màu xanh lam thẫm có đường sóng điện tâm đồ phát sáng dọc sườn, đeo gương soi y khoa trên trán và thẻ tên hành khách VIP bên vây",
+    "KOMODO": "tên Rồng Komodo hoạt hình da sần sùi màu nâu xám khoác áo vest thám tử và thắt cà vạt đỏ sậm, đeo thẻ số 16 trước ngực, lưỡi vàng thè nhẹ dò xét xung quanh",
+    "MEGALODON": "bá chủ Cá Mập Megalodon hoạt hình thân xám xanh đồ sộ đầy sẹo cổ đại, đeo kính bảo hộ thợ lặn màu tím phát sáng trên trán và kẹp mã vạch bảo tàng hóa thạch ở vây ngực",
+    "PANGOLIN": "đặc vụ Tê Tê hoạt hình toàn thân phủ vảy sừng nâu óng ánh, mặc áo gilet kiểm lâm nhiều túi, đội chiếc đèn pin mỏ trên trán, dáng vẻ rụt rè hay cuộn mình vào góc toa",
+    "SHARK": "võ sĩ Cá Mập Trắng hoạt hình cơ bắp, quấn băng đô vải đỏ ngang trán và đeo chiếc đai vô địch mạ vàng sáng loáng quanh bụng, ánh mắt hay liếc dáo dác cảnh giác",
+    "HARPY": "phi công Đại Bàng Harpy hoạt hình lông xám trắng vạm vỡ với chỏm lông mào dựng đứng, đội mũ da phi công và kính bay gọng đồng trên trán, móng vuốt sắc lẻm",
+    "CHAMELEON": "công tử Tắc Kè Hoa hoạt hình da đổi màu óng ánh bảy sắc, thắt cà vạt đen công sở ngay ngắn, hai mắt tháp pháo xoay độc lập hai hướng ngó nghiêng đầy lo âu",
+    "HYENA": "bà trùm Linh Cẩu Đốm hoạt hình lông vàng đốm đen sắc sảo, đội vương miện vàng nhỏ lệch một bên và đeo chuỗi vòng cổ ngọc trai trắng, ánh mắt kiêu kỳ quyền lực"
+  },
+  "side_characters": [
+    "CONDUCTOR",
+    "DETECTIVE"
+  ],
+  "shorts_side_characters": [
+    "CONDUCTOR"
+  ]
+}

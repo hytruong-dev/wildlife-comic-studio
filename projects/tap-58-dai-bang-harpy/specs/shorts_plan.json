@@ -1,0 +1,104 @@
+{
+ "title_lines": [
+  "MÓNG VUỐT TO HƠN",
+  "GẤU XÁM BẮC MỸ?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "at": "13cm",
+     "side": "L",
+     "y": 580,
+     "value": "VUỐT 13CM",
+     "label": "to hơn móng gấu xám",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "và nó dùng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S02.png",
+   "stickers": []
+  },
+  {
+   "at": "Quái kiệt bầu",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "Lực bóp từ",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "at": "530 PSI",
+     "side": "R",
+     "y": 600,
+     "value": "530 PSI",
+     "label": "lực bóp khóa bánh cóc",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "đủ sức bẻ",
+   "image": "assets/shorts/S04b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "bay xuyên rừng",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "Đặc biệt, đôi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "80km/h",
+     "side": "L",
+     "y": 620,
+     "value": "80 KM/H",
+     "label": "cánh 2m luồn tán rừng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "kích ở vận",
+   "image": "assets/shorts/S06b.png",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "cùng vòng lông",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  },
+  {
+   "at": "Đúng là phi",
+   "draw_s": 1.0,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  }
+ ]
+}

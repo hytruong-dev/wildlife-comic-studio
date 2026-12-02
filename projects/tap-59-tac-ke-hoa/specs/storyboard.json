@@ -1,0 +1,503 @@
+{
+ "_doc": "Storyboard cho Tập 59: Tắc Kè Hoa — Bị Cáo Đổi Màu (F3 Phiên Tòa Minh Oan). Phong cách: Prismatic Photonics Trial.",
+ "visual_style": "tỉ lệ {AR}; phong cách Phiên Tòa Minh Oan Quang Tử Lăng Kính & Hồ Sơ Sắc Tố Nano (Prismatic Photonics Trial & Nano-Crystal Sketch): nét vẽ hoạt hình điều tra sắc sảo phối ánh sắc cầu vồng lăng kính, lưới tinh thể lục giác guanine lấp lánh trên giấy hồ sơ kem ấm và bục tòa án gỗ gụ cổ điển; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+ "style_label": "phong cách Phiên Tòa Lăng Kính Quang Tử & Tinh Thể Nano (Prismatic Photonics Trial)",
+ "characters": {
+  "HERO": "chú tắc kè hoa hoạt hình dễ thương sặc sỡ xanh lam pha điểm cam vàng rực rỡ, đeo chiếc cà vạt đen nhỏ của bị cáo trước tòa, hai mắt xoay độc lập ngộ nghĩnh và đuôi cuộn xoắn ốc",
+  "HERO_S": "chú tắc kè hoa hoạt hình đeo cà vạt đen nhỏ và đuôi cuộn xoắn ốc",
+  "NO_HERO": "KHÔNG có chú tắc kè hoa đeo cà vạt đen trong cảnh này",
+  "JUDGE": "ngài thẩm phán rùa già đeo kính tròn tóc giả trắng cầm búa tòa án gỗ",
+  "KID": "bé con hoạt hình ôm quyển truyện tranh cũ tròn mắt ngạc nhiên",
+  "NAIVE": "chú nhân vật hoạt hình ngơ ngác giơ tấm vải kẻ ô vuông ca-rô thắc mắc",
+  "ASSISTANT": "cô trợ lý tòa án mặc áo blouse cầm bản quét não kính lúp khoa học",
+  "ELDER": "cụ già râu trắng cầm chiếc điện thoại chiếu video kỹ xảo tắc kè bút màu"
+ },
+ "side_characters": [
+  "JUDGE",
+  "KID",
+  "NAIVE",
+  "ASSISTANT",
+  "ELDER"
+ ],
+ "shorts_title_lines": [
+  "BẠN ĐÃ BỊ LỪA:",
+  "TẮC KÈ ĐỔI MÀU ĐỂ..."
+ ],
+ "skip_numbers": [],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "Phòng xử án ánh sáng lăng kính cầu vồng rực rỡ: {JUDGE} gõ búa gỗ vang dội lên bàn cân công lý trong khi {HERO} bước lên vành móng ngựa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tội danh giả",
+   "layout": "Tờ cáo trạng đóng mộc 'ĐỔI MÀU NGỤY TRANG 100 NĂM' trên bàn chứng cứ bị dấu X đỏ khổng lồ gạch phăng đầy bất ngờ. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hôm nay ban",
+   "layout": "Bàn luật sư bào chữa dựng 3 tập hồ sơ bằng chứng ánh sáng lăng kính bên cạnh {HERO} đang xoay hai mắt nhìn hóm hỉnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thưa thẩm phán",
+   "layout": "BÊN TRÁI {KID} ôm quyển sách cũ vẽ vải ca-rô thắc mắc; BÊN PHẢI hình ảnh chiếc bánh chưng xanh và tấm vải ca-rô có dấu hỏi vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Bé con bị",
+   "layout": "Nhân chứng nghiên cứu năm 2015 bước lên giơ bảng kính hiển vi bóc phốt bức ảnh ghép vải ca-rô nổi tiếng.",
+   "stickers": [
+    {
+     "at": "năm 2015",
+     "side": "L",
+     "y": 320,
+     "value": "NĂM 2015",
+     "label": "bóc phốt giả thuyết cũ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nó đổi màu",
+   "layout": "{HERO} bật bảng biểu cảm cảm xúc lơ lửng trên đầu cùng hình vẽ chiếc lưỡi tên lửa và đôi mắt tháp pháo xoay 360°.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hầu hết các",
+   "layout": "Bản đồ đảo Madagascar đặt cạnh hai thái cực kích thước: loài Parson dài tới 68cm và chú tắc kè tí hon 22mm đậu gọn trên đầu móng tay.",
+   "stickers": [
+    {
+     "at": "68cm",
+     "side": "R",
+     "y": 330,
+     "value": "68CM MAX",
+     "label": "loài nhỏ chỉ 22mm",
+     "target": [
+      0.65,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Phiên điều trần nhân chứng năm 2015 từ Đại học Geneva mang mẫu kính hiển vi đặt ngay trước bục tòa án. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Trước đây ai",
+   "layout": "So sánh hai giả thuyết: TRÁI xô sơn họa sĩ vẽ tắc kè bị gạch X đỏ; PHẢI kính hiển vi điện tử soi thấy lớp da trong suốt kỳ diệu. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Bí mật thực",
+   "layout": "Phóng đại lớp da của {HERO}: hàng tỷ TINH THỂ QUANG TỬ lục giác xếp khít ngăn nắp phản xạ tia sáng xanh lam êm dịu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhưng chỉ cần",
+   "layout": "Khi gặp chú tắc kè đối thủ đứng gần cành cây, {HERO} phồng cổ kéo giãn khoảng cách mạng lưới tinh thể nano trong da.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ngay tức khắc",
+   "layout": "Lớp da của {HERO} chuyển rực từ xanh ngọc sang vàng cam và đỏ rực phát sáng như bảng đèn LED cảnh báo cực ngầu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Ủa tòa ơi",
+   "layout": "BÊN TRÁI {NAIVE} gãi đầu thắc mắc; BÊN PHẢI sơ đồ cắt lớp chỉ xuống tầng tế bào tinh thể sâu bên dưới lớp da xanh. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Sai luôn rồi",
+   "layout": "Tầng tinh thể sâu dưới da {HERO} đóng vai tấm phim cách nhiệt phản xạ tia hồng ngoại mặt trời trưa nóng và đổi sẫm sưởi ấm buổi sáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thế còn câu",
+   "layout": "{HERO} xanh lá nằm bình thản hòa quyện tự nhiên giữa cành lá xanh sẵn có mà không cần biến màu sặc sỡ giả tạo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Cũng vì sự",
+   "layout": "Bác sĩ thú y mỉm cười ghi chép bảng tâm trạng cầu vồng của {HERO}: vui tươi, buồn ngủ hay hừng hực chiến đấu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thậm chí giới",
+   "layout": "{HERO} đứng bình thản dưới ánh nắng gay gắt sa mạc Namibia nhờ lớp tinh thể sâu phản xạ tia nhiệt.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "Vật chứng số hai đặt trên bàn tòa: mô hình giải phẫu cơ chế chiếc LƯỠI LÒ XO siêu tốc của {HERO} phát sáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhiều người tưởng",
+   "layout": "Ống kính camera quay chậm siêu tốc chiếu thẳng vào đầu {HERO} chuẩn bị ghi hình khoảnh khắc bóp cò chiếc lưỡi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chiếc lưỡi của",
+   "layout": "{HERO} phóng chiếc lưỡi dài vượt gấp 2 lần toàn bộ chiều dài thân mình vươn tít qua khung hình như sợi dây tên lửa.",
+   "stickers": [
+    {
+     "at": "chiều dài",
+     "side": "L",
+     "y": 330,
+     "value": "DÀI GẤP 2",
+     "label": "vượt cả chiều dài thân",
+     "target": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Và tốc độ",
+   "layout": "Sơ đồ cắt lớp chiếc lưỡi đàn hồi quấn quanh xương sụn như súng cao su căng hết cỡ bắn vọt trong chớp mắt đúng 1/100 giây.",
+   "stickers": [
+    {
+     "at": "1/100 giây",
+     "side": "R",
+     "y": 330,
+     "value": "1/100 GIÂY",
+     "label": "nhanh hơn cả siêu xe",
+     "target": [
+      0.65,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Gia tốc ấy",
+   "layout": "So sánh hài hước: chú châu chấu giật mình bay lơ lửng khi chiếc lưỡi phóng với gia tốc mạnh hơn phi công phóng ghế thoát hiểm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chưa dừng lại",
+   "layout": "Kính lúp phóng đại đầu chiếc lưỡi {HERO} kẹp chặt con bọ ngựa không thể giãy thoát dù kích thước to gần bằng miệng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Bởi vì phần",
+   "layout": "Phẫu thuật đầu lưỡi ở GIỮA: chóp lưỡi lõm thành CỐC HÚT CHÂN KHÔNG phủ keo nước bọt đặc dính gấp 400 lần nước bọt người.",
+   "stickers": [
+    {
+     "at": "400 lần",
+     "side": "L",
+     "y": 340,
+     "value": "DÍNH X400",
+     "label": "siêu keo + giác hút",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhờ siêu keo",
+   "layout": "{HERO} kéo gọn chú côn trùng nặng gần bằng 1/3 cơ thể mình thu hồi vào miệng trong nháy mắt ngon lành.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thậm chí vào",
+   "layout": "{HERO} quàng khăn len giữa trời đông mát lạnh vẫn giữ nguyên tốc độ bắn lò xo siêu đẳng nhờ cơ chế đàn hồi cơ học.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi thu chiếc",
+   "layout": "Xương móng đàn hồi xếp gọn chiếc lưỡi dài của {HERO} trở lại khoang miệng sẵn sàng phát bắn kế tiếp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "BÊN TRÁI là {ASSISTANT} cầm bảng scan não ngỡ ngàng; BÊN PHẢI là {HERO} xoay mắt trái nhìn ra sau còn mắt phải liếc về phía trước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Đôi mắt hình",
+   "layout": "Cận cảnh đôi mắt hình nón tháp pháo bọc vảy kín chừa lỗ con ngươi nhỏ của {HERO} hoạt động trên hai trục độc lập hoàn toàn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trong chế độ",
+   "layout": "Góc nhìn toàn cảnh 360°: mắt phải {HERO} canh chừng chú chim trên tán cây sau lưng, mắt trái rình chú dế bên dưới.",
+   "stickers": [
+    {
+     "at": "360°",
+     "side": "R",
+     "y": 320,
+     "value": "XOAY 360°",
+     "label": "nhìn 2 hướng cùng lúc",
+     "target": [
+      0.58,
+      0.45
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thế nhưng ngay",
+   "layout": "Khoảnh khắc khóa mục tiêu: cả hai con mắt tháp pháo của {HERO} đồng loạt hướng về phía trước chập tia laser đỏ đúng một con dế.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Lúc đó nó",
+   "layout": "Thước đo 3D lấy nét mi-li-mét bằng giác mạc phóng đại của {HERO} trước khoảnh khắc bấm nút bắn lưỡi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Và nhìn xuống",
+   "layout": "Bàn chân kìm càng cua hai nhánh đối xứng của {HERO} kẹp chặt cành cây trơn trượt kết hợp chiếc đuôi xoắn ốc làm cánh tay thứ năm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cái dáng đi",
+   "layout": "{HERO} bước đi giật cục tiến hai bước lùi một bước bắt chước hệt chiếc lá xanh rung rinh trước gió rừng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chưa dừng lại",
+   "layout": "Cận cảnh lỗ đồng tử tí hon nằm giữa mí mắt vảy kín của {HERO} hoạt động như ống ngắm thợ săn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "BÊN TRÁI {ELDER} giơ điện thoại phát clip tắc kè đổi màu theo cây bút màu; BÊN PHẢI dấu mộc 'KỸ XẢO CGI' đóng thẳng vào màn hình. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Cụ ơi, hàng",
+   "layout": "Cảnh hài hước: {HERO} ngồi trên bàn cờ vua kẻ ô vuông đen trắng ngơ ngác nhún vai bất lực chứ hoàn toàn không biến thành bàn cờ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bảng màu tự",
+   "layout": "Hai bảng màu phổ khác nhau đặt cạnh hai loài tắc kè hoa chứng minh mỗi loài có bộ gen tinh thể màu riêng giới hạn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hơn nữa, việc",
+   "layout": "Chú {HERO} bị đặt lên đồ vật sặc sỡ bỗng chuyển đốm xám sẫm mồ hôi rơi tỏ ý căng thẳng mệt mỏi kêu xin được để yên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thật kỳ diệu",
+   "layout": "{HERO} mỉm cười thư giãn trong ngôi nhà cây xanh yên tĩnh với màu xanh dịu nhẹ hạnh phúc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đặc biệt hơn",
+   "layout": "Cảnh hài hước: chú {HERO} đực đứng trước chiếc gương soi liền bật toàn thân đỏ rực lên dọa 'kẻ thù trong gương' đầy buồn cười.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Một số loài",
+   "layout": "Những quả trứng trắng nhỏ dưới lớp đất ẩm Madagascar nở ra chú {HERO} tí hon đón mùa mưa mới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "{JUDGE} đóng dấu mộc xanh 'VÔ TỘI' rực rỡ lên hồ sơ Tập 59 trả lại danh dự cho {HERO} rạng rỡ giữa cầu vồng quang tử.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bạn ấn tượng",
+   "layout": "Ba huy hiệu tỏa sáng quanh {HERO}: mạng tinh thể nano, lưỡi lò xo 1/100 giây và đôi mắt xoay 360 độ cùng dấu hỏi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "KHOAN ĐÃ! Chuông",
+   "layout": "Cảnh teaser Tập 60 cuối mùa cực kỳ bí ẩn: trên ngai vàng đồng cỏ châu Phi dưới hoàng hôn rực đỏ nổi lên BÓNG ĐEN NỮ HOÀNG SĂN MỒI đứng hiên ngang giữa đàn dưới kèm dấu hỏi chấm vàng. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bóng đen bí",
+   "layout": "Cảnh teaser Tập 60: BÓNG ĐEN BÀ TRÙM NỮ QUYỀN đội vương miện đè bẹp chữ đực trưởng thành xuống dưới con non, bên cạnh hàm răng 1.100 PSI nghiền xương trắng kèm dấu hỏi lớn. {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{HERO} giật mình chỉ tay gạt phăng bức tường vải kẻ ô vuông ca-rô có chữ X đỏ gạch bỏ lời đồn ngụy trang giả.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Nghiên cứu đột",
+   "layout": "Nhân chứng tòa án năm 2015 soi kính hiển vi chứng minh bản án oan trăm năm được gỡ bỏ hoàn toàn trước tòa. {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "năm 2015",
+     "side": "L",
+     "y": 580,
+     "value": "MINH OAN",
+     "label": "khám phá năm 2015",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Hóa ra dưới",
+   "layout": "Phóng đại lớp da của {HERO}: hàng tỷ tinh thể quang tử nano lục giác xếp thẳng hàng như gương phản chiếu ánh sáng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Khi muốn",
+   "layout": "{HERO} kéo giãn mạng tinh thể biến đổi từ xanh lam sang đỏ cam rực rỡ phát sáng biểu tượng cảm xúc nói chuyện.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "at": "Không chỉ vậy",
+   "layout": "{HERO} bắn chiếc lưỡi lò xo dài gấp 2 lần cơ thể phóng như tia chớp chỉ mất 1/100 giây cực nhanh.",
+   "stickers": [
+    {
+     "at": "1/100 giây",
+     "side": "R",
+     "y": 600,
+     "value": "1/100 GIÂY",
+     "label": "lưỡi dài gấp 2 thân",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "nước bọt dính",
+   "layout": "Chú châu chấu dính chặt không thể thoát trên đầu chóp lưỡi phủ keo nước bọt dính gấp 400 lần người của {HERO}.",
+   "stickers": [
+    {
+     "at": "400 lần",
+     "side": "L",
+     "y": 620,
+     "value": "DÍNH X400",
+     "label": "keo sinh học siêu dính",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "at": "Đúng là bậc",
+   "layout": "{HERO} đeo dấu mộc VÔ TỘI xoay hai mắt nhìn hóm hỉnh tỏa sáng cầu vồng công nghệ nano trên cành cây, khép lại câu chuyện.",
+   "stickers": [],
+   "impacts": []
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "episode_no": 54,
+ "animal": "Rồng Komodo",
+ "slug": "tap-54-rong-komodo",
+ "format": "F3",
+ "persona": "phien_toa",
+ "_angle_from_roadmap": "Phiên tòa vụ án nước dãi: suốt 30 năm sách vở đổ tội cho 'vi khuẩn bẩn trong miệng' — năm 2009 phát hiện tuyến NỌC ĐỘC thật; răng phủ sắt màu cam (2024), con cái đẻ trứng không cần con đực (Flora, sở thú Chester 2006).",
+ "_shorts_idea_from_roadmap": "Cả thế giới đổ oan cho nước dãi bẩn — thủ phạm thật là nọc độc!",
+ "nickname": "Bị Cáo Rồng Đảo Hoang",
+ "sources": [
+  "Fry et al. (2009), PNAS — Chụp MRI và phân tích sinh hóa chứng minh Rồng Komodo Varanus komodoensis sở hữu tuyến nọc độc phức hợp gây tụt huyết áp và chống đông máu, bác bỏ giả thuyết vi khuẩn nước dãi suốt 30 năm",
+  "LeBlanc et al. (2024), Nature Ecology & Evolution — Phát hiện lớp phủ giàu sắt màu cam dọc đỉnh và rìa răng cưa giữ răng rồng Komodo luôn sắc bén",
+  "Watts et al. (2006), Nature — Báo cáo trường hợp trinh sản (parthenogenesis) của rồng cái Flora tại sở thú Chester và Sungai tại London Zoo, đẻ trứng thụ tinh đơn tính nở ra 100% con đực",
+  "Auffenberg (1981), The Behavioral Ecology of the Komodo Monitor — Đánh hơi xác thối qua lưỡi chẻ đôi từ khoảng cách tới 11 km theo hướng gió và ăn tới 80% trọng lượng cơ thể trong một bữa"
+ ],
+ "whisper_prompt": "Rồng Komodo, Varanus komodoensis, Bị Cáo Rồng Đảo Hoang, Bryan Fry, Flora, Chester, ba mét, chín mươi ki-lô-gam, mười một cây số, năm hai ngàn không trăm lẻ chín, năm hai ngàn không trăm hai mươi tư, Megalodon",
+ "display_fix": {
+  "Tập năm mươi tư": "Tập 54",
+  "Tập năm mươi hai": "Tập 52",
+  "năm mươi hai": "52",
+  "năm mươi lăm": "55",
+  "ba mét": "3m",
+  "Ba mét": "3m",
+  "chín mươi ki-lô-gam": "90kg",
+  "bảy mươi đến chín mươi ki-lô-gam": "70-90kg",
+  "bảy mươi": "70",
+  "sáu mươi ki-lô-gam": "60kg",
+  "bốn mươi tám ký": "48kg",
+  "bốn mươi tám": "48",
+  "sáu mươi": "60",
+  "một trăm năm mươi ki-lô-gam": "150kg",
+  "ba mươi năm": "30 năm",
+  "Ba mươi năm": "30 năm",
+  "năm hai ngàn không trăm lẻ chín": "năm 2009",
+  "hai ngàn không trăm lẻ chín": "2009",
+  "năm hai ngàn không trăm hai mươi tư": "năm 2024",
+  "hai ngàn không trăm hai mươi tư": "2024",
+  "năm hai ngàn không trăm hai mươi ba": "năm 2023",
+  "năm hai ngàn không trăm lẻ sáu": "năm 2006",
+  "hai ngàn không trăm lẻ sáu": "2006",
+  "mười một cây số": "11km",
+  "mười một ki-lô-mét": "11km",
+  "tám mươi phần trăm": "80%",
+  "Tám mươi phần trăm": "80%",
+  "hai mươi cây số một giờ": "20km/h",
+  "hai mươi cây số": "20km/h",
+  "hai mươi mét": "20m",
+  "một trăm phần trăm": "100%",
+  "Một trăm phần trăm": "100%",
+  "hai mươi lăm quả trứng": "25 quả trứng",
+  "bảy mươi phần trăm": "70%",
+  "sáu mươi chiếc răng": "60 chiếc răng",
+  "ba triệu sáu trăm ngàn năm": "3,6 triệu năm",
+  "mười tám mét": "18m",
+  "năm mươi tấn": "50 tấn",
+  "hàng triệu năm": "hàng triệu năm",
+  "triệu năm": "triệu năm",
+  "ba trăm mét": "300m",
+  "ba chiều": "3D",
+  "bốn năm hòn đảo": "4-5 hòn đảo",
+  "bốn năm": "4-5",
+  "hàng trăm mét": "hàng trăm mét",
+  "hai năm": "2 năm",
+  "năm mươi năm": "50 năm",
+  "hai chục cân": "20kg",
+  "mười phút": "10 phút",
+  "bốn chân": "4 chân",
+  "hai mét": "2m",
+  "nửa tấn": "nửa tấn",
+  "hai xăng-ti-mét": "2cm",
+  "Bra-y-ân Phờ-rai": "Bryan Fry",
+  "ba mươi đến năm mươi năm": "30-50 năm",
+  "bảy trăm": "700",
+  "sáu mươi ký": "60kg",
+  "ba mươi xăng-ti-mét": "30cm"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12,
+  "tempo_shorts_min": 1.02
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Hồ Sơ Pháp Y Đảo Núi Lửa & Cáo Trạng Tòa Án Cổ Điển (Volcanic Forensic Trial & Iron-Age Bestiary Ink): nét mực đen sắc bén kết hợp giấy da hồ sơ vụ án, băng cảnh báo hiện trường vàng-đen, mảng màu cam gỉ sắt núi lửa và xanh rêu đảo hoang Indonesia; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Hồ Sơ Pháp Y Đảo Núi Lửa & Cáo Trạng (Volcanic Forensic Trial)",
+  "decor": "crimson forensic wax seals, yellow-black crime scene hazard tape, wooden judge gavel, orange iron crystal shards",
+  "banner_bar_style": "on the left is a crimson wax-sealed forensic evidence tag with a golden magnifying glass icon containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is a vintage manila dossier horizontal bar wrapped with yellow-and-black hazard tape stripes and gavel corners containing bold dark-outlined yellow uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Volcanic Forensic Trial case-file board isolated on a pure solid white background: a vintage manila dossier plaque wrapped in yellow-black hazard tape with a brass scale of justice and magnifying glass, a top crimson wax-seal badge containing bold white uppercase Vietnamese text \"{badge}\", center large bright yellow dark-outlined uppercase Vietnamese headline \"{title}\", and a bottom dark evidence strip containing bold white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Volcanic Forensic Trial title board isolated on a pure solid white background: a dark charcoal investigation plaque pinned with red string, a golden magnifying glass emblem, and yellow crime-scene tape folded on both ends",
+  "shorts_mascot": "a chunky prehistoric cartoon Komodo dragon wearing a judge powdered wig holding a small wooden gavel and winking cheekily",
+  "thumb_bg": "Smoky volcanic island coast with dramatic yellow forensic hazard rays glowing behind the courtroom witness stand",
+  "thumb_title": [
+   "BỊ ĐỔ OAN",
+   "NƯỚC DÃI BẨN 30 NĂM?!"
+  ],
+  "thumb_scene": "Giant fierce cartoon Komodo dragon on the right standing at a wooden courtroom stand flashing shiny orange iron-coated serrated teeth while a tiny test tube reveals glowing green venom",
+  "thumb_gag": "A tiny cartoon lawyer lizard holding an oversized 'NOT GUILTY' evidence stamp slapping away a bottle of dirty mouth bacteria",
+  "thumb_prop": "cân công lý tòa án và lọ nọc độc xanh"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "VỤ ÁN ĐẢO RỒNG",
+    "banner_title": "BỊ CÁO BÒ SÁT DÀI 3 MÉT",
+    "chapter_title": "Khởi tố quái thú nặng 90kg",
+    "hook": "KHỨU GIÁC ĐÁNH HƠI XA 11 KILÔMÉT",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Gõ búa khai mạc phiên tòa đặc biệt hôm nay tại hòn đảo núi lửa Indonesia đầy sương mù! [surprise-oh] Xin mời mọi người giữ trật tự trong phòng xử án khi nhân vật bị truy tố nặng nhất ngày hôm nay đang lừng lững bước lên vành móng ngựa!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Đây không phải tên trộm vặt ngoài chợ, cũng chẳng phải con thú cưng đi lạc, mà là loài thằn lằn lớn nhất còn sống trên Trái Đất!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Kính thưa hội đồng xét xử, xin trân trọng điểm mặt Bị Cáo Rồng Đảo Hoang: chiều dài lên tới ba mét, cân nặng trung bình khoảng bảy mươi đến chín mươi ki-lô-gam, thậm chí cá thể khổng lồ kỷ lục đạt hơn một trăm năm mươi ki-lô-gam!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Với chiếc lưỡi vàng chẻ đôi liên tục thò ra thụt vào như cái ăng-ten sinh học, bị cáo có thể đánh hơi thấy mùi thức ăn theo chiều gió từ khoảng cách xa tới mười một cây số!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Bị cáo Rồng Komodo, đứng nghiêm lên! Suốt ba mươi năm qua ngươi bị kết tội là kẻ ở bẩn nhất hành tinh dùng nước dãi đầy vi khuẩn hại mồi, ngươi nhận tội không?",
+      "cast": "tham_phan"
+     },
+     {
+      "text": "[laughter] Khoan đã thưa ngài thẩm phán kính mến! Trước khi ký án phạt 'bệnh răng miệng nặng nhất thế giới' cho Bị Cáo Rồng Đảo Hoang, tôi xin phép đóng vai công tố viên kiêm kiểm sát điều tra để lật lại toàn bộ tập hồ sơ oan sai kéo dài suốt ba thập kỷ này!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Vì bằng chứng mới nhất trong phòng thí nghiệm sẽ khiến cả hội đồng xét xử phải giật mình đánh rơi chiếc búa tòa xuống bàn đấy!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "BẰNG CHỨNG #1",
+    "banner_title": "MINH OAN VỤ ÁN NƯỚC DÃI BẨN",
+    "chapter_title": "30 năm đổ oan cho vi khuẩn miệng",
+    "hook": "PHÁT HIỆN TUYẾN NỌC ĐỘC NĂM 2009",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Mời cả tòa quan sát vật chứng số một từng xuất hiện nhan nhản trong suốt ba mươi năm sách vở khoa học cũ! Ngày xưa, các nhà thám hiểm thấy hễ con nai nào bị Bị Cáo Rồng Đảo Hoang cắn trúng một nhát rồi trốn thoát, vài ngày sau nó cũng ngã quỵ ngoài đầm nước.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Thế là mọi người vội vàng kết luận chắc nịch: chắc chắn tại ông Rồng này lười đánh răng nên nước dãi chứa đầy vi khuẩn thối rữa gây nhiễm trùng!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-wa] Cú bẻ lái lịch sử nổ ra vào năm hai ngàn không trăm lẻ chín! Giáo sư độc chất học Bra-y-ân Phờ-rai đã đưa đầu một chú rồng Komodo vào máy chụp cộng hưởng từ MRI hiện đại và lập tức phát hiện ra hai tuyến NỌC ĐỘC phức hợp cực kỳ tinh vi nằm ngay dưới hàm dưới!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thì ra miệng của Bị Cáo Rồng Đảo Hoang sạch sẽ chẳng kém gì các loài thú ăn thịt bình thường khác cả!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Trời ơi, thế ra suốt ba mươi năm qua cả thế giới đều đổ oan cho anh Rồng tội lười đánh răng súc miệng hả công tố viên?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Chính xác hoàn toàn luôn đấy nhân chứng ngơ ngác ơi! Con nai bị nhiễm trùng thực ra là vì khi bị hoảng loạn, nó chạy xuống vùng ao tù nước đọng đầy bùn phân trâu để làm mát vết thương đang chảy!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Còn vũ khí thực sự do Bị Cáo Rồng Đảo Hoang tiêm vào ngay lúc cắn là hỗn hợp nọc độc làm tụt huyết áp đột ngột và ngăn hoàn toàn quá trình đông máu, khiến con mồi choáng váng suy sụp nhanh chóng thay vì phải chờ vi khuẩn phát tác sau nhiều ngày!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Hơn thế nữa, lực cắn của Bị Cáo Rồng Đảo Hoang thực ra khá nhẹ nếu đem so với Cá Sấu Nước Mặn ở Tập năm mươi hai, nhưng hộp sọ của nó được thiết kế tối ưu cho những cú giật kéo ngược ra sau! Cặp răng cưa kết hợp cùng động tác giật đầu mạnh tạo ra những vết rách sâu hoắm giúp nọc độc chảy ồ ạt vào mạch máu con mồi chỉ trong tích tắc!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "BẰNG CHỨNG #2",
+    "banner_title": "RĂNG CƯA BỌC LỚP SẮT MÀU CAM",
+    "chapter_title": "Vũ khí thép sắc lẹm phát hiện 2024",
+    "hook": "BỘ GIÁP XƯƠNG MẮC LƯỚI DƯỚI DA",
+    "mood": "hao_hung",
+    "parts": [
+     {
+      "text": "Mời hội đồng xét xử kiểm tra tiếp vật chứng số hai vừa được giới giải phẫu học công bố gây rúng động vào năm hai ngàn không trăm hai mươi tư! Hãy bảo Bị Cáo Rồng Đảo Hoang há to miệng ra để soi cận cảnh sáu mươi chiếc răng cưa cong vút sắc lẹm như dao bầu của nó!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Các bạn có thấy đường viền màu cam rực sáng lấp lánh chạy dọc theo đỉnh và cạnh răng cưa kia không?",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[surprise-oh] Không phải nó ăn nghệ hay uống trà sữa dính màu đâu nhé quý vị! Bằng kính hiển vi điện tử cực mạnh, các nhà khoa học phát hiện ra một lớp áo giáp bằng SẮT nguyên chất đậm đặc được tráng phủ lên ngay phần rìa cắt của men răng!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Lớp sắt màu cam tự nhiên ấy gia cố cho những chiếc răng sắc như lưỡi cưa không bao giờ bị mài mòn hay sứt mẻ khi rạch qua lớp da dày của trâu rừng hay hươu nai!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Không dừng lại ở hàm răng bọc sắt, dưới lớp da sần sùi của Bị Cáo Rồng Đảo Hoang còn được may kín hàng ngàn mảnh xương nhỏ li ti gọi là giáp xương dưới da đan chặt như áo giáp lưới thời trung cổ! Chính bộ áo giáp xích tự nhiên đó giúp các anh Rồng trưởng thành khi đụng độ nhau vẫn bình an vô sự trước những nhát táp trời giáng từ đồng loại.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Hơn nữa, những chiếc răng sắc lẹm ấy còn hoạt động theo cơ chế thay thế vô hạn suốt cả cuộc đời! Mỗi chiếc răng cưa dài gần hai xăng-ti-mét thường xuyên bị sứt hoặc gãy khi giằng co với trâu rừng nặng nửa tấn, nhưng ngay bên dưới nướu luôn có sẵn hàng ngũ răng mới dự bị chồi lên lấp chỗ trống chỉ trong vài tuần lễ!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Chưa hết đâu hội đồng xét xử ơi: chiếc đuôi dài bằng nửa thân hình của Bị Cáo Rồng Đảo Hoang thực chất là một thanh roi thép khổng lồ! Chỉ một cú quất đuôi ngang hông có thể quật ngã cả một chú hươu trưởng thành trước khi hàm răng phủ sắt lao tới kết thúc cuộc truy đuổi chớp nhoáng!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Các chuyên gia cổ sinh còn phát hiện cấu trúc men răng phủ sắt này rất giống với răng của một số loài khủng long ăn thịt thời xưa, biến Bị Cáo Rồng Đảo Hoang thành hóa thạch sống hiếm hoi còn lưu giữ công nghệ vũ khí cổ đại.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Không dừng lại ở đó, chiếc lưỡi vàng chẻ đôi dài tới ba mươi xăng-ti-mét liên tục quét phân tử mùi trong không khí rồi đưa lên cơ quan giác quan trên vòm miệng, hoạt động hệt một chiếc la bàn lập thể chỉ rõ con mồi rẽ trái hay rẽ phải!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "BẰNG CHỨNG #3",
+    "banner_title": "NỮ HOÀNG TỰ SINH KHÔNG CẦN CHỒNG",
+    "chapter_title": "Vụ án Flora sinh sản vô tính 2006",
+    "hook": "100% TRỨNG NỞ RA CON ĐỰC",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Chuẩn bị tinh thần đón nghe vật chứng số ba kỳ bí nhất hồ sơ vụ án năm hai ngàn không trăm lẻ sáu tại vườn thú Chester nước Anh! Nàng rồng cái mang tên Flora sống cô đơn một mình trong chuồng kính suốt hai năm trời không hề tiếp xúc với bất kỳ con đực nào. Thế nhưng một buổi sáng đẹp trời, nhân viên sở thú bỗng tá hỏa phát hiện nàng ta đẻ ra hẳn...",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "hai mươi lăm quả trứng thụ tinh khỏe mạnh!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Khoan đã cô trợ lý phòng xét nghiệm ơi, chẳng lẽ có anh rồng hàng xóm nào đào đường hầm chui sang hẹn hò bí mật lúc nửa đêm à?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Xét nghiệm ADN khẳng định một trăm phần trăm KHÔNG hề có anh rồng hàng xóm nào bén mảng tới hết! Đó là phép màu sinh học gọi là trinh sản — khả năng tự nhân bản trứng không cần tinh trùng của con đực!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Và điều thú vị hơn cả là do cấu trúc nhiễm sắc thể ngược hoàn toàn với loài người, toàn bộ đàn con sinh ra từ những quả trứng tự thụ tinh ấy đều là... CON ĐỰC một trăm phần trăm!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Nghĩa là nếu một cô rồng cái bị trôi dạt ra một hòn đảo hoang vắng tanh chỉ có một mình, cô ta chỉ cần tự đẻ ra một lứa con trai khỏe mạnh, đợi chúng lớn lên là có ngay cả một vương quốc rồng mới mà chẳng cần trông chờ vào ai!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "[sigh] Thử tưởng tượng cảnh mấy anh rồng đực trên đảo nghe tin này xong chắc buồn hiu vì mất giá trị quá trời luôn!",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "Nhưng đừng vội nghĩ những bà mẹ Rồng Komodo này lạnh lùng vô cảm nhé hội đồng xét xử! Khi chuẩn bị đẻ trứng, cô rồng mẹ cực kỳ mưu trí đào tới vài chiếc hố giả xung quanh để đánh lừa kẻ săn trộm, rồi lặng lẽ nằm canh gác ngay trước cửa hang thật suốt nhiều tuần lễ không rời nửa bước!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Chính nhờ bản năng bảo vệ con chu đáo như thế mà loài bò sát cổ đại này đã giữ vững ngai vàng nơi quần đảo khắc nghiệt qua bao biến cố thiên nhiên!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Chưa dừng lại ở đó, mắt của Bị Cáo Rồng Đảo Hoang có khả năng nhìn cực kỳ sắc nét vào ban ngày tới khoảng cách ba trăm mét, dù thị lực ban đêm hơi kém một chút vì cấu tạo võng mạc chủ yếu là tế bào nón.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Đổi lại, cặp tai của nó dù nghe hẹp hơn con người nhưng chiếc lưỡi vàng chẻ đôi lại bù đắp hoàn hảo bằng bản đồ mùi hương lập thể siêu đẳng trong không gian ba chiều!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "BẰNG CHỨNG #4",
+    "banner_title": "ĂN MỘT BỮA BẰNG 80% CƠ THỂ",
+    "chapter_title": "Chạy 20km/h và trèo cây khi nhỏ",
+    "hook": "CHẾ ĐỘ TIÊU HÓA KỲ DỊ ĐẢO HOANG",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Nhìn dáng đi lắc lư chậm rãi trên bãi cát tưởng Bị Cáo Rồng Đảo Hoang lù đù lắm hả quý vị? Khi tăng tốc săn mồi cự ly ngắn, cỗ xe tăng nặng chín mươi ki-lô-gam này có thể lao vút đi với vận tốc hai mươi cây số một giờ — ngang tốc độ chạy bộ của một người bình thường!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Thậm chí lúc mới nở còn nhỏ nhẹ, mấy chú rồng con còn khéo léo trèo tót lên ngọn cây cao để trốn... chính ông bố bà mẹ háu ăn ở dưới mặt đất!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Và đây là năng lực ăn uống gây choáng váng phòng xét nghiệm dinh dưỡng: nhờ khớp sọ dẻo dai giãn mở cực đại cùng chiếc dạ dày co giãn thần kỳ, Bị Cáo Rồng Đảo Hoang có thể chén sạch lượng thức ăn nặng bằng tám mươi phần trăm trọng lượng cơ thể mình chỉ trong đúng một bữa tiệc!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Tức là giống như một người nặng sáu mươi ki-lô-gam ngồi vào bàn ăn hết sạch bốn mươi tám ký thịt trong một buổi trưa vậy! Sau bữa no nê kỷ lục đó, ngài chỉ việc nằm phơi nắng tiêu hóa dần và sống khỏe cả tháng mà không cần ăn thêm miếng nào!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Thậm chí nếu lỡ ăn quá tham lam mà thấy kẻ săn mồi khác tiến lại gần khiến bụng nặng nề khó chạy thoát, Bị Cáo Rồng Đảo Hoang sẵn sàng kích hoạt nút... xả tải khẩn cấp ngay lập tức! Nó nôn phốc toàn bộ khối thức ăn vừa nuốt ra ngoài để nhẹ cân trở lại rồi co bốn chân chạy vọt đi như gió!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Và bạn có thắc mắc vì sao những chú rồng ở đảo này lại có thể định cư khắp bốn năm hòn đảo núi lửa khác nhau của Indonesia không? Vì chúng là những tay bơi lội cừ khôi bất ngờ đấy! Dù dáng vẻ nặng nề như khủng long mini, Bị Cáo Rồng Đảo Hoang vẫn có thể bơi vượt eo biển sóng dữ hàng trăm mét từ đảo này sang đảo khác để tìm vùng đất săn mồi mới!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Điểm kỳ dị cuối cùng trong hồ sơ giải phẫu sinh học: sau khi ăn xong cả bộ xương lợn rừng, dạ dày của rồng Komodo tiết axit mạnh phân giải hết thịt và xương, còn những thứ siêu khó tiêu như lông và sừng sẽ được nén thành một cục tròn gọi là viên dạ dày rồi khạc gọn gàng ra ngoài giống hệt loài cú mèo vậy!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngoài ra, tuổi thọ của Bị Cáo Rồng Đảo Hoang ngoài tự nhiên có thể kéo dài từ ba mươi đến năm mươi năm! Do là loài bò sát máu lạnh, mỗi sáng ngài đều phải nằm phơi nắng trên triền đá núi lửa suốt nhiều giờ để nạp đủ nhiệt độ khởi động cơ bắp trước khi tuần tra lãnh thổ.",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Thú vị nhất là khứu giác từ xa vượt trội: nhờ chiếc mũi kết hợp lưỡi chẻ đôi siêu nhạy, chỉ cần gió biển thổi qua là ngài đánh hơi ngay được mùi thịt tươi ở tận khoảng cách gần mười một cây số xuyên qua các hẻm núi đảo hoang!",
+      "mood": "hao_hung"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "PHÁN QUYẾT TÒA",
+    "banner_title": "MINH OAN CHO BỊ CÁO ĐẢO RỒNG",
+    "chapter_title": "Đổi vai bào chữa & Bóng đen Tập 55",
+    "hook": "BÓNG ĐEN HÓA THẠCH ĐẠI DƯƠNG TẬP 55",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Từ vị trí công tố viên, giờ tôi xin phép đổi sang mặc chiếc áo choàng luật sư bào chữa để tuyên bố kết luận cuối cùng: Bị Cáo Rồng Đảo Hoang hoàn toàn VÔ TỘI trong vụ án nước dãi bẩn kéo dài ba mươi năm!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nó là một bậc thầy tiến hóa sở hữu hàm răng bọc sắt, tuyến nọc độc tinh vi, bộ giáp xích tự nhiên và khả năng sinh tồn nơi đảo hoang khắc nghiệt suốt hàng triệu năm!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Mời quý vị bình luận xem bằng chứng nào hôm nay thuyết phục bạn nhất: tuyến nọc độc năm hai ngàn không trăm lẻ chín, răng bọc sắt năm hai ngàn không trăm hai mươi tư, hay kỳ tích tự sinh con năm hai ngàn không trăm lẻ sáu?",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã, trước khi rời khỏi phòng xử án, phòng thí nghiệm pháp y cổ sinh vật học vừa gửi gấp một chiếc hóa thạch răng khổng lồ to bằng cả bàn tay người lớn! Bị cáo của tập năm mươi lăm là một BÓNG ĐEN TIỀN SỬ dài gần mười tám mét nặng tới năm mươi tấn từng tung hoành đại dương hàng triệu năm trước!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thế nhưng nghiên cứu chấn động năm hai ngàn không trăm hai mươi ba lại chứng minh con quái thú máu lạnh tưởng như bất tử ấy thực ra lại có thân nhiệt ẤM hơn nước biển... và kẻ bị tình nghi góp phần đẩy nó vào chỗ tuyệt chủng ba triệu sáu trăm ngàn năm trước lại chính là tổ tiên của một kẻ săn mồi nhỏ bé hơn ngày nay!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Bạn đoán xem sát thủ đại dương cổ đại bí ẩn ấy là ai? Hãy viết tên dự đoán vào bình luận ngay nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 50.0,
+  "mood": "nghiem_trang_gia",
+  "text": "[surprise-oh] Suốt ba mươi năm qua, cả thế giới đều đổ oan cho Rồng Komodo tội ở bẩn dùng nước dãi đầy vi khuẩn để hạ gục con mồi! Nhưng phiên tòa khoa học mới nhất đã minh oan hoàn toàn cho loài thằn lằn lớn nhất hành tinh dài ba mét này! Năm hai ngàn không trăm lẻ chín, máy chụp MRI đã phanh phui thủ phạm thật sự nằm dưới hàm dưới của nó: hai tuyến NỌC ĐỘC tinh vi làm tụt huyết áp và chống đông máu cực mạnh! [laughter] Chưa hết, năm hai ngàn không trăm hai mươi tư các nhà khoa học còn phát hiện sáu mươi chiếc răng cưa của Rồng Komodo được tráng hẳn một lớp SẮT màu cam siêu cứng để không bao giờ bị cùn! Thậm chí cô rồng cái sống cô đơn một mình còn tự đẻ ra hai mươi lăm quả trứng nở thành đàn con đực mà chẳng cần gặp bạn đời nào hết! Đúng là quái thú tiến hóa đỉnh cao chứ chẳng hề ở bẩn chút nào đâu!"
+ },
+ "seo": {
+  "title": "Rồng Komodo: Minh Oan Án Nước Dãi 30 Năm & Răng Bọc Sắt?! | Tập 54",
+  "title_alternatives": [
+   "Sự Thật Rồng Komodo: Không Phải Vi Khuẩn Mà Là Nọc Độc & Răng Sắt! | Tập 54",
+   "Rồng Komodo Tự Sinh Con Không Cần Bạn Đời & Răng Tráng Sắt 2024?! | Tập 54"
+  ],
+  "en_title": "Komodo Dragon Trial: 30-Year Saliva Myth Debunked & Iron-Coated Teeth?! | Ep 54",
+  "en_hook": "After 30 years of blaming dirty mouth bacteria, MRI scans exposed real venom glands, 2024 revealed iron-coated orange teeth, and isolated females proved they can reproduce without males!",
+  "en_chapters": [
+   "Volcanic Trial: 3-Meter Komodo Defendant",
+   "Evidence #1: 2009 Venom Gland Discovery",
+   "Evidence #2: 2024 Iron-Coated Serrated Teeth",
+   "Evidence #3: Virgin Birth of 100% Male Clutches",
+   "Evidence #4: Eating 80% Body Weight in One Meal",
+   "Verdict & Mystery Prehistoric Shark Ep 55"
+  ],
+  "en_shorts_title": "The 30-Year Komodo Dragon Saliva Lie Exposed! (Real Venom + Iron Teeth) #KomodoDragon",
+  "hook_paragraph": "Suốt 30 năm sách vở đổ tội cho Rồng Komodo giết mồi bằng 'nước dãi bẩn đầy vi khuẩn', nhưng chụp MRI năm 2009 đã minh oan hoàn toàn: thủ phạm thật là tuyến NỌC ĐỘC! Năm 2024 còn phát hiện răng Rồng Komodo tráng lớp SẮT màu cam siêu sắc, và con cái tự đẻ con mà không cần con đực!",
+  "bullets": [
+   "Phát hiện của Bryan Fry (2009): tuyến nọc độc làm tụt huyết áp và chống đông máu, bác bỏ giả thuyết vi khuẩn",
+   "Phát hiện năm 2024 (Nature Ecology & Evolution): 60 chiếc răng cưa phủ lớp sắt màu cam sắc bén",
+   "Vụ án Flora tại sở thú Chester (2006): trinh sản tự đẻ 25 trứng nở ra 100% con đực",
+   "Đánh hơi xác thối từ 11km bằng lưỡi chẻ đôi, ăn 80% trọng lượng cơ thể trong 1 bữa"
+  ],
+  "question": "Bằng chứng nào về Rồng Komodo khiến bạn bất ngờ nhất: minh oan nước dãi bằng tuyến nọc độc, răng tráng sắt màu cam hay tự đẻ con không cần con đực? Bạn đoán bóng đen hóa thạch 18m Tập 55 là ai?",
+  "next_teaser": "Tập 55: Thí nghiệm pháp y hóa thạch giải mã cái chết của sát thủ đại dương 18m — ai là nghi phạm đẩy nó vào tuyệt chủng?",
+  "tags": [
+   "rồng komodo",
+   "rong komodo",
+   "komodo dragon",
+   "nọc độc rồng komodo",
+   "răng rồng komodo",
+   "thằn lằn khổng lồ",
+   "vẽ chuyện hoang dã",
+   "thế giới động vật",
+   "khoa học động vật",
+   "tập 54"
+  ],
+  "shorts_title": "Đổ oan 30 năm nước dãi bẩn — thủ phạm thật là nọc độc & răng sắt?! 🦎⚖️ #độngvật #rồngkomodo",
+  "shorts_desc": "Rồng Komodo không giết mồi bằng vi khuẩn bẩn mà sở hữu tuyến nọc độc thật, bộ răng bọc lớp sắt màu cam sắc lẹm và khả năng tự sinh con không cần bạn đời!",
+  "shorts_tags": [
+   "rồng komodo",
+   "komodo dragon",
+   "nọc độc rồng komodo",
+   "động vật kỳ lạ",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

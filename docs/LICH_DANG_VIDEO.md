@@ -1,7 +1,7 @@
 # LỊCH ĐĂNG VIDEO — Vẽ Chuyện Hoang Dã
 
 > **SINH TỰ ĐỘNG** từ `python src/episode/publish_schedule.py` (dữ liệu: `config/publish_schedule.json`). Đừng sửa tay — sửa script rồi chạy lại.
-> Cập nhật: 27/11/2026 11:26. Giờ Việt Nam (UTC+7).
+> Cập nhật: 02/12/2026 10:37. Giờ Việt Nam (UTC+7).
 
 ## Quy tắc (TASTE-68, chốt 12/11/2026)
 
@@ -54,11 +54,11 @@
 | ep27 | Tập 27 — Chuột Chũi Sao [▶](https://youtu.be/LpexBbrZD_c) | Thứ Ba 24/11/2026 17:00 | Thứ Tư 25/11/2026 11:30 | ✅ đã lên | `projects/tap-27-chuot-chui-sao` |
 | ep28 | Tập 28 — Kiến Nổ Cảm Tử [▶](https://youtu.be/HTha5orQDbQ) | Thứ Tư 25/11/2026 17:00 | Thứ Năm 26/11/2026 11:30 | ✅ đã lên | `projects/tap-28-kien-no-cam-tu` |
 | ep29 | Tập 29 — Sứa Bất Tử [▶](https://youtu.be/V0EIQ_vxhjY) | Thứ Năm 26/11/2026 17:00 | Thứ Sáu 27/11/2026 11:30 | ✅ đã lên | `projects/tap-29-sua-bat-tu` |
-| ep30 | Tập 30 — Hải Ly [▶](https://youtu.be/mk4y7BDSvKE) | Thứ Sáu 27/11/2026 17:00 | Thứ Bảy 28/11/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-30-hai-ly` |
-| mega-03 | **Mega 03 — tổng hợp Tập 21-30** [▶](https://youtu.be/Uv9bObwYZ_0) | Thứ Bảy 28/11/2026 17:00 | Chủ Nhật 29/11/2026 11:30 | ⏰ đã hẹn giờ | `projects/mega-03-dai-hoi-sinh-ton` |
-| ep31 | Tập 31 — Chim Cắt Lớn [▶](https://youtu.be/7mo4j23bGE0) | Chủ Nhật 29/11/2026 17:00 | Thứ Hai 30/11/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-31-chim-cat-lon` |
-| ep32 | Tập 32 — Chuột Chũi Trũi [▶](https://youtu.be/sEECUAyj7Ac) | Thứ Hai 30/11/2026 17:00 | Thứ Ba 01/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-32-chuot-chui-trui` |
-| ep33 | Tập 33 — Ếch Gỗ Bắc Cực [▶](https://youtu.be/W2_eIz2xpKk) | Thứ Ba 01/12/2026 17:00 | Thứ Tư 02/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-33-ech-go-bac-cuc` |
+| ep30 | Tập 30 — Hải Ly [▶](https://youtu.be/mk4y7BDSvKE) | Thứ Sáu 27/11/2026 17:00 | Thứ Bảy 28/11/2026 11:30 | ✅ đã lên | `projects/tap-30-hai-ly` |
+| mega-03 | **Mega 03 — tổng hợp Tập 21-30** [▶](https://youtu.be/Uv9bObwYZ_0) | Thứ Bảy 28/11/2026 17:00 | Chủ Nhật 29/11/2026 11:30 | ✅ đã lên | `projects/mega-03-dai-hoi-sinh-ton` |
+| ep31 | Tập 31 — Chim Cắt Lớn [▶](https://youtu.be/7mo4j23bGE0) | Chủ Nhật 29/11/2026 17:00 | Thứ Hai 30/11/2026 11:30 | ✅ đã lên | `projects/tap-31-chim-cat-lon` |
+| ep32 | Tập 32 — Chuột Chũi Trũi [▶](https://youtu.be/sEECUAyj7Ac) | Thứ Hai 30/11/2026 17:00 | Thứ Ba 01/12/2026 11:30 | ✅ đã lên | `projects/tap-32-chuot-chui-trui` |
+| ep33 | Tập 33 — Ếch Gỗ Bắc Cực [▶](https://youtu.be/W2_eIz2xpKk) | Thứ Ba 01/12/2026 17:00 | Thứ Tư 02/12/2026 11:30 | ✅ đã lên | `projects/tap-33-ech-go-bac-cuc` |
 | ep34 | Tập 34 — Quạ Đen [▶](https://youtu.be/nSnLwEzqNto) | Thứ Tư 02/12/2026 17:00 | Thứ Năm 03/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-34-qua-den` |
 | ep35 | Tập 35 — Cá Voi Sát Thủ [▶](https://youtu.be/AeBT1FORR50) | Thứ Năm 03/12/2026 17:00 | Thứ Sáu 04/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-35-ca-voi-sat-thu` |
 | ep36 | Tập 36 — Chim Gõ Kiến [▶](https://youtu.be/3CUEadgb9mY) | Thứ Sáu 04/12/2026 17:00 | Thứ Bảy 05/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-36-chim-go-kien` |
@@ -78,17 +78,17 @@
 | ep49 | Tập 49 — Nhím Lông Nhọn [▶](https://youtu.be/Ow1dTSPbqno) | Thứ Sáu 18/12/2026 17:00 | Thứ Bảy 19/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-49-nhim-long-nhon` |
 | ep50 | Tập 50 — Khỉ Đột Lưng Bạc [▶](https://youtu.be/kpdBFXUIN_A) | Thứ Bảy 19/12/2026 17:00 | Chủ Nhật 20/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-50-khi-dot-lung-bac` |
 | mega-05 | **Mega 05 — tổng hợp Tập 41-50** [▶](https://youtu.be/AYeI9zY37dg) | Chủ Nhật 20/12/2026 17:00 | Thứ Hai 21/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/mega-05-phong-cap-cuu-tao-hoa` |
-| ep51 | Tập 51 — Rắn Hổ Mang Chúa | Thứ Hai 21/12/2026 17:00 | Thứ Ba 22/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep52 | Tập 52 — Cá Sấu Nước Mặn | Thứ Ba 22/12/2026 17:00 | Thứ Tư 23/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep53 | Tập 53 — Cá Voi Xanh | Thứ Tư 23/12/2026 17:00 | Thứ Năm 24/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep54 | Tập 54 — Rồng Komodo | Thứ Năm 24/12/2026 17:00 | Thứ Sáu 25/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep55 | Tập 55 — Cá Mập Megalodon | Thứ Sáu 25/12/2026 17:00 | Thứ Bảy 26/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep56 | Tập 56 — Tê Tê | Thứ Bảy 26/12/2026 17:00 | Chủ Nhật 27/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep57 | Tập 57 — Cá Mập Trắng | Chủ Nhật 27/12/2026 17:00 | Thứ Hai 28/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep58 | Tập 58 — Đại Bàng Harpy | Thứ Hai 28/12/2026 17:00 | Thứ Ba 29/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep59 | Tập 59 — Tắc Kè Hoa | Thứ Ba 29/12/2026 17:00 | Thứ Tư 30/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| ep60 | Tập 60 — Linh Cẩu Đốm | Thứ Tư 30/12/2026 17:00 | Thứ Năm 31/12/2026 11:30 | 📝 kế hoạch | _chưa làm_ |
-| mega-06 | **Mega 06 — tổng hợp Tập 51-60** | Thứ Năm 31/12/2026 17:00 | Thứ Sáu 01/01/2027 11:30 | 📝 kế hoạch | _chưa làm_ |
+| ep51 | Tập 51 — Rắn Hổ Mang Chúa [▶](https://youtu.be/KxGTYO5uKzE) | Thứ Hai 21/12/2026 17:00 | Thứ Ba 22/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-51-ran-ho-mang-chua` |
+| ep52 | Tập 52 — Cá Sấu Nước Mặn [▶](https://youtu.be/KrthyFNW32E) | Thứ Ba 22/12/2026 17:00 | Thứ Tư 23/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-52-ca-sau-nuoc-man` |
+| ep53 | Tập 53 — Cá Voi Xanh [▶](https://youtu.be/HmZmR-BTRLU) | Thứ Tư 23/12/2026 17:00 | Thứ Năm 24/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-53-ca-voi-xanh` |
+| ep54 | Tập 54 — Rồng Komodo [▶](https://youtu.be/0abAHudYsFI) | Thứ Năm 24/12/2026 17:00 | Thứ Sáu 25/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-54-rong-komodo` |
+| ep55 | Tập 55 — Cá Mập Megalodon [▶](https://youtu.be/h7NAtfkktiQ) | Thứ Sáu 25/12/2026 17:00 | Thứ Bảy 26/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-55-ca-map-megalodon` |
+| ep56 | Tập 56 — Tê Tê [▶](https://youtu.be/oFyCbPQTGMI) | Thứ Bảy 26/12/2026 17:00 | Chủ Nhật 27/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-56-te-te` |
+| ep57 | Tập 57 — Cá Mập Trắng [▶](https://youtu.be/gVeiyq9CJbQ) | Chủ Nhật 27/12/2026 17:00 | Thứ Hai 28/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-57-ca-map-trang` |
+| ep58 | Tập 58 — Đại Bàng Harpy [▶](https://youtu.be/WhshlNZKUYU) | Thứ Hai 28/12/2026 17:00 | Thứ Ba 29/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-58-dai-bang-harpy` |
+| ep59 | Tập 59 — Tắc Kè Hoa [▶](https://youtu.be/c4SfacNjeoY) | Thứ Ba 29/12/2026 17:00 | Thứ Tư 30/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-59-tac-ke-hoa` |
+| ep60 | Tập 60 — Linh Cẩu Đốm [▶](https://youtu.be/leNDXBFf-AU) | Thứ Tư 30/12/2026 17:00 | Thứ Năm 31/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-60-linh-cau-dom` |
+| mega-06 | **Mega 06 — tổng hợp Tập 51-60** [▶](https://youtu.be/fUHVwnZ6IVc) | Thứ Năm 31/12/2026 17:00 | Thứ Sáu 01/01/2027 11:30 | ⏰ đã hẹn giờ | `projects/mega-06-chuyen-tau-toc-hanh-bi-an` |
 
 ## Ghi chú lịch sử
 

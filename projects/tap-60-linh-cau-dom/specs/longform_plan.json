@@ -1,0 +1,450 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "ĐẾ CHẾ BÀ TRÙM ĐỒNG CỎ CHÂU PHI",
+   "hook": "CON ĐỰC TRƯỞNG THÀNH THẤP HƠN CON NON",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Xin trân trọng",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ở đế chế",
+     "image": "assets/long/L03.png",
+     "stickers": [
+      {
+       "at": "80 thành viên",
+       "side": "L",
+       "y": 320,
+       "value": "ĐÀN 80 CON",
+       "label": "tập đoàn nữ quyền lớn",
+       "target": [
+        0.45,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và luật sắt",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cô trợ lý",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dạ thưa ngài",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí thứ",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa",
+     "image": "assets/long/L08.png",
+     "stickers": [
+      {
+       "at": "65-80kg",
+       "side": "R",
+       "y": 330,
+       "value": "CÁI 80KG",
+       "label": "to khỏe hơn con đực",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chế độ xã",
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "LUẬT ĐẾ CHẾ #1"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "HORMONE BÀO THAI & KỲ ÁN GIẢI PHẪU",
+   "hook": "CẤU TẠO ĐỘC NHẤT ĐỂ KIỂM SOÁT HOÀN TOÀN",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L10.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nghiên cứu nội",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Điều gây ngã",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí trong",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cấu tạo đặc",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "lại nhau, vừa",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tuy nhiên, cái",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vì thế mỗi",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đáng khâm phục",
+     "image": "assets/long/L17.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các bà mẹ",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BÍ MẬT NỘI TIẾT"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "TỰ ĐI SĂN 80% & MÀN ĐÒI NỢ SƯ TỬ",
+   "hook": "SƯ TỬ MỚI LÀ KẺ HAY CƯỚP MỒI CỦA LINH CẨU?!",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cụ ơi, đó",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thống kê chuẩn",
+     "image": "assets/long/L21.png",
+     "stickers": [
+      {
+       "at": "80%",
+       "side": "L",
+       "y": 330,
+       "value": "TỰ SĂN 80%",
+       "label": "lật ngược án ăn thừa",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Đừng coi thường",
+     "image": "assets/long/L22.png",
+     "stickers": [
+      {
+       "at": "60km/h",
+       "side": "R",
+       "y": 330,
+       "value": "60 KM/H",
+       "label": "sức bền vượt đường dài",
+       "target": [
+        0.6,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và cú sốc",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sự thật lúc",
+     "image": "assets/long/L24.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tất nhiên khi",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa kể trong",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn thế nữa",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "MINH OAN SĂN MỒI"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "ĂN SẠCH CẢ XƯƠNG TRẮNG GIÀU CANXI",
+   "hook": "PHÂN MÀU TRẮNG NHƯ PHẤN BẢNG?!",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L28.png",
+     "stickers": [
+      {
+       "at": "1.100 PSI",
+       "side": "L",
+       "y": 320,
+       "value": "1.100 PSI",
+       "label": "hàm nghiền xương thép",
+       "target": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi sư",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không dừng lại",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ủa bà trùm",
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu hỏi vừa",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Còn những thứ",
+     "image": "assets/long/L33.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí về",
+     "image": "assets/long/L34.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí chỉ",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bộ răng tiền",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "HÀM NGHIỀN XƯƠNG"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "GIẢI MÃ TIẾNG CƯỜI KHÚC KHÍCH 2010",
+   "hook": "KHÔNG CƯỜI VUI MÀ ĐANG CĂNG THẲNG",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bản phân tích",
+     "image": "assets/long/L38.png",
+     "stickers": [
+      {
+       "at": "năm 2010",
+       "side": "R",
+       "y": 330,
+       "value": "SÓNG ÂM",
+       "label": "nghiên cứu năm 2010",
+       "target": [
+        0.58,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Cao độ và",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Giống như một",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài tiếng",
+     "image": "assets/long/L41.png",
+     "stickers": [
+      {
+       "at": "5km",
+       "side": "L",
+       "y": 340,
+       "value": "VANG 5KM",
+       "label": "tiếng hú gọi bầy đêm",
+       "target": [
+        0.48,
+        0.5
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Về trí thông",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nên thay",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và ngay cả",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Phi! Nhờ mạng",
+     "image": "assets/long/L44.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "MẬT MÃ ÂM THANH"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "CHÀO KẾT BÀ TRÙM & ĐẤU TRƯỜNG TẬP 61",
+   "hook": "ĐẠI HỘI SINH TỒN TẬP 61 CHỜ ĐÓN",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "toàn: từ nữ",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong suốt mười",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "KHOAN ĐÃ! Cánh",
+     "image": "assets/long/L47.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu nhốt những",
+     "image": "assets/long/L48.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "BẾ MẠC CHÙM TẬP"
+  }
+ }
+}

@@ -28,6 +28,7 @@ const SNAP = path.join(P, 'renders', 'snapshots'); fs.mkdirSync(SNAP, { recursiv
 const STAGE = path.join(require('os').homedir(), '.playwright-mcp'); fs.mkdirSync(STAGE, { recursive: true });
 // TASTE-68: long 17:00 day D, its Shorts 11:30 day D+1 (--shorts-date) so "Video có liên quan" can point to a public long video.
 const SDATE = arg('--shorts-date', DATE);
+const WITH_EN = process.argv.includes('--english');  // Default OFF (02/12/2026): tránh xung đột tiêu đề tiếng Anh với audio tiếng Việt
 const studioDate = (iso) => { const [y, m, d] = iso.split('-').map(Number); return { d, s: CH.studio_locale_date.replace('{d}', d).replace('{m}', m).replace('{y}', y) }; };
 let { d: D, s: STUDIO_DATE } = studioDate(DATE);
 const useDate = (iso) => { ({ d: D, s: STUDIO_DATE } = studioDate(iso)); };
@@ -351,11 +352,15 @@ async function addEnglish(page, id, title, desc) {
       try { res.long_endscreen = await addEndScreen(page, res.long_id); } catch (e) { res.long_endscreen = `FAILED: ${e.message}`; }
       console.log(`  long end screen: ${res.long_endscreen}`);
     }
-    for (const k of ['long', 'shorts']) {
-      const v = UP[k], id = res[`${k}_id`];
-      if (!id || !v || !v.en_title) continue;
-      try { res[`${k}_english`] = await addEnglish(page, id, v.en_title, v.en_desc || ''); } catch (e) { res[`${k}_english`] = `FAILED: ${e.message}`; }
-      console.log(`  ${k} English metadata: ${res[`${k}_english`]}`);
+    if (WITH_EN) {
+      for (const k of ['long', 'shorts']) {
+        const v = UP[k], id = res[`${k}_id`];
+        if (!id || !v || !v.en_title) continue;
+        try { res[`${k}_english`] = await addEnglish(page, id, v.en_title, v.en_desc || ''); } catch (e) { res[`${k}_english`] = `FAILED: ${e.message}`; }
+        console.log(`  ${k} English metadata: ${res[`${k}_english`]}`);
+      }
+    } else {
+      console.log('  English metadata: skipped (default OFF; pass --english to enable)');
     }
     if (res.shorts_id && res.long_id)
       console.log(`  !! Shorts "Video có liên quan" -> ${res.long_url}: set by hand in Studio (needs one-time channel verification)`);

@@ -1,0 +1,389 @@
+{
+ "episode_no": 51,
+ "animal": "Rắn Hổ Mang Chúa",
+ "slug": "tap-51-ran-ho-mang-chua",
+ "format": "F6",
+ "persona": "ong_trum",
+ "_angle_from_roadmap": "Hồ sơ Vua của các loài rắn: thực đơn chính là RẮN KHÁC (kể cả rắn độc), con duy nhất trong họ rắn tự xây tổ bằng lá, dựng 1/3 thân nhìn thẳng mắt người, một lần cắn đủ nọc hạ một con voi. Cameo Lửng Mật (Tập 1) — kẻ thù không sợ nọc.",
+ "_shorts_idea_from_roadmap": "Loài rắn duy nhất chuyên ĂN THỊT RẮN khác — kể cả rắn độc!",
+ "nickname": "Bố Già Rừng Rậm",
+ "sources": [
+  "Shankar et al. (2013), Journal of Herpetology / Species Conservation — Hành vi làm tổ hai tầng bằng lá khô và chăm sóc trứng độc nhất vô nhị ở rắn hổ mang chúa Ophiophagus hannah",
+  "Tan et al. (2015), Journal of Proteomics / NIH — Lượng nọc khô tiết ra mỗi vết cắn đạt 200-500 mg (tối đa gần 1.000 mg) và phân tích độc tố thần kinh ở rắn hổ mang chúa",
+  "Burton & Burton (2002), International Wildlife Encyclopedia — Chiều dài kỷ lục 5,5-5,8m của loài rắn độc dài nhất thế giới và tập tính săn rắn chuyên biệt (ophiophagy)",
+  "Pough et al. (2015), Herpetology — Cơ chế cảm nhận rung động mặt đất qua xương hàm dưới và khả năng dựng đứng 1/3 thân người của rắn hổ mang chúa"
+ ],
+ "whisper_prompt": "Rắn Hổ Mang Chúa, Ophiophagus hannah, Bố Già Rừng Rậm, Lửng Mật, Ohannin, năm phẩy năm mét, năm trăm mi-li-gam, một phần ba, hai mươi tới bốn mươi quả trứng",
+ "display_fix": {
+  "Tập năm mươi mốt": "Tập 51",
+  "hàng triệu năm": "hàng triệu năm",
+  "triệu năm": "triệu năm",
+  "năm mươi hai": "52",
+  "năm phẩy năm mét": "5,5m",
+  "Năm phẩy năm mét": "5,5m",
+  "năm phẩy tám mét": "5,8m",
+  "một phẩy tám mét": "1,8m",
+  "một phần ba": "1/3",
+  "Một phần ba": "1/3",
+  "hai phần ba": "2/3",
+  "hai trăm đến năm trăm mi-li-gam": "200-500mg",
+  "năm trăm mi-li-gam": "500mg",
+  "Năm trăm mi-li-gam": "500mg",
+  "một ngàn mi-li-gam": "1.000mg",
+  "hai mươi người": "20 người",
+  "ba mươi phút": "30 phút",
+  "ba mươi chú": "30 chú",
+  "hai mươi đến bốn mươi quả": "20-40 quả",
+  "bốn mươi quả": "40 quả",
+  "sáu mươi đến chín mươi ngày": "60-90 ngày",
+  "hai đến ba tháng": "2-3 tháng",
+  "hai tháng": "2 tháng",
+  "ba tháng": "3 tháng",
+  "bốn tấn": "4 tấn",
+  "mười hai ki-lô-gam": "12kg",
+  "mười hai cân": "12kg",
+  "sáu mi-li-mét": "6mm",
+  "hai tiếng": "2 tiếng",
+  "chín mươi phần trăm": "90%",
+  "Chín mươi phần trăm": "90%",
+  "một trăm phần trăm": "100%",
+  "ba ngàn": "3.000",
+  "năm mét": "5m",
+  "sáu mét": "6m",
+  "Tập một": "Tập 1",
+  "Ô-phi-ô-pha-gút": "Ophiophagus",
+  "Ô-ha-nin": "Ohannin"
+ },
+ "voice": {
+  "speed": 1.05,
+  "tempo_long": 1.12
+ },
+ "art": {
+  "visual_style": "tỉ lệ {AR}; phong cách Hồ Sơ Đế Chế Rừng Già & Tranh Khắc Mực Vàng Kim (Imperial Syndicate Ink & Gold Botanical Engraving): nét mực đen sắc nét, mảng màu đỏ nhung ruby, vàng kim vương miện, hổ phách và xanh lục bảo rừng rậm cổ điển; NỀN TRẮNG TINH hoàn toàn, không khung viền, KHÔNG chữ, không số, không logo; chủ thể nằm gọn trong khung, chừa lề trắng",
+  "style_label": "phong cách Hồ Sơ Đế Chế Rừng Già nét mực khắc vàng kim (Imperial Syndicate Ink & Gold)",
+  "decor": "royal crimson wax seals, tiny golden crowns, tropical bamboo leaves, golden filigree borders",
+  "banner_bar_style": "on the left is a deep crimson wax-sealed royal cobra emblem shield with a small golden crown containing bold white uppercase Vietnamese text \"{badge}\"; immediately to the right is an obsidian-and-parchment scroll horizontal bar with engraved golden filigree borders and cobra scale corner accents containing bold metallic gold uppercase Vietnamese text \"{title}\"",
+  "card_style": "a large ornate 2D cartoon Imperial Jungle Syndicate dossier crest isolated on a pure solid white background: a velvet crimson and dark obsidian plaque framed by golden filigree vines and twin cobra hood silhouettes, a top crimson wax-seal badge containing bold white uppercase Vietnamese text \"{badge}\", center large metallic golden uppercase Vietnamese headline \"{title}\", and a bottom ancient parchment ribbon containing bold white uppercase Vietnamese subtitle \"{sub}\"",
+  "shorts_banner_style": "a 2D cartoon Imperial Jungle Syndicate title crest isolated on a pure solid white background: a deep velvet crimson and obsidian plaque with engraved golden baroque borders, a shiny golden crown emblem on the left corner, and red wax seals on both ends",
+  "shorts_mascot": "a majestic yet funny cartoon king cobra wearing a tiny golden crown and velvet red cape proudly swirling a magnifying glass",
+  "thumb_bg": "Deep emerald jungle night with dramatic golden sunburst beams and glowing crimson warning aura behind the serpent king",
+  "thumb_title": [
+   "CHỈ ĂN THỊT",
+   "RẮN ĐỘC KHÁC?!"
+  ],
+  "thumb_scene": "Giant majestic cartoon king cobra wearing a tiny golden crown and red velvet cape rearing high on the right holding a frightened smaller green snake in chopsticks like noodles",
+  "thumb_gag": "A tiny fearless cartoon honey badger wearing sunglasses waving calmly at the bottom right corner holding an immune shield",
+  "thumb_prop": "vương miện vàng kim và con dấu sáp đỏ đế chế"
+ },
+ "longform": {
+  "scenes": [
+   {
+    "id": "scene01",
+    "badge": "HỒ SƠ ĐẾ CHẾ",
+    "banner_title": "ÔNG TRÙM DÀI 5,5 MÉT",
+    "chapter_title": "Vua của các loài rắn",
+    "hook": "DỰNG THÂN NHÌN THẲNG MẮT NGƯỜI",
+    "mood": "tram_bi_an",
+    "parts": [
+     {
+      "text": "Đêm nay, chúng ta không mở phòng khám bệnh án, cũng chẳng bước vào đấu trường ồn ào. Hãy kéo rèm nhung đỏ xuống, thắp ngọn đèn dầu cổ điển trên bàn gỗ gụ, và mở tập hồ sơ niêm phong bằng sáp đỏ có đóng dấu hình vương miện này ra. [surprise-oh] Bên trong là gia phả của một đế chế ngầm khét tiếng suốt hàng triệu năm giữa các khu rừng rậm Đông Nam Á và Ấn Độ!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thưa các quý vị khán giả đang theo dõi kênh, nhân vật chính tối nay không phải kẻ tầm thường đi kiếm ăn bằng cách rình chuột ngoài ruộng lúa. Nó là kẻ đứng trên đỉnh tháp quyền lực của toàn bộ thế giới loài bò sát không chân!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Giới giang hồ rừng xanh gọi nó là Rắn Hổ Mang Chúa, nhưng trong mật ngữ của đế chế tự nhiên, hãy gọi đúng danh hiệu của ngài: Bố Già Rừng Rậm! Hãy nhìn vào thông số chiều dài khiến mọi đối thủ phải nín thở im bặt: một cá thể trưởng thành có thể dài tới năm phẩy năm mét, thậm chí kỷ lục ghi nhận đạt gần năm phẩy tám mét!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Tức là nó dài ngang một chiếc xe bán tải cỡ lớn đang đậu ngoài sân nhà bạn vậy! Nhưng điều làm cả thế giới phải rùng mình không chỉ nằm ở chiều dài quá khổ kia.",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chú ơi, con rắn dài năm mét chắc cũng chỉ biết trườn sát mặt đất giống mấy con rắn nước ở ao làng cháu thôi chứ ạ?",
+      "cast": "be_con"
+     },
+     {
+      "text": "[laughter] Cháu ơi, suy nghĩ đó mà gặp Bố Già Rừng Rậm ngoài rừng thật thì đúng là hết hồn luôn đấy! Khác với các họ hàng rắn thông thường chỉ ngóc đầu thấp lè tè ngang mắt cá chân, Bố Già Rừng Rậm có một tuyệt chiêu thị uy đẳng cấp đế vương: nó có thể dựng thẳng một phần ba cơ thể lên không trung!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Với một cá thể dài năm phẩy năm mét, cú dựng thân đó vươn cao tới một phẩy tám mét, ngang tầm nhìn thẳng vào mắt một người đàn ông trưởng thành đứng đối diện! Hãy tưởng tượng bạn đang đi dạo trong rừng trúc mát mẻ, bỗng có một vị đại ca mặc áo bành cổ đứng sừng sững cao bằng bạn, nhìn chằm chằm vào mắt bạn rồi từ từ bành chiếc mang rộng như chiếc quạt mo!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Không phải để xin tiền đâu, mà để nhắc nhẹ rằng: đây là địa bàn của tôi, mời cậu đi đường vòng!",
+      "mood": "don_dap"
+     }
+    ]
+   },
+   {
+    "id": "scene02",
+    "badge": "THỰC ĐƠN ĐẾ CHẾ",
+    "banner_title": "CHUYÊN ĂN THỊT RẮN ĐỘC KHÁC",
+    "chapter_title": "Món khoái khẩu: các băng đảng rắn khác",
+    "hook": "TÊN KHOA HỌC NGHĨA LÀ KẺ ĂN RẮN",
+    "mood": "nghiem_trang_gia",
+    "parts": [
+     {
+      "text": "Trong thế giới ngầm của rừng rậm, tại sao mọi con rắn khác từ rắn ráo, rắn hổ mang thường cho đến rắn cạp nia kịch độc đều phải tắt tiếng ngay khi nghe tiếng xào xạc của Bố Già Rừng Rậm? Hãy lật sang trang hồ sơ thứ hai để xem thực đơn bữa tối của vị quân vương này! Báo cáo điều tra chính thức ghi rõ: tên khoa học của ngài là Ô-phi-ô-pha-gút hannah.",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Dịch nguyên văn từ tiếng Hy Lạp cổ đại sang tiếng Việt bình dân, từ Ô-phi-ô-pha-gút có nghĩa là... Kẻ chuyên ăn thịt rắn!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "[surprise-wa] Đúng vậy, bạn không hề nghe nhầm đâu! Rắn thông thường đi săn ếch nhái, săn chuột đồng hay chim sẻ cho nhẹ bụng. Còn Bố Già Rừng Rậm thì coi các băng đảng rắn khác chính là món mì sợi khoái khẩu hàng ngày của mình!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Từ rắn nước hiền lành, trăn nhỏ béo múp, cho tới những tay anh chị mang đầy nọc độc như rắn hổ mang thường hay rắn cạp nong, tất cả đều nằm gọn trong thực đơn điểm tâm của ngài!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Chỉ cần chạm mặt trên cùng một con đường mòn, Bố Già không cần nói nhiều, lao tới ngoạm chặt sau gáy đối thủ rồi nuốt chửng nguyên con dài cả mét như chúng ta húp một sợi phở khổng lồ vậy! [laughter] Đúng chuẩn phong cách ông trùm dọn dẹp sạch sẽ đối thủ cạnh tranh theo đúng nghĩa đen!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Khoan đã, thế nếu mấy con rắn độc kia cắn trả ngược lại vào mồm ngài thì sao hả sếp? Chẳng lẽ ngài mang sẵn thuốc giải trong túi áo à?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "Hỏi rất hay đấy anh bạn tò mò! Khi xơi một con rắn độc như rắn hổ mang thường, Bố Già Rừng Rậm đúng là có nguy cơ bị chính món ăn tối của mình phản đòn cắn lại.",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Nhưng cơ thể của vị vua này sở hữu hệ miễn dịch tự nhiên cực kỳ lì lợm trước nọc độc của nhiều loài rắn khác, kết hợp với chiến thuật khóa gáy chuẩn xác khiến con mồi chưa kịp mở miệng đã bị tiêm nọc làm tê liệt hệ thần kinh ngay lập tức!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Tuy vậy, đừng tưởng ngài bất tử nhé: đối với nọc độc của một số loài rắn lục thuộc họ khác, Bố Già vẫn có thể dính đòn đau điếng nếu sơ suất! Vì thế giới đế vương luôn chọn cách ra tay chớp nhoáng từ phía sau đầu, đúng kiểu làm ăn gọn gàng không để lại dấu vết của một tay trùm lão luyện.",
+      "mood": "tram_bi_an"
+     }
+    ]
+   },
+   {
+    "id": "scene03",
+    "badge": "VŨ KHÍ NỌC ĐỘC",
+    "banner_title": "LIỀU NỌC HẠ GỤC CẢ ĐÀN VOI?",
+    "chapter_title": "Sự thật đằng sau liều nọc 500mg",
+    "hook": "BẺ LÁI KHOA HỌC VỀ HUYỀN THOẠI HẠ VOI",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Bây giờ chúng ta bước vào kho vũ khí tối mật của đế chế này: hai chiếc răng nanh rỗng và tuyến nọc khổng lồ nằm hai bên thái dương! Có bao giờ bạn nghe lời đồn đại râm ran trên mạng rằng: chỉ một phát cắn của Rắn Hổ Mang Chúa là đủ hạ gục một con voi châu Á to lớn trong nháy mắt chưa?",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hãy kiểm chứng lời đồn huyền thoại này bằng dữ liệu độc chất học thực thụ ngay lập tức!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "[surprise-oh] Sự thật khoa học về sản lượng vũ khí của Bố Già Rừng Rậm là cực kỳ đáng nể: nếu xét từng giọt đơn lẻ, độ độc trên mỗi mi-li-gam của ngài thực ra KHÔNG phải mạnh nhất thế giới rắn, thua xa rắn biển hay rắn Taipan nội địa ở Úc! Nhưng thứ khiến ngài trở thành nỗi kinh hoàng thực sự chính là... DUNG TÍCH BÌNH XĂNG KHỔNG LỒ!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Trong một cú táp giữ chặt, Bố Già có thể bơm ra từ hai trăm đến năm trăm mi-li-gam nọc độc khô, thậm chí trong phòng thí nghiệm từng ghi nhận lượng nọc tối đa lên tới gần một ngàn mi-li-gam tức là trọn vẹn một gam nọc đặc sệt! Lượng nọc khổng lồ này dư sức kết liễu hai mươi người trưởng thành chỉ trong một lần cắn nếu không được tiêm huyết thanh kịp thời!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Báo cáo tổng chỉ huy, phòng độc chất đã tính toán xong: còn chuyện hạ gục con voi nặng bốn tấn thì sao ạ?",
+      "cast": "co_tro_ly"
+     },
+     {
+      "text": "[laughter] Cảm ơn cô trợ lý đã bóc phốt lời đồn đúng lúc! Các nhà độc chất học đã lấy máy tính ra bấm từng con số hẳn hoi rồi: xét theo tỷ lệ trọng lượng cơ thể khổng lồ của một con voi trưởng thành, một cú cắn trung bình năm trăm mi-li-gam trên lý thuyết vẫn chưa đủ đô để đánh gục ngay một chú voi to khỏe nếu chỉ cắn vào lớp da dày trên chân!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Trừ khi con rắn táp đúng vào chóp mũi mềm mỏng đầy mạch máu ở đầu vòi voi và giữ chặt bơm liên tục nhiều lần! Một vết cắn vào chân voi giống như muỗi đốt inox, nhưng đối với con người hay chó sói thì hỗn hợp độc tố thần kinh trong nọc sẽ chặn đứng tín hiệu từ não xuống cơ hoành, khiến nạn nhân ngạt thở và tim ngừng đập chỉ trong vòng ba mươi phút!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngoài ra, trong nọc của ngài còn chứa một hoạt chất đặc biệt tên là Ô-ha-nin giúp làm chậm nhịp tim và gây buồn ngủ li bì cho con mồi trước khi ngã gục.",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene04",
+    "badge": "BÀ CHỦ XÂY TỔ",
+    "banner_title": "LOÀI RẮN DUY NHẤT BIẾT XÂY NHÀ",
+    "chapter_title": "Kiến trúc sư tổ lá 2 tầng giữ nhiệt",
+    "hook": "BỎ TỔ TRƯỚC KHI NỞ ĐỂ KHỎI ĂN CON",
+    "mood": "bi_hai",
+    "parts": [
+     {
+      "text": "Đằng sau vẻ mặt lạnh lùng tàn nhẫn của một băng đảng khét tiếng rừng xanh, hồ sơ mật tiết lộ một khía cạnh gia đình cực kỳ éo le và ấm áp khiến bất kỳ ai nghe xong cũng phải ngỡ ngàng! Bạn có biết rằng trong hơn ba ngàn loài rắn đang bò trườn trên Trái Đất này, hầu hết các bà mẹ rắn đều đẻ trứng xong vào hốc đá rồi...",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "quay lưng bỏ đi biệt tăm không thèm ngoái lại nhìn mặt con hay không?",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "[surprise-ah] Riêng Hoàng hậu của Bố Già Rừng Rậm lại phá bỏ hoàn toàn quy tắc vô tâm đó! Rắn Hổ Mang Chúa là loài rắn DUY NHẤT trên toàn thế giới biết tự tay gom lá khô, cành cây mục và mùn rừng để xây dựng một ngôi nhà hai tầng thực thụ cho đàn con sắp chào đời!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Cô rắn mẹ dùng phần thân trước cuộn tròn như chiếc xe ủi đất mini, cần mẫn hốt từng đống lá khô vun thành một gò đất cao vững chãi! Tầng dưới là buồng ấp giữ từ hai mươi đến bốn mươi quả trứng trắng muốt, tận dụng hơi ấm tỏa ra tự nhiên từ quá trình phân hủy lá mục để giữ nhiệt ổn định suốt sáu mươi đến chín mươi ngày.",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Còn tầng trên là một mái vòm sang trọng nơi bà mẹ cuộn mình nằm gác suốt hai đến ba tháng trời, nhịn đói hoàn toàn để bảo vệ đàn trứng khỏi lũ cầy, kỳ đà hay lợn rừng háu ăn!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Này cháu ơi, ngày xưa ông nghe kể bà mẹ rắn nằm canh tổ kỹ thế mà sao đúng lúc trứng sắp nở lại tự dưng bỏ nhà đi mất biệt vậy?",
+      "cast": "ong_gia_ke"
+     },
+     {
+      "text": "[laughter] Ông cụ hỏi trúng ngay cú bẻ lái bi hài nhất của tự nhiên đấy ạ! Ngay trước ngày những đứa con bé bỏng khẽ nứt vỏ chui ra khỏi tổ chỉ vài hôm, người mẹ vĩ đại ấy bỗng nhiên lặng lẽ trườn đi biệt tích vào rừng sâu! Tại sao lại bỏ đi ngay giờ phút thiêng liêng nhất?",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "Lý do rất đơn giản nhưng nghe hơi phũ phàng: bởi vì bản năng Ô-phi-ô-pha-gút thích ăn thịt rắn khác trong người bà mẹ quá mạnh! Nếu ở lại nhìn thấy ba mươi chú rắn con ngoe nguẩy giống hệt những sợi bún tươi ngon lành bò ra trước mặt, bà mẹ có thể... lỡ miệng nuốt sạch chính đàn con mình vừa nhịn đói ba tháng để ấp!",
+      "mood": "bi_hai"
+     },
+     {
+      "text": "[sigh] Đúng là tình mẫu tử đỉnh cao của thế giới ngầm: yêu con bằng cách... tự cách ly mình ra xa cái bếp!",
+      "mood": "bi_hai"
+     }
+    ]
+   },
+   {
+    "id": "scene05",
+    "badge": "KHẮC TINH BÁO ĐỜI",
+    "banner_title": "ĐỤNG ĐỘ CHÍ PHÈO LỬNG MẬT",
+    "chapter_title": "Cuộc chạm trán với Lửng Mật Tập 1",
+    "hook": "KHÁNG NỌC VÀ BỎ CHẠY KHI THẤY NGƯỜI",
+    "mood": "don_dap",
+    "parts": [
+     {
+      "text": "Thống trị bầu trời tán lá thấp và nắm giữ liều nọc kinh hoàng như vậy, nhưng liệu đế chế của Bố Già Rừng Rậm có đối thủ nào dám vác mặt tới đập bàn đòi nợ không? Câu trả lời là CÓ! Và không ai xa lạ, đó chính là anh bạn cũ từng mở màn Tập một của kênh chúng ta: gã Chí Phèo nặng mười hai ki-lô-gam mang tên Lửng Mật và người anh em họ hàng gần là Cầy Mangut!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Hãy tưởng tượng cảnh tượng hài hước nhất rừng rậm khi hai kẻ liều mạng này giáp mặt nhau!",
+      "mood": "don_dap"
+     },
+     {
+      "text": "Bố Già Rừng Rậm dựng thân bành mang oai phong lẫm liệt tung cú mổ sấm sét! Nhưng trớ trêu thay, lớp da cao su dày sáu mi-li-mét lỏng lẻo của Lửng Mật kết hợp với các thụ thể thần kinh biến dị chống nọc giúp gã bất cần đời kia miễn nhiễm cực cao với độc tố thần kinh!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Kể cả khi bị dính một phát cắn trực diện khiến cơ thể ngấm độc, gã Chí Phèo chỉ việc lăn đùng ra... ngủ một giấc ngon lành khoảng hai tiếng đồng hồ để gan giải độc xong xuôi, rồi bật dậy ung dung tiếp tục nhai nốt bữa tiệc rắn đang dở! Gặp phải khách hàng cù nhầy kiểu đó, ngay cả vị vua rắn dài năm mét cũng chỉ biết lắc đầu ngao ngán mà rút lui cho lành!",
+      "mood": "hao_hung"
+     },
+     {
+      "text": "Ủa thế bình thường ông trùm này hung dữ lắm hả bác, gặp người đi rừng chắc ngài lao ra rượt đuổi chạy không kịp mất dép luôn nhỉ?",
+      "cast": "chu_ngo_ngac"
+     },
+     {
+      "text": "[laughter] Thêm một hiểu lầm to đùng nữa của phim ảnh đấy bạn ơi! Dù mang danh là hung thần nhưng thực chất tính cách của Bố Già Rừng Rậm cực kỳ... hướng nội và ngại giao tiếp! Khi cảm nhận thấy bước chân người rung chuyển từ xa truyền qua xương hàm dưới siêu nhạy, chín mươi phần trăm thời gian là ngài sẽ lẳng lặng chuồn lẹ vào bụi rậm trốn cho đỡ phiền phức!",
+      "mood": "nghiem_trang_gia"
+     },
+     {
+      "text": "Ngài chỉ dựng thân bành mang và gầm gừ bằng tiếng khè trầm đục như tiếng chó gầm khi bị dồn vào đường cùng không còn lối thoát mà thôi! Giống hệt một ông trùm thực thụ, ngài không bao giờ lãng phí lượng nọc quý giá để cắn bừa những sinh vật to xác không ăn được như con người chúng ta!",
+      "mood": "nghiem_trang_gia"
+     }
+    ]
+   },
+   {
+    "id": "scene06",
+    "badge": "TRẬT TỰ ĐẾ CHẾ",
+    "banner_title": "CẢNH SÁT TRƯỞNG CỦA RỪNG XANH",
+    "chapter_title": "Vì sao rừng già cần ông trùm này",
+    "hook": "BÀI HỌC SINH THÁI & BÓNG ĐEN TẬP 52",
+    "mood": "am_ap",
+    "parts": [
+     {
+      "text": "Nhiều khán giả từng thắc mắc rằng một loài rắn mang nọc độc nguy hiểm như vậy sao các nhà khoa học vẫn ngày đêm cứu hộ và bảo vệ nó trong Sách Đỏ?",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Sự thật sinh thái học trả lời câu hỏi đó vô cùng thuyết phục: chính nhờ thực đơn chuyên ăn rắn khác, Bố Già Rừng Rậm đóng vai trò như một vị cảnh sát trưởng thầm lặng điều tiết số lượng các loài rắn độc nhỏ hơn như rắn hổ mang thường hay cạp nia vốn thường xuyên bò vào khu dân cư gây nguy hiểm cho bà con nông dân!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Không có vị ông trùm này kiểm soát, đám rắn độc nhỏ sẽ bùng nổ mất kiểm soát khắp các đồng ruộng! Chưa hết, hoạt chất Ô-ha-nin quý giá chiết xuất từ nọc rắn hổ mang chúa còn đang được giới y học nghiên cứu làm thuốc giảm đau thần kinh mạnh gấp nhiều lần các loại thuốc thông thường mà không gây nghiện!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Vậy là hồ sơ đế chế của Bố Già Rừng Rậm đã khép lại với một cái kết đầy bất ngờ: bên dưới chiếc áo choàng đáng sợ dài năm phẩy năm mét là một kiến trúc sư xây tổ mẫu mực và người gác đền thầm lặng cho sự cân bằng của rừng già Đông Nam Á!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Nếu vô tình chạm mặt ngài ngoài thiên nhiên, đừng hoảng loạn tấn công, hãy lùi lại giữ khoảng cách an toàn để cả hai bên cùng bình an! Và bạn nghĩ sao: giữa vai trò ông trùm ăn thịt đồng loại hay người mẹ nhịn đói hai tháng xây nhà hai tầng, điều gì ở loài rắn này làm bạn kinh ngạc nhất? Hãy bình luận ngay bên dưới nhé!",
+      "mood": "am_ap"
+     },
+     {
+      "text": "Khoan đã, trước khi rời khỏi khu rừng già này, hãy nhìn xuống đầm lầy nước mặn tăm tối phía xa kia! Một bóng đen khổng lồ dài hơn sáu mét với bộ hàm bọc thép đang từ từ nổi lên mặt nước như chiếc tàu ngầm bọc sắt! Kẻ bí ẩn của tập năm mươi hai sở hữu cú táp mạnh nhất từng được máy đo lực ghi nhận trong thế giới động vật còn sống, mạnh gấp nhiều lần sư tử!",
+      "mood": "tram_bi_an"
+     },
+     {
+      "text": "Thế nhưng điểm yếu chí mạng của gã quái vật đầm lầy ấy lại buồn cười đến mức... chỉ một cuộn băng keo bán ngoài tiệm tạp hóa cũng đủ khóa chặt bộ hàm tử thần đó lại không mở ra nổi! Bạn đoán xem bóng đen khổng lồ kỳ quặc ấy là loài sinh vật nào? Hãy viết tên dự đoán của bạn vào phần bình luận để chờ màn giải mã kỹ thuật tập sau nhé!",
+      "mood": "tram_bi_an"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "target_s": 51.0,
+  "mood": "don_dap",
+  "text": "[surprise-oh] Trong thế giới ngầm rừng xanh, Rắn Hổ Mang Chúa chính là Bố Già Rừng Rậm chuyên ăn thịt các băng đảng rắn khác, kể cả rắn độc! Là loài rắn độc dài nhất hành tinh lên tới năm phẩy năm mét, ngài còn có tuyệt chiêu dựng đứng một phần ba thân người lên cao tới một phẩy tám mét để nhìn thẳng vào mắt đối thủ! Tên khoa học của ngài có nghĩa đen là Kẻ Ăn Thịt Rắn: chạm mặt hổ mang thường hay cạp nia là ngài ngoạm gáy nuốt chửng gọn gàng như húp mì sợi! Chỉ một cú cắn, ngài bơm tới năm trăm mi-li-gam nọc độc đủ sức hạ gục hai mươi người trưởng thành! [laughter] Ấy vậy mà bà mẹ của đế chế này lại là loài rắn duy nhất trên thế giới biết tự vun lá khô xây tổ hai tầng ấm áp để ấp bốn mươi quả trứng suốt hai tháng! Và đúng lúc trứng sắp nở, bà mẹ âm thầm bỏ đi vào rừng sâu... chỉ để tránh lỡ miệng ăn nhầm chính đàn con mới nở của mình!"
+ },
+ "seo": {
+  "title": "Rắn Hổ Mang Chúa: Chuyên Ăn Rắn Độc & Xây Nhà Hai Tầng?! | Tập 51",
+  "title_alternatives": [
+   "Tại Sao Rắn Hổ Mang Chúa Xây Tổ Rồi Bỏ Con Trước Lúc Nở?! | Tập 51",
+   "Hồ Sơ Đế Chế Rắn Hổ Mang Chúa: 500mg Nọc & Khắc Tinh Lửng Mật! | Tập 51"
+  ],
+  "en_title": "King Cobra Empire: The Snake-Eating Monarch That Builds a Two-Story Nest?! | Ep 51",
+  "en_hook": "Meet the Jungle Mafia Boss: stretching 5.5 meters long, rising 1.8m eye-to-eye with humans, dining exclusively on other venomous snakes, and secretly building two-story leaf nests!",
+  "en_chapters": [
+   "Imperial Dossier: The 5.5-Meter Monarch",
+   "Royal Menu: Dining on Venomous Rivals",
+   "500mg Venom Arsenal: Fact vs Elephant Myth",
+   "The Only Snake That Builds a Leaf Nest",
+   "Nemesis Alert: When Honey Badger Ignored Venom",
+   "Forest Sheriff & Mystery Silhouette Ep 52"
+  ],
+  "en_shorts_title": "The ONLY Snake That Eats Other Venomous Snakes & Builds a Nest?! #KingCobra",
+  "hook_paragraph": "Rắn Hổ Mang Chúa dài tới 5,5m, dựng thẳng 1/3 thân nhìn ngang mắt người và chuyên đi săn ăn thịt chính các loài rắn độc khác! Đằng sau liều nọc 500mg hạ 20 người lại là loài rắn DUY NHẤT trên Trái Đất biết gom lá xây tổ 2 tầng ấp trứng suốt 2 tháng — rồi âm thầm bỏ đi trước lúc con nở vì lý do dở khóc dở cười!",
+  "bullets": [
+   "Dựng đứng 1/3 cơ thể cao tới 1,8m nhìn thẳng mặt người trưởng thành",
+   "Tên khoa học Ophiophagus nghĩa đen là Kẻ Ăn Thịt Rắn — thực đơn chính là rắn độc",
+   "Bơm 200-500mg nọc khô mỗi cú cắn (tối đa 1.000mg), giải mã huyền thoại hạ gục voi",
+   "Loài rắn duy nhất tự vun lá xây tổ 2 tầng ấp 20-40 trứng suốt 60-90 ngày",
+   "Cuộc đụng độ bất ngờ với khắc tinh Lửng Mật (Tập 1) miễn nhiễm nọc thần kinh"
+  ],
+  "question": "Giữa cú dựng thân cao 1,8m nhìn thẳng mắt người và chuyện bà mẹ bỏ tổ để khỏi ăn nhầm con, sự thật nào về Rắn Hổ Mang Chúa khiến bạn bất ngờ nhất? Và bạn đoán bóng đen Tập 52 bị băng keo khóa miệng là ai?",
+  "next_teaser": "Tập 52: Quái vật đầm lầy dài 6m sở hữu lực cắn mạnh nhất hành tinh... nhưng chỉ một cuộn băng keo lại khóa chặt được miệng nó!",
+  "tags": [
+   "rắn hổ mang chúa",
+   "ran ho mang chua",
+   "king cobra",
+   "rắn ăn thịt rắn",
+   "rắn hổ chúa",
+   "động vật kỳ lạ",
+   "vẽ chuyện hoang dã",
+   "khoa học động vật",
+   "thế giới động vật",
+   "tập 51"
+  ],
+  "shorts_title": "Loài rắn chuyên ĂN THỊT RẮN ĐỘC & tự xây nhà 2 tầng?! 🐍👑 #độngvật #rắnhổmangchúa",
+  "shorts_desc": "Rắn Hổ Mang Chúa dài 5,5m không chỉ đứng cao 1,8m và mang 500mg nọc độc, mà còn là loài rắn duy nhất biết gom lá xây tổ hai tầng rồi lặng lẽ bỏ đi trước lúc trứng nở!",
+  "shorts_tags": [
+   "rắn hổ mang chúa",
+   "king cobra",
+   "rắn độc",
+   "động vật kỳ lạ",
+   "thế giới động vật",
+   "vẽ chuyện hoang dã"
+  ]
+ }
+}

@@ -1,0 +1,1974 @@
+{
+ "_doc": "Sinh bởi src/episode/build_plans.py từ specs/storyboard.json — sửa storyboard rồi chạy lại.",
+ "targets": {},
+ "scenes": {
+  "scene01": {
+   "chapter_no": 1,
+   "title": "SÁU ANH EM ĐỔI LUẬT CHƠI SABI SAND",
+   "hook": "SÁU ANH EM ĐỔI LUẬT THẢO NGUYÊN",
+   "card": false,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L01.png",
+     "stickers": [
+      {
+       "at": "2006",
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 2006",
+       "label": "Sabi Sand Nam Phi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Những bầy linh",
+     "image": "assets/long/L02.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Từ trong màn",
+     "image": "assets/long/L03.png",
+     "stickers": [
+      {
+       "at": "6 anh em",
+       "side": "R",
+       "y": 380,
+       "value": "6 ANH EM",
+       "label": "liên minh cực hiếm",
+       "target": [
+        0.5,
+        0.46
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong tự nhiên",
+     "image": "assets/long/L04.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng 6",
+     "image": "assets/long/L05.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đứng đầu nhóm",
+     "image": "assets/long/L06.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đi sát bên",
+     "image": "assets/long/L07.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mr T vốn",
+     "image": "assets/long/L08.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi bước vào",
+     "image": "assets/long/L09.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chỉ trong vòng",
+     "image": "assets/long/L10.png",
+     "stickers": [
+      {
+       "at": "40",
+       "side": "L",
+       "y": 400,
+       "value": ">40 ĐỊCH",
+       "label": "bị đánh bại mở cõi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Diện tích vương",
+     "image": "assets/long/L11.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tám bầy sư",
+     "image": "assets/long/L12.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu ví thảo",
+     "image": "assets/long/L13.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi đêm buông",
+     "image": "assets/long/L14.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ta đã theo",
+     "image": "assets/long/L15.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng lịch",
+     "image": "assets/long/L16.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt 6 năm",
+     "image": "assets/long/L17.png",
+     "stickers": [
+      {
+       "at": "2012",
+       "side": "R",
+       "y": 360,
+       "value": "2006-2012",
+       "label": "6 năm đế chế Mapogo",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Mr T và",
+     "image": "assets/long/L18.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sự chia tách",
+     "image": "assets/long/L19.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tháng 6 năm",
+     "image": "assets/long/L20.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong trận huyết",
+     "image": "assets/long/L21.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mr T may",
+     "image": "assets/long/L22.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không lâu sau,",
+     "image": "assets/long/L23.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vào năm 2012,",
+     "image": "assets/long/L24.png",
+     "stickers": [
+      {
+       "at": "15",
+       "side": "L",
+       "y": 420,
+       "value": "~15 TUỔI",
+       "label": "kỷ lục tuổi thọ đực",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà làm",
+     "image": "assets/long/L25.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng câu chuyện",
+     "image": "assets/long/L26.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Để hiểu trọn",
+     "image": "assets/long/L27.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chào mừng bạn",
+     "image": "assets/long/L28.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và bí mật",
+     "image": "assets/long/L29.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy mở trang",
+     "image": "assets/long/L30.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 01"
+  },
+  "scene02": {
+   "chapter_no": 2,
+   "title": "TỪ SƯ TỬ HANG KỶ BĂNG HÀ ĐẾN HAI PHÂN LOÀI NGÀY NAY",
+   "hook": "TỪNG THỐNG TRỊ CẢ ĐỊA CẦU",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L31.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong suốt kỷ",
+     "image": "assets/long/L32.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Công trình giải",
+     "image": "assets/long/L33.png",
+     "stickers": [
+      {
+       "at": "2020",
+       "side": "L",
+       "y": 360,
+       "value": "PNAS 2020",
+       "label": "giải mã ADN cổ đại",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Theo dữ liệu",
+     "image": "assets/long/L34.png",
+     "stickers": [
+      {
+       "at": "500.000 năm",
+       "side": "R",
+       "y": 380,
+       "value": "500K NĂM",
+       "label": "tách nhánh tiến hóa",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Sư Tử Hang Á-Âu, mang",
+     "image": "assets/long/L35.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chúng to lớn",
+     "image": "assets/long/L36.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trên vách hang",
+     "image": "assets/long/L37.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Những bức họa",
+     "image": "assets/long/L38.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng nhánh sư",
+     "image": "assets/long/L39.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tại vùng đất",
+     "image": "assets/long/L40.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một con Sư",
+     "image": "assets/long/L41.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tại hố nhựa",
+     "image": "assets/long/L42.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu Sư Tử",
+     "image": "assets/long/L43.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đáng tiếc là",
+     "image": "assets/long/L44.png",
+     "stickers": [
+      {
+       "at": "12.000 năm",
+       "side": "L",
+       "y": 400,
+       "value": "12.000 NĂM",
+       "label": "tuyệt chủng kỷ băng hà",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Toàn bộ di",
+     "image": "assets/long/L45.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng suốt hàng",
+     "image": "assets/long/L46.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mãi đến năm",
+     "image": "assets/long/L47.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhánh thứ nhất",
+     "image": "assets/long/L48.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhánh thứ hai",
+     "image": "assets/long/L49.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Điều gây bất",
+     "image": "assets/long/L50.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cũng thuộc nhánh",
+     "image": "assets/long/L51.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đáng buồn là",
+     "image": "assets/long/L52.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cập nhật bản",
+     "image": "assets/long/L53.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Dù thuộc nhánh",
+     "image": "assets/long/L54.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một chú Sư",
+     "image": "assets/long/L55.png",
+     "stickers": [
+      {
+       "at": "190kg",
+       "side": "L",
+       "y": 380,
+       "value": "190 KG",
+       "label": "trọng lượng đực lớn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi đó,",
+     "image": "assets/long/L56.png",
+     "stickers": [
+      {
+       "at": "150kg",
+       "side": "R",
+       "y": 400,
+       "value": "120-150 KG",
+       "label": "thân hình thon gọn cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Sư tử cũng",
+     "image": "assets/long/L57.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ vậy mà",
+     "image": "assets/long/L58.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng trước",
+     "image": "assets/long/L59.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và con đường",
+     "image": "assets/long/L60.png",
+     "stickers": [
+      {
+       "at": "80%",
+       "side": "L",
+       "y": 420,
+       "value": "80% RỦI RO",
+       "label": "không kịp trưởng thành",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Hãy cùng bước",
+     "image": "assets/long/L61.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 02"
+  },
+  "scene03": {
+   "chapter_no": 3,
+   "title": "TỪ HANG ĐÁ SƠ SINH ĐẾN KIẾP DU MỤC NOMAD",
+   "hook": "80% KHÔNG KỊP TRƯỞNG THÀNH",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L62.png",
+     "stickers": [
+      {
+       "at": "110 ngày",
+       "side": "L",
+       "y": 360,
+       "value": "110 NGÀY",
+       "label": "thời gian mang thai",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Đó thường là",
+     "image": "assets/long/L63.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi lứa sinh",
+     "image": "assets/long/L64.png",
+     "stickers": [
+      {
+       "at": "bốn chú",
+       "side": "R",
+       "y": 380,
+       "value": "1 - 4 CON",
+       "label": "mỗi lứa sinh tự nhiên",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong suốt 10",
+     "image": "assets/long/L65.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đáng kinh ngạc",
+     "image": "assets/long/L66.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Phải đợi đến",
+     "image": "assets/long/L67.png",
+     "stickers": [
+      {
+       "at": "tuần thứ tám",
+       "side": "L",
+       "y": 400,
+       "value": "6 - 8 TUẦN",
+       "label": "ra mắt toàn bầy đàn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Khoảnh khắc ấy",
+     "image": "assets/long/L68.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mọi bà mẹ",
+     "image": "assets/long/L69.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và bạn biết",
+     "image": "assets/long/L70.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mấy trò cắn",
+     "image": "assets/long/L71.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Này đứng yên",
+     "image": "assets/long/L72.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng tuổi",
+     "image": "assets/long/L73.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kẻ thù đầu",
+     "image": "assets/long/L74.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngoài ra, linh",
+     "image": "assets/long/L75.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng thảm kịch",
+     "image": "assets/long/L76.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong công trình",
+     "image": "assets/long/L77.png",
+     "stickers": [
+      {
+       "at": "1983",
+       "side": "R",
+       "y": 360,
+       "value": "NĂM 1983",
+       "label": "Packer & Pusey giải mã",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Bởi một liên",
+     "image": "assets/long/L78.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu để sư",
+     "image": "assets/long/L79.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Do đó, những",
+     "image": "assets/long/L80.png",
+     "stickers": [
+      {
+       "at": "9 tháng",
+       "side": "L",
+       "y": 400,
+       "value": "<9 THÁNG",
+       "label": "nhóm non dễ bị hại",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng các bà",
+     "image": "assets/long/L81.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Những chú sư tử con nào",
+     "image": "assets/long/L82.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các cô con",
+     "image": "assets/long/L83.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngược lại, những",
+     "image": "assets/long/L84.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Quy luật nghe",
+     "image": "assets/long/L85.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Từ khoảnh khắc",
+     "image": "assets/long/L86.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không có bầy",
+     "image": "assets/long/L87.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Họ phải học",
+     "image": "assets/long/L88.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chính trong những",
+     "image": "assets/long/L89.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chúng cùng nhau",
+     "image": "assets/long/L90.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi hội đủ",
+     "image": "assets/long/L91.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu một chú",
+     "image": "assets/long/L92.png",
+     "stickers": [
+      {
+       "at": "15",
+       "side": "R",
+       "y": 420,
+       "value": "15-16 TUỔI",
+       "label": "tuổi thọ sư tử cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Đằng sau hình",
+     "image": "assets/long/L93.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy bước vào",
+     "image": "assets/long/L94.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 03"
+  },
+  "scene04": {
+   "chapter_no": 4,
+   "title": "TIẾNG GẦM 114 DB & CÁI GIÁ ĐẮT CỦA BỜM ĐEN",
+   "hook": "BÍ MẬT BỜM ĐEN & TIẾNG GẦM",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L95.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Âm lượng tiếng",
+     "image": "assets/long/L96.png",
+     "stickers": [
+      {
+       "at": "114 dB",
+       "side": "L",
+       "y": 360,
+       "value": "114 DB",
+       "label": "vang xa tới 8km",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng bạn có",
+     "image": "assets/long/L97.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Câu trả lời",
+     "image": "assets/long/L98.png",
+     "stickers": [
+      {
+       "at": "2011",
+       "side": "R",
+       "y": 360,
+       "value": "PLOS ONE",
+       "label": "giải phẫu thanh quản",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi hầu",
+     "image": "assets/long/L99.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cấu trúc hình",
+     "image": "assets/long/L100.png",
+     "stickers": [
+      {
+       "at": "200Hz",
+       "side": "L",
+       "y": 400,
+       "value": "40 - 200HZ",
+       "label": "tần số siêu trầm",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Cộng thêm chiếc",
+     "image": "assets/long/L101.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nói một cách",
+     "image": "assets/long/L102.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và điều thú",
+     "image": "assets/long/L103.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Rời khỏi cổ",
+     "image": "assets/long/L104.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt hơn một",
+     "image": "assets/long/L105.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng công",
+     "image": "assets/long/L106.png",
+     "stickers": [
+      {
+       "at": "2002",
+       "side": "R",
+       "y": 380,
+       "value": "NĂM 2002",
+       "label": "thí nghiệm bờm đen",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Hai nhà khoa",
+     "image": "assets/long/L107.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kết quả làm",
+     "image": "assets/long/L108.png",
+     "stickers": [
+      {
+       "at": "90%",
+       "side": "L",
+       "y": 400,
+       "value": "~90% CHỌN",
+       "label": "sư tử cái mê bờm đen",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Phân tích dữ",
+     "image": "assets/long/L109.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vậy tại sao",
+     "image": "assets/long/L110.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bằng camera tầm",
+     "image": "assets/long/L111.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Màu đen hấp",
+     "image": "assets/long/L112.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi cơ thể",
+     "image": "assets/long/L113.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đó chính là nguyên",
+     "image": "assets/long/L114.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cũng vì luật",
+     "image": "assets/long/L115.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hừm, mặc bộ",
+     "image": "assets/long/L116.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và câu nói",
+     "image": "assets/long/L117.png",
+     "stickers": [
+      {
+       "at": "20 tiếng",
+       "side": "R",
+       "y": 400,
+       "value": "18-20 GIỜ",
+       "label": "ngủ mỗi ngày hồi pin",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chúng không hề",
+     "image": "assets/long/L118.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một khi đôi",
+     "image": "assets/long/L119.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong hàm răng",
+     "image": "assets/long/L120.png",
+     "stickers": [
+      {
+       "at": "8cm",
+       "side": "L",
+       "y": 380,
+       "value": "7 - 8 CM",
+       "label": "răng nanh kẹp cổ mồi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Lực cắn của",
+     "image": "assets/long/L121.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trên bề mặt",
+     "image": "assets/long/L122.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ở cự ly ngắn,",
+     "image": "assets/long/L123.png",
+     "stickers": [
+      {
+       "at": "80 km/h",
+       "side": "R",
+       "y": 420,
+       "value": "~80 KM/H",
+       "label": "bứt tốc quãng cực ngắn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Một chi tiết",
+     "image": "assets/long/L124.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sở hữu tiếng",
+     "image": "assets/long/L125.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vũ khí mạnh",
+     "image": "assets/long/L126.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 04"
+  },
+  "scene05": {
+   "chapter_no": 5,
+   "title": "XÃ HỘI MẪU HỆ, SỰ THẬT VỀ VAI TRÒ SƯ TỬ ĐỰC & SƯ TỬ TRÈO CÂY ISHASHA",
+   "hook": "MÈO LỚN DUY NHẤT SỐNG BẦY",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L127.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Duy nhất chỉ",
+     "image": "assets/long/L128.png",
+     "stickers": [
+      {
+       "at": "30",
+       "side": "L",
+       "y": 360,
+       "value": "TỚI 30 CON",
+       "label": "đại gia đình bầy pride",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tại sao sư",
+     "image": "assets/long/L129.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng những",
+     "image": "assets/long/L130.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Giữa vùng thảo",
+     "image": "assets/long/L131.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một nàng sư",
+     "image": "assets/long/L132.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vì vậy, trái",
+     "image": "assets/long/L133.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các ông vua",
+     "image": "assets/long/L134.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi buổi chiều",
+     "image": "assets/long/L135.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và nhắc tới",
+     "image": "assets/long/L136.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khoan vội oan",
+     "image": "assets/long/L137.png",
+     "stickers": [
+      {
+       "at": "85-90%",
+       "side": "R",
+       "y": 380,
+       "value": "85 - 90%",
+       "label": "chuyến săn sư tử cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Này các cậu",
+     "image": "assets/long/L138.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đúng như lời",
+     "image": "assets/long/L139.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chưa dừng lại",
+     "image": "assets/long/L140.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hơn nữa, nghiên",
+     "image": "assets/long/L141.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "chỉ là chúng",
+     "image": "assets/long/L139.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sư tử vốn",
+     "image": "assets/long/L142.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng nếu",
+     "image": "assets/long/L143.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trên những cành",
+     "image": "assets/long/L144.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà sinh",
+     "image": "assets/long/L145.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thứ hai, tán",
+     "image": "assets/long/L146.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đáng kinh ngạc",
+     "image": "assets/long/L147.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bầy đàn đoàn",
+     "image": "assets/long/L148.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy mở Chương",
+     "image": "assets/long/L149.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 05"
+  },
+  "scene06": {
+   "chapter_no": 6,
+   "title": "CHIẾN THUẬT SĂN ĐÊM KHÔNG TRĂNG & CUỘC CHIẾN VỚI TRÂU RỪNG, LINH CẨU",
+   "hook": "ĐÊM KHÔNG TRĂNG ĐÁNG SỢ NHẤT",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L150.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngược lại, đêm",
+     "image": "assets/long/L151.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sự thật rợn",
+     "image": "assets/long/L152.png",
+     "stickers": [
+      {
+       "at": "2011",
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 2011",
+       "label": "đêm tối săn hiệu quả",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Phân tích hàng",
+     "image": "assets/long/L153.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong những đêm",
+     "image": "assets/long/L154.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ngược lại, vào",
+     "image": "assets/long/L155.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí công",
+     "image": "assets/long/L156.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Lý do cực",
+     "image": "assets/long/L157.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi bước vào",
+     "image": "assets/long/L158.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thường thì hai",
+     "image": "assets/long/L159.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong khi đó,",
+     "image": "assets/long/L160.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đúng khoảnh khắc",
+     "image": "assets/long/L161.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ phối hợp",
+     "image": "assets/long/L162.png",
+     "stickers": [
+      {
+       "at": "30%",
+       "side": "R",
+       "y": 380,
+       "value": "~30% ĐẠT",
+       "label": "tăng vọt nhờ săn nhóm",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Dù vậy, con",
+     "image": "assets/long/L163.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế giới hoang",
+     "image": "assets/long/L164.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Không chỉ chật",
+     "image": "assets/long/L165.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Đối thủ nguy",
+     "image": "assets/long/L166.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một chú trâu",
+     "image": "assets/long/L167.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kẻ thù truyền kiếp thứ",
+     "image": "assets/long/L168.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt hàng chục",
+     "image": "assets/long/L169.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Linh cẩu đốm là",
+     "image": "assets/long/L170.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tuy nhiên, cuộc",
+     "image": "assets/long/L171.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Các nhà khoa",
+     "image": "assets/long/L172.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bên bờ sông",
+     "image": "assets/long/L173.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Còn trước những",
+     "image": "assets/long/L174.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí ngay",
+     "image": "assets/long/L175.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Qua hàng triệu",
+     "image": "assets/long/L176.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng khi",
+     "image": "assets/long/L177.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Hãy mở Chương",
+     "image": "assets/long/L178.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 06"
+  },
+  "scene07": {
+   "chapter_no": 7,
+   "title": "BÓNG MA TSAVO 1898, CHÚ SƯ TỬ CHRISTIAN & BI KỊCH CECIL",
+   "hook": "BA CÂU CHUYỆN CHẤN ĐỘNG THẾ GIỚI",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L179.png",
+     "stickers": [
+      {
+       "at": "1898",
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 1898",
+       "label": "bóng ma đường sắt",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Đột nhiên, một",
+     "image": "assets/long/L180.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt 9 tháng",
+     "image": "assets/long/L181.png",
+     "stickers": [
+      {
+       "at": "9 tháng",
+       "side": "R",
+       "y": 380,
+       "value": "9 THÁNG",
+       "label": "đình trệ đường sắt",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Trung tá John",
+     "image": "assets/long/L182.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong cuốn hồi",
+     "image": "assets/long/L183.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng hơn",
+     "image": "assets/long/L184.png",
+     "stickers": [
+      {
+       "at": "2009",
+       "side": "L",
+       "y": 400,
+       "value": "PNAS 2009",
+       "label": "pháp y đồng vị Tsavo",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Họ lấy mẫu",
+     "image": "assets/long/L185.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Kết quả khoa",
+     "image": "assets/long/L186.png",
+     "stickers": [
+      {
+       "at": "35",
+       "side": "R",
+       "y": 400,
+       "value": "~35 NGƯỜI",
+       "label": "kết quả pháp y đồng vị",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Và điều quan",
+     "image": "assets/long/L187.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi soi kỹ",
+     "image": "assets/long/L188.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cùng đúng năm",
+     "image": "assets/long/L189.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nếu Tsavo là",
+     "image": "assets/long/L190.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vào năm 1969,",
+     "image": "assets/long/L191.png",
+     "stickers": [
+      {
+       "at": "1969",
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 1969",
+       "label": "mua tại Harrods London",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tình cờ dạo",
+     "image": "assets/long/L192.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Động lòng trắc",
+     "image": "assets/long/L193.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chú sư tử nhỏ",
+     "image": "assets/long/L194.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhưng chỉ chưa",
+     "image": "assets/long/L195.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhờ sự kết",
+     "image": "assets/long/L196.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "1 năm sau ngày",
+     "image": "assets/long/L197.png",
+     "stickers": [
+      {
+       "at": "1971",
+       "side": "R",
+       "y": 380,
+       "value": "NĂM 1971",
+       "label": "màn đoàn tụ lịch sử",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Từ trên sườn",
+     "image": "assets/long/L198.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thậm chí Christian",
+     "image": "assets/long/L199.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thế nhưng chỉ",
+     "image": "assets/long/L200.png",
+     "stickers": [
+      {
+       "at": "2015",
+       "side": "L",
+       "y": 400,
+       "value": "NĂM 2015",
+       "label": "bi kịch sư tử Cecil",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Tại vườn quốc",
+     "image": "assets/long/L201.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cecil vốn rất",
+     "image": "assets/long/L202.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Vào một đêm",
+     "image": "assets/long/L203.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cái chết oan",
+     "image": "assets/long/L204.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và điều khiến",
+     "image": "assets/long/L205.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Ba câu chuyện",
+     "image": "assets/long/L206.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Liệu trong tương",
+     "image": "assets/long/L207.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 07"
+  },
+  "scene08": {
+   "chapter_no": 8,
+   "title": "BẢO TỒN SƯ TỬ CHÂU PHI & PHÁT MINH LION LIGHTS CỦA CẬU BÉ 11 TUỔI",
+   "hook": "ÁNH ĐÈN NHỎ CỨU CẢ ĐẾ CHẾ",
+   "card": true,
+   "beats": [
+    {
+     "at": 0,
+     "image": "assets/long/L208.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Theo đánh giá",
+     "image": "assets/long/L209.png",
+     "stickers": [
+      {
+       "at": "2024",
+       "side": "L",
+       "y": 360,
+       "value": "IUCN 2024",
+       "label": "báo động Sắp Nguy Cấp",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Từ con số",
+     "image": "assets/long/L210.png",
+     "stickers": [
+      {
+       "at": "25.000",
+       "side": "R",
+       "y": 380,
+       "value": "20-25 NGÀN",
+       "label": "sụt giảm gần 90%",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Chúng đã hoàn",
+     "image": "assets/long/L211.png",
+     "stickers": [
+      {
+       "at": "90%",
+       "side": "L",
+       "y": 400,
+       "value": "MẤT >90%",
+       "label": "vùng phân bố lịch sử",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Nguyên nhân của",
+     "image": "assets/long/L212.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Khi các trang",
+     "image": "assets/long/L213.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Bài toán nan",
+     "image": "assets/long/L214.png",
+     "stickers": [
+      {
+       "at": "11 tuổi",
+       "side": "R",
+       "y": 360,
+       "value": "11 TUỔI",
+       "label": "cậu bé Maasai tài trí",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Cậu bé ấy",
+     "image": "assets/long/L215.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Suốt nhiều tháng",
+     "image": "assets/long/L216.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Thay vì cầm",
+     "image": "assets/long/L217.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cậu thử đốt",
+     "image": "assets/long/L218.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Rồi một đêm",
+     "image": "assets/long/L219.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Một ý tưởng",
+     "image": "assets/long/L220.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Richard tận dụng",
+     "image": "assets/long/L221.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Mỗi khi màn",
+     "image": "assets/long/L222.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Điều kỳ diệu",
+     "image": "assets/long/L223.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Tin vui chấn",
+     "image": "assets/long/L224.png",
+     "stickers": [
+      {
+       "at": "2013",
+       "side": "L",
+       "y": 380,
+       "value": "TED 2013",
+       "label": "Lion Lights nhân rộng",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "at": "Câu chuyện của",
+     "image": "assets/long/L225.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Nhìn lại toàn",
+     "image": "assets/long/L226.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Từ vòng đời",
+     "image": "assets/long/L227.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và cuối cùng",
+     "image": "assets/long/L228.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Sư Tử Châu Phi chưa",
+     "image": "assets/long/L229.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Chừng nào tiếng",
+     "image": "assets/long/L230.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Cảm ơn bạn",
+     "image": "assets/long/L231.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Trong toàn bộ",
+     "image": "assets/long/L232.png",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "at": "Và đừng quên",
+     "image": "assets/long/L233.png",
+     "stickers": [],
+     "impacts": []
+    }
+   ],
+   "badge": "CHƯƠNG 08"
+  }
+ }
+}

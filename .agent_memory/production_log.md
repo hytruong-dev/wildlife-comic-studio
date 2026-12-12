@@ -897,3 +897,7 @@
 ### Video: mega-06-chuyen-tau-toc-hanh-bi-an - "Chuyen Tau Toc Hanh Bi An (Tap 51-60)" (2026-12-01 15:27)
 - **Thời lượng:** 3737.5s | **Độ phân giải:** 1920x1080 @ 30fps
 - **Bài học rút ra:** Type A 100% moi, Art Deco Noir 1930s, tham_tu_co_dien, 524 anh dai + 12 Shorts, 0 trung n-gram, QA PASS (long 62:17, shorts 00:54)
+
+### Video: tap-61-su-tu-chau-phi - "38:02" (2026-12-10 11:19)
+- **Thời lượng:** 100.0s | **Độ phân giải:** 1920x1080 @ 30fps
+- **Bài học rút ra:** Phim Tài Liệu Toàn Tập #01: Sư Tử Châu Phi — Hybrid Pop-Up 3D Savanna Book (9 clips 1080p) + 2D Whiteboard (234 beats, 8 chapters) + Shorts (00:54, 12 beats), QA PASS (-15.3 LUFS, TP -2.0, 0% frozen)

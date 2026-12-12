@@ -137,21 +137,18 @@ async function upload(page, v, tag, hhmm) {
     await plTrigger.scrollIntoViewIfNeeded();
     await plTrigger.click({ timeout: 5000 });
     await page.waitForTimeout(1500);
-    const plClicked = await page.evaluate((plName) => {
-      const items = [...document.querySelectorAll('ytcp-playlist-dialog li, ytcp-playlist-dialog ytcp-checkbox-lit, ytcp-playlist-dialog tp-yt-paper-checkbox')];
-      for (const item of items) {
-        if (item.innerText && item.innerText.includes(plName)) {
-          const cb = item.querySelector('tp-yt-paper-checkbox, input[type="checkbox"], #checkbox') || item;
-          cb.click();
-          return true;
-        }
-      }
-      return false;
-    }, CH.playlist);
-    if (!plClicked) throw new Error(`playlist "${CH.playlist}" not found in dialog`);
+    const plItem = dlg.page().locator('ytcp-playlist-dialog ytcp-checkbox-lit, ytcp-playlist-dialog label, ytcp-playlist-dialog li').filter({ hasText: CH.playlist }).filter({ visible: true }).first();
+    await plItem.waitFor({ timeout: 8000 });
+    const chk = plItem.locator('tp-yt-paper-checkbox, #checkbox, input[type="checkbox"]').first();
+    const tgt = (await chk.count()) ? chk : plItem;
+    const isChecked = await plItem.getAttribute('checked').catch(() => null);
+    if (isChecked === null) await tgt.click({ force: true });
+    await page.waitForTimeout(900);
+    await page.locator('ytcp-playlist-dialog #done-button, ytcp-playlist-dialog ytcp-button, ytcp-playlist-dialog button').filter({ hasText: /Xong|Done/i }).filter({ visible: true }).last().click({ timeout: 5000 });
     await page.waitForTimeout(1000);
-    await page.locator('ytcp-playlist-dialog ytcp-button:has-text("Xong"), ytcp-playlist-dialog #done-button, ytcp-playlist-dialog button:has-text("Xong")').first().click({ timeout: 5000 });
-    console.log('  playlist set');
+    const plAfter = await dlg.locator('ytcp-video-metadata-playlists').innerText().catch(() => '');
+    if (!plAfter.includes(CH.playlist)) throw new Error(`playlist selection failed (field=${plAfter.trim()})`);
+    console.log('  playlist set:', CH.playlist);
   } catch (e) {  // LESSON-86: this used to fail silently for weeks because the playlist did not exist
     console.log(`  !! PLAYLIST NOT SET (${e.message}) — add the video to "${CH.playlist}" by hand`);
     await page.keyboard.press('Escape').catch(() => {});

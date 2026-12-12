@@ -6,75 +6,135 @@
  "beats": [
   {
    "at_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
    "stickers": []
   },
   {
    "at": "Trước khi con người xuất hiện",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S02.png",
    "stickers": []
   },
   {
    "at": "quy mô công nghiệp sâu 8m",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S03.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "sâu 8m",
+     "side": "R",
+     "y": 540,
+     "value": "SÂU 8 MÉT",
+     "label": "trồng nấm công nghiệp",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
   },
   {
    "at": "Bí mật kinh hoàng nằm ở chỗ",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
    "stickers": []
   },
   {
    "at": "Chúng cắt lá cây không phải để ăn",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
    "stickers": []
   },
   {
    "at": "như máy cưa xẻ nát lá",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "máy cưa",
+     "side": "L",
+     "y": 560,
+     "value": "CƯA LÁ",
+     "label": "làm phân bón nuôi nấm",
+     "target": [
+      0.48,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "at": "Tổ của chúng đào bới hơn 40 tấn",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S07.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "40 tấn",
+     "side": "R",
+     "y": 540,
+     "value": "40 TẤN ĐẤT",
+     "label": "công trình ngầm khổng lồ",
+     "target": [
+      0.54,
+      0.56
+     ]
+    }
+   ]
   },
   {
    "at": "hệ thống thông gió đối lưu tự nhiên",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
    "stickers": []
   },
   {
    "at": "giữ nhiệt độ luôn ổn định ở 25°C",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S09.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "25°C",
+     "side": "L",
+     "y": 560,
+     "value": "ĐÚNG 25°C",
+     "label": "điều hòa không dùng điện",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
   },
   {
    "at": "Thậm chí trên mai kiến còn có vi khuẩn",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S10.png",
    "stickers": []
   },
   {
    "at": "để bảo vệ mùa màng",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S11.png",
    "stickers": []
   },
   {
    "at": "Đúng là bậc thầy công trình vĩ đại",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S12.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "Đúng là",
+     "side": "R",
+     "y": 540,
+     "value": "50 TRIỆU",
+     "label": "nông nghiệp cổ đại",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
   }
  ]
 }

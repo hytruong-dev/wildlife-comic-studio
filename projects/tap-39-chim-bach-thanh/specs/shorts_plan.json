@@ -6,73 +6,133 @@
  "beats": [
   {
    "at_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "50g",
+     "side": "R",
+     "y": 540,
+     "value": "50 GAM",
+     "label": "bé bằng lòng bàn tay",
+     "target": [
+      0.52,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "at": "Sát Thủ Đồ Tể",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S02.png",
    "stickers": []
   },
   {
    "at": "Bí mật rợn người nằm ở chiếc mỏ",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
    "stickers": []
   },
   {
    "at": "hai mấu răng xương sắc bén",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "hai mấu răng",
+     "side": "L",
+     "y": 560,
+     "value": "2 MẤU RĂNG",
+     "label": "răng xương kẹp cổ mồi",
+     "target": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
   },
   {
    "at": "bẻ gãy đốt sống cổ con mồi",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "chớp mắt",
+     "side": "R",
+     "y": 540,
+     "value": "CẮN ĐỨT CỔ",
+     "label": "chỉ trong chớp mắt",
+     "target": [
+      0.52,
+      0.48
+     ]
+    }
+   ]
   },
   {
    "at": "Vì đôi chân chim sẻ quá yếu",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S06.png",
    "stickers": []
   },
   {
    "at": "sáng tạo ra một tuyệt chiêu độc nhất",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
    "stickers": []
   },
   {
    "at": "Xiên thủng xác con mồi",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S08.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "nhọn hoắt",
+     "side": "L",
+     "y": 560,
+     "value": "XIÊN GAI",
+     "label": "kho thịt treo trên cành",
+     "target": [
+      0.54,
+      0.56
+     ]
+    }
+   ]
   },
   {
    "at": "làm điểm tựa xé thịt",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S09.png",
    "stickers": []
   },
   {
    "at": "Thậm chí những con cào cào cực độc",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S10.png",
    "stickers": []
   },
   {
    "at": "treo gai phơi nắng suốt 48 giờ",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S11.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "48 giờ",
+     "side": "R",
+     "y": 540,
+     "value": "48 GIỜ",
+     "label": "phơi nắng bay hết độc",
+     "target": [
+      0.55,
+      0.55
+     ]
+    }
+   ]
   },
   {
    "at": "Một kho lương thực rùng rợn biến nó thành",
-   "draw_s": 1.0,
+   "draw_s": 0.75,
    "image": "assets/shorts/S12.png",
    "stickers": []
   }

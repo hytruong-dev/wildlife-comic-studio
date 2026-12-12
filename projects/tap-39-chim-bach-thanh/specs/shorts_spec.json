@@ -7,7 +7,7 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 42.01,
+ "voice_end_s": 41.27,
  "outro_buffer_s": 1.5,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-39-chim-bach-thanh_shorts.mp4",
@@ -16,333 +16,394 @@
   835
  ],
  "preview_times": [
-  1.8,
-  7.45,
-  12.99,
-  15.47,
-  17.53,
-  20.71,
-  23.71,
-  25.81,
-  30.59,
-  32.15,
-  34.73,
-  39.23
+  1.08,
+  6.46,
+  11.95,
+  14.43,
+  16.49,
+  19.72,
+  22.67,
+  24.82,
+  29.55,
+  31.11,
+  33.74,
+  38.24
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 2.18,
+     "side": "R",
+     "y": 540,
+     "value": "50 GAM",
+     "label": "bé bằng lòng bàn tay",
+     "target": [
+      0.52,
+      0.45
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 0.88,
+     "t": 0.14,
      "text": "Bạn có tin"
     },
     {
-     "t": 1.32,
+     "t": 0.58,
      "text": "một chú chim"
     },
     {
-     "t": 2.0,
+     "t": 1.26,
      "text": "nhỏ nặng"
     },
     {
-     "t": 2.7,
+     "t": 1.96,
      "text": "chỉ 50g với"
     },
     {
-     "t": 3.94,
+     "t": 3.2,
      "text": "vẻ ngoài ngây"
     },
     {
-     "t": 4.58,
+     "t": 3.84,
      "text": "thơ lại mang danh"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 5.65,
-   "draw_s": 1.0,
+   "start_s": 4.91,
+   "draw_s": 0.75,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 5.66,
+     "t": 4.92,
      "text": "hiệu Sát Thủ"
     },
     {
-     "t": 6.36,
+     "t": 5.62,
      "text": "Đồ Tể khét"
     },
     {
-     "t": 7.04,
+     "t": 6.3,
      "text": "tiếng nhất thế"
     },
     {
-     "t": 7.54,
+     "t": 6.8,
      "text": "giới tự nhiên"
     },
     {
-     "t": 8.02,
+     "t": 7.28,
      "text": "không? Đó chính"
     },
     {
-     "t": 9.9,
+     "t": 9.16,
      "text": "là Chim Bách Thanh!"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 11.19,
-   "draw_s": 1.0,
+   "start_s": 10.45,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
    "stickers": [],
    "captions": [
     {
-     "t": 11.44,
+     "t": 10.7,
      "text": "Bí mật rợn"
     },
     {
-     "t": 12.08,
+     "t": 11.34,
      "text": "người nằm ở"
     },
     {
-     "t": 12.84,
+     "t": 12.1,
      "text": "chiếc mỏ móc câu"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 13.67,
-   "draw_s": 1.0,
+   "start_s": 12.93,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 13.18,
+     "side": "L",
+     "y": 560,
+     "value": "2 MẤU RĂNG",
+     "label": "răng xương kẹp cổ mồi",
+     "target": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 13.82,
+     "t": 13.08,
      "text": "có hai mấu"
     },
     {
-     "t": 14.3,
+     "t": 13.56,
      "text": "răng xương sắc"
     },
     {
-     "t": 14.94,
+     "t": 14.2,
      "text": "bén có"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 15.73,
-   "draw_s": 1.0,
+   "start_s": 14.99,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 17.22,
+     "side": "R",
+     "y": 540,
+     "value": "CẮN ĐỨT CỔ",
+     "label": "chỉ trong chớp mắt",
+     "target": [
+      0.52,
+      0.48
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 15.8,
+     "t": 15.06,
      "text": "thể bẻ gãy"
     },
     {
-     "t": 16.5,
+     "t": 15.76,
      "text": "đốt sống cổ"
     },
     {
-     "t": 17.16,
+     "t": 16.42,
      "text": "con mồi chỉ"
     },
     {
-     "t": 17.78,
+     "t": 17.04,
      "text": "trong chớp mắt!"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 18.91,
-   "draw_s": 1.0,
+   "start_s": 18.17,
+   "draw_s": 0.75,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 19.16,
+     "t": 18.42,
      "text": "Vì đôi chân"
     },
     {
-     "t": 19.54,
+     "t": 18.8,
      "text": "chim sẻ quá"
     },
     {
-     "t": 20.28,
+     "t": 19.54,
      "text": "yếu không thể"
     },
     {
-     "t": 20.94,
+     "t": 20.2,
      "text": "giữ chặt mồi,"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 21.91,
-   "draw_s": 1.0,
+   "start_s": 21.17,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 21.94,
+     "t": 21.2,
      "text": "nó đã sáng"
     },
     {
-     "t": 22.38,
+     "t": 21.64,
      "text": "tạo ra một"
     },
     {
-     "t": 23.0,
+     "t": 22.26,
      "text": "tuyệt chiêu độc"
     },
     {
-     "t": 23.66,
+     "t": 22.92,
      "text": "nhất vô"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 24.01,
-   "draw_s": 1.0,
+   "start_s": 23.27,
+   "draw_s": 0.75,
    "image": "assets/shorts/S08.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 26.16,
+     "side": "L",
+     "y": 560,
+     "value": "XIÊN GAI",
+     "label": "kho thịt treo trên cành",
+     "target": [
+      0.54,
+      0.56
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 24.02,
+     "t": 23.28,
      "text": "nhị: Xiên thủng"
     },
     {
-     "t": 25.26,
+     "t": 24.52,
      "text": "xác con mồi"
     },
     {
-     "t": 25.92,
+     "t": 25.18,
      "text": "lên những chiếc"
     },
     {
-     "t": 26.5,
+     "t": 25.76,
      "text": "gai cây nhọn"
     },
     {
-     "t": 27.08,
+     "t": 26.34,
      "text": "hoắt hoặc hàng"
     },
     {
-     "t": 27.96,
+     "t": 27.22,
      "text": "rào dây thép gai"
     }
    ]
   },
   {
    "id": "s09",
-   "start_s": 28.79,
-   "draw_s": 1.0,
+   "start_s": 28.05,
+   "draw_s": 0.7,
    "image": "assets/shorts/S09.png",
    "stickers": [],
    "captions": [
     {
-     "t": 28.94,
+     "t": 28.2,
      "text": "để làm điểm"
     },
     {
-     "t": 29.4,
+     "t": 28.66,
      "text": "tựa xé thịt!"
     }
    ]
   },
   {
    "id": "s10",
-   "start_s": 30.35,
-   "draw_s": 1.0,
+   "start_s": 29.61,
+   "draw_s": 0.7,
    "image": "assets/shorts/S10.png",
    "stickers": [],
    "captions": [
     {
-     "t": 30.6,
+     "t": 29.86,
      "text": "Thậm chí những"
     },
     {
-     "t": 31.26,
+     "t": 30.52,
      "text": "con cào cào"
     },
     {
-     "t": 32.04,
+     "t": 31.3,
      "text": "cực độc cũng bị"
     }
    ]
   },
   {
    "id": "s11",
-   "start_s": 32.93,
-   "draw_s": 1.0,
+   "start_s": 32.19,
+   "draw_s": 0.75,
    "image": "assets/shorts/S11.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 33.82,
+     "side": "R",
+     "y": 540,
+     "value": "48 GIỜ",
+     "label": "phơi nắng bay hết độc",
+     "target": [
+      0.55,
+      0.55
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 33.02,
+     "t": 32.28,
      "text": "nó treo gai"
     },
     {
-     "t": 33.68,
+     "t": 32.94,
      "text": "phơi nắng suốt"
     },
     {
-     "t": 34.56,
+     "t": 33.82,
      "text": "48 giờ cho"
     },
     {
-     "t": 35.48,
+     "t": 34.74,
      "text": "bay hết chất"
     },
     {
-     "t": 35.98,
+     "t": 35.24,
      "text": "độc rồi mới ăn!"
     }
    ]
   },
   {
    "id": "s12",
-   "start_s": 37.43,
-   "draw_s": 1.0,
+   "start_s": 36.69,
+   "draw_s": 0.75,
    "image": "assets/shorts/S12.png",
    "stickers": [],
    "captions": [
     {
-     "t": 37.68,
+     "t": 36.94,
      "text": "Một kho lương"
     },
     {
-     "t": 38.38,
+     "t": 37.64,
      "text": "thực rùng rợn"
     },
     {
-     "t": 39.06,
+     "t": 38.32,
      "text": "biến nó thành"
     },
     {
-     "t": 39.96,
+     "t": 39.22,
      "text": "thám tử sát"
     },
     {
-     "t": 40.76,
+     "t": 40.02,
      "text": "thủ thiên tài"
     },
     {
-     "t": 41.28,
+     "t": 40.54,
      "text": "của bụi rậm!"
     }
    ]

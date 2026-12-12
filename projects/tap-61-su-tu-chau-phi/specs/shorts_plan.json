@@ -1,0 +1,104 @@
+{
+ "title_lines": [
+  "SƯ TỬ CHÂU PHI",
+  "BÍ MẬT BỜM ĐEN & LIÊN MINH MAPOGO"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 1.0,
+   "image": "assets/shorts/S01.png",
+   "stickers": []
+  },
+  {
+   "at": "Năm 2002, hai",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "2002",
+     "side": "L",
+     "y": 520,
+     "value": "NĂM 2002",
+     "label": "thí nghiệm bờm đen",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "đã đặt những",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  },
+  {
+   "at": "Kết quả gây",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "Nhưng cái giá",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "làm thân nhiệt",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S09.png",
+   "stickers": []
+  },
+  {
+   "at": "Chưa hết đâu!",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "thống trị cả",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S10.png",
+   "stickers": []
+  },
+  {
+   "at": "Chưa kể bí",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S11.png",
+   "stickers": [
+    {
+     "at": "114 dB",
+     "side": "R",
+     "y": 520,
+     "value": "114 DB",
+     "label": "tiếng gầm vang xa 8km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "và phát minh",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "Nhưng liệu giữa",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S12.png",
+   "stickers": []
+  },
+  {
+   "at": "Hãy bấm vào",
+   "draw_s": 0.9,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  }
+ ]
+}

@@ -1,68 +1,129 @@
 {
-  "title_lines": [
-    "TƯỢNG ĐÁ ĐẦM LẦY",
-    "SÚNG MÁY GÕ MỎ?!"
-  ],
-  "beats": [
+ "title_lines": [
+  "TƯỢNG ĐÁ ĐẦM LẦY",
+  "SÚNG MÁY GÕ MỎ?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 0.28,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
     {
-      "at_s": 0.0,
-      "draw_s": 1.0,
-      "image": "assets/shorts/S01.png",
-      "stickers": []
-    },
-    {
-      "at": "Hãy nhìn chú Cò Mỏ",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S02.png",
-      "stickers": []
-    },
-    {
-      "at": "đứng bất động giữa bãi",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S02b.png",
-      "stickers": []
-    },
-    {
-      "at": "Chiếc mỏ dài 24cm",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S03.png",
-      "stickers": []
-    },
-    {
-      "at": "sẵn sàng tung cú bổ",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S03b.png",
-      "stickers": []
-    },
-    {
-      "at": "Mỗi khi đêm xuống nó",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S04.png",
-      "stickers": []
-    },
-    {
-      "at": "Ở vườn thú nếu bạn",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S05.png",
-      "stickers": []
-    },
-    {
-      "at": "Thế nhưng trong tự nhiên",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S06.png",
-      "stickers": []
-    },
-    {
-      "at": "đứa em ruột của mình",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S07.png",
-      "stickers": []
-    },
-    {
-      "at": "Một nghịch lý sinh tồn",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S08.png",
-      "stickers": []
+     "at": "cúi đầu chào",
+     "side": "R",
+     "y": 540,
+     "value": "CÚI CHÀO",
+     "label": "lễ phép với người lạ",
+     "target": [
+      0.48,
+      0.48
+     ]
     }
-  ]
+   ],
+   "instant_hook": true
+  },
+  {
+   "at": "Hãy nhìn chú Cò Mỏ",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S02.png",
+   "stickers": []
+  },
+  {
+   "at": "đứng bất động giữa bãi",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S02b.png",
+   "stickers": [
+    {
+     "at": "5 tiếng",
+     "side": "L",
+     "y": 560,
+     "value": "ĐỨNG 5 GIỜ",
+     "label": "bất động không chớp mắt",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Chiếc mỏ dài 24cm",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "at": "24cm",
+     "side": "R",
+     "y": 560,
+     "value": "MỎ 24 CM",
+     "label": "sắc như dao phay",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "sẵn sàng tung cú bổ",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S03b.png",
+   "stickers": [
+    {
+     "at": "35km/h",
+     "side": "L",
+     "y": 540,
+     "value": "BỔ 35 KM/H",
+     "label": "chém đôi cá sấu non",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Mỗi khi đêm xuống nó",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "at": "súng máy",
+     "side": "R",
+     "y": 560,
+     "value": "115 dB",
+     "label": "gõ mỏ như súng liên thanh",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ở vườn thú nếu bạn",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S05.png",
+   "stickers": []
+  },
+  {
+   "at": "Thế nhưng trong tự nhiên",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "đứa em ruột của mình",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  },
+  {
+   "at": "Một nghịch lý sinh tồn",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  }
+ ]
 }

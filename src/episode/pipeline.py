@@ -402,9 +402,15 @@ def cmd_spec(P: Path, argv: list[str]) -> None:
                            **({"header_image": hdr} if (P / hdr).exists() else {}),
                            "title": pl.get("title", st.get("chapter_title", "")), "card_hook": pl.get("hook", st.get("hook", "")),
                            "chapter_card": pl.get("card", pl["chapter_no"] != 1), "card_s": 1.8, "beats": beats})
+        sc1_beats = scenes[0]["beats"] if scenes else []
+        if sc1_beats:
+            sc1_beats[0]["instant_hook"] = True
+            sc1_beats[0]["draw_s"] = min(0.8, float(sc1_beats[0].get("draw_s", 0.8)))
+        cold_open_s = round(min(18.0, max(10.0, sc1_beats[2]["start_s"] if len(sc1_beats) > 2 else 14.0)), 2)
         jsave(P / "specs" / "longform_spec.json", {
             "episode": slug, "words": "audio/long_words_fixed.json", "n_chapters": len(scenes),
-            "bgm": CHANNEL["bgm"], "intro": CHANNEL["intro"], "outro": CHANNEL["outro"], "intro_mode": "full_first",
+            "bgm": CHANNEL["bgm"], "intro": CHANNEL["intro"], "outro": CHANNEL["outro"],
+            "intro_mode": "after_hook", "cold_open_s": cold_open_s, "intro_sting_s": 2.5, "instant_hook": True,
             "output": f"renders/{slug}_long.mp4", "scenes": scenes})
         print(f"long-form: {sum(len(s['beats']) for s in scenes)} beats / {len(scenes)} chapters")
 
@@ -416,9 +422,12 @@ def cmd_spec(P: Path, argv: list[str]) -> None:
     sbeats = []
     for k, bp in enumerate(sp["beats"]):
         st = float(bp["at_s"]) if "at_s" in bp else (0.0 if bp["at"] in (0, "0", "") else max(0.0, round(T(bp["at"]) - 0.25, 2)))
-        b = {"id": f"s{k + 1:02d}", "start_s": st, "draw_s": bp.get("draw_s", 1.1), "image": bp["image"], "stickers": [], "captions": []}
+        b = {"id": f"s{k + 1:02d}", "start_s": st,
+             "draw_s": min(0.32, bp.get("draw_s", 0.32)) if k == 0 else bp.get("draw_s", 0.75),
+             "image": bp["image"], "stickers": [], "captions": []}
         if k == 0:
-            b["start_progress"] = 0.35  # TASTE-49: never open on blank paper
+            b["start_progress"] = 0.85  # TASTE-78: instant color scroll-stopper at 0.0s (no monochrome start)
+            b["instant_hook"] = True
         for s in bp.get("stickers", []):
             d = {"t": float(s["at_s"]) if "at_s" in s else round(T(s["at"], st - 0.5), 2),
                  "side": s["side"], "y": s.get("y", 540), "value": s["value"], "label": s["label"]}
@@ -550,10 +559,21 @@ def cmd_seo(P: Path, argv: list[str]) -> None:
     ep_no = ep.get("episode_no")
     seo["title"] = format_long_title(seo["title"], ep_no)
     seo["shorts_title"] = clean_shorts_title(seo["shorts_title"], tags3)
-    t = dur(ROOT / CHANNEL["intro"])
+    lf_spec = jload(P / "specs" / "longform_spec.json") if (P / "specs" / "longform_spec.json").exists() else {}
+    popup_dir = P / "assets" / "popup3d"
+    has_popup_intro = (popup_dir / "intro_popup.mp4").exists()
+    intro_mode = lf_spec.get("intro_mode", "after_hook")
+    t = dur(ROOT / CHANNEL["intro"]) if (intro_mode == "full_first" and not has_popup_intro) else 0.0
+    if has_popup_intro:
+        t += dur(popup_dir / "intro_popup.mp4")
     chapters = ["00:00 Intro"]
     for sc in ep["longform"]["scenes"]:
         chapters.append(f"{fmt_ts(t)} {sc['chapter_title']}")
+        if intro_mode == "after_hook" and not has_popup_intro and sc["id"] == "scene01":
+            t += float(lf_spec.get("intro_sting_s", 2.5))
+        sp_clip = popup_dir / f"{sc['id']}_popup.mp4"
+        if sp_clip.exists():
+            t += dur(sp_clip)
         pj = jload(P / "audio" / f"{sc['id']}_parts_duration.json") if (P / "audio" / f"{sc['id']}_parts_duration.json").exists() else {}
         t += pj["total_duration"] if isinstance(pj, dict) and "total_duration" in pj else sum(pj) if isinstance(pj, list) else 0.0
     chapters.append(f"{fmt_ts(t)} Kết thúc")

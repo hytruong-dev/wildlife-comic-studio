@@ -1,0 +1,42 @@
+{
+  "characters": {
+    "HERO": "chú Sư Tử Châu Phi đực trưởng thành oai vệ với bộ bờm dày màu nâu đen ánh vàng đồng, khuôn mặt sắc sảo biểu cảm giàu cảm xúc, vẽ theo phong cách sổ tay thực địa safari nét mực nâu ấm màu nước vàng thảo nguyên trên nền trắng tinh",
+    "HERO_S": "chú Sư Tử Châu Phi đực oai vệ bờm đen nâu ánh vàng đồng, biểu cảm hài hước và cuốn hút, nét vẽ sổ tay thực địa safari nền trắng tinh",
+    "LION_KING": "chú Sư Tử Châu Phi đực trưởng thành bờm đen dày oai nghiêm ánh mắt sắc bén, nét vẽ sổ tay thực địa safari màu nước vàng đồng",
+    "LIONESS": "nàng Sư Tử Cái Châu Phi đầu đàn thân hình thon gọn cơ bắp dẻo dai màu vàng cát, ánh mắt quyết đoán thông minh, nét vẽ sổ tay thực địa safari",
+    "CUB": "chú Sư Tử Con bé nhỏ lông vàng lốm đốm tròn nâu dễ thương, đôi mắt to tròn tò mò đầy sức sống, nét vẽ sổ tay thực địa safari",
+    "MAPOGO": "nhóm sáu anh em sư tử đực liên minh Mapogo vạm vỡ bờm sẫm với vết sẹo chiến đấu đầy uy quyền, nét vẽ sổ tay thực địa safari",
+    "TSAVO": "cặp sư tử đực không bờm vùng Tsavo thân hình rắn rỏi bí ẩn dưới ánh trăng đêm, nét vẽ sổ tay thực địa safari",
+    "RICHARD": "cậu bé người Maasai mười một tuổi mặc áo choàng sọc đỏ truyền thống cầm chiếc đèn LED nhấp nháy nối bình ắc quy, nụ cười thông minh, nét vẽ sổ tay thực địa safari",
+    "NARRATOR": "nhà làm phim tài liệu thực địa mặc áo khoác kaki safari có túi hộp, đội mũ rộng vành và đeo ống nhòm đồng, tay cầm cuốn sổ ghi chép, nét vẽ sổ tay thực địa safari",
+    "NO_HERO": "KHÔNG vẽ nhân vật sư tử chính ở khung này, chỉ vẽ đúng sơ đồ, bản đồ, đồ họa khoa học hoặc bối cảnh được mô tả"
+  },
+  "side_characters": [
+    "LION_KING",
+    "LIONESS",
+    "CUB",
+    "MAPOGO",
+    "TSAVO",
+    "RICHARD",
+    "NARRATOR"
+  ],
+  "shorts_side_characters": [
+    "LION_KING",
+    "LIONESS",
+    "NARRATOR"
+  ],
+  "skip_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "61"
+  ]
+}
+

@@ -7,7 +7,7 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 48.8,
+ "voice_end_s": 48.58,
  "outro_buffer_s": 1.5,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-48-co-mo-giay_shorts.mp4",
@@ -16,381 +16,442 @@
   835
  ],
  "preview_times": [
-  1.8,
-  8.25,
-  13.83,
-  18.65,
-  24.09,
-  27.83,
-  33.61,
-  38.19,
-  42.63,
-  47.31
+  1.08,
+  7.73,
+  13.31,
+  18.13,
+  23.57,
+  27.31,
+  33.09,
+  37.67,
+  42.11,
+  46.79
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 0.9,
+     "side": "R",
+     "y": 540,
+     "value": "CÚI CHÀO",
+     "label": "lễ phép với người lạ",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 0.66,
+     "t": 0.442,
      "text": "Gặp người thì"
     },
     {
-     "t": 1.12,
+     "t": 0.902,
      "text": "cúi đầu chào"
     },
     {
-     "t": 1.72,
+     "t": 1.502,
      "text": "lịch sự như"
     },
     {
-     "t": 2.16,
+     "t": 1.942,
      "text": "một quý ông,"
     },
     {
-     "t": 3.02,
+     "t": 2.802,
      "text": "nhưng với em"
     },
     {
-     "t": 3.56,
+     "t": 3.342,
      "text": "ruột trong tổ"
     },
     {
-     "t": 4.2,
+     "t": 3.982,
      "text": "thì ra tay"
     },
     {
-     "t": 4.98,
+     "t": 4.762,
      "text": "tàn nhẫn đến"
     },
     {
-     "t": 5.72,
+     "t": 5.502,
      "text": "lạnh người?!"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 6.45,
-   "draw_s": 1.0,
+   "start_s": 6.23,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 6.7,
+     "t": 6.482,
      "text": "Hãy nhìn chú"
     },
     {
-     "t": 7.28,
+     "t": 7.062,
      "text": "Cò Mỏ Giày"
     },
     {
-     "t": 7.88,
+     "t": 7.662,
      "text": "kỳ dị giữa"
     },
     {
-     "t": 8.54,
+     "t": 8.322,
      "text": "đầm lầy châu"
     },
     {
-     "t": 8.98,
+     "t": 8.762,
      "text": "Phi này xem!"
     },
     {
-     "t": 9.9,
+     "t": 9.682,
      "text": "Mang mật danh"
     },
     {
-     "t": 10.56,
+     "t": 10.342,
      "text": "Tượng Đá Tiền"
     },
     {
-     "t": 11.2,
+     "t": 10.982,
      "text": "Sử, nó"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 12.03,
-   "draw_s": 1.0,
+   "start_s": 11.81,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02b.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 13.6,
+     "side": "L",
+     "y": 560,
+     "value": "ĐỨNG 5 GIỜ",
+     "label": "bất động không chớp mắt",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 12.04,
+     "t": 11.822,
      "text": "có thể đứng"
     },
     {
-     "t": 12.44,
+     "t": 12.222,
      "text": "bất động giữa"
     },
     {
-     "t": 13.04,
+     "t": 12.822,
      "text": "bãi lau sậy"
     },
     {
-     "t": 13.596,
+     "t": 13.378,
      "text": "suốt 5 tiếng"
     },
     {
-     "t": 14.28,
+     "t": 14.062,
      "text": "liên tục mà"
     },
     {
-     "t": 15.0,
+     "t": 14.782,
      "text": "không thèm chớp"
     },
     {
-     "t": 15.68,
+     "t": 15.462,
      "text": "mắt lấy một lần!"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 16.85,
-   "draw_s": 1.0,
+   "start_s": 16.63,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 17.52,
+     "side": "R",
+     "y": 560,
+     "value": "MỎ 24 CM",
+     "label": "sắc như dao phay",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 17.1,
+     "t": 16.882,
      "text": "Chiếc mỏ dài"
     },
     {
-     "t": 17.74,
+     "t": 17.522,
      "text": "24cm của nó"
     },
     {
-     "t": 19.3,
+     "t": 19.082,
      "text": "trông như chiếc"
     },
     {
-     "t": 19.82,
+     "t": 19.602,
      "text": "guốc gỗ nhưng"
     },
     {
-     "t": 20.68,
+     "t": 20.462,
      "text": "mép sắc lẹm"
     },
     {
-     "t": 21.4,
+     "t": 21.182,
      "text": "như dao phay,"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 22.29,
-   "draw_s": 1.0,
+   "start_s": 22.07,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03b.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 23.44,
+     "side": "L",
+     "y": 540,
+     "value": "BỔ 35 KM/H",
+     "label": "chém đôi cá sấu non",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 22.54,
+     "t": 22.322,
      "text": "sẵn sàng tung"
     },
     {
-     "t": 23.04,
+     "t": 22.822,
      "text": "cú bổ nhào"
     },
     {
-     "t": 23.66,
+     "t": 23.442,
      "text": "35km/h một giờ"
     },
     {
-     "t": 24.68,
+     "t": 24.462,
      "text": "chém đôi cá"
     },
     {
-     "t": 25.18,
+     "t": 24.962,
      "text": "phổi và cá sấu"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 26.03,
-   "draw_s": 1.0,
+   "start_s": 25.81,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 29.44,
+     "side": "R",
+     "y": 560,
+     "value": "115 dB",
+     "label": "gõ mỏ như súng liên thanh",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 26.08,
+     "t": 25.862,
      "text": "non! Mỗi khi"
     },
     {
-     "t": 27.14,
+     "t": 26.922,
      "text": "đêm xuống,"
     },
     {
-     "t": 27.62,
+     "t": 27.402,
      "text": "nó dập mỏ"
     },
     {
-     "t": 28.32,
+     "t": 28.102,
      "text": "tạo ra tiếng"
     },
     {
-     "t": 28.9,
+     "t": 28.682,
      "text": "nổ đanh thép"
     },
     {
-     "t": 29.5,
+     "t": 29.282,
      "text": "như súng máy"
     },
     {
-     "t": 30.04,
+     "t": 29.822,
      "text": "liên thanh nổ"
     },
     {
-     "t": 30.58,
+     "t": 30.362,
      "text": "giòn vang xa"
     },
     {
-     "t": 31.08,
+     "t": 30.862,
      "text": "hàng cây số!"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 31.81,
-   "draw_s": 1.0,
+   "start_s": 31.59,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
    "stickers": [],
    "captions": [
     {
-     "t": 32.06,
+     "t": 31.842,
      "text": "Ở vườn thú,"
     },
     {
-     "t": 32.9,
+     "t": 32.682,
      "text": "nếu bạn cúi"
     },
     {
-     "t": 33.44,
+     "t": 33.222,
      "text": "chào, nó sẽ"
     },
     {
-     "t": 34.22,
+     "t": 34.002,
      "text": "lập tức cúi"
     },
     {
-     "t": 34.78,
+     "t": 34.562,
      "text": "gập đầu đáp"
     },
     {
-     "t": 35.36,
+     "t": 35.142,
      "text": "lễ cực kỳ"
     },
     {
-     "t": 35.9,
+     "t": 35.682,
      "text": "đáng yêu."
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 36.39,
-   "draw_s": 1.0,
+   "start_s": 36.17,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 36.64,
+     "t": 36.422,
      "text": "Thế nhưng trong"
     },
     {
-     "t": 37.2,
+     "t": 36.982,
      "text": "tự nhiên hoang"
     },
     {
-     "t": 37.92,
+     "t": 37.702,
      "text": "dã, chim non"
     },
     {
-     "t": 38.54,
+     "t": 38.322,
      "text": "mới nở sẽ"
     },
     {
-     "t": 39.2,
+     "t": 38.982,
      "text": "liên tục mổ,"
     },
     {
-     "t": 40.12,
+     "t": 39.902,
      "text": "cắn xé và bỏ"
     }
    ]
   },
   {
    "id": "s09",
-   "start_s": 40.83,
-   "draw_s": 1.0,
+   "start_s": 40.61,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 40.82,
+     "t": 40.602,
      "text": "đói đứa em"
     },
     {
-     "t": 41.3,
+     "t": 41.082,
      "text": "ruột của mình"
     },
     {
-     "t": 41.7,
+     "t": 41.482,
      "text": "đến chết để"
     },
     {
-     "t": 42.52,
+     "t": 42.302,
      "text": "độc chiếm nguồn"
     },
     {
-     "t": 43.14,
+     "t": 42.922,
      "text": "thức ăn,"
     },
     {
-     "t": 43.4,
+     "t": 43.182,
      "text": "dưới sự làm"
     },
     {
-     "t": 44.2,
+     "t": 43.982,
      "text": "ngơ tuyệt đối"
     },
     {
-     "t": 44.86,
+     "t": 44.642,
      "text": "của chim mẹ!"
     }
    ]
   },
   {
    "id": "s10",
-   "start_s": 45.51,
-   "draw_s": 1.0,
+   "start_s": 45.29,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
    "stickers": [],
    "captions": [
     {
-     "t": 45.76,
+     "t": 45.542,
      "text": "Một nghịch lý"
     },
     {
-     "t": 46.36,
+     "t": 46.142,
      "text": "sinh tồn rùng"
     },
     {
-     "t": 47.08,
+     "t": 46.862,
      "text": "mình đến nghẹt"
     },
     {
-     "t": 47.84,
+     "t": 47.622,
      "text": "thở của tự nhiên!"
     }
    ]

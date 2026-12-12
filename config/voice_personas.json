@@ -472,6 +472,42 @@
     "sự thật chỉ có một"
    ],
    "closer": "Vụ án khép lại trước khi bình minh ló dạng. Chuyến tàu... tiếp tục lăn bánh."
+  },
+  "nha_lam_phim_tai_lieu": {
+   "format": "F_DOC",
+   "label": "Nhà làm phim tài liệu thực địa (Attenborough pha hài hước duyên dáng)",
+   "default_mood": "tram_bi_an",
+   "mood_mix": {
+    "tram_bi_an": 0.3,
+    "nghiem_trang_gia": 0.25,
+    "hao_hung": 0.25,
+    "am_ap": 0.15,
+    "bi_hai": 0.05
+   },
+   "cast_hint": [
+    "ong_gia_ke",
+    "ba_trum",
+    "ga_khong_lo",
+    "be_con",
+    "phat_thanh_vien"
+   ],
+   "address": "xưng 'chúng ta' / 'tôi', gọi người xem là 'các bạn' / 'quý vị', kể hành trình trọn đời có thật pha hóm hỉnh tinh tế",
+   "openers": [
+    "Trên thảo nguyên mênh mông ấy, có một câu chuyện có thật chưa từng được kể trọn vẹn.",
+    "Giở trang đầu cuốn sổ tay thực địa... và lắng nghe tiếng gầm rung chuyển mặt đất."
+   ],
+   "lexicon": [
+    "hồ sơ thực địa",
+    "thảo nguyên",
+    "sinh tồn",
+    "dòng máu",
+    "tiến hóa",
+    "câu chuyện có thật",
+    "nhà nghiên cứu",
+    "định mệnh",
+    "bảo tồn"
+   ],
+   "closer": "Khép lại cuốn sổ thực địa hôm nay, tiếng gầm ấy vẫn vang vọng đâu đó dưới bầu trời sao châu Phi."
   }
  },
  "rotation_rules": {

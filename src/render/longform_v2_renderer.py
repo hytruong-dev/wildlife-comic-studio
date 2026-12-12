@@ -269,6 +269,9 @@ def render_scene(spec: dict, sc: dict, proj: Path, out_mp4: Path, preview: bool 
     ch_offset = int(sc.get("chapter_no", 1))
     for k, b in enumerate(beats):
         b["ill"] = sv.Illustration(proj / b["image"], BOX_W, BOX_H)
+        if k == 0 and sc.get("chapter_no") == 1 and spec.get("instant_hook", True):
+            b.setdefault("instant_hook", True)
+            b["draw_s"] = min(0.8, float(b.get("draw_s", 0.8)))
         b.setdefault("entrance", ENTRANCES[k % len(ENTRANCES)] if k else "draw")
         b.setdefault("draw_s", {"draw": 2.4, "draw_fast": 1.5, "slide": 0.0, "pop": 0.0}[b["entrance"]])
         for j, s in enumerate(b.get("stickers", [])):
@@ -315,7 +318,13 @@ def render_scene(spec: dict, sc: dict, proj: Path, out_mp4: Path, preview: bool 
         sx = sy = 1.0
         rot, bob, dx_ent = 0.0, 0.0, 0.0
         layer = ill.color
-        if ent in ("draw", "draw_fast") and el < draw_s:
+        if b.get("instant_hook") and draw_s > 0 and el < draw_s:
+            # TASTE-79: instant color hook at 0.00s so viewers never see an empty monochrome canvas
+            u_h = sv.ease_out_cubic(el / draw_s)
+            sx = sy = 1.06 - 0.06 * u_h
+            layer = ill.color.copy()
+            layer[:, :, 3] = np.clip(layer[:, :, 3].astype(np.float32) * (0.85 + 0.15 * u_h), 0, 255).astype(np.uint8)
+        elif ent in ("draw", "draw_fast") and el < draw_s:
             n = max(1, int(len(ill.path) * (el / draw_s)))
             layer = ill.ink_reveal(n)
             pen = ill.path[n - 1]
@@ -483,8 +492,11 @@ def render_scene(spec: dict, sc: dict, proj: Path, out_mp4: Path, preview: bool 
                     "-map", "0:v", "-map", "1:a",
                     "-c:v", "copy", "-c:a", "pcm_s16le", "-t", f"{dur:.3f}",
                     str(out_mp4.with_suffix(".mkv"))], check=True)
-    audio_pcm.unlink(missing_ok=True)
-    tmp.unlink(missing_ok=True)
+    for _f in (audio_pcm, tmp):
+        try:
+            _f.unlink(missing_ok=True)
+        except PermissionError:
+            pass
     print("scene done:", out_mp4.with_suffix(".mkv"))
     return out_mp4.with_suffix(".mkv")
 
@@ -508,34 +520,87 @@ def master(spec: dict, proj: Path, scene_files: list[Path]) -> Path:
 
     # branded intro/outro scaled to 1920x1080@30, loudness matched
     def norm_clip(src: Path, dst: Path):
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", "scale=1920:1080:flags=lanczos,fps=30,format=yuv420p",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", "scale=1920:1080:flags=lanczos:out_range=tv,setsar=1,fps=30,format=yuv420p",
                         "-af", "aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-16:TP=-2.0",
-                        "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                        "-c:v", "libx264", "-profile:v", "high", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
                         "-video_track_timescale", "15360", str(dst)], check=True)
         return dst
     intro = norm_clip(ROOT / spec["intro"], out.with_name("long_v2_intro.mp4"))
     outro = norm_clip(ROOT / spec["outro"], out.with_name("long_v2_outro.mp4"))
-    hook = rest = sting = out.with_name("long_v2_unused.mp4")
-    if spec.get("intro_mode", "full_first") == "full_first":
-        # owner choice (TASTE-58): full original intro first, then the episode opening
-        parts = [intro, body_mix, outro]
+    popup_dir = proj / "assets" / "popup3d"
+    tmp_extra: list[Path] = []
+    if popup_dir.exists() and any(popup_dir.glob("*.mp4")):
+        # Hybrid Pop-Up 3D (TASTE-77/79): bespoke intro_popup.mp4 opens directly at 0.00s without generic 2D lion intro
+        ip = popup_dir / "intro_popup.mp4"
+        if ip.exists():
+            ip_n = norm_clip(ip, out.with_name("long_v2_intro_popup.mp4"))
+            tmp_extra.append(ip_n)
+            parts = [ip_n]
+        else:
+            parts = [] if spec.get("intro_mode", "after_hook") == "none" else [intro]
+        for sf in scene_files:
+            sid = sf.stem
+            sp_clip = popup_dir / f"{sid}_popup.mp4"
+            if sp_clip.exists():
+                sp_n = norm_clip(sp_clip, out.with_name(f"long_v2_{sid}_popup.mp4"))
+                tmp_extra.append(sp_n)
+                parts.append(sp_n)
+            sm = out.with_name(f"long_v2_{sid}_mix.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sf), "-stream_loop", "-1", "-i", str(bgm),
+                            "-filter_complex",
+                            "[0:a]asplit=2[a][sc];[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=0.09[bg];"
+                            "[bg][sc]sidechaincompress=threshold=0.06:ratio=3.5:attack=30:release=800[bgd];"
+                            "[a][bgd]amix=inputs=2:duration=first:normalize=0,volume=1.12,alimiter=limit=0.75:attack=5:release=50:asc=1:level=0[ao]",
+                            "-map", "0:v", "-map", "[ao]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                            "-video_track_timescale", "15360", str(sm)], check=True)
+            tmp_extra.append(sm)
+            parts.append(sm)
+        parts.append(outro)
+        hook = rest = sting = out.with_name("long_v2_unused.mp4")
     else:
-        cold = float(spec["cold_open_s"])
-        hook = out.with_name("long_v2_hook.mp4")
-        rest = out.with_name("long_v2_rest.mp4")
-        enc = ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-video_track_timescale", "15360"]
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(body_mix), "-t", f"{cold:.3f}"] + enc + [str(hook)], check=True)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cold:.3f}", "-i", str(body_mix)] + enc + [str(rest)], check=True)
-        sting = out.with_name("long_v2_sting.mp4")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(intro), "-t", str(spec.get("intro_sting_s", 4.0)),
-                        "-af", f"afade=t=out:st={spec.get('intro_sting_s', 4.0) - 0.5}:d=0.5"] + enc + [str(sting)], check=True)
-        parts = [hook, sting, rest, outro]
+        hook = rest = sting = out.with_name("long_v2_unused.mp4")
+        mode = spec.get("intro_mode", "after_hook")
+        if mode == "none":
+            parts = [body_mix, outro]
+        elif mode == "full_first":
+            parts = [intro, body_mix, outro]
+        else:
+            cold = float(spec.get("cold_open_s", 14.0))
+            hook = out.with_name("long_v2_hook.mp4")
+            rest = out.with_name("long_v2_rest.mp4")
+            enc = ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-video_track_timescale", "15360"]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(body_mix), "-t", f"{cold:.3f}"] + enc + [str(hook)], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cold:.3f}", "-i", str(body_mix)] + enc + [str(rest)], check=True)
+            sting = out.with_name("long_v2_sting.mp4")
+            sting_s = float(spec.get("intro_sting_s", 2.5))
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(intro), "-t", f"{sting_s:.2f}",
+                            "-af", f"afade=t=out:st={max(0.1, sting_s - 0.4):.2f}:d=0.4"] + enc + [str(sting)], check=True)
+            parts = [hook, sting, rest, outro]
     lst2 = out.with_name("long_v2_final_concat.txt")
-    lst2.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in parts), encoding="utf-8")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst2), "-c", "copy",
-                    "-movflags", "+faststart", str(out)], check=True)
-    for p in [body, body_mix, intro, outro, hook, rest, sting, lst, lst2]:
-        Path(p).unlink(missing_ok=True)
+    if tmp_extra:
+        # Hybrid Pop-Up 3D + 2D: re-encode seamlessly via concat filter so SPS/PPS/color-range match 100% (ZERO NAL errors!)
+        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+        f_parts = []
+        v_refs = []
+        for idx, p in enumerate(parts):
+            cmd += ["-i", str(p)]
+            f_parts.append(f"[{idx}:v]scale=1920:1080:flags=lanczos,setsar=1,fps=30,format=yuv420p[v{idx}]")
+            f_parts.append(f"[{idx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[a{idx}]")
+            v_refs.append(f"[v{idx}][a{idx}]")
+        fc = ";".join(f_parts) + ";" + "".join(v_refs) + f"concat=n={len(parts)}:v=1:a=1[vo][ao]"
+        cmd += ["-filter_complex", fc, "-map", "[vo]", "-map", "[ao]",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(out)]
+        subprocess.run(cmd, check=True)
+    else:
+        lst2.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in parts), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst2), "-c", "copy",
+                        "-movflags", "+faststart", str(out)], check=True)
+    for p in [body, body_mix, intro, outro, hook, rest, sting, lst, lst2, *tmp_extra]:
+        try:
+            Path(p).unlink(missing_ok=True)
+        except PermissionError:
+            pass
     print("MASTER:", out)
     return out
 

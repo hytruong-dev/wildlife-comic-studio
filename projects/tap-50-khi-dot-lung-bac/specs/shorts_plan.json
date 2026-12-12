@@ -6,67 +6,128 @@
  "beats": [
   {
    "at_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "800kg?!",
+     "side": "R",
+     "y": 540,
+     "value": "NÂNG 800 KG",
+     "label": "chỉ ăn lá cây và tre",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "instant_hook": true
   },
   {
    "at": "tại sao Khỉ Đột",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S01b.png",
    "stickers": []
   },
   {
    "at": "Hãy nhìn Vua Đấu Trường",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02.png",
    "stickers": []
   },
   {
    "at": "Cơ bắp của nó khỏe",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "4-9 lần",
+     "side": "L",
+     "y": 540,
+     "value": "KHỎE GẤP 9X",
+     "label": "so với người đàn ông",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "at": "với lực cắn 1300",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03b.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "1300 PSI",
+     "side": "R",
+     "y": 560,
+     "value": "1.300 PSI",
+     "label": "gấp đôi sư tử châu Phi",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ]
   },
   {
    "at": "Bí mật sức mạnh không",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
    "stickers": []
   },
   {
    "at": "Bên trong ruột già khổng",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "hàng ngàn tỷ",
+     "side": "L",
+     "y": 540,
+     "value": "TỶ VI KHUẨN",
+     "label": "lên men xơ thành 70% calo",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
   },
   {
    "at": "lá cây mỗi ngày",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05b.png",
    "stickers": []
   },
   {
    "at": "Khi thị uy nó đứng",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
    "stickers": []
   },
   {
    "at": "sóng âm sấm",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "một cây số",
+     "side": "R",
+     "y": 540,
+     "value": "VANG > 1 KM",
+     "label": "đấm ngực sấm sét thị uy",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
   },
   {
    "at": "Một cỗ máy cơ bắp",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
    "stickers": []
   }

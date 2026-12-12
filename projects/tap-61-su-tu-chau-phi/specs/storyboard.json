@@ -1,0 +1,2232 @@
+{
+ "_doc": "SINH BỞI src/mega/build_from_content.py từ content/*.md — sửa content rồi chạy lại, KHÔNG sửa file này.",
+ "characters": {
+  "HERO": "chú Sư Tử Châu Phi đực trưởng thành oai vệ với bộ bờm dày màu nâu đen ánh vàng đồng, khuôn mặt sắc sảo biểu cảm giàu cảm xúc, vẽ theo phong cách sổ tay thực địa safari nét mực nâu ấm màu nước vàng thảo nguyên trên nền trắng tinh",
+  "HERO_S": "chú Sư Tử Châu Phi đực oai vệ bờm đen nâu ánh vàng đồng, biểu cảm hài hước và cuốn hút, nét vẽ sổ tay thực địa safari nền trắng tinh",
+  "LION_KING": "chú Sư Tử Châu Phi đực trưởng thành bờm đen dày oai nghiêm ánh mắt sắc bén, nét vẽ sổ tay thực địa safari màu nước vàng đồng",
+  "LIONESS": "nàng Sư Tử Cái Châu Phi đầu đàn thân hình thon gọn cơ bắp dẻo dai màu vàng cát, ánh mắt quyết đoán thông minh, nét vẽ sổ tay thực địa safari",
+  "CUB": "chú Sư Tử Con bé nhỏ lông vàng lốm đốm tròn nâu dễ thương, đôi mắt to tròn tò mò đầy sức sống, nét vẽ sổ tay thực địa safari",
+  "MAPOGO": "nhóm sáu anh em sư tử đực liên minh Mapogo vạm vỡ bờm sẫm với vết sẹo chiến đấu đầy uy quyền, nét vẽ sổ tay thực địa safari",
+  "TSAVO": "cặp sư tử đực không bờm vùng Tsavo thân hình rắn rỏi bí ẩn dưới ánh trăng đêm, nét vẽ sổ tay thực địa safari",
+  "RICHARD": "cậu bé người Maasai mười một tuổi mặc áo choàng sọc đỏ truyền thống cầm chiếc đèn LED nhấp nháy nối bình ắc quy, nụ cười thông minh, nét vẽ sổ tay thực địa safari",
+  "NARRATOR": "nhà làm phim tài liệu thực địa mặc áo khoác kaki safari có túi hộp, đội mũ rộng vành và đeo ống nhòm đồng, tay cầm cuốn sổ ghi chép, nét vẽ sổ tay thực địa safari",
+  "NO_HERO": "KHÔNG vẽ nhân vật sư tử chính ở khung này, chỉ vẽ đúng sơ đồ, bản đồ, đồ họa khoa học hoặc bối cảnh được mô tả"
+ },
+ "side_characters": [
+  "LION_KING",
+  "LIONESS",
+  "CUB",
+  "MAPOGO",
+  "TSAVO",
+  "RICHARD",
+  "NARRATOR"
+ ],
+ "shorts_side_characters": [
+  "LION_KING",
+  "LIONESS",
+  "NARRATOR"
+ ],
+ "shorts_title_lines": [
+  "SƯ TỬ CHÂU PHI",
+  "BÍ MẬT BỜM ĐEN & LIÊN MINH MAPOGO"
+ ],
+ "skip_numbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "61"
+ ],
+ "long": [
+  {
+   "scene": "scene01",
+   "at": 0,
+   "layout": "{MAPOGO} xuất hiện ngược sáng trên đỉnh gò đất cao của thảo nguyên Sabi Sand dưới ánh hoàng hôn rực lửa, bóng đổ dài xuống đồng cỏ vàng.",
+   "stickers": [
+    {
+     "at": "2006",
+     "side": "L",
+     "y": 360,
+     "value": "NĂM 2006",
+     "label": "Sabi Sand Nam Phi",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Những bầy linh",
+   "layout": "{NARRATOR} giơ ống nhòm đồng nhìn từ xa với vẻ kinh ngạc, phía xa là đàn linh dương và khỉ đầu chó vội vã tránh đường giữa bụi cỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Từ trong màn",
+   "layout": "{MAPOGO} sải bước đồng loạt qua màn bụi thảo nguyên màu vàng đồng, ánh mắt sắc lạnh đầy khí chất thống trị.",
+   "stickers": [
+    {
+     "at": "6 anh em",
+     "side": "R",
+     "y": 380,
+     "value": "6 ANH EM",
+     "label": "liên minh cực hiếm",
+     "target": [
+      0.5,
+      0.46
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trong tự nhiên",
+   "layout": "Sơ đồ so sánh kích cỡ liên minh sư tử đực ngoài tự nhiên: cặp hai con phổ biến bên trái và đội hình sáu con khổng lồ hiếm gặp bên phải; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thế nhưng 6",
+   "layout": "{CUB} sáu chú sư tử con lốm đốm tinh nghịch chơi đùa cùng nhau quanh bãi đá kopje dưới sự che chở của {LIONESS}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đứng đầu nhóm",
+   "layout": "{LION_KING} Makulu bờm đen dày đứng hiên ngang với phong thái điềm tĩnh như vị chỉ huy, đường nét mực nâu cổ điển tinh xảo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Đi sát bên",
+   "layout": "Bảng chân dung hồ sơ thực địa vẽ sáu khuôn mặt anh em Mapogo với đặc điểm bờm và vết sẹo riêng biệt theo kiểu sổ tay khám phá; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Mr T vốn",
+   "layout": "{LION_KING} Mr T với bờm bờm xù xì ngang tàng và vết sẹo dài trên mũi, ánh mắt rực lửa đầy táo bạo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Khi bước vào",
+   "layout": "Bản đồ vùng Sabi Sand vẽ tay kiểu sổ tay thực địa với sáu mũi tên đỏ lan rộng đánh dấu vùng lãnh thổ đang bị thâu tóm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Chỉ trong vòng",
+   "layout": "{MAPOGO} dàn đội hình vây quanh một vùng lãnh thổ rộng lớn trên bản đồ thảo nguyên, những đường ranh giới cũ bị gạch xóa và vẽ lại.",
+   "stickers": [
+    {
+     "at": "40",
+     "side": "L",
+     "y": 400,
+     "value": ">40 ĐỊCH",
+     "label": "bị đánh bại mở cõi",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Diện tích vương",
+   "layout": "Biểu đồ so sánh diện tích lãnh thổ: ô nhỏ của liên minh thông thường cạnh mảng bản đồ khổng lồ màu vàng cam của đế chế Mapogo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tám bầy sư",
+   "layout": "{LIONESS} nhiều nàng sư tử cái dẫn đầu các bầy đàn quy tụ quanh ngọn đồi đá nơi {MAPOGO} đứng gác đầy uy nghi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nếu ví thảo",
+   "layout": "Tranh biếm họa nhẹ nhàng kiểu sổ tay: {MAPOGO} đứng khoanh tay nghiêm nghị bên tấm biển gỗ thảo nguyên vẽ hình dấu chân sư tử, còn vài chú linh cẩu len lén đi vòng xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Mỗi đêm buông",
+   "layout": "{MAPOGO} ngửa cổ gầm vang dưới bầu trời đầy sao, các vòng sóng âm lớn màu vàng đồng lan tỏa khắp đồng cỏ Sabi Sand.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Ta đã theo",
+   "layout": "{NARRATOR} già dặn ngồi cạnh bếp lửa trại, tay cầm cuốn sổ da cũ kể lại truyền thuyết Mapogo với ánh mắt đầy hồi tưởng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Thế nhưng lịch",
+   "layout": "{LION_KING} đứng một mình trên tảng đá chia đôi ánh sáng và bóng tối, báo hiệu rạn nứt sắp xảy ra trong vương quốc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Suốt 6 năm",
+   "layout": "Đồng hồ cát và bản đồ Sabi Sand tách làm hai nửa Tây và Đông với dấu chấm vị trí các anh em ngày càng xa nhau; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2012",
+     "side": "R",
+     "y": 360,
+     "value": "2006-2012",
+     "label": "6 năm đế chế Mapogo",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Mr T và",
+   "layout": "{LION_KING} Mr T và Kinky Tail quay lưng bước về phía mặt trời mọc bên phải, tách khỏi nhóm bốn anh em đứng phía bên trái.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Sự chia tách",
+   "layout": "Sơ đồ chiến thuật vẽ hai nhóm Mapogo bị kéo giãn hai đầu, trong khi năm mũi tên xanh sẫm của liên minh mới áp sát từ phía Nam; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Tháng 6 năm",
+   "layout": "Năm bóng sư tử đực trẻ khỏe Majingilane lặng lẽ băng qua dòng suối cạn trong ánh trăng mờ để áp sát bờ Đông Sabi Sand; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Trong trận huyết",
+   "layout": "Cảnh minh họa kịch tính mang màu nước đỏ cam hoàng hôn: hai bóng sư tử đứng tựa lưng nhau đối mặt vòng vây năm đối thủ giữa bụi đất mịt mù; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Mr T may",
+   "layout": "{LION_KING} Mr T khập khiễng băng qua đồng cỏ đêm với bộ bờm xơ xác, hướng về ngọn đồi đá nơi bốn anh em cũ đang đứng nhìn từ xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Không lâu sau,",
+   "layout": "{LION_KING} Makulu già dặn với những vết sẹo thời gian đứng hiên ngang trên mỏm đá trước cơn bão cát thảo nguyên sắp ập đến.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Vào năm 2012,",
+   "layout": "{LION_KING} Makulu bước chậm rãi về phía đường chân trời vàng dịu trong ánh nắng cuối ngày, để lại dấu chân sâu trên nền đất đỏ.",
+   "stickers": [
+    {
+     "at": "15",
+     "side": "L",
+     "y": 420,
+     "value": "~15 TUỔI",
+     "label": "kỷ lục tuổi thọ đực",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Các nhà làm",
+   "layout": "{NARRATOR} đóng nhẹ cuốn sổ ghi chép mang tên Mapogo, đặt cạnh chiếc máy quay phim tài liệu cổ điển giữa thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Nhưng câu chuyện",
+   "layout": "Dòng thời gian lịch sử cổ đại vẽ kiểu cuốn sách mở ra từ thời băng hà đến thảo nguyên châu Phi hiện đại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Để hiểu trọn",
+   "layout": "Đồng hồ quả lắc cổ điển quay ngược kim giữa hai bức tranh: bên phải là {LION_KING} hiện đại, bên trái là bóng dáng sư tử hang khổng lồ thời tiền sử.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Chào mừng bạn",
+   "layout": "Bức tranh toàn cảnh sổ tay thực địa hoành tráng: {LION_KING}, {LIONESS} và {CUB} đứng trên mỏm đá Pride Rock đón ánh mặt trời tỏa rạng trên toàn cõi thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Và bí mật",
+   "layout": "Bóng hình sư tử cổ đại khổng lồ bước qua cánh đồng tuyết trắng dưới ánh cực quang xanh lam mờ ảo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene01",
+   "at": "Hãy mở trang",
+   "layout": "{NARRATOR} giở sang trang tiếp theo của cuốn sổ tay thực địa có hình bản đồ cổ đại và hóa thạch hộp sọ sư tử.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": 0,
+   "layout": "Bản đồ thế giới cổ đại vẽ màu nước nâu vàng cho thấy vùng phân bố khổng lồ của họ sư tử trải từ châu Phi, châu Âu, châu Á đến tận Bắc Mỹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Trong suốt kỷ",
+   "layout": "Hình minh họa so sánh dấu chân sư tử và dấu chân người cổ đại in song song trên khắp bốn lục địa; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Công trình giải",
+   "layout": "Cuốn sổ khoa học PNAS mở trang cây tiến hóa phát sinh loài vẽ bằng mực nâu sẫm có đánh dấu mốc thời gian; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2020",
+     "side": "L",
+     "y": 360,
+     "value": "PNAS 2020",
+     "label": "giải mã ADN cổ đại",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Theo dữ liệu",
+   "layout": "Sơ đồ nhánh tiến hóa tách đôi rõ nét: một nhánh hướng sang {LION_KING} hiện đại, nhánh kia hướng sang chú Sư Tử Hang Á-Âu to lớn không bờm.",
+   "stickers": [
+    {
+     "at": "500.000 năm",
+     "side": "R",
+     "y": 380,
+     "value": "500K NĂM",
+     "label": "tách nhánh tiến hóa",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Sư Tử Hang Á-Âu, mang",
+   "layout": "Minh họa Sư Tử Hang Á-Âu Panthera spelaea cơ bắp vạm vỡ đi trên đồng rêu tuyết lạnh giá, phía sau là vách hang đá có tranh vẽ cổ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Chúng to lớn",
+   "layout": "Cảnh so sánh kích thước: Sư Tử Hang Á-Âu đứng oai vệ cạnh người anh em hiện đại, phía xa mờ ảo bóng voi ma mút giữa màn tuyết; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Trên vách hang",
+   "layout": "Tranh vẽ vách hang đá màu đất son đỏ và than đen mô tả đàn sư tử hang đang cúi thấp người lao về phía trước, tay {NARRATOR} cầm đèn soi chiêm ngưỡng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Những bức họa",
+   "layout": "Đàn sư tử hang năm con phối hợp vây bắt đàn bò rừng cổ đại giữa thung lũng tuyết trắng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhưng nhánh sư",
+   "layout": "Bản đồ cầu đất liền Bering màu xanh băng tuyết với đường mũi tên đỏ dẫn đàn sư tử cổ vượt từ Siberia sang lục địa Bắc Mỹ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Tại vùng đất",
+   "layout": "Minh họa Sư Tử Mỹ Panthera atrox khổng lồ với đôi chân dài rắn chắc và hộp sọ đồ sộ hơn hẳn sư tử hiện đại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Một con Sư",
+   "layout": "Biểu đồ so sánh cân nặng trực quan giữa {LION_KING} châu Phi 190kg và người anh em khổng lồ Panthera atrox 350kg trở lên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Tại hố nhựa",
+   "layout": "Mặt cắt địa tầng hố nhựa đường La Brea vẽ kiểu sổ tay bảo tàng với hộp sọ Sư Tử Mỹ và đội khảo cổ đang cẩn thận quét bụi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nếu Sư Tử",
+   "layout": "Tranh vui kiểu sổ tay: chú hổ nhỏ hơn ngước nhìn kinh ngạc lên bóng dáng khổng lồ của Sư Tử Mỹ thời tiền sử đang ngồi ngáp dài; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Đáng tiếc là",
+   "layout": "Cảnh đồng cỏ băng hà tan chảy dần thành rừng rậm, bóng dáng hai loài sư tử cổ mờ dần như nét phấn trên trang giấy cũ; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "12.000 năm",
+     "side": "L",
+     "y": 400,
+     "value": "12.000 NĂM",
+     "label": "tuyệt chủng kỷ băng hà",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Toàn bộ di",
+   "layout": "Hình ảnh {LION_KING} đứng sáng rực giữa trang sổ tay, xung quanh là vòng tròn mờ các họ hàng cổ đại đã đi vào dĩ vãng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhưng suốt hàng",
+   "layout": "Chồng thẻ phân loại cũ rích mang nhiều nhãn tên khác nhau nằm rải rác trên bàn làm việc của {NARRATOR}, bị gạch chéo nhẹ để cập nhật mới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Mãi đến năm",
+   "layout": "Sơ đồ phân loại chuẩn của IUCN chia sạch sẽ thành đúng hai nhánh lớn đặt cạnh bản đồ châu Phi và Ấn Độ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhánh thứ nhất",
+   "layout": "Bản đồ nửa Đông và Nam châu Phi tô màu vàng cam rực rỡ với hình minh họa {LION_KING} bờm dày oai vệ đứng giữa thảo nguyên Serengeti.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhánh thứ hai",
+   "layout": "Bản đồ vùng Tây Phi nối dài sang Ấn Độ tô màu đất nung với hình minh họa chú sư tử Ấn Độ bờm thưa hơn và có nếp da đặc trưng dọc bụng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Điều gây bất",
+   "layout": "Biểu đồ sợi ADN nối chặt sư tử Tây Phi và sư tử Ấn Độ thành một cặp gần gũi, tách biệt rõ ràng với cụm Đông và Nam Phi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Cũng thuộc nhánh",
+   "layout": "Bức họa cổ điển vẽ chú Sư Tử Barbary hùng vĩ đứng trên triền đá núi tuyết Atlas với bộ bờm đen đồ sộ kéo dài qua ngực xuống bụng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Đáng buồn là",
+   "layout": "Hình ảnh chú Sư Tử Barbary đứng dưới ánh chiều tà trên đỉnh núi Atlas, khung cảnh nhuốm sắc nâu trầm đầy tiếc nuối; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Cập nhật bản",
+   "layout": "{NARRATOR} cầm micro cổ điển đứng cạnh bảng thống kê đường cong màu xanh lá đi lên mạnh mẽ tại khu rừng khô Gir Ấn Độ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Dù thuộc nhánh",
+   "layout": "Tranh giải phẫu nghệ thuật phác họa khung cơ bắp rắn chắc và ánh mắt thông minh của {LION_KING} giữa trang sổ tay thực địa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Một chú Sư",
+   "layout": "Thước đo khối lượng minh họa {LION_KING} nặng trung bình 190kg và cá thể ngoại cỡ chạm mốc 270kg; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "190kg",
+     "side": "L",
+     "y": 380,
+     "value": "190 KG",
+     "label": "trọng lượng đực lớn",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Trong khi đó,",
+   "layout": "{LIONESS} trong tư thế phóng vút qua bụi cỏ vàng, nét vẽ cơ bắp thanh thoát mềm mại cùng chỉ số cân nặng 120 đến 150kg.",
+   "stickers": [
+    {
+     "at": "150kg",
+     "side": "R",
+     "y": 400,
+     "value": "120-150 KG",
+     "label": "thân hình thon gọn cái",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Sư tử cũng",
+   "layout": "Bức vẽ đặt cạnh nhau chân dung {LION_KING} với bộ bờm đồ sộ và {LIONESS} không bờm sắc sảo để làm nổi bật sự đối lập tự nhiên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Nhờ vậy mà",
+   "layout": "Toàn cảnh thảo nguyên rộng lớn: {LION_KING} nằm gác trên gò đất cao còn {LIONESS} âm thầm tiến sát bụi cỏ phía xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Thế nhưng trước",
+   "layout": "Hình ảnh {CUB} bé bỏng nhắm tịt mắt nằm cuộn tròn gọn lỏn trong lòng bàn tay phác họa kích thước trên trang sổ tay.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Và con đường",
+   "layout": "{CUB} nhỏ bé đứng trước con đường thảo nguyên dài hun hút với những bóng mây trầm mặc phía chân trời.",
+   "stickers": [
+    {
+     "at": "80%",
+     "side": "L",
+     "y": 420,
+     "value": "80% RỦI RO",
+     "label": "không kịp trưởng thành",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene02",
+   "at": "Hãy cùng bước",
+   "layout": "{NARRATOR} mở sang chương mới của cuốn sổ tay có bản vẽ vòng tròn cuộc đời sư tử từ lúc sơ sinh đến lúc trưởng thành.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": 0,
+   "layout": "{LIONESS} mang bầu lặng lẽ bước vào một khe hang đá kopje khuất sau rặng cây bụi rậm rạp dưới ánh sáng bình minh dịu nhẹ.",
+   "stickers": [
+    {
+     "at": "110 ngày",
+     "side": "L",
+     "y": 360,
+     "value": "110 NGÀY",
+     "label": "thời gian mang thai",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đó thường là",
+   "layout": "Cảnh hang đá kopje ấm cúng phủ bóng cây keo, bên trong có vài bóng {CUB} bé xíu nằm nép sát vào thân mẹ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mỗi lứa sinh",
+   "layout": "Cận cảnh {CUB} sơ sinh lông vàng chấm tròn nâu đáng yêu nằm ngủ say sưa, đôi tai cụp nhỏ xíu vẽ tỉ mỉ theo nét mực nâu ấm.",
+   "stickers": [
+    {
+     "at": "bốn chú",
+     "side": "R",
+     "y": 380,
+     "value": "1 - 4 CON",
+     "label": "mỗi lứa sinh tự nhiên",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Trong suốt 10",
+   "layout": "{CUB} mở to đôi mắt tròn xoe ngơ ngác tập đi từng bước run rẩy trên phiến đá phẳng dưới ánh nhìn dịu dàng của {LIONESS}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đáng kinh ngạc",
+   "layout": "{LIONESS} nhẹ nhàng ngậm gáy {CUB} nhỏ bé đang ngoan ngoãn co bốn chân, băng qua bãi cỏ cao dưới ánh nắng sớm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Phải đợi đến",
+   "layout": "{LIONESS} dẫn đàn {CUB} nhỏ từ khe đá bước ra đồng cỏ rộng, nơi các cô dì sư tử cái khác đang tiến lại đón chào.",
+   "stickers": [
+    {
+     "at": "tuần thứ tám",
+     "side": "L",
+     "y": 400,
+     "value": "6 - 8 TUẦN",
+     "label": "ra mắt toàn bầy đàn",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khoảnh khắc ấy",
+   "layout": "Nhóm ba nàng {LIONESS} nằm quây thành vòng tròn giữa trảng cỏ, bao bọc bảy tám chú {CUB} đang nô đùa và bú sữa chung vô cùng đầm ấm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mọi bà mẹ",
+   "layout": "{CUB} hai chú sư tử con nằm gối đầu lên chân {LIONESS} không phải mẹ ruột, xung quanh có các bạn nhỏ khác đang vờn đuôi nhau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Và bạn biết",
+   "layout": "{CUB} tinh nghịch chồm lên vồ lấy chùm đuôi của {LION_KING}, khiến ông bố to lớn giật mình mở một bên mắt với vẻ bất lực hài hước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Mấy trò cắn",
+   "layout": "Hai chú {CUB} lăn tròn trên bãi cát vàng vờn bắt nhau đầy hào hứng, kèm mũi tên chú thích nhỏ chỉ động tác tập vồ của thợ săn tương lai.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Này đứng yên",
+   "layout": "{CUB} giương cặp móng nhỏ xíu tự hào đứng trên hòn đá thấp, mắt sáng lấp lánh đầy mơ mộng ngây thơ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Thế nhưng tuổi",
+   "layout": "Biểu đồ mười hình bóng sư tử con trên trang sổ tay, trong đó tám hình mờ dần màu xám và chỉ còn hai hình rực rỡ màu vàng đồng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Kẻ thù đầu",
+   "layout": "Bữa ăn căng thẳng giữa mùa khô nứt nẻ: {LION_KING} gầm nhẹ giữ phần thịt lớn, còn đàn {CUB} nhỏ bé chỉ biết rụt rè đứng nhìn từ xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngoài ra, linh",
+   "layout": "Hình minh họa góc tối đầy hiểm nguy: bóng linh cẩu đốm và trâu rừng lấp ló sau lùm cây rậm gần nơi đàn {CUB} đang trú ẩn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhưng thảm kịch",
+   "layout": "Hai bóng sư tử đực ngoại lai khổng lồ tiến vào lãnh thổ trong ánh chiều đỏ rực, phía sau là bóng sư tử chủ bầy cũ đang tháo chạy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Trong công trình",
+   "layout": "Trang sách khoa học The American Naturalist năm 1983 mở ra với biểu đồ chu kỳ sinh sản của sư tử cái sau khi thay chủ bầy; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1983",
+     "side": "R",
+     "y": 360,
+     "value": "NĂM 1983",
+     "label": "Packer & Pusey giải mã",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Bởi một liên",
+   "layout": "Đồng hồ cát đo nhiệm kỳ hai đến ba năm ngắn ngủi của một vị vua sư tử đực đặt cạnh vương miện vẽ nét mực cổ điển; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nếu để sư",
+   "layout": "Sơ đồ thời gian sinh học: nuôi con cũ mất 18 đến 24 tháng đối lập với chu kỳ động dục lại chỉ sau vài tuần; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Do đó, những",
+   "layout": "{LIONESS} giận dữ gầm gừ chắn ngang trước mặt đàn {CUB} nhỏ bé để liều mình bảo vệ con khỏi bóng tối của kẻ ngoại lai đang tiến gần.",
+   "stickers": [
+    {
+     "at": "9 tháng",
+     "side": "L",
+     "y": 400,
+     "value": "<9 THÁNG",
+     "label": "nhóm non dễ bị hại",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nhưng các bà",
+   "layout": "Ba nàng {LIONESS} sát cánh tạo thành lá chắn thép bảo vệ đàn {CUB} đang rút nhanh vào rặng cây rậm phía sau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Những chú sư tử con nào",
+   "layout": "Hai chú sư tử choai hai tuổi đứng ở ngã ba đường thảo nguyên: con cái quay về phía gia đình, con đực nhìn ra chân trời xa xăm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Các cô con",
+   "layout": "{LIONESS} trưởng thành âu yếm cọ đầu vào cô con gái trẻ tuổi bên cạnh đàn chị em đông đúc trên bãi cỏ vàng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Ngược lại, những",
+   "layout": "{LION_KING} oai nghiêm gầm đuổi hai chú sư tử đực trẻ mới nhú bờm bước ra khỏi ranh giới bụi cỏ của bầy cũ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Quy luật nghe",
+   "layout": "Sơ đồ di truyền mũi tên xanh cho thấy sư tử đực trẻ di chuyển sang các bầy xa để trao đổi gen đa dạng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Từ khoảnh khắc",
+   "layout": "Hai chú sư tử đực trẻ bờm lơ thơ bước đi cô độc qua vùng đồng cỏ khô cằn rộng lớn dưới bầu trời xám bạc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Không có bầy",
+   "layout": "Bản đồ các vùng lãnh thổ kín mít của bầy lớn, với đường nét đứt ngoằn ngoèo nhỏ xíu là lối đi lén lút của nhóm du mục nomad; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Họ phải học",
+   "layout": "Hai chàng sư tử du mục trẻ gầy gò thận trọng đi ven lòng suối cạn, tai vểnh lên nghe ngóng từng tiếng động nhỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chính trong những",
+   "layout": "Ba chú sư tử đực trẻ cọ đầu chào nhau thắm thiết dưới ánh hoàng hôn, kết nên một liên minh sinh tử mới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Chúng cùng nhau",
+   "layout": "Trình tự bốn bước trưởng thành vẽ liền mạch: từ chú {CUB} lốm đốm, sư tử choai bờm thưa, chàng du mục rắn rỏi đến {LION_KING} bờm đen uy nghiêm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Khi hội đủ",
+   "layout": "Hai liên minh sư tử đực đối đầu trực diện trên triền đồi bụi mù trong ánh bình minh rực cháy; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Nếu một chú",
+   "layout": "Biểu đồ cột tuổi thọ ngoài tự nhiên so sánh sư tử đực 10 đến 12 năm và sư tử cái 15 đến 16 năm; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "15",
+     "side": "R",
+     "y": 420,
+     "value": "15-16 TUỔI",
+     "label": "tuổi thọ sư tử cái",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Đằng sau hình",
+   "layout": "Phác thảo cơ thể {LION_KING} với các điểm đánh dấu giải phẫu cổ họng, bộ bờm, hàm răng và bàn chân cơ bắp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene03",
+   "at": "Hãy bước vào",
+   "layout": "{NARRATOR} mở bản vẽ giải phẫu chi tiết đặt cạnh kính lúp đồng và máy đo âm thanh cổ điển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": 0,
+   "layout": "{LION_KING} ngửa cổ gầm hết cỡ trên mỏm đá đêm, các vòng sóng âm sắc nét màu vàng lửa lan rộng ra khắp khung tranh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Âm lượng tiếng",
+   "layout": "Sơ đồ đo cường độ âm thanh so sánh tiếng gầm sư tử 114 dB với máy cưa xích và đường sóng âm vươn xa 8km trên thảo nguyên; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "114 dB",
+     "side": "L",
+     "y": 360,
+     "value": "114 DB",
+     "label": "vang xa tới 8km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nhưng bạn có",
+   "layout": "Tranh so sánh trực quan mèo nhà kêu meo meo nhẹ nhàng cạnh {LION_KING} phát ra làn sóng âm trầm dày đặc uy lực.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Câu trả lời",
+   "layout": "Trang hồ sơ nghiên cứu PLoS ONE năm 2011 với bản vẽ giải phẫu cắt lớp cổ họng và thanh quản sư tử tỉ mỉ như tranh y khoa cổ; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2011",
+     "side": "R",
+     "y": 360,
+     "value": "PLOS ONE",
+     "label": "giải phẫu thanh quản",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trong khi hầu",
+   "layout": "Hình phóng đại so sánh mặt cắt dây thanh quản hình tam giác của thú thường bên trái và dây thanh quản hình vuông phẳng dày của sư tử bên phải; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cấu trúc hình",
+   "layout": "Sơ đồ luồng khí mũi tên xanh đi qua dây thanh quản hình vuông tạo thành biểu đồ tần số trầm 40Hz đến 200Hz đầy nội lực; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "200Hz",
+     "side": "L",
+     "y": 400,
+     "value": "40 - 200HZ",
+     "label": "tần số siêu trầm",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cộng thêm chiếc",
+   "layout": "Hình minh họa cổ họng {LION_KING} vẽ ẩn chiếc loa kèn đồng cổ điển khuếch đại sóng âm trầm lan ra không gian.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Nói một cách",
+   "layout": "Tranh minh họa dí dỏm kiểu sổ tay: {LION_KING} đeo cặp kính râm nhỏ đứng cạnh biểu tượng loa subwoofer cổ điển rung nhẹ bụi cỏ xung quanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Và điều thú",
+   "layout": "Ba bóng sư tử ở ba góc thảo nguyên tối phát ra ba đường sóng âm hình dạng khác nhau để định vị đồng đội; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Rời khỏi cổ",
+   "layout": "Cận cảnh {LION_KING} quay nghiêng khoe bộ bờm dày màu nâu đen óng ánh, từng sợi lông vẽ bằng nét mực nâu cổ điển tỉ mỉ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Suốt hơn một",
+   "layout": "Bức vẽ kiểu ghi chép cổ điển mô tả hai chú sư tử đực giao chiến bảo vệ vùng cổ dưới bộ bờm rậm như tấm khiên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Thế nhưng công",
+   "layout": "Trang bìa nhật ký khoa học Science năm 2002 đặt cạnh mô hình sư tử giả có bờm thay đổi màu sắc của hai nhà nghiên cứu; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2002",
+     "side": "R",
+     "y": 380,
+     "value": "NĂM 2002",
+     "label": "thí nghiệm bờm đen",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hai nhà khoa",
+   "layout": "{NARRATOR} ngồi trên xe địa hình safari quan sát từ xa bốn mô hình sư tử giả bờm dài ngắn vàng đen đặt giữa bãi cỏ Serengeti.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Kết quả làm",
+   "layout": "{LIONESS} bước thẳng đầy thu hút về phía mô hình bờm đen, trong khi một chú sư tử đực lạ mặt rụt bước tránh xa phía bên kia.",
+   "stickers": [
+    {
+     "at": "90%",
+     "side": "L",
+     "y": 400,
+     "value": "~90% CHỌN",
+     "label": "sư tử cái mê bờm đen",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Phân tích dữ",
+   "layout": "Bảng chỉ số sinh học so sánh bờm đen vượt trội ở ba tiêu chí: nội tiết tố nam, khả năng lành vết thương và tỷ lệ sống của đàn con; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Vậy tại sao",
+   "layout": "Hình ảnh {LION_KING} đứng dưới mặt trời thiêu đốt giữa trưa châu Phi, dấu chấm hỏi lớn đặt cạnh vệt hơi nóng bốc lên từ bộ bờm đen.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Bằng camera tầm",
+   "layout": "Ảnh mô phỏng camera hồng ngoại vẽ theo phong cách sổ tay khoa học: bộ bờm đen của sư tử phát sáng màu đỏ cam rực vì hấp thụ nhiệt cực mạnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Màu đen hấp",
+   "layout": "{LION_KING} nằm thở dốc dưới bóng râm cây keo cạnh biểu đồ nhiệt kế vọt đỏ, mồ hôi tưởng tượng nhỏ giọt hài hước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Khi cơ thể",
+   "layout": "Sơ đồ cán cân tiến hóa đặt giữa: một bên là sức hấp dẫn và uy quyền của bờm đen, bên kia là áp lực nhiệt và suy giảm sinh sản; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Đó chính là nguyên",
+   "layout": "{LION_KING} bờm đen khổng lồ mỉm cười tự tin dưới nắng chói chang như đang khoe chiếc áo choàng hoàng gia siêu nóng, bên cạnh là chú bờm vàng tròn mắt kinh ngạc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Cũng vì luật",
+   "layout": "Bản đồ so sánh hai môi trường: sư tử vùng cao nguyên mát mẻ Ngorongoro bờm rậm rạp bên trái đối lập với {TSAVO} không bờm vùng đất nóng Kenya bên phải.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Hừm, mặc bộ",
+   "layout": "{LION_KING} ngáp một cái thật to rồi nằm lăn kềnh bốn chân lên trời dưới tán cây keo đầy thư thái.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Và câu nói",
+   "layout": "Đồng hồ tròn hai mươi bốn giờ minh họa mảng xanh dương lớn chiếm mười tám đến hai mươi tiếng ngủ nghỉ của sư tử, chỉ còn vài tiếng săn mồi và tuần tra; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "20 tiếng",
+     "side": "R",
+     "y": 400,
+     "value": "18-20 GIỜ",
+     "label": "ngủ mỗi ngày hồi pin",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Chúng không hề",
+   "layout": "Sơ đồ năng lượng cơ thể {LION_KING}: cột pin đầy ắp khi nghỉ dưới bóng râm chuẩn bị cho cú bứt tốc ban đêm.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Một khi đôi",
+   "layout": "Cận cảnh đôi mắt màu hổ phách sắc lẹm của {LIONESS} phóng to giữa bóng tối thảo nguyên, ánh nhìn khóa chặt mục tiêu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trong hàm răng",
+   "layout": "Bản vẽ giải phẫu hộp sọ sư tử tỉ mỉ chỉ rõ bộ răng nanh dài 7 đến 8cm và nhóm răng hàm cắt thịt sắc như kéo thép; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "8cm",
+     "side": "L",
+     "y": 380,
+     "value": "7 - 8 CM",
+     "label": "răng nanh kẹp cổ mồi",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Lực cắn của",
+   "layout": "Hình phóng đại bàn chân trước vạm vỡ của sư tử với cơ chế khớp gân thu gọn và bung móng vuốt sắc lẹm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Trên bề mặt",
+   "layout": "Kính lúp soi cận cảnh các gai sừng nhỏ li ti mọc ngược trên chiếc lưỡi sư tử như bàn chải thép thu nhỏ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Ở cự ly ngắn,",
+   "layout": "{LIONESS} phóng hết tốc lực trên đồng cỏ với vệt gió sắc nét, ghi chú tốc độ tối đa 80 km/h ở quãng ngắn; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "80 km/h",
+     "side": "R",
+     "y": 420,
+     "value": "~80 KM/H",
+     "label": "bứt tốc quãng cực ngắn",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Một chi tiết",
+   "layout": "Sơ đồ tia sáng đi qua mắt sư tử phản chiếu ngược lại từ lớp màng tapetum lucidum khiến đôi mắt phát sáng xanh vàng trong đêm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Sở hữu tiếng",
+   "layout": "{LION_KING} và {LIONESS} đứng cạnh nhau dưới ánh chiều vàng, xung quanh là bốn biểu tượng giải phẫu đã giải mã.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene04",
+   "at": "Vũ khí mạnh",
+   "layout": "Đàn sư tử cái sáu con bước đi sát cánh cùng nhau trên trảng cỏ Serengeti dưới bầu trời mây cao vút.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": 0,
+   "layout": "Tranh so sánh chia đôi: phía trái là hổ, báo hoa mai và báo tuyết mỗi con đi một hướng riêng biệt, phía phải là đại gia đình Sư Tử Châu Phi quây quần bên nhau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Duy nhất chỉ",
+   "layout": "Toàn cảnh đại gia đình sư tử mười lăm thành viên nghỉ ngơi rải rác quanh một mỏm đá kopje dưới tán cây keo rộng lớn.",
+   "stickers": [
+    {
+     "at": "30",
+     "side": "L",
+     "y": 360,
+     "value": "TỚI 30 CON",
+     "label": "đại gia đình bầy pride",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Tại sao sư",
+   "layout": "Sơ đồ đặt câu hỏi lớn phía trên hình ảnh ba nàng {LIONESS} vây quanh một con trâu rừng vạm vỡ trên thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thế nhưng những",
+   "layout": "{NARRATOR} chỉ vào hai nhánh chính trên bảng sơ đồ sổ tay thực địa: giữ nguồn nước tốt nhất và bảo vệ đàn con khỏi kẻ xâm nhập.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Giữa vùng thảo",
+   "layout": "Bản đồ sinh thái tô màu xanh ngọc ở vùng hợp lưu sông suối có cây keo và mỏm đá kopje, nơi các bầy sư tử tập trung sinh sống; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Một nàng sư",
+   "layout": "Bốn nàng {LIONESS} đứng sát cánh đẩy lùi một nhóm linh cẩu đốm đang tiến sát vùng ven sông.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Vì vậy, trái",
+   "layout": "Sơ đồ gia phả mẫu hệ hình vòng tròn vàng gắn kết nhiều thế hệ {LIONESS} và {CUB} ở trung tâm vương quốc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Các ông vua",
+   "layout": "Hình minh họa biểu tượng dòng chảy thời gian: những bóng sư tử đực phía trên thay đổi liên tục, còn nền móng gia đình {LIONESS} bên dưới vẫn vững bền.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Mỗi buổi chiều",
+   "layout": "Hai nàng {LIONESS} nhắm mắt âu yếm cọ đầu vào nhau đầy tình cảm dưới ánh nắng chiều vàng ấm áp.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Và nhắc tới",
+   "layout": "Tranh biếm họa duyên dáng: {LIONESS} đeo túi đi săn về mồ hôi nhễ nhại còn {LION_KING} nằm gối đầu trên phiến đá quạt mát ngáp dài.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Khoan vội oan",
+   "layout": "Biểu đồ phân công lao động rõ nét: bên trái {LIONESS} săn 85-90% mồi thường ngày, bên phải {LION_KING} đảm nhận tuần tra biên giới và hạ mồi khổng lồ.",
+   "stickers": [
+    {
+     "at": "85-90%",
+     "side": "R",
+     "y": 380,
+     "value": "85 - 90%",
+     "label": "chuyến săn sư tử cái",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Này các cậu",
+   "layout": "{LIONESS} đầu đàn chống chân trước đầy uy nghiêm chỉ về phía {LION_KING} đang đứng gác trên đỉnh đồi xa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đúng như lời",
+   "layout": "{LION_KING} bước đi hiên ngang dọc ranh giới thảo nguyên trong ánh trăng mờ, phía xa là đường vạch chủ quyền phát sáng vàng nhẹ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Chưa dừng lại",
+   "layout": "{LION_KING} phối hợp cùng hai nàng {LIONESS} ghìm chặt một chú trâu rừng khổng lồ giữa làn bụi đất tung mù.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hơn nữa, nghiên",
+   "layout": "Bản đồ tín hiệu chấm sáng GPS đêm cho thấy {LION_KING} âm thầm phục kích con mồi trong vùng bụi cây rậm rạp kín đáo.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Sư tử vốn",
+   "layout": "{LION_KING} đứng dưới gốc cây sung cổ thụ ngoái cổ nhìn lên tán lá cao vút với vẻ suy tư thú vị.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thế nhưng nếu",
+   "layout": "Bản đồ vùng Đông Phi đánh dấu nổi bật hai tọa độ đặc biệt là Ishasha Uganda và hồ Manyara Tanzania; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Trên những cành",
+   "layout": "Cảnh minh họa tuyệt đẹp kiểu sổ tay safari: ba bốn chú {LIONESS} và {LION_KING} nằm vắt vẻo thư thái trên tán cành to của cây sung cổ thụ, bốn chân buông thõng đung đưa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Các nhà sinh",
+   "layout": "Hình phóng đại những con ruồi tsetse vo ve sát mặt cỏ bên dưới, còn trên cành cao {LIONESS} nằm hưởng làn gió mát trong lành có mũi tên gió xanh dịu.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Thứ hai, tán",
+   "layout": "Góc nhìn từ tán cây nhìn xuống toàn cảnh đồng cỏ rộng lớn với đàn linh dương nhỏ xíu đi qua bên dưới; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Đáng kinh ngạc",
+   "layout": "{LIONESS} leo lên thân cây nghiêng ngoái đầu chờ chú {CUB} nhỏ bé đang hì hục bám móng tập trèo theo phía sau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Bầy đàn đoàn",
+   "layout": "Mặt trời đỏ lặn dần sau rặng cây keo, cả bầy sư tử từ trên cành cây và bãi đá lần lượt đứng dậy duỗi lưng chuẩn bị cho đêm săn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene05",
+   "at": "Hãy mở Chương",
+   "layout": "{NARRATOR} xoay trang sổ tay chuyển sang nền mực chàm đêm tối có vẽ vầng trăng khuyết và bóng sư tử đang rình mồi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": 0,
+   "layout": "Cắm trại safari nhỏ dưới bầu trời trăng tròn sáng tỏ giữa thảo nguyên yên bình, ánh sáng bạc phủ khắp bãi cỏ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Ngược lại, đêm",
+   "layout": "Khung cảnh thảo nguyên tối sẫm đêm không trăng, duy nhất hai cặp mắt vàng phát sáng sắc lẹm của {LIONESS} hiện lên từ bụi cỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Sự thật rợn",
+   "layout": "Cuốn nhật ký nghiên cứu PLoS ONE năm 2011 đặt cạnh lịch chu kỳ mặt trăng và đồ thị tần suất đi săn của sư tử; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2011",
+     "side": "L",
+     "y": 360,
+     "value": "NĂM 2011",
+     "label": "đêm tối săn hiệu quả",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Phân tích hàng",
+   "layout": "Biểu đồ đường đối nghịch rõ nét: khi độ sáng mặt trăng tăng lên đỉnh, tỷ lệ săn thành công của sư tử tụt dốc mạnh; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Trong những đêm",
+   "layout": "Đàn ngựa vằn cảnh giác quay đầu chạy vọt đi dưới ánh trăng tròn sáng rực, để lại {LIONESS} đứng nhìn đầy tiếc nuối trong bụi cỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Ngược lại, vào",
+   "layout": "{LIONESS} bò thấp sát mặt đất như bóng ma trong đêm tối, tiến sát chỉ còn cách con mồi vài mét mà đối thủ hoàn toàn không hay biết.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thậm chí công",
+   "layout": "Lịch trăng vẽ tay chỉ rõ giai đoạn trăng khuyết đầu tháng sau đêm rằm: ánh trăng mọc muộn tạo khoảng tối đầu đêm khiến sư tử đói lao đi săn sớm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Lý do cực",
+   "layout": "Sơ đồ giải thích chuỗi nguyên nhân rõ ràng: trăng sáng gây đói kéo dài cộng với khoảng tối đầu đêm dẫn đến rủi ro xung đột tăng vọt; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Khi bước vào",
+   "layout": "Bản đồ chiến thuật nhìn từ trên cao vẽ kiểu sổ tay thực địa với các mũi tên vàng mô phỏng đội hình săn cánh cung của bầy sư tử cái; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thường thì hai",
+   "layout": "Hai nàng {LIONESS} tách ra hai cánh trái phải cúi rạp thân người luồn qua đám cỏ cao ngược chiều gió.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Trong khi đó,",
+   "layout": "Một nàng {LIONESS} vạm vỡ nép sát sau ụ mối ở vị trí trung tâm, cơ chân sau căng cứng như dây cung đã kéo hết cỡ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Đúng khoảnh khắc",
+   "layout": "Cảnh bứt tốc kịch tính: cánh trái dồn chú ngựa vằn chạy thẳng vào tầm vồ của nhóm {LIONESS} ẩn nấp ở chính giữa bụi cỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Nhờ phối hợp",
+   "layout": "Biểu đồ hai cột so sánh hiệu suất đi săn: đơn lẻ dưới 20% bên trái và săn nhóm bầy đàn nhảy vọt lên khoảng 30% bên phải; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "30%",
+     "side": "R",
+     "y": 380,
+     "value": "~30% ĐẠT",
+     "label": "tăng vọt nhờ săn nhóm",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Dù vậy, con",
+   "layout": "{LIONESS} ngồi thở dốc giữa đồng cỏ nhìn theo đám bụi mù của đàn linh dương vừa chạy thoát, vẻ mặt đầy kiên nhẫn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế giới hoang",
+   "layout": "Tranh vui kiểu sổ tay: {LION_KING} ngồi gãi đầu bên chiếc đĩa gỗ trống không trong khi xa xa đàn linh dương vừa chạy vừa ngoái lại lè lưỡi trêu chọc.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Không chỉ chật",
+   "layout": "Bức tranh ghép bốn đối thủ sừng sỏ nhất của sư tử vẽ bằng nét mực sắc: trâu rừng, linh cẩu đốm, cá sấu sông Nile và voi châu Phi; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Đối thủ nguy",
+   "layout": "Cận cảnh chú trâu rừng châu Phi vạm vỡ cúi thấp cặp sừng đồ sộ, bụi đất tung lên từ bốn vó nặng nề đầy uy hiếp; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Một chú trâu",
+   "layout": "Đàn trâu rừng hàng chục con xếp thành hàng rào sừng đồng loạt lao tới phản công, buộc {LION_KING} và {LIONESS} phải vội vã nhảy lên thân cây tránh đòn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Kẻ thù truyền kiếp thứ",
+   "layout": "Cảnh đối đầu căng thẳng giữa {LIONESS} và một bầy linh cẩu đốm trong ánh trăng xanh lạnh giữa thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Suốt hàng chục",
+   "layout": "Sơ đồ cán cân sự thật: linh cẩu đốm tự săn tới hơn 70% thức ăn của chúng và thường xuyên bị sư tử đánh hơi chạy tới cướp trắng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Linh cẩu đốm là",
+   "layout": "{LION_KING} oai vệ gầm vang xua đuổi nhóm linh cẩu đốm để chiếm lấy con mồi mà đàn linh cẩu vừa mất công hạ gục.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Tuy nhiên, cuộc",
+   "layout": "Nhóm tám con linh cẩu đốm bao vây hai nàng {LIONESS}, nhưng tất cả lập tức dừng khựng lại khi bóng dáng khổng lồ của {LION_KING} tiến tới từ phía sau.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Các nhà khoa",
+   "layout": "{LION_KING} ánh mắt rực lửa đuổi gắt theo con linh cẩu cái đầu đàn băng qua trảng cỏ đêm; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Bên bờ sông",
+   "layout": "{LIONESS} cúi uống nước ven bờ sông đục ngầu, ngay sát mặt nước nổi lên đôi mắt và sống lưng gai góc của cá sấu sông Nile rình rập.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Còn trước những",
+   "layout": "{MAPOGO} chủ động bước tránh sang một bên khi một chú voi đực châu Phi vĩ đại giương rộng đôi tai đi ngang qua lối mòn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thậm chí ngay",
+   "layout": "Chú sư tử trẻ tò mò giật nảy mình lùi lại khi con nhím châu Phi xù bung bộ lông gai trắng đen sắc như giáo mác; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Qua hàng triệu",
+   "layout": "Bóng {LION_KING} đứng sừng sững giữa vòng tròn biểu tượng các loài thú lớn châu Phi như vị thủ lĩnh bất khuất.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Thế nhưng khi",
+   "layout": "Dấu chân {LION_KING} in sát cạnh dấu giày bốt của nhà thám hiểm trên nền đất đỏ châu Phi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene06",
+   "at": "Hãy mở Chương",
+   "layout": "{NARRATOR} mở chiếc rương tư liệu cổ có ba tấm ảnh hồ sơ nhuốm màu thời gian ghi tên Tsavo, Christian và Cecil.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": 0,
+   "layout": "Cảnh công trường đường sắt cổ năm 1898 bên dòng sông Tsavo với những túp lều vải trắng dưới ánh trăng mờ ảo; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1898",
+     "side": "L",
+     "y": 360,
+     "value": "NĂM 1898",
+     "label": "bóng ma đường sắt",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Đột nhiên, một",
+   "layout": "{TSAVO} hai chú sư tử đực không bờm trườn êm ru qua rặng gai boma trong đêm tối mịt mùng gần khu lều trại.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Suốt 9 tháng",
+   "layout": "Hàng loạt công nhân vội vã thu dọn hành lý lên toa tàu hơi nước rời khỏi công trường Tsavo giữa làn khói trắng mù mịt; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "9 tháng",
+     "side": "R",
+     "y": 380,
+     "value": "9 THÁNG",
+     "label": "đình trệ đường sắt",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Trung tá John",
+   "layout": "Hình minh họa cổ điển kiểu nhật ký thế kỷ mười chín: kỹ sư Patterson cầm đèn bão quan sát dấu chân lớn in quanh lều trại; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Trong cuốn hồi",
+   "layout": "Cuốn sách hồi ký cũ bìa da ghi dòng chữ lịch sử đặt cạnh con số ước tính cũ 135 người đang chờ khoa học kiểm chứng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thế nhưng hơn",
+   "layout": "Phòng thí nghiệm bảo tàng Field Chicago với {NARRATOR} và nhà khoa học đang cẩn thận phân tích mẫu lông và xương sọ của cặp sư tử Tsavo.",
+   "stickers": [
+    {
+     "at": "2009",
+     "side": "L",
+     "y": 400,
+     "value": "PNAS 2009",
+     "label": "pháp y đồng vị Tsavo",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Họ lấy mẫu",
+   "layout": "Sơ đồ máy quang phổ đồng vị carbon và nitơ giải mã thành phần thức ăn lưu giữ trong từng sợi lông của cặp {TSAVO}; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Kết quả khoa",
+   "layout": "Biểu đồ so sánh con số truyền thuyết 135 bên trái và kết quả pháp y đồng vị 35 người chính xác hơn nhiều bên phải; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "35",
+     "side": "R",
+     "y": 400,
+     "value": "~35 NGƯỜI",
+     "label": "kết quả pháp y đồng vị",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Và điều quan",
+   "layout": "Bản vẽ hộp sọ gốc của con sư tử Tsavo thứ nhất có kính lúp phóng to phần hàm dưới bên phải đang bị gãy răng nanh và ổ áp-xe sâu; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Khi soi kỹ",
+   "layout": "Minh họa vết tổn thương nặng trên xương hàm khiến chú {TSAVO} không thể ngoạm cổ ngựa vằn hay trâu rừng giãy giụa mạnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Cùng đúng năm",
+   "layout": "Bức tranh kết hợp ba mảnh ghép sự thật: dịch bệnh cạn kiệt con mồi, răng hàm áp-xe đau đớn và tuyến đường sắt đi ngang lãnh thổ Tsavo; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nếu Tsavo là",
+   "layout": "Trang sổ tay chuyển sang tông màu vàng mật ong ấm áp với hình ảnh chú {CUB} dễ thương ngồi bên khung cửa sổ phố London năm 1969.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Vào năm 1969,",
+   "layout": "Mặt tiền trung tâm thương mại Harrods cổ kính tại London năm 1969 với người qua lại mặc áo choàng thu đông; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1969",
+     "side": "L",
+     "y": 360,
+     "value": "NĂM 1969",
+     "label": "mua tại Harrods London",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Tình cờ dạo",
+   "layout": "Hai chàng trai trẻ mặc áo khoác cổ điển đứng trước gian hàng thú cưng cổ kính London, ánh mắt đầy thương cảm nhìn {CUB} nhỏ bé trong lồng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Động lòng trắc",
+   "layout": "{CUB} Christian vui vẻ nô đùa giữa những chiếc ghế gỗ cổ điển và thảm len ấm áp bên hai người bạn trẻ ở London.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Chú sư tử nhỏ",
+   "layout": "Chú sư tử choai Christian thò đầu qua cửa sổ xe cổ đón gió phố London, người đi đường mỉm cười vẫy tay thích thú; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nhưng chỉ chưa",
+   "layout": "Hai người bạn trẻ nhìn chú sư tử Christian đã cao lớn đứng bên khung cửa kính hướng mắt ra bầu trời rộng lớn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Nhờ sự kết",
+   "layout": "Máy bay cánh quạt cổ chở lồng Christian đáp xuống đường băng đất đỏ Kenya, nơi ông George Adamson râu bạc đứng đón giữa thảo nguyên; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "1 năm sau ngày",
+   "layout": "Hai chàng trai trẻ hồi hộp đứng trên bãi đá đất đỏ Kora gọi vang tên Christian về phía ngọn đồi xa dưới ánh nắng vàng; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "1971",
+     "side": "R",
+     "y": 380,
+     "value": "NĂM 1971",
+     "label": "màn đoàn tụ lịch sử",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Từ trên sườn",
+   "layout": "Khoảnh khắc xúc động nổi tiếng lịch sử: {LION_KING} Christian đứng bằng hai chân sau vòng hai bàn chân trước mềm mại ôm chặt vai hai chàng trai trong niềm vỡ òa.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thậm chí Christian",
+   "layout": "Christian điềm tĩnh đứng giữa hai người bạn loài người và hai nàng {LIONESS} tò mò bước tới làm quen dưới bầu trời Kenya trong xanh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Thế nhưng chỉ",
+   "layout": "Chân dung uy nghiêm đầy trầm tư của chú sư tử bờm đen huyền thoại Cecil tại vườn quốc gia Hwange Zimbabwe; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2015",
+     "side": "L",
+     "y": 400,
+     "value": "NĂM 2015",
+     "label": "bi kịch sư tử Cecil",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Tại vườn quốc",
+   "layout": "{LION_KING} Cecil bờm đen sẫm đeo chiếc vòng cổ nghiên cứu nhỏ bước đi hiền hòa trên con đường đất vườn quốc gia Hwange.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Cecil vốn rất",
+   "layout": "{LION_KING} Cecil và Jericho nằm cạnh nhau canh chừng đàn {CUB} nhỏ chơi đùa phía sau dưới ánh nắng chiều Zimbabwe.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Vào một đêm",
+   "layout": "Ranh giới vườn quốc gia Hwange vẽ đường nét đứt trên bản đồ tối màu với chấm sáng GPS của Cecil bị kéo ra ngoài vùng bảo vệ; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Cái chết oan",
+   "layout": "Biểu tượng lá chắn bảo tồn màu xanh rực lên quanh hình bóng {LION_KING} kèm các mũi tên thay đổi chính sách bảo vệ động vật hoang dã trên thế giới.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Và điều khiến",
+   "layout": "{LION_KING} Jericho đứng vững vàng che chở phía trước đàn {CUB} nhỏ của Cecil dưới bầu trời hoàng hôn ấm áp đầy nhân văn.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Ba câu chuyện",
+   "layout": "Ba tấm thẻ hồ sơ Tsavo, Christian và Cecil xếp cạnh nhau trên bàn sổ tay của {NARRATOR}, cùng hướng mũi tên về một dấu hỏi lớn phía trước.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene07",
+   "at": "Liệu trong tương",
+   "layout": "{LION_KING} nhìn ra đường chân trời thảo nguyên rạng sáng với những tia nắng hy vọng đầu tiên bắt đầu ló rạng.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": 0,
+   "layout": "Bản đồ châu Phi đặt song song: bên trái một trăm năm trước phủ đầy sắc vàng đồng rực rỡ, bên phải ngày nay chỉ còn những đốm màu nhỏ bé rải rác; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Theo đánh giá",
+   "layout": "Bảng thông số Sách Đỏ IUCN năm 2024 hiển thị biểu tượng cảnh báo Vulnerable màu cam đỏ đặt cạnh chân dung {LION_KING}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "2024",
+     "side": "L",
+     "y": 360,
+     "value": "IUCN 2024",
+     "label": "báo động Sắp Nguy Cấp",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Từ con số",
+   "layout": "Biểu đồ cột sụt giảm mạnh từ mốc 200.000 cá thể xưa xuống còn 20.000 đến 25.000 cá thể ngày nay vẽ sắc nét trên trang sổ tay; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "25.000",
+     "side": "R",
+     "y": 380,
+     "value": "20-25 NGÀN",
+     "label": "sụt giảm gần 90%",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chúng đã hoàn",
+   "layout": "Bản đồ Tây Phi phóng đại với chỉ vài chấm nhỏ mong manh còn sót lại biểu thị nhánh Panthera leo leo cực kỳ nguy cấp; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "90%",
+     "side": "L",
+     "y": 400,
+     "value": "MẤT >90%",
+     "label": "vùng phân bố lịch sử",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Nguyên nhân của",
+   "layout": "Sơ đồ vòng xoáy xung đột: đất nông nghiệp mở rộng lấn sát thảo nguyên khiến con mồi tự nhiên cạn dần và sư tử buộc phải tiến gần chuồng gia súc; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Khi các trang",
+   "layout": "Cảnh đêm căng thẳng bên hàng rào gỗ chuồng bò gần thảo nguyên Kenya, phía xa lấp ló bóng dáng {LION_KING} đang rình rập.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Bài toán nan",
+   "layout": "{RICHARD} cậu bé người Maasai mười một tuổi trong chiếc áo choàng sọc đỏ đứng giữa thảo nguyên Kitengela với đôi mắt sáng thông minh.",
+   "stickers": [
+    {
+     "at": "11 tuổi",
+     "side": "R",
+     "y": 360,
+     "value": "11 TUỔI",
+     "label": "cậu bé Maasai tài trí",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Cậu bé ấy",
+   "layout": "{RICHARD} dẫn đàn bò gặm cỏ trên thảo nguyên vàng, phía xa hiện rõ ranh giới tự nhiên của vườn quốc gia Nairobi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Suốt nhiều tháng",
+   "layout": "{RICHARD} ngồi buồn bã bên chiếc hàng rào gỗ chuồng bò sau một đêm bị sư tử đột kích, quyết tâm tìm ra cách bảo vệ đàn bò.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Thay vì cầm",
+   "layout": "{RICHARD} lặng lẽ quan sát qua khe hàng rào vào ban đêm, ghi nhớ từng chuyển động của {LION_KING} trong bóng tối.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Cậu thử đốt",
+   "layout": "Tranh minh họa hai lần thử nghiệm thất bại hài hước: {LION_KING} bình thản đi lướt qua con bù nhìn rơm đứng im bất động cạnh chuồng bò.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Rồi một đêm",
+   "layout": "{RICHARD} cầm đèn pin quét tia sáng qua lại dọc hàng rào, khiến bóng {LION_KING} bên ngoài giật mình quay đầu rút lui vào bụi cỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Một ý tưởng",
+   "layout": "Bóng đèn ý tưởng sáng rực phía trên đầu {RICHARD} đang hào hứng vẽ sơ đồ mạch điện đơn giản lên nền đất đỏ.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Richard tận dụng",
+   "layout": "Bản vẽ kỹ thuật sổ tay mộc mạc nhưng cực kỳ rõ ràng của hệ thống Lion Lights: tấm pin mặt trời nối ắc quy, bộ chớp xi-nhan và vòng đèn LED quanh chuồng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Mỗi khi màn",
+   "layout": "Chuồng bò nhà {RICHARD} rực sáng chuỗi đèn LED nhấp nháy nối đuôi nhau giữa đêm tối, khiến {LION_KING} đứng từ xa ngơ ngác rồi bình yên bỏ đi.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Điều kỳ diệu",
+   "layout": "Cảnh bình minh yên bình: đàn bò khỏe mạnh bước ra khỏi chuồng bên cạnh {RICHARD} cười rạng rỡ, còn xa xa {LION_KING} cùng đàn {CUB} thong thả bước về thảo nguyên.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Tin vui chấn",
+   "layout": "{RICHARD} tự tin đứng trên sân khấu thuyết trình TED năm 2013 giới thiệu mô hình chiếc đèn chớp Lion Lights trước hàng ngàn tràng pháo tay.",
+   "stickers": [
+    {
+     "at": "2013",
+     "side": "L",
+     "y": 380,
+     "value": "TED 2013",
+     "label": "Lion Lights nhân rộng",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Câu chuyện của",
+   "layout": "{RICHARD} đứng cạnh {NARRATOR} nhìn ra vùng thảo nguyên xanh rộng mở nơi ánh đèn nhỏ bảo vệ hòa bình cho cả hai phía.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Nhìn lại toàn",
+   "layout": "Bức tranh ghép tổng kết phần đầu cuốn sổ tài liệu: liên minh {MAPOGO}, Sư Tử Hang tiền sử và chú {CUB} lốm đốm trong hang đá kopje.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Từ vòng đời",
+   "layout": "Bức tranh ghép tổng kết phần hai: sơ đồ dây thanh quản, bộ bờm đen Science 2002, sư tử trèo cây Ishasha và màn săn đêm không trăng; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Và cuối cùng",
+   "layout": "Bức tranh ghép tổng kết phần ba: tiêu bản Tsavo, cái ôm đoàn tụ Christian, chân dung Cecil và ánh đèn Lion Lights của {RICHARD}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Sư Tử Châu Phi chưa",
+   "layout": "{LION_KING}, {LIONESS} và đàn {CUB} đứng hiên ngang trên mỏm đá cao đón mặt trời rực rỡ chiếu sáng toàn bộ thảo nguyên Serengeti.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Chừng nào tiếng",
+   "layout": "Toàn cảnh hùng vĩ dưới bầu trời đêm đầy sao chuyển sang bình minh vàng rực, bóng {LION_KING} ngẩng cao đầu đầy kiêu hãnh.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Cảm ơn bạn",
+   "layout": "{NARRATOR} mỉm cười khép lại cuốn sổ tay thực địa dày dặn mang bìa hình Sư Tử Châu Phi trên bàn gỗ cổ điển.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Trong toàn bộ",
+   "layout": "Bốn thẻ minh họa nhỏ Mapogo, Tsavo, Christian và Lion Lights xếp hình cánh quạt mời khán giả bình chọn; {NO_HERO}.",
+   "stickers": [],
+   "impacts": []
+  },
+  {
+   "scene": "scene08",
+   "at": "Và đừng quên",
+   "layout": "{LION_KING} vẫy nhẹ bàn chân thân thiện cạnh biểu tượng cuốn sách tài liệu số hai đang hé mở đầy bí ẩn cho tập kế tiếp.",
+   "stickers": [],
+   "impacts": []
+  }
+ ],
+ "shorts": [
+  {
+   "at": 0,
+   "layout": "{LION_KING} đứng kiêu hãnh giữa nắng gắt thảo nguyên với bộ bờm đen dày óng ánh, bên cạnh là ánh mắt ngưỡng mộ của {LIONESS}.",
+   "stickers": []
+  },
+  {
+   "at": "Năm 2002, hai",
+   "layout": "{NARRATOR} đứng nấp sau bụi cỏ ghi chép khi {LIONESS} bước thẳng về phía mô hình sư tử bờm đen sẫm bỏ qua mô hình bờm vàng nhạt.",
+   "stickers": [
+    {
+     "at": "2002",
+     "side": "L",
+     "y": 380,
+     "value": "NĂM 2002",
+     "label": "thí nghiệm bờm đen",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kết quả gây",
+   "layout": "Sơ đồ so sánh hai biểu tượng bờm vàng và bờm đen với cột chỉ số sức khỏe và tỷ lệ sống sót của đàn con tăng vọt bên bờm đen; {NO_HERO}.",
+   "stickers": []
+  },
+  {
+   "at": "Nhưng cái giá",
+   "layout": "{LION_KING} nằm thở hổn hển dưới bóng cây keo với chiếc quạt lá nhỏ, cột nhiệt kế màu đỏ bên cạnh vọt lên sát đỉnh!",
+   "stickers": []
+  },
+  {
+   "at": "Chưa hết đâu!",
+   "layout": "{MAPOGO} đứng trên mỏm đá cao dưới ánh hoàng hôn đỏ rực, sáu bóng hình uy nghiêm nhìn xuống vùng thảo nguyên rộng lớn.",
+   "stickers": []
+  },
+  {
+   "at": "Chưa kể bí",
+   "layout": "Bức tranh ghép mảnh sổ tay thực địa gồm sóng âm tiếng gầm 114 dB, mặt trăng khuyết tối và bóng đèn LED sáng rực của {RICHARD}; {NO_HERO}.",
+   "stickers": [
+    {
+     "at": "114 dB",
+     "side": "R",
+     "y": 400,
+     "value": "114 DB",
+     "label": "tiếng gầm vang xa 8km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Nhưng liệu giữa",
+   "layout": "{LION_KING} cùng {LIONESS} và {CUB} đứng trên mỏm đá đón ánh bình minh vàng óng, mở ra trang sách tài liệu toàn tập.",
+   "stickers": []
+  }
+ ]
+}

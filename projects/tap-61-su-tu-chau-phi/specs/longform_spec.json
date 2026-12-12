@@ -1,0 +1,2488 @@
+{
+ "episode": "tap-61-su-tu-chau-phi",
+ "words": "audio/long_words_fixed.json",
+ "n_chapters": 8,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "intro": "assets/branding/intro_ve_chuyen_hoang_da.mp4",
+ "outro": "assets/branding/outro_ve_chuyen_hoang_da.mp4",
+ "intro_mode": "full_first",
+ "output": "renders/tap-61-su-tu-chau-phi_long.mp4",
+ "scenes": [
+  {
+   "id": "scene01",
+   "voice": "audio/scene01.wav",
+   "duration_s": 268.7,
+   "chapter_no": 1,
+   "badge": "CHƯƠNG 01",
+   "header_image": "assets/banners/chapter_01.png",
+   "title": "SÁU ANH EM ĐỔI LUẬT CHƠI SABI SAND",
+   "card_hook": "SÁU ANH EM ĐỔI LUẬT THẢO NGUYÊN",
+   "chapter_card": false,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene01_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L01.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 5.16,
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 2006",
+       "label": "Sabi Sand Nam Phi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b02",
+     "start_s": 8.86,
+     "image": "assets/long/L02.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b03",
+     "start_s": 17.2,
+     "image": "assets/long/L03.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 21.84,
+       "side": "R",
+       "y": 380,
+       "value": "6 ANH EM",
+       "label": "liên minh cực hiếm",
+       "target": [
+        0.5,
+        0.46
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b04",
+     "start_s": 24.85,
+     "image": "assets/long/L04.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b05",
+     "start_s": 33.01,
+     "image": "assets/long/L05.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b06",
+     "start_s": 41.11,
+     "image": "assets/long/L06.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b07",
+     "start_s": 49.59,
+     "image": "assets/long/L07.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b08",
+     "start_s": 58.65,
+     "image": "assets/long/L08.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b09",
+     "start_s": 68.09,
+     "image": "assets/long/L09.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b10",
+     "start_s": 77.32,
+     "image": "assets/long/L10.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 83.12,
+       "side": "L",
+       "y": 400,
+       "value": ">40 ĐỊCH",
+       "label": "bị đánh bại mở cõi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b11",
+     "start_s": 85.96,
+     "image": "assets/long/L11.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b12",
+     "start_s": 94.18,
+     "image": "assets/long/L12.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b13",
+     "start_s": 102.8,
+     "image": "assets/long/L13.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b14",
+     "start_s": 112.9,
+     "image": "assets/long/L14.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b15",
+     "start_s": 122.34,
+     "image": "assets/long/L15.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b16",
+     "start_s": 131.25,
+     "image": "assets/long/L16.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b17",
+     "start_s": 140.59,
+     "image": "assets/long/L17.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 143.15,
+       "side": "R",
+       "y": 360,
+       "value": "2006-2012",
+       "label": "6 năm đế chế Mapogo",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b18",
+     "start_s": 148.87,
+     "image": "assets/long/L18.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b19",
+     "start_s": 158.5,
+     "image": "assets/long/L19.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b20",
+     "start_s": 166.6,
+     "image": "assets/long/L20.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b21",
+     "start_s": 175.49,
+     "image": "assets/long/L21.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b22",
+     "start_s": 184.79,
+     "image": "assets/long/L22.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b23",
+     "start_s": 193.41,
+     "image": "assets/long/L23.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b24",
+     "start_s": 202.51,
+     "image": "assets/long/L24.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 208.03,
+       "side": "L",
+       "y": 420,
+       "value": "~15 TUỔI",
+       "label": "kỷ lục tuổi thọ đực",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b25",
+     "start_s": 213.49,
+     "image": "assets/long/L25.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b26",
+     "start_s": 225.03,
+     "image": "assets/long/L26.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b27",
+     "start_s": 233.45,
+     "image": "assets/long/L27.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b28",
+     "start_s": 243.05,
+     "image": "assets/long/L28.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b29",
+     "start_s": 253.34,
+     "image": "assets/long/L29.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene01_b30",
+     "start_s": 262.5,
+     "image": "assets/long/L30.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene02",
+   "voice": "audio/scene02.wav",
+   "duration_s": 273.6,
+   "chapter_no": 2,
+   "badge": "CHƯƠNG 02",
+   "header_image": "assets/banners/chapter_02.png",
+   "title": "TỪ SƯ TỬ HANG KỶ BĂNG HÀ ĐẾN HAI PHÂN LOÀI NGÀY NAY",
+   "card_hook": "TỪNG THỐNG TRỊ CẢ ĐỊA CẦU",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene02_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L31.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b02",
+     "start_s": 8.34,
+     "image": "assets/long/L32.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b03",
+     "start_s": 15.96,
+     "image": "assets/long/L33.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 19.62,
+       "side": "L",
+       "y": 360,
+       "value": "PNAS 2020",
+       "label": "giải mã ADN cổ đại",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b04",
+     "start_s": 25.31,
+     "image": "assets/long/L34.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 31.8,
+       "side": "R",
+       "y": 380,
+       "value": "500K NĂM",
+       "label": "tách nhánh tiến hóa",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b05",
+     "start_s": 33.05,
+     "image": "assets/long/L35.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b06",
+     "start_s": 42.9,
+     "image": "assets/long/L36.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b07",
+     "start_s": 51.2,
+     "image": "assets/long/L37.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b08",
+     "start_s": 60.18,
+     "image": "assets/long/L38.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b09",
+     "start_s": 69.16,
+     "image": "assets/long/L39.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b10",
+     "start_s": 77.84,
+     "image": "assets/long/L40.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b11",
+     "start_s": 85.56,
+     "image": "assets/long/L41.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b12",
+     "start_s": 93.88,
+     "image": "assets/long/L42.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b13",
+     "start_s": 103.06,
+     "image": "assets/long/L43.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b14",
+     "start_s": 111.56,
+     "image": "assets/long/L44.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 113.59,
+       "side": "L",
+       "y": 400,
+       "value": "12.000 NĂM",
+       "label": "tuyệt chủng kỷ băng hà",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b15",
+     "start_s": 121.38,
+     "image": "assets/long/L45.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b16",
+     "start_s": 129.86,
+     "image": "assets/long/L46.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b17",
+     "start_s": 138.8,
+     "image": "assets/long/L47.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b18",
+     "start_s": 147.76,
+     "image": "assets/long/L48.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b19",
+     "start_s": 157.36,
+     "image": "assets/long/L49.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b20",
+     "start_s": 165.38,
+     "image": "assets/long/L50.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b21",
+     "start_s": 173.01,
+     "image": "assets/long/L51.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b22",
+     "start_s": 182.85,
+     "image": "assets/long/L52.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b23",
+     "start_s": 193.74,
+     "image": "assets/long/L53.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b24",
+     "start_s": 203.42,
+     "image": "assets/long/L54.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b25",
+     "start_s": 213.36,
+     "image": "assets/long/L55.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 216.12,
+       "side": "L",
+       "y": 380,
+       "value": "190 KG",
+       "label": "trọng lượng đực lớn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b26",
+     "start_s": 221.8,
+     "image": "assets/long/L56.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 225.92,
+       "side": "R",
+       "y": 400,
+       "value": "120-150 KG",
+       "label": "thân hình thon gọn cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b27",
+     "start_s": 231.09,
+     "image": "assets/long/L57.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b28",
+     "start_s": 239.87,
+     "image": "assets/long/L58.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b29",
+     "start_s": 248.61,
+     "image": "assets/long/L59.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b30",
+     "start_s": 256.92,
+     "image": "assets/long/L60.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 263.46,
+       "side": "L",
+       "y": 420,
+       "value": "80% RỦI RO",
+       "label": "không kịp trưởng thành",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene02_b31",
+     "start_s": 266.1,
+     "image": "assets/long/L61.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene03",
+   "voice": "audio/scene03.wav",
+   "duration_s": 288.026,
+   "chapter_no": 3,
+   "badge": "CHƯƠNG 03",
+   "header_image": "assets/banners/chapter_03.png",
+   "title": "TỪ HANG ĐÁ SƠ SINH ĐẾN KIẾP DU MỤC NOMAD",
+   "card_hook": "80% KHÔNG KỊP TRƯỞNG THÀNH",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene03_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L62.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 0.72,
+       "side": "L",
+       "y": 360,
+       "value": "110 NGÀY",
+       "label": "thời gian mang thai",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b02",
+     "start_s": 9.12,
+     "image": "assets/long/L63.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b03",
+     "start_s": 17.14,
+     "image": "assets/long/L64.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 18.68,
+       "side": "R",
+       "y": 380,
+       "value": "1 - 4 CON",
+       "label": "mỗi lứa sinh tự nhiên",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b04",
+     "start_s": 26.58,
+     "image": "assets/long/L65.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b05",
+     "start_s": 35.1,
+     "image": "assets/long/L66.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b06",
+     "start_s": 44.1,
+     "image": "assets/long/L67.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 46.7,
+       "side": "L",
+       "y": 400,
+       "value": "6 - 8 TUẦN",
+       "label": "ra mắt toàn bầy đàn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b07",
+     "start_s": 50.7,
+     "image": "assets/long/L68.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b08",
+     "start_s": 60.46,
+     "image": "assets/long/L69.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b09",
+     "start_s": 69.7,
+     "image": "assets/long/L70.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b10",
+     "start_s": 79.92,
+     "image": "assets/long/L71.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b11",
+     "start_s": 89.28,
+     "image": "assets/long/L72.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b12",
+     "start_s": 97.47,
+     "image": "assets/long/L73.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b13",
+     "start_s": 106.75,
+     "image": "assets/long/L74.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b14",
+     "start_s": 116.63,
+     "image": "assets/long/L75.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b15",
+     "start_s": 125.33,
+     "image": "assets/long/L76.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b16",
+     "start_s": 134.01,
+     "image": "assets/long/L77.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 135.33,
+       "side": "R",
+       "y": 360,
+       "value": "NĂM 1983",
+       "label": "Packer & Pusey giải mã",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b17",
+     "start_s": 142.53,
+     "image": "assets/long/L78.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b18",
+     "start_s": 150.91,
+     "image": "assets/long/L79.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b19",
+     "start_s": 158.09,
+     "image": "assets/long/L80.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 161.65,
+       "side": "L",
+       "y": 400,
+       "value": "<9 THÁNG",
+       "label": "nhóm non dễ bị hại",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b20",
+     "start_s": 166.42,
+     "image": "assets/long/L81.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b21",
+     "start_s": 176.98,
+     "image": "assets/long/L82.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b22",
+     "start_s": 183.99,
+     "image": "assets/long/L83.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b23",
+     "start_s": 192.19,
+     "image": "assets/long/L84.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b24",
+     "start_s": 199.73,
+     "image": "assets/long/L85.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b25",
+     "start_s": 208.97,
+     "image": "assets/long/L86.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b26",
+     "start_s": 217.41,
+     "image": "assets/long/L87.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b27",
+     "start_s": 225.01,
+     "image": "assets/long/L88.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b28",
+     "start_s": 233.64,
+     "image": "assets/long/L89.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b29",
+     "start_s": 242.28,
+     "image": "assets/long/L90.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b30",
+     "start_s": 250.24,
+     "image": "assets/long/L91.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b31",
+     "start_s": 259.99,
+     "image": "assets/long/L92.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 268.31,
+       "side": "R",
+       "y": 420,
+       "value": "15-16 TUỔI",
+       "label": "tuổi thọ sư tử cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b32",
+     "start_s": 269.91,
+     "image": "assets/long/L93.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene03_b33",
+     "start_s": 277.51,
+     "image": "assets/long/L94.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene04",
+   "voice": "audio/scene04.wav",
+   "duration_s": 304.745,
+   "chapter_no": 4,
+   "badge": "CHƯƠNG 04",
+   "header_image": "assets/banners/chapter_04.png",
+   "title": "TIẾNG GẦM 114 DB & CÁI GIÁ ĐẮT CỦA BỜM ĐEN",
+   "card_hook": "BÍ MẬT BỜM ĐEN & TIẾNG GẦM",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene04_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L95.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b02",
+     "start_s": 8.94,
+     "image": "assets/long/L96.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 11.4,
+       "side": "L",
+       "y": 360,
+       "value": "114 DB",
+       "label": "vang xa tới 8km",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b03",
+     "start_s": 18.9,
+     "image": "assets/long/L97.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b04",
+     "start_s": 27.98,
+     "image": "assets/long/L98.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 32.82,
+       "side": "R",
+       "y": 360,
+       "value": "PLOS ONE",
+       "label": "giải phẫu thanh quản",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b05",
+     "start_s": 37.44,
+     "image": "assets/long/L99.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b06",
+     "start_s": 46.06,
+     "image": "assets/long/L100.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 54.31,
+       "side": "L",
+       "y": 400,
+       "value": "40 - 200HZ",
+       "label": "tần số siêu trầm",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b07",
+     "start_s": 54.78,
+     "image": "assets/long/L101.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b08",
+     "start_s": 64.7,
+     "image": "assets/long/L102.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b09",
+     "start_s": 72.72,
+     "image": "assets/long/L103.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b10",
+     "start_s": 82.56,
+     "image": "assets/long/L104.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b11",
+     "start_s": 91.9,
+     "image": "assets/long/L105.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b12",
+     "start_s": 101.04,
+     "image": "assets/long/L106.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 104.98,
+       "side": "R",
+       "y": 380,
+       "value": "NĂM 2002",
+       "label": "thí nghiệm bờm đen",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b13",
+     "start_s": 109.97,
+     "image": "assets/long/L107.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b14",
+     "start_s": 123.64,
+     "image": "assets/long/L108.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 126.22,
+       "side": "L",
+       "y": 400,
+       "value": "~90% CHỌN",
+       "label": "sư tử cái mê bờm đen",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b15",
+     "start_s": 133.6,
+     "image": "assets/long/L109.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b16",
+     "start_s": 144.79,
+     "image": "assets/long/L110.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b17",
+     "start_s": 151.61,
+     "image": "assets/long/L111.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b18",
+     "start_s": 158.59,
+     "image": "assets/long/L112.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b19",
+     "start_s": 167.97,
+     "image": "assets/long/L113.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b20",
+     "start_s": 176.56,
+     "image": "assets/long/L114.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b21",
+     "start_s": 187.56,
+     "image": "assets/long/L115.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b22",
+     "start_s": 196.32,
+     "image": "assets/long/L116.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b23",
+     "start_s": 206.78,
+     "image": "assets/long/L117.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 215.34,
+       "side": "R",
+       "y": 400,
+       "value": "18-20 GIỜ",
+       "label": "ngủ mỗi ngày hồi pin",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b24",
+     "start_s": 217.04,
+     "image": "assets/long/L118.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b25",
+     "start_s": 228.15,
+     "image": "assets/long/L119.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b26",
+     "start_s": 234.81,
+     "image": "assets/long/L120.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 238.19,
+       "side": "L",
+       "y": 380,
+       "value": "7 - 8 CM",
+       "label": "răng nanh kẹp cổ mồi",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b27",
+     "start_s": 243.65,
+     "image": "assets/long/L121.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b28",
+     "start_s": 255.13,
+     "image": "assets/long/L122.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b29",
+     "start_s": 266.31,
+     "image": "assets/long/L123.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 269.55,
+       "side": "R",
+       "y": 420,
+       "value": "~80 KM/H",
+       "label": "bứt tốc quãng cực ngắn",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b30",
+     "start_s": 276.17,
+     "image": "assets/long/L124.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b31",
+     "start_s": 285.33,
+     "image": "assets/long/L125.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene04_b32",
+     "start_s": 295.41,
+     "image": "assets/long/L126.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene05",
+   "voice": "audio/scene05.wav",
+   "duration_s": 227.179,
+   "chapter_no": 5,
+   "badge": "CHƯƠNG 05",
+   "header_image": "assets/banners/chapter_05.png",
+   "title": "XÃ HỘI MẪU HỆ, SỰ THẬT VỀ VAI TRÒ SƯ TỬ ĐỰC & SƯ TỬ TRÈO CÂY ISHASHA",
+   "card_hook": "MÈO LỚN DUY NHẤT SỐNG BẦY",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene05_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L127.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b02",
+     "start_s": 10.2,
+     "image": "assets/long/L128.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 19.6,
+       "side": "L",
+       "y": 360,
+       "value": "TỚI 30 CON",
+       "label": "đại gia đình bầy pride",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b03",
+     "start_s": 20.53,
+     "image": "assets/long/L129.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b04",
+     "start_s": 30.01,
+     "image": "assets/long/L130.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b05",
+     "start_s": 38.61,
+     "image": "assets/long/L131.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b06",
+     "start_s": 45.91,
+     "image": "assets/long/L132.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b07",
+     "start_s": 55.45,
+     "image": "assets/long/L133.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b08",
+     "start_s": 64.97,
+     "image": "assets/long/L134.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b09",
+     "start_s": 73.55,
+     "image": "assets/long/L135.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b10",
+     "start_s": 82.17,
+     "image": "assets/long/L136.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b11",
+     "start_s": 91.11,
+     "image": "assets/long/L137.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 96.17,
+       "side": "R",
+       "y": 380,
+       "value": "85 - 90%",
+       "label": "chuyến săn sư tử cái",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b12",
+     "start_s": 101.74,
+     "image": "assets/long/L138.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b13",
+     "start_s": 113.87,
+     "image": "assets/long/L139.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b14",
+     "start_s": 125.49,
+     "image": "assets/long/L140.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b15",
+     "start_s": 135.95,
+     "image": "assets/long/L141.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b16",
+     "start_s": 146.43,
+     "image": "assets/long/L139.png",
+     "entrance": "draw_fast",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b17",
+     "start_s": 150.99,
+     "image": "assets/long/L142.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b18",
+     "start_s": 157.61,
+     "image": "assets/long/L143.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b19",
+     "start_s": 167.17,
+     "image": "assets/long/L144.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b20",
+     "start_s": 177.93,
+     "image": "assets/long/L145.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b21",
+     "start_s": 189.85,
+     "image": "assets/long/L146.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b22",
+     "start_s": 200.0,
+     "image": "assets/long/L147.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b23",
+     "start_s": 209.38,
+     "image": "assets/long/L148.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene05_b24",
+     "start_s": 219.02,
+     "image": "assets/long/L149.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene06",
+   "voice": "audio/scene06.wav",
+   "duration_s": 267.94,
+   "chapter_no": 6,
+   "badge": "CHƯƠNG 06",
+   "header_image": "assets/banners/chapter_06.png",
+   "title": "CHIẾN THUẬT SĂN ĐÊM KHÔNG TRĂNG & CUỘC CHIẾN VỚI TRÂU RỪNG, LINH CẨU",
+   "card_hook": "ĐÊM KHÔNG TRĂNG ĐÁNG SỢ NHẤT",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene06_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L150.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b02",
+     "start_s": 8.28,
+     "image": "assets/long/L151.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b03",
+     "start_s": 16.72,
+     "image": "assets/long/L152.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 20.6,
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 2011",
+       "label": "đêm tối săn hiệu quả",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b04",
+     "start_s": 26.12,
+     "image": "assets/long/L153.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b05",
+     "start_s": 36.98,
+     "image": "assets/long/L154.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b06",
+     "start_s": 46.5,
+     "image": "assets/long/L155.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b07",
+     "start_s": 56.21,
+     "image": "assets/long/L156.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b08",
+     "start_s": 65.15,
+     "image": "assets/long/L157.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b09",
+     "start_s": 77.13,
+     "image": "assets/long/L158.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b10",
+     "start_s": 85.65,
+     "image": "assets/long/L159.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b11",
+     "start_s": 94.47,
+     "image": "assets/long/L160.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b12",
+     "start_s": 102.97,
+     "image": "assets/long/L161.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b13",
+     "start_s": 112.09,
+     "image": "assets/long/L162.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 118.97,
+       "side": "R",
+       "y": 380,
+       "value": "~30% ĐẠT",
+       "label": "tăng vọt nhờ săn nhóm",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b14",
+     "start_s": 120.31,
+     "image": "assets/long/L163.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b15",
+     "start_s": 128.72,
+     "image": "assets/long/L164.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b16",
+     "start_s": 136.58,
+     "image": "assets/long/L165.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b17",
+     "start_s": 144.6,
+     "image": "assets/long/L166.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b18",
+     "start_s": 152.96,
+     "image": "assets/long/L167.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b19",
+     "start_s": 162.88,
+     "image": "assets/long/L168.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b20",
+     "start_s": 171.24,
+     "image": "assets/long/L169.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b21",
+     "start_s": 181.38,
+     "image": "assets/long/L170.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b22",
+     "start_s": 191.86,
+     "image": "assets/long/L171.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b23",
+     "start_s": 202.32,
+     "image": "assets/long/L172.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b24",
+     "start_s": 212.4,
+     "image": "assets/long/L173.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b25",
+     "start_s": 222.98,
+     "image": "assets/long/L174.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b26",
+     "start_s": 231.64,
+     "image": "assets/long/L175.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b27",
+     "start_s": 241.32,
+     "image": "assets/long/L176.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b28",
+     "start_s": 248.26,
+     "image": "assets/long/L177.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene06_b29",
+     "start_s": 257.56,
+     "image": "assets/long/L178.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene07",
+   "voice": "audio/scene07.wav",
+   "duration_s": 298.145,
+   "chapter_no": 7,
+   "badge": "CHƯƠNG 07",
+   "header_image": "assets/banners/chapter_07.png",
+   "title": "BÓNG MA TSAVO 1898, CHÚ SƯ TỬ CHRISTIAN & BI KỊCH CECIL",
+   "card_hook": "BA CÂU CHUYỆN CHẤN ĐỘNG THẾ GIỚI",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene07_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L179.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 0.98,
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 1898",
+       "label": "bóng ma đường sắt",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b02",
+     "start_s": 10.36,
+     "image": "assets/long/L180.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b03",
+     "start_s": 20.64,
+     "image": "assets/long/L181.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 21.12,
+       "side": "R",
+       "y": 380,
+       "value": "9 THÁNG",
+       "label": "đình trệ đường sắt",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b04",
+     "start_s": 30.6,
+     "image": "assets/long/L182.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b05",
+     "start_s": 42.04,
+     "image": "assets/long/L183.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b06",
+     "start_s": 52.1,
+     "image": "assets/long/L184.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 54.04,
+       "side": "L",
+       "y": 400,
+       "value": "PNAS 2009",
+       "label": "pháp y đồng vị Tsavo",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b07",
+     "start_s": 61.16,
+     "image": "assets/long/L185.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b08",
+     "start_s": 73.0,
+     "image": "assets/long/L186.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 77.92,
+       "side": "R",
+       "y": 400,
+       "value": "~35 NGƯỜI",
+       "label": "kết quả pháp y đồng vị",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b09",
+     "start_s": 83.74,
+     "image": "assets/long/L187.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b10",
+     "start_s": 91.04,
+     "image": "assets/long/L188.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b11",
+     "start_s": 100.36,
+     "image": "assets/long/L189.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b12",
+     "start_s": 112.3,
+     "image": "assets/long/L190.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b13",
+     "start_s": 122.26,
+     "image": "assets/long/L191.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 122.78,
+       "side": "L",
+       "y": 360,
+       "value": "NĂM 1969",
+       "label": "mua tại Harrods London",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b14",
+     "start_s": 129.78,
+     "image": "assets/long/L192.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b15",
+     "start_s": 137.86,
+     "image": "assets/long/L193.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b16",
+     "start_s": 147.3,
+     "image": "assets/long/L194.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b17",
+     "start_s": 157.5,
+     "image": "assets/long/L195.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b18",
+     "start_s": 167.98,
+     "image": "assets/long/L196.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b19",
+     "start_s": 179.09,
+     "image": "assets/long/L197.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 180.97,
+       "side": "R",
+       "y": 380,
+       "value": "NĂM 1971",
+       "label": "màn đoàn tụ lịch sử",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b20",
+     "start_s": 190.45,
+     "image": "assets/long/L198.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b21",
+     "start_s": 203.33,
+     "image": "assets/long/L199.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b22",
+     "start_s": 214.9,
+     "image": "assets/long/L200.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 219.82,
+       "side": "L",
+       "y": 400,
+       "value": "NĂM 2015",
+       "label": "bi kịch sư tử Cecil",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b23",
+     "start_s": 224.1,
+     "image": "assets/long/L201.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b24",
+     "start_s": 234.86,
+     "image": "assets/long/L202.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b25",
+     "start_s": 243.31,
+     "image": "assets/long/L203.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b26",
+     "start_s": 254.67,
+     "image": "assets/long/L204.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b27",
+     "start_s": 265.53,
+     "image": "assets/long/L205.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b28",
+     "start_s": 276.73,
+     "image": "assets/long/L206.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene07_b29",
+     "start_s": 286.03,
+     "image": "assets/long/L207.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  },
+  {
+   "id": "scene08",
+   "voice": "audio/scene08.wav",
+   "duration_s": 275.536,
+   "chapter_no": 8,
+   "badge": "CHƯƠNG 08",
+   "header_image": "assets/banners/chapter_08.png",
+   "title": "BẢO TỒN SƯ TỬ CHÂU PHI & PHÁT MINH LION LIGHTS CỦA CẬU BÉ 11 TUỔI",
+   "card_hook": "ÁNH ĐÈN NHỎ CỨU CẢ ĐẾ CHẾ",
+   "chapter_card": true,
+   "card_s": 1.8,
+   "beats": [
+    {
+     "id": "scene08_b01",
+     "start_s": 0.0,
+     "image": "assets/long/L208.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b02",
+     "start_s": 7.62,
+     "image": "assets/long/L209.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 11.8,
+       "side": "L",
+       "y": 360,
+       "value": "IUCN 2024",
+       "label": "báo động Sắp Nguy Cấp",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b03",
+     "start_s": 16.76,
+     "image": "assets/long/L210.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 25.22,
+       "side": "R",
+       "y": 380,
+       "value": "20-25 NGÀN",
+       "label": "sụt giảm gần 90%",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b04",
+     "start_s": 26.47,
+     "image": "assets/long/L211.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 28.29,
+       "side": "L",
+       "y": 400,
+       "value": "MẤT >90%",
+       "label": "vùng phân bố lịch sử",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b05",
+     "start_s": 36.99,
+     "image": "assets/long/L212.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b06",
+     "start_s": 47.01,
+     "image": "assets/long/L213.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b07",
+     "start_s": 58.09,
+     "image": "assets/long/L214.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 65.79,
+       "side": "R",
+       "y": 360,
+       "value": "11 TUỔI",
+       "label": "cậu bé Maasai tài trí",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b08",
+     "start_s": 67.67,
+     "image": "assets/long/L215.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b09",
+     "start_s": 78.07,
+     "image": "assets/long/L216.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b10",
+     "start_s": 88.64,
+     "image": "assets/long/L217.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b11",
+     "start_s": 95.95,
+     "image": "assets/long/L218.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b12",
+     "start_s": 108.09,
+     "image": "assets/long/L219.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b13",
+     "start_s": 119.93,
+     "image": "assets/long/L220.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b14",
+     "start_s": 131.57,
+     "image": "assets/long/L221.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b15",
+     "start_s": 142.91,
+     "image": "assets/long/L222.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b16",
+     "start_s": 154.29,
+     "image": "assets/long/L223.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b17",
+     "start_s": 166.66,
+     "image": "assets/long/L224.png",
+     "entrance": "draw",
+     "stickers": [
+      {
+       "t": 173.47,
+       "side": "L",
+       "y": 380,
+       "value": "TED 2013",
+       "label": "Lion Lights nhân rộng",
+       "target": [
+        0.5,
+        0.48
+       ]
+      }
+     ],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b18",
+     "start_s": 180.3,
+     "image": "assets/long/L225.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b19",
+     "start_s": 191.52,
+     "image": "assets/long/L226.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b20",
+     "start_s": 200.86,
+     "image": "assets/long/L227.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b21",
+     "start_s": 212.32,
+     "image": "assets/long/L228.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b22",
+     "start_s": 225.04,
+     "image": "assets/long/L229.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b23",
+     "start_s": 236.14,
+     "image": "assets/long/L230.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b24",
+     "start_s": 248.16,
+     "image": "assets/long/L231.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b25",
+     "start_s": 254.88,
+     "image": "assets/long/L232.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    },
+    {
+     "id": "scene08_b26",
+     "start_s": 266.78,
+     "image": "assets/long/L233.png",
+     "entrance": "draw",
+     "stickers": [],
+     "impacts": []
+    }
+   ]
+  }
+ ]
+}

@@ -107,15 +107,21 @@ def build() -> list[dict]:
     return items
 
 
+def next_publish_day(d: dt.date) -> dt.date:
+    while d.weekday() not in (1, 3, 5):  # Thứ Ba (1), Thứ Năm (3), Thứ Bảy (5)
+        d += dt.timedelta(days=1)
+    return d
+
+
 def build_fixed() -> list[dict]:
-    """Xếp tuần tự: mỗi ngày 1 mục; mega luôn chiếm thứ Bảy đầu tiên sau khi tập thứ 10 của nhóm đã lên."""
+    """Xếp tuần tự theo lịch Thứ 3 - Thứ 5 - Thứ 7 (17:00), Shorts 11:30 ngày D+1; mega vào slot 3-5-7 kế tiếp sau tập 10."""
     items = build()
     fixed = [i for i in items if i["status"] != "planned"]
     queue = [i for i in items if i["status"] == "planned"]
     taps = [i for i in queue if i["kind"] == "tap"]
     megas = [i for i in queue if i["kind"] == "mega"]
     long_day = {i["key"]: dt.date.fromisoformat(i["long"][:10]) for i in fixed}
-    day = (max(long_day.values()) + dt.timedelta(days=1)) if long_day else FIRST_FREE_DAY
+    day = next_publish_day((max(long_day.values()) + dt.timedelta(days=1)) if long_day else FIRST_FREE_DAY)
     out = []
     while taps or megas:
         m = megas[0] if megas else None
@@ -129,7 +135,7 @@ def build_fixed() -> list[dict]:
         cur.update(long=f"{day} {LONG_T}", shorts=f"{day + dt.timedelta(days=1)} {SHORTS_T}")
         long_day[cur["key"]] = day
         out.append(cur)
-        day += dt.timedelta(days=1)
+        day = next_publish_day(day + dt.timedelta(days=1))
     return fixed + out
 
 
@@ -157,11 +163,11 @@ def write(items: list[dict]) -> None:
     L = ["# LỊCH ĐĂNG VIDEO — Vẽ Chuyện Hoang Dã", "",
          "> **SINH TỰ ĐỘNG** từ `python src/episode/publish_schedule.py` (dữ liệu: `config/publish_schedule.json`). Đừng sửa tay — sửa script rồi chạy lại.",
          f"> Cập nhật: {dt.datetime.now():%d/%m/%Y %H:%M}. Giờ Việt Nam (UTC+7).", "",
-         "## Quy tắc (TASTE-68, chốt 12/11/2026)", "",
+         "## Quy tắc (TASTE-68, cập nhật 02/12/2026: Thứ 3 - Thứ 5 - Thứ 7)", "",
          "| Loại | Giờ | Ghi chú |", "|---|---|---|",
-         "| Video dài tập lẻ | **17:00** ngày D | 1 tập/ngày, không đăng 2 tập/ngày |",
-         "| Shorts của tập đó | **11:30** ngày D+1 | Sau đó chạy `link_shorts_related.cjs` (video dài đã công khai) |",
-         "| Mega (10 tập) | **17:00 ngày tiếp theo** | Phát sóng ngay sau khi tập thứ 10 của nhóm lên sóng (cứ 10 tập có 1 Mega). Shorts mega 11:30 ngày hôm sau |",
+         "| Video dài tập lẻ | **17:00 Thứ 3 / Thứ 5 / Thứ 7** | 3 tập/tuần (giãn nhịp để tăng CTR & phân phối) |",
+         "| Shorts của tập đó | **11:30** ngày D+1 (T4 / T6 / CN) | Sau đó chạy `link_shorts_related.cjs` (video dài đã công khai) |",
+         "| Mega (10 tập) | **17:00** slot 3-5-7 kế tiếp | Phát sóng sau khi tập thứ 10 của nhóm lên sóng. Shorts mega 11:30 ngày hôm sau |",
          "| Hashtag | 3 tag có dấu | `#độngvật #<con vật> #VẽChuyệnHoangDã` — tiêu đề không `| Tập N`, Shorts không `#shorts` |", "",
          "## Khi chủ kênh nói \"đăng\"", "",
          "1. `python src/episode/publish_schedule.py --show <số tập | mega-NN>` → in ngày giờ + lệnh upload đúng lịch.",

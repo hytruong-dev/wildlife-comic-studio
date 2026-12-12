@@ -7,7 +7,7 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 45.33,
+ "voice_end_s": 44.71,
  "outro_buffer_s": 1.5,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-40-kien-cat-la_shorts.mp4",
@@ -16,353 +16,414 @@
   835
  ],
  "preview_times": [
-  1.8,
-  8.29,
-  13.07,
-  15.65,
-  17.71,
-  20.57,
-  24.09,
-  27.27,
-  28.91,
-  33.87,
-  37.69,
-  44.23
+  1.08,
+  7.42,
+  12.2,
+  14.73,
+  16.79,
+  19.65,
+  23.22,
+  26.35,
+  28.04,
+  33.0,
+  36.77,
+  43.36
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
    "stickers": [],
    "captions": [
     {
-     "t": 0.76,
+     "t": 0.14,
      "text": "Bạn có tin"
     },
     {
-     "t": 1.26,
+     "t": 0.64,
      "text": "loài người không"
     },
     {
-     "t": 2.14,
+     "t": 1.52,
      "text": "phải là sinh"
     },
     {
-     "t": 2.76,
+     "t": 2.14,
      "text": "vật đầu tiên"
     },
     {
-     "t": 3.44,
+     "t": 2.82,
      "text": "phát minh ra"
     },
     {
-     "t": 4.2,
+     "t": 3.58,
      "text": "nông nghiệp trên"
     },
     {
-     "t": 4.84,
+     "t": 4.22,
      "text": "Trái Đất không?"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 6.49,
-   "draw_s": 1.0,
+   "start_s": 5.87,
+   "draw_s": 0.75,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 6.74,
+     "t": 6.12,
      "text": "Trước khi con"
     },
     {
-     "t": 7.3,
+     "t": 6.68,
      "text": "người xuất hiện"
     },
     {
-     "t": 7.84,
+     "t": 7.22,
      "text": "hàng chục triệu"
     },
     {
-     "t": 8.58,
+     "t": 7.96,
      "text": "năm, loài Kiến"
     },
     {
-     "t": 9.76,
+     "t": 9.14,
      "text": "Cắt Lá đã"
     },
     {
-     "t": 10.24,
+     "t": 9.62,
      "text": "xây dựng những"
     },
     {
-     "t": 10.7,
+     "t": 10.08,
      "text": "trang trại trồng"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 11.27,
-   "draw_s": 1.0,
+   "start_s": 10.65,
+   "draw_s": 0.75,
    "image": "assets/shorts/S03.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 11.72,
+     "side": "R",
+     "y": 540,
+     "value": "SÂU 8 MÉT",
+     "label": "trồng nấm công nghiệp",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 11.28,
+     "t": 10.66,
      "text": "nấm quy mô"
     },
     {
-     "t": 11.94,
+     "t": 11.32,
      "text": "công nghiệp sâu"
     },
     {
-     "t": 12.54,
+     "t": 11.92,
      "text": "8m dưới lòng đất!"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 13.85,
-   "draw_s": 1.0,
+   "start_s": 13.23,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
    "stickers": [],
    "captions": [
     {
-     "t": 14.1,
+     "t": 13.48,
      "text": "Bí mật kinh"
     },
     {
-     "t": 14.72,
+     "t": 14.1,
      "text": "hoàng nằm ở chỗ:"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 15.91,
-   "draw_s": 1.0,
+   "start_s": 15.29,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
    "stickers": [],
    "captions": [
     {
-     "t": 16.16,
+     "t": 15.54,
      "text": "Chúng cắt lá"
     },
     {
-     "t": 16.64,
+     "t": 16.02,
      "text": "cây không phải"
     },
     {
-     "t": 17.14,
+     "t": 16.52,
      "text": "để ăn,"
     },
     {
-     "t": 17.52,
+     "t": 16.9,
      "text": "mà dùng hàm"
     },
     {
-     "t": 18.34,
+     "t": 17.72,
      "text": "rung siêu"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 18.77,
-   "draw_s": 1.0,
+   "start_s": 18.15,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 18.52,
+     "side": "L",
+     "y": 560,
+     "value": "CƯA LÁ",
+     "label": "làm phân bón nuôi nấm",
+     "target": [
+      0.48,
+      0.45
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 18.8,
+     "t": 18.18,
      "text": "âm như máy"
     },
     {
-     "t": 19.38,
+     "t": 18.76,
      "text": "cưa xẻ nát"
     },
     {
-     "t": 19.94,
+     "t": 19.32,
      "text": "lá làm phân"
     },
     {
-     "t": 20.78,
+     "t": 20.16,
      "text": "bón nuôi nấm!"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 22.29,
-   "draw_s": 1.0,
+   "start_s": 21.67,
+   "draw_s": 0.75,
    "image": "assets/shorts/S07.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 23.28,
+     "side": "R",
+     "y": 540,
+     "value": "40 TẤN ĐẤT",
+     "label": "công trình ngầm khổng lồ",
+     "target": [
+      0.54,
+      0.56
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 22.54,
+     "t": 21.92,
      "text": "Tổ của chúng"
     },
     {
-     "t": 23.22,
+     "t": 22.6,
      "text": "đào bới hơn"
     },
     {
-     "t": 23.9,
+     "t": 23.28,
      "text": "40 tấn đất"
     },
     {
-     "t": 24.68,
+     "t": 24.06,
      "text": "đá, sở"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 25.47,
-   "draw_s": 1.0,
+   "start_s": 24.85,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
    "stickers": [],
    "captions": [
     {
-     "t": 25.44,
+     "t": 24.82,
      "text": "hữu hệ thống"
     },
     {
-     "t": 26.06,
+     "t": 25.44,
      "text": "thông gió đối"
     },
     {
-     "t": 26.7,
+     "t": 26.08,
      "text": "lưu tự nhiên"
     }
    ]
   },
   {
    "id": "s09",
-   "start_s": 27.11,
-   "draw_s": 1.0,
+   "start_s": 26.49,
+   "draw_s": 0.75,
    "image": "assets/shorts/S09.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 28.5,
+     "side": "L",
+     "y": 560,
+     "value": "ĐÚNG 25°C",
+     "label": "điều hòa không dùng điện",
+     "target": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 27.36,
+     "t": 26.74,
      "text": "giữ nhiệt độ"
     },
     {
-     "t": 28.3,
+     "t": 27.68,
      "text": "luôn ổn định"
     },
     {
-     "t": 29.02,
+     "t": 28.4,
      "text": "ở 25°C C"
     },
     {
-     "t": 29.98,
+     "t": 29.36,
      "text": "mà không tốn"
     },
     {
-     "t": 30.96,
+     "t": 30.34,
      "text": "một giọt điện năng!"
     }
    ]
   },
   {
    "id": "s10",
-   "start_s": 32.07,
-   "draw_s": 1.0,
+   "start_s": 31.45,
+   "draw_s": 0.75,
    "image": "assets/shorts/S10.png",
    "stickers": [],
    "captions": [
     {
-     "t": 32.32,
+     "t": 31.7,
      "text": "Thậm chí trên"
     },
     {
-     "t": 33.06,
+     "t": 32.44,
      "text": "mai kiến còn"
     },
     {
-     "t": 33.78,
+     "t": 33.16,
      "text": "có vi khuẩn"
     },
     {
-     "t": 34.46,
+     "t": 33.84,
      "text": "tiết ra thuốc"
     },
     {
-     "t": 35.22,
-     "text": "kháng sinh tự"
+     "t": 34.6,
+     "text": "kháng sinh tự nhiên"
     }
    ]
   },
   {
    "id": "s11",
-   "start_s": 35.89,
-   "draw_s": 1.0,
+   "start_s": 35.27,
+   "draw_s": 0.7,
    "image": "assets/shorts/S11.png",
    "stickers": [],
    "captions": [
     {
-     "t": 35.84,
-     "text": "nhiên để bảo"
+     "t": 35.52,
+     "text": "để bảo vệ"
     },
     {
-     "t": 36.4,
-     "text": "vệ mùa màng!"
+     "t": 35.96,
+     "text": "mùa màng!"
     },
     {
-     "t": 38.02,
+     "t": 37.4,
      "text": "Một siêu đô"
     },
     {
-     "t": 38.8,
+     "t": 38.18,
      "text": "thị ngầm 50"
     },
     {
-     "t": 39.72,
+     "t": 39.1,
      "text": "triệu dân vận"
     },
     {
-     "t": 40.34,
+     "t": 39.72,
      "text": "hành bền vững"
     },
     {
-     "t": 41.02,
+     "t": 40.4,
      "text": "suốt 50 triệu"
     },
     {
-     "t": 41.82,
+     "t": 41.2,
      "text": "năm qua!"
     }
    ]
   },
   {
    "id": "s12",
-   "start_s": 42.43,
-   "draw_s": 1.0,
+   "start_s": 41.81,
+   "draw_s": 0.75,
    "image": "assets/shorts/S12.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 42.06,
+     "side": "R",
+     "y": 540,
+     "value": "50 TRIỆU",
+     "label": "nông nghiệp cổ đại",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 42.68,
+     "t": 42.06,
      "text": "Đúng là bậc"
     },
     {
-     "t": 43.26,
+     "t": 42.64,
      "text": "thầy công trình"
     },
     {
-     "t": 43.92,
+     "t": 43.3,
      "text": "vĩ đại nhất"
     },
     {
-     "t": 44.44,
+     "t": 43.82,
      "text": "của tự nhiên!"
     }
    ]

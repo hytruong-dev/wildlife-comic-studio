@@ -1,56 +1,124 @@
 {
-  "title_lines": [
-    "CÁ NGẠT THỞ DƯỚI NƯỚC?!",
-    "THỤT MẮT ĐỂ NUỐT MỒI"
-  ],
-  "beats": [
+ "title_lines": [
+  "CÁ NGẠT THỞ DƯỚI NƯỚC?!",
+  "THỤT MẮT ĐỂ NUỐT MỒI"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 0.28,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
     {
-      "at_s": 0.0,
-      "draw_s": 1.0,
-      "image": "assets/shorts/S01.png",
-      "stickers": []
-    },
-    {
-      "at": "Đây là Cá Thòi Lòi,",
-      "image": "assets/shorts/S02.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "nhưng bù lại gã hô hấp trực tiếp",
-      "image": "assets/shorts/S02b.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "Để không bị khô mang,",
-      "image": "assets/shorts/S03.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "cặp vây ngực",
-      "image": "assets/shorts/S04.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "Nhưng dị nhất là đôi mắt lồi",
-      "image": "assets/shorts/S05.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "Mỗi khi đớp mồi trên cạn",
-      "image": "assets/shorts/S06.png",
-      "stickers": [],
-      "captions": []
-    },
-    {
-      "at": "vừa làm ẩm mắt vừa",
-      "image": "assets/shorts/S07.png",
-      "stickers": [],
-      "captions": []
+     "at": "chết đuối?",
+     "side": "R",
+     "y": 560,
+     "value": "NGẠT NƯỚC",
+     "label": "ở lâu dưới nước là tèo",
+     "target": [
+      0.5,
+      0.52
+     ]
     }
-  ]
+   ],
+   "instant_hook": true
+  },
+  {
+   "at": "Đây là Cá Thòi Lòi,",
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "nhưng bù lại gã hô hấp trực tiếp",
+   "image": "assets/shorts/S02b.png",
+   "stickers": [
+    {
+     "at": "50%",
+     "side": "L",
+     "y": 560,
+     "value": "HƠN 50%",
+     "label": "hô hấp thẳng qua da",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "Để không bị khô mang,",
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "at": "hai bình",
+     "side": "R",
+     "y": 520,
+     "value": "2 BÌNH OXY",
+     "label": "hớp nước phồng 2 má",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "cặp vây ngực",
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "at": "cặp vây ngực",
+     "side": "L",
+     "y": 560,
+     "value": "LEO CÂY",
+     "label": "vây ngực có khớp khuỷu",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "Nhưng dị nhất là đôi mắt lồi",
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "Mỗi khi đớp mồi trên cạn",
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "at": "nhãn cầu mắt",
+     "side": "R",
+     "y": 560,
+     "value": "THỤT MẮT",
+     "label": "kéo mắt làm pit-tông nuốt",
+     "target": [
+      0.52,
+      0.45
+     ]
+    }
+   ],
+   "captions": [],
+   "draw_s": 0.7
+  },
+  {
+   "at": "vừa làm ẩm mắt vừa",
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [],
+   "draw_s": 0.7
+  }
+ ]
 }

@@ -7,7 +7,7 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 50.54,
+ "voice_end_s": 50.28,
  "outro_buffer_s": 1.5,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-47-huou-cao-co_shorts.mp4",
@@ -16,399 +16,456 @@
   835
  ],
  "preview_times": [
-  1.8,
-  5.25,
-  8.97,
-  13.35,
-  17.15,
-  22.61,
-  27.09,
-  31.17,
-  37.41,
-  43.61,
-  49.21
+  1.08,
+  4.69,
+  8.41,
+  12.79,
+  16.59,
+  22.05,
+  26.53,
+  30.61,
+  36.85,
+  43.05,
+  48.65
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 2.16,
+     "side": "R",
+     "y": 540,
+     "value": "NẶNG 2 TẤN",
+     "label": "cúi xuống dễ nổ não",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 0.78,
+     "t": 0.521,
      "text": "Bạn có biết"
     },
     {
-     "t": 1.14,
+     "t": 0.881,
      "text": "một con Hươu"
     },
     {
-     "t": 1.76,
+     "t": 1.501,
      "text": "Cao Cổ nặng"
     },
     {
-     "t": 2.42,
-     "text": "2 tấn"
-    },
-    {
-     "t": 3.3,
-     "text": "có thể"
+     "t": 2.161,
+     "text": "2 tấn có"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 3.45,
-   "draw_s": 1.0,
+   "start_s": 3.19,
+   "draw_s": 0.7,
    "image": "assets/shorts/S01b.png",
    "stickers": [],
    "captions": [
     {
-     "t": 3.56,
-     "text": "bị nổ tung"
+     "t": 3.141,
+     "text": "thể bị nổ"
     },
     {
-     "t": 4.1,
-     "text": "mạch máu não"
+     "t": 3.681,
+     "text": "tung mạch máu"
     },
     {
-     "t": 4.84,
-     "text": "mỗi khi cúi"
+     "t": 4.281,
+     "text": "não mỗi khi"
     },
     {
-     "t": 5.62,
-     "text": "đầu xuống đất"
+     "t": 5.161,
+     "text": "cúi đầu xuống"
     },
     {
-     "t": 6.1,
-     "text": "uống nước không?!"
+     "t": 5.701,
+     "text": "đất uống nước không?!"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 7.17,
-   "draw_s": 1.0,
+   "start_s": 6.91,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 7.96,
+     "side": "L",
+     "y": 560,
+     "value": "CỔ DÀI 2M",
+     "label": "bơm máu ngược lên 5m",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 7.42,
+     "t": 7.161,
      "text": "Hãy nhìn chiếc"
     },
     {
-     "t": 8.02,
+     "t": 7.761,
      "text": "cổ dài 2m"
     },
     {
-     "t": 8.88,
+     "t": 8.621,
      "text": "của Tháp Cẩu"
     },
     {
-     "t": 9.44,
+     "t": 9.181,
      "text": "Di Động lừng"
     },
     {
-     "t": 10.18,
+     "t": 9.921,
      "text": "lững giữa thảo"
     },
     {
-     "t": 10.76,
+     "t": 10.501,
      "text": "nguyên này xem!"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 11.55,
-   "draw_s": 1.0,
+   "start_s": 11.29,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
    "stickers": [],
    "captions": [
     {
-     "t": 11.8,
+     "t": 11.541,
      "text": "Để bơm máu"
     },
     {
-     "t": 12.36,
+     "t": 12.101,
      "text": "đỏ ngược chiều"
     },
     {
-     "t": 12.98,
+     "t": 12.721,
      "text": "trọng lực lên"
     },
     {
-     "t": 13.52,
+     "t": 13.261,
      "text": "độ cao 5m,"
     },
     {
-     "t": 14.62,
+     "t": 14.361,
      "text": "quả tim của"
     },
     {
-     "t": 15.12,
+     "t": 14.861,
      "text": "nó nặng"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 15.35,
-   "draw_s": 1.0,
+   "start_s": 15.09,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03b.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 15.34,
+     "side": "R",
+     "y": 560,
+     "value": "TIM 11 KG",
+     "label": "áp lực bơm 300 mmHg",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 15.48,
+     "t": 15.221,
      "text": "tới 11kg và"
     },
     {
-     "t": 16.94,
+     "t": 16.681,
      "text": "tạo ra áp"
     },
     {
-     "t": 17.52,
+     "t": 17.261,
      "text": "lực tâm thu"
     },
     {
-     "t": 17.96,
+     "t": 17.701,
      "text": "300 mmHg,"
     },
     {
-     "t": 19.4,
+     "t": 19.141,
      "text": "gấp đôi người"
     },
     {
-     "t": 20.1,
+     "t": 19.841,
      "text": "khỏe mạnh nhất!"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 20.81,
-   "draw_s": 1.0,
+   "start_s": 20.55,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
    "stickers": [],
    "captions": [
     {
-     "t": 21.06,
+     "t": 20.801,
      "text": "Khi nó hạ"
     },
     {
-     "t": 21.56,
+     "t": 21.301,
      "text": "đầu rơi tự"
     },
     {
-     "t": 22.14,
+     "t": 21.881,
      "text": "do ba mét"
     },
     {
-     "t": 22.74,
+     "t": 22.481,
      "text": "xuống vũng nước,"
     },
     {
-     "t": 23.84,
+     "t": 23.581,
      "text": "áp suất dồn"
     },
     {
-     "t": 24.38,
+     "t": 24.121,
      "text": "xuống não sẽ"
     },
     {
-     "t": 24.96,
+     "t": 24.701,
      "text": "tăng vọt"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 25.29,
-   "draw_s": 1.0,
+   "start_s": 25.03,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04b.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 25.28,
+     "side": "L",
+     "y": 560,
+     "value": "500 mmHg",
+     "label": "xung lực dồn xuống đầu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 25.4,
+     "t": 25.141,
      "text": "lên 500 mmHg,"
     },
     {
-     "t": 27.0,
+     "t": 26.741,
      "text": "đủ để làm"
     },
     {
-     "t": 27.72,
+     "t": 27.461,
      "text": "vỡ toang mạch"
     },
     {
-     "t": 28.36,
+     "t": 28.101,
      "text": "máu ngay tức khắc!"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 29.37,
-   "draw_s": 1.0,
+   "start_s": 29.11,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 33.08,
+     "side": "R",
+     "y": 540,
+     "value": "VAN CHẶN",
+     "label": "lưới mạch bọt biển hấp thụ",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 29.62,
+     "t": 29.361,
      "text": "Nhưng kỳ diệu"
     },
     {
-     "t": 30.2,
+     "t": 29.941,
      "text": "thay, dưới đáy"
     },
     {
-     "t": 30.86,
+     "t": 30.601,
      "text": "hộp sọ của"
     },
     {
-     "t": 31.32,
+     "t": 31.061,
      "text": "nó có một"
     },
     {
-     "t": 31.9,
+     "t": 31.641,
      "text": "mạng lưới mạch"
     },
     {
-     "t": 32.5,
+     "t": 32.241,
      "text": "máu xốp mang"
     },
     {
-     "t": 33.08,
+     "t": 32.821,
      "text": "tên Rete Mirabile"
     },
     {
-     "t": 34.38,
+     "t": 34.121,
      "text": "cùng chuỗi van"
     },
     {
-     "t": 35.18,
+     "t": 34.921,
      "text": "một chiều cơ"
     }
    ]
   },
   {
    "id": "s09",
-   "start_s": 35.61,
-   "draw_s": 1.0,
+   "start_s": 35.35,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 35.66,
+     "t": 35.401,
      "text": "học. Khi đầu"
     },
     {
-     "t": 36.5,
+     "t": 36.241,
      "text": "chúi xuống,"
     },
     {
-     "t": 37.42,
+     "t": 37.161,
      "text": "mạng lưới này"
     },
     {
-     "t": 38.06,
+     "t": 37.801,
      "text": "lập tức phình"
     },
     {
-     "t": 38.64,
+     "t": 38.381,
      "text": "to hấp thụ"
     },
     {
-     "t": 39.28,
+     "t": 39.021,
      "text": "toàn bộ xung"
     },
     {
-     "t": 39.94,
+     "t": 39.681,
      "text": "lực búa nước,"
     },
     {
-     "t": 40.84,
+     "t": 40.581,
      "text": "triệt tiêu áp"
     },
     {
-     "t": 41.28,
+     "t": 41.021,
      "text": "suất thừa!"
     }
    ]
   },
   {
    "id": "s10",
-   "start_s": 41.81,
-   "draw_s": 1.0,
+   "start_s": 41.55,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 42.06,
+     "t": 41.801,
      "text": "Chưa hết,"
     },
     {
-     "t": 42.4,
+     "t": 42.141,
      "text": "cẳng chân của"
     },
     {
-     "t": 42.98,
+     "t": 42.721,
      "text": "nó được bọc"
     },
     {
-     "t": 43.48,
+     "t": 43.221,
      "text": "lớp da siêu"
     },
     {
-     "t": 44.08,
+     "t": 43.821,
      "text": "căng như bộ"
     },
     {
-     "t": 45.0,
+     "t": 44.741,
      "text": "đồ phi hành"
     },
     {
-     "t": 45.52,
+     "t": 45.261,
      "text": "gia NASA,"
     },
     {
-     "t": 46.1,
+     "t": 45.841,
      "text": "chống phù nề"
     },
     {
-     "t": 46.76,
+     "t": 46.501,
      "text": "tuyệt đối!"
     }
    ]
   },
   {
    "id": "s11",
-   "start_s": 47.41,
-   "draw_s": 1.0,
+   "start_s": 47.15,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
    "stickers": [],
    "captions": [
     {
-     "t": 47.66,
+     "t": 47.401,
      "text": "Đúng là một"
     },
     {
-     "t": 48.1,
+     "t": 47.841,
      "text": "tuyệt tác cơ"
     },
     {
-     "t": 48.64,
+     "t": 48.381,
      "text": "khí thủy lực"
     },
     {
-     "t": 49.32,
+     "t": 49.061,
      "text": "đỉnh cao của"
     },
     {
-     "t": 49.9,
+     "t": 49.641,
      "text": "tạo hóa!"
     }
    ]

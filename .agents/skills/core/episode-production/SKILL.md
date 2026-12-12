@@ -95,11 +95,9 @@ Mỗi scene có: `badge` (≤ 16 ký tự, nhãn format), `banner_title` (≤ 32
   Khung 5 nhịp: hook nghịch lý → giới thiệu con vật (là gì, ở đâu) → 2-3 sự thật có số liệu → giải thích VÌ SAO → câu chốt
   trọn ý trả lời hook. KHÔNG "xem video dài/bấm vào kênh", KHÔNG câu hỏi bỏ lửng, KHÔNG câu cắt lửng nối vòng
   (chi tiết: `docs/strategy/FORMAT_KE_CHUYEN.md` mục 5). `seo.shorts_desc` cũng tóm trọn ý, link video dài chỉ là tùy chọn.
-- **Tiếng Anh bắt buộc (TASTE-42, LESSON-86):** thêm `seo.en_title` (≤100 ký tự, dạng "Hook?! | Animal | Ep N"),
-  `seo.en_hook` (2-3 câu), `seo.en_chapters` (1 dòng/chương, đúng thứ tự scenes), `seo.en_shorts_title`.
-  `pipeline.py seo` đưa vào `upload.json`; `upload_youtube.cjs` tự thêm bản dịch tiếng Anh + màn hình kết thúc
-  (video + playlist "Thế Giới Động Vật" + đăng ký). Shorts → "Video có liên quan": `link_shorts_related.cjs` (chỉ chạy được khi video dài đã công khai).
-  Hashtag (TASTE-68): `pipeline.py seo` tự đặt 3 tag có dấu `#độngvật #<con vật> #VẽChuyệnHoangDã`, bỏ `| Tập N` và `#shorts` khỏi tiêu đề.
+- **Tiếng Anh tùy chọn (đã tắt tự động đăng trong `upload_youtube.cjs` theo yêu cầu 02/12 + `TASTE-78/79`):** chỉ thêm `seo.en_*` nếu chủ kênh bật lại thủ công. Mặc định tập trung 100% metadata tiếng Việt chuẩn CTR (`upload_youtube.cjs` tự gắn màn hình kết thúc: video + playlist `"Thế Giới Động Vật"` + đăng ký). Shorts → "Video có liên quan": `link_shorts_related.cjs` (chỉ chạy được khi video dài đã công khai).
+  Hashtag (TASTE-68): `pipeline.py seo` tự đặt 3 tag có dấu `#độngvật #<con vật> #VẽChuyệnHoangDã`, bỏ `| Tập N` và `#shorts` khỏi tiêu đề Shorts.
+- **Mở đầu Hook tức thì (`TASTE-79`, bắt buộc cho video dài):** TUYỆT ĐỐI KHÔNG mở lời bằng `"Chào mừng các..."` + `[laughter]`. Câu 1 của `scene01` vào thẳng nghịch lý hoặc con số sinh tử của con vật + giữ Open Loop nối sang chương sau (`pipeline.py` đặt `intro_mode: "after_hook"` + `instant_hook: True` từ `0.00s`, không phát logo sư tử `10s` ở `0:00`).
 
 **Độ dài:** nhắm **≥ 10.000 ký tự lời** (không tính tag) cho format đa mood. `check` in ước lượng (đã hiệu chỉnh trên Tập 9:
 17,6 ký tự/s ở tempo 1.0, tempo theo mood) — phải ≥ 8:45 (biên an toàn 15s vì OmniVoice dao động ±3%).
@@ -142,7 +140,7 @@ target, sticker đọc sau khi ảnh đã chuyển, ảnh trùng). Rồi `python
    đúng nội dung câu? đúng nhân vật (phụ kiện)? không chữ? Sai → xóa `assets/long/Lxx.png` (+ `_raw/`) → `gemini_gen --only Lxx`.
 6. Banner: `prep_banners.py <P> <P>/assets/_src` → `banner_sheet.py` → **đọc từng chữ tiếng Việt** (Gemini vẽ chữ). Sai dấu → xóa
    `assets/_src/Cxx.*` → `gemini_gen extra --only Cxx`.
-7. Thumbnail: `import_images.py` đưa `T01` → `renders/<slug>_thumbnail.jpg`; mở xem chữ + bố cục TASTE-57.
+7. Thumbnail (`TASTE-79`): `import_images.py` đưa `T01` → `renders/<slug>_thumbnail.jpg`; mở xem chữ + bố cục: tối đa 3-5 chữ to tương phản cao, chủ thể chiếm ≥ 50% khung hình, **KHÔNG** lặp huy hiệu đỏ `TẬP XX` góc trên.
    **Trước khi viết `art.thumb_title/thumb_scene/thumb_gag` (Bước 3b, TubeLab `thumbnail-concepts`):**
    `python src/seo/episode_research.py projects/<slug> thumbs` → MỞ XEM 3-5 ảnh ratio cao nhất trong `specs/research_thumbs/`,
    ghi 3 điểm chung (bố cục, khoảng cách chủ thể, màu, chữ, cảm xúc) vào cuối `specs/research_thumbs.md`, rồi ghép với nghịch lý
@@ -172,9 +170,9 @@ Kiểm: `long_words_fixed.json` không còn `[tag]`, không còn số dạng ch�
 5. `scripts/hum_probe.py <P>/audio/shorts.wav <P>/renders/<slug>_shorts.mp4` → NOISE FLOOR < -40 dBFS.
 
 ## Bước 8 — SEO, tài liệu, nhật ký, báo cáo (DỪNG)
-0. **Chốt tiêu đề (TubeLab `title-formulas`, ~1 phút):** `python src/seo/episode_research.py projects/<slug> titles`
+0. **Chốt tiêu đề (`TASTE-79` + TubeLab `title-formulas`, ~1 phút):** `python src/seo/episode_research.py projects/<slug> titles`
    → `specs/research_titles.md`: tiêu đề video top về con vật, xếp theo ratio (lượt xem ÷ trung vị kênh đó), ✅ = khuôn đã thắng.
-   Chọn 2-3 khuôn ✅ hợp nghịch lý của tập, viết lại bằng giọng kênh → `seo.title` (giữ đuôi `| Tập N`, TASTE-72);
+   Chọn 2-3 khuôn ✅ hợp nghịch lý của tập, viết lại theo chuẩn **`TASTE-79` (≤ 72 ký tự, đặt TÊN CON VẬT + con số/nghịch lý ngay trong 25 ký tự đầu, BỎ tiền tố sáo `"Bản Vẽ:/Bệnh Án:/Hồ Sơ:"`, giữ đuôi `| Tập N` theo `TASTE-72`)** → `seo.title`;
    2 phương án còn lại → `seo.title_alternatives` (để chủ kênh A/B trong Studio). Có ⚠️ "tín hiệu mỏng" → dùng khuôn đã thắng
    của chính kênh (`python src/seo/channel_outliers.py`).
 1. `pipeline.py seo` → mục lục chương đúng timestamp, `upload.json`, `seo_package.md`.

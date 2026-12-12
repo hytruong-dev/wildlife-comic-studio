@@ -146,6 +146,10 @@ class Illustration:
         s = min(box_w / im.shape[1], box_h / im.shape[0])
         self.scale = s
         im = cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_LANCZOS4)
+        # Mobile OLED vibrance boost (+7% saturation, slight contrast pop) for Shorts feed stopping power
+        hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV).astype(np.float32)
+        hsv[:, :, 1] = np.clip(hsv[:, :, 1] * 1.08, 0, 255)
+        im = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
         self.h, self.w = im.shape[:2]
         gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
 
@@ -465,7 +469,8 @@ def build(spec_path: Path, preview: bool = False) -> Path:
     tyy, txx = np.mgrid[0:title.shape[0], 0:title.shape[1]]
     title_xy = (txx + 0.55 * tyy).astype(np.float32)
     title_body_f = title_body.astype(np.float32) / 255.0
-    box_w, box_h = spec.get("image_box", [560, 835])
+    bw, bh = spec.get("image_box", [620, 860])
+    box_w, box_h = max(620, bw), max(860, bh)
     print("Preparing illustrations ...")
     for b in beats:
         b["ill"] = Illustration(proj / b["image"], box_w, box_h)
@@ -552,9 +557,17 @@ def build(spec_path: Path, preview: bool = False) -> Path:
         rot = 0.0
         bob = 0.0
         if el < draw_s:
-            u = b.get("start_progress", 0.0) + (1 - b.get("start_progress", 0.0)) * (el / draw_s)
+            u = b.get("start_progress", 0.0) + (1 - b.get("start_progress", 0.0)) * (el / max(draw_s, 1e-4))
             n = max(1, int(len(ill.path) * u))
-            layer = ill.ink_reveal(n)
+            if b.get("instant_hook", b is beats[0]):
+                # TASTE-78: Frame 0 opens in vibrant full color (zero monochrome delay on Shorts feed!)
+                eu = ease_out_cubic(el / max(draw_s, 1e-4))
+                layer = ill.color.copy()
+                layer[:, :, 3] = np.clip(ill.color[:, :, 3].astype(np.float32) * (0.86 + 0.14 * eu), 0, 255).astype(np.uint8)
+                s_hook = 1.07 - 0.07 * eu
+                sx = sy = s_hook
+            else:
+                layer = ill.ink_reveal(n)
             pen = ill.path[n - 1]
         else:
             # TASTE-55: no push-in zoom. Jelly bounce -> shine sweep -> gentle float + sparkles
@@ -599,7 +612,7 @@ def build(spec_path: Path, preview: bool = False) -> Path:
         x0 = STAGE_CX - lw // 2
         y0 = STAGE_CY - lh // 2 - int(160 * exit_u) + int(round(bob))
         op = 1.0 - exit_u
-        if el >= draw_s:
+        if el >= draw_s or b.get("instant_hook", b is beats[0]):
             alpha_paste(canvas, shadow_s, x0 + 8, y0 + 14 - int(round(bob)) // 2, op)
         alpha_paste(canvas, layer_s, x0, y0, op)
         # twinkling sparkles around the artwork after colour pop

@@ -1,74 +1,135 @@
 {
-  "title_lines": [
-    "CÚI ĐẦU 2M",
-    "NỔ NÃO KHÔNG?!"
-  ],
-  "beats": [
+ "title_lines": [
+  "CÚI ĐẦU 2M",
+  "NỔ NÃO KHÔNG?!"
+ ],
+ "beats": [
+  {
+   "at_s": 0.0,
+   "draw_s": 0.28,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
     {
-      "at_s": 0.0,
-      "draw_s": 1.0,
-      "image": "assets/shorts/S01.png",
-      "stickers": []
-    },
-    {
-      "at": "nổ tung mạch máu",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S01b.png",
-      "stickers": []
-    },
-    {
-      "at": "Hãy nhìn chiếc cổ dài",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S02.png",
-      "stickers": []
-    },
-    {
-      "at": "Để bơm máu đỏ ngược",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S03.png",
-      "stickers": []
-    },
-    {
-      "at": "11kg và tạo",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S03b.png",
-      "stickers": []
-    },
-    {
-      "at": "Khi nó hạ đầu rơi",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S04.png",
-      "stickers": []
-    },
-    {
-      "at": "500 mmHg đủ",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S04b.png",
-      "stickers": []
-    },
-    {
-      "at": "Nhưng kỳ diệu thay dưới",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S05.png",
-      "stickers": []
-    },
-    {
-      "at": "Khi đầu chúi xuống mạng",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S06.png",
-      "stickers": []
-    },
-    {
-      "at": "Chưa hết cẳng chân của",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S07.png",
-      "stickers": []
-    },
-    {
-      "at": "Đúng là một tuyệt tác",
-      "draw_s": 1.0,
-      "image": "assets/shorts/S08.png",
-      "stickers": []
+     "at": "2 tấn",
+     "side": "R",
+     "y": 540,
+     "value": "NẶNG 2 TẤN",
+     "label": "cúi xuống dễ nổ não",
+     "target": [
+      0.48,
+      0.48
+     ]
     }
-  ]
+   ],
+   "instant_hook": true
+  },
+  {
+   "at": "nổ tung mạch máu",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S01b.png",
+   "stickers": []
+  },
+  {
+   "at": "Hãy nhìn chiếc cổ dài",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "at": "dài 2m",
+     "side": "L",
+     "y": 560,
+     "value": "CỔ DÀI 2M",
+     "label": "bơm máu ngược lên 5m",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Để bơm máu đỏ ngược",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S03.png",
+   "stickers": []
+  },
+  {
+   "at": "11kg và tạo",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S03b.png",
+   "stickers": [
+    {
+     "at": "11kg",
+     "side": "R",
+     "y": 560,
+     "value": "TIM 11 KG",
+     "label": "áp lực bơm 300 mmHg",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Khi nó hạ đầu rơi",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S04.png",
+   "stickers": []
+  },
+  {
+   "at": "500 mmHg đủ",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S04b.png",
+   "stickers": [
+    {
+     "at": "500 mmHg,",
+     "side": "L",
+     "y": 560,
+     "value": "500 mmHg",
+     "label": "xung lực dồn xuống đầu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Nhưng kỳ diệu thay dưới",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S05.png",
+   "stickers": [
+    {
+     "at": "Rete Mirabile",
+     "side": "R",
+     "y": 540,
+     "value": "VAN CHẶN",
+     "label": "lưới mạch bọt biển hấp thụ",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Khi đầu chúi xuống mạng",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S06.png",
+   "stickers": []
+  },
+  {
+   "at": "Chưa hết cẳng chân của",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S07.png",
+   "stickers": []
+  },
+  {
+   "at": "Đúng là một tuyệt tác",
+   "draw_s": 0.7,
+   "image": "assets/shorts/S08.png",
+   "stickers": []
+  }
+ ]
 }

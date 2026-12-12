@@ -1,0 +1,496 @@
+{
+ "episode": "tap-61-su-tu-chau-phi",
+ "title_lines": [
+  "SƯ TỬ CHÂU PHI",
+  "BÍ MẬT BỜM ĐEN & LIÊN MINH MAPOGO"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 52.97,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-61-su-tu-chau-phi_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.12,
+  8.27,
+  11.61,
+  15.83,
+  22.25,
+  28.07,
+  30.33,
+  34.05,
+  38.33,
+  43.11,
+  46.03,
+  51.09
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 0.32,
+   "image": "assets/shorts/S01.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 0.0,
+     "text": "Bạn có biết"
+    },
+    {
+     "t": 0.64,
+     "text": "tại sao sư"
+    },
+    {
+     "t": 1.28,
+     "text": "tử đực bờm"
+    },
+    {
+     "t": 1.78,
+     "text": "càng đen sẫm"
+    },
+    {
+     "t": 2.28,
+     "text": "lại càng được"
+    },
+    {
+     "t": 2.7,
+     "text": "sư tử cái"
+    },
+    {
+     "t": 3.18,
+     "text": "mê mẩn,"
+    },
+    {
+     "t": 3.82,
+     "text": "nhưng chính chiếc"
+    },
+    {
+     "t": 4.32,
+     "text": "bờm ấy lại"
+    },
+    {
+     "t": 4.94,
+     "text": "là bản án"
+    },
+    {
+     "t": 5.48,
+     "text": "mùa hè khủng"
+    },
+    {
+     "t": 6.1,
+     "text": "khiếp nhất?!"
+    }
+   ],
+   "start_progress": 0.85,
+   "instant_hook": true
+  },
+  {
+   "id": "s02",
+   "start_s": 6.57,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S02.png",
+   "stickers": [
+    {
+     "t": 7.0,
+     "side": "L",
+     "y": 520,
+     "value": "NĂM 2002",
+     "label": "thí nghiệm bờm đen",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 6.82,
+     "text": "Năm 2002,"
+    },
+    {
+     "t": 8.3,
+     "text": "hai nhà khoa"
+    },
+    {
+     "t": 8.76,
+     "text": "học Peyton West"
+    },
+    {
+     "t": 9.36,
+     "text": "và Craig Packer"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 9.91,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S08.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 10.16,
+     "text": "đã đặt những"
+    },
+    {
+     "t": 10.74,
+     "text": "con sư tử"
+    },
+    {
+     "t": 11.16,
+     "text": "giả với màu"
+    },
+    {
+     "t": 11.78,
+     "text": "bờm khác nhau"
+    },
+    {
+     "t": 12.68,
+     "text": "ngay giữa vườn"
+    },
+    {
+     "t": 13.26,
+     "text": "quốc gia Serengeti!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 14.13,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S03.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 14.38,
+     "text": "Kết quả gây"
+    },
+    {
+     "t": 14.74,
+     "text": "bất ngờ:"
+    },
+    {
+     "t": 15.38,
+     "text": "bờm càng đen"
+    },
+    {
+     "t": 15.9,
+     "text": "chứng tỏ nồng"
+    },
+    {
+     "t": 16.42,
+     "text": "độ testosterone càng"
+    },
+    {
+     "t": 17.26,
+     "text": "cao, sức chiến"
+    },
+    {
+     "t": 18.24,
+     "text": "đấu càng khỏe"
+    },
+    {
+     "t": 18.82,
+     "text": "và con cái"
+    },
+    {
+     "t": 19.2,
+     "text": "sinh ra có"
+    },
+    {
+     "t": 19.76,
+     "text": "tỷ lệ sống"
+    },
+    {
+     "t": 20.12,
+     "text": "sót vượt"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 20.55,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S04.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 20.56,
+     "text": "trội! Nhưng cái"
+    },
+    {
+     "t": 21.42,
+     "text": "giá phải trả"
+    },
+    {
+     "t": 22.1,
+     "text": "cực kỳ đắt"
+    },
+    {
+     "t": 22.6,
+     "text": "đỏ: màu đen"
+    },
+    {
+     "t": 23.42,
+     "text": "hấp thụ nhiệt"
+    },
+    {
+     "t": 23.9,
+     "text": "mặt trời như"
+    },
+    {
+     "t": 24.46,
+     "text": "mặc áo phao"
+    },
+    {
+     "t": 24.96,
+     "text": "mùa hè giữa"
+    },
+    {
+     "t": 25.7,
+     "text": "chảo lửa châu Phi,"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 26.37,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S09.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 26.62,
+     "text": "làm thân nhiệt"
+    },
+    {
+     "t": 27.12,
+     "text": "tăng vọt và"
+    },
+    {
+     "t": 27.7,
+     "text": "giảm chất lượng"
+    },
+    {
+     "t": 28.2,
+     "text": "tinh trùng!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 28.63,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 28.88,
+     "text": "Chưa hết đâu!"
+    },
+    {
+     "t": 29.84,
+     "text": "Ngoài đời thực"
+    },
+    {
+     "t": 30.38,
+     "text": "còn có liên"
+    },
+    {
+     "t": 30.84,
+     "text": "minh 6 anh"
+    },
+    {
+     "t": 31.32,
+     "text": "em sư tử Mapogo"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 32.35,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S10.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 32.44,
+     "text": "từng thống trị"
+    },
+    {
+     "t": 32.96,
+     "text": "cả vùng Sabi"
+    },
+    {
+     "t": 33.66,
+     "text": "Sand suốt 6"
+    },
+    {
+     "t": 34.56,
+     "text": "năm liền và"
+    },
+    {
+     "t": 35.22,
+     "text": "đổi luật chơi"
+    },
+    {
+     "t": 35.72,
+     "text": "của cả thảo nguyên!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start_s": 36.63,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S11.png",
+   "stickers": [
+    {
+     "t": 37.72,
+     "side": "R",
+     "y": 520,
+     "value": "114 DB",
+     "label": "tiếng gầm vang xa 8km",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 36.88,
+     "text": "Chưa kể bí"
+    },
+    {
+     "t": 37.34,
+     "text": "mật tiếng gầm"
+    },
+    {
+     "t": 37.72,
+     "text": "114 dB vang"
+    },
+    {
+     "t": 38.96,
+     "text": "xa 8km,"
+    },
+    {
+     "t": 40.06,
+     "text": "lý do chúng"
+    },
+    {
+     "t": 40.4,
+     "text": "thích săn đêm"
+    },
+    {
+     "t": 40.88,
+     "text": "không trăng,"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start_s": 41.41,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S06.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 41.66,
+     "text": "và phát minh"
+    },
+    {
+     "t": 42.28,
+     "text": "đèn chớp cứu"
+    },
+    {
+     "t": 42.84,
+     "text": "cả đàn bò"
+    },
+    {
+     "t": 43.28,
+     "text": "của cậu bé"
+    },
+    {
+     "t": 43.66,
+     "text": "11 tuổi!"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start_s": 44.33,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S12.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 44.58,
+     "text": "Nhưng liệu giữa"
+    },
+    {
+     "t": 45.26,
+     "text": "thế giới hiện"
+    },
+    {
+     "t": 45.64,
+     "text": "đại chỉ còn"
+    },
+    {
+     "t": 46.1,
+     "text": "hơn 20.000 cá"
+    },
+    {
+     "t": 47.06,
+     "text": "thể, Vua Thảo"
+    },
+    {
+     "t": 47.88,
+     "text": "Nguyên có giữ"
+    },
+    {
+     "t": 48.54,
+     "text": "được vương miện"
+    },
+    {
+     "t": 49.06,
+     "text": "của mình?"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start_s": 49.39,
+   "draw_s": 0.9,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 49.64,
+     "text": "Hãy bấm vào"
+    },
+    {
+     "t": 50.34,
+     "text": "video tài liệu"
+    },
+    {
+     "t": 51.04,
+     "text": "toàn tập bên"
+    },
+    {
+     "t": 51.64,
+     "text": "dưới để xem"
+    },
+    {
+     "t": 52.24,
+     "text": "trọn hành trình!"
+    }
+   ]
+  }
+ ]
+}

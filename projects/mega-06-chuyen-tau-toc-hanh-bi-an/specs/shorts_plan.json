@@ -6,73 +6,134 @@
  "beats": [
   {
    "at_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "biến mất",
+     "side": "R",
+     "y": 520,
+     "value": "MẤT TÍCH 0H",
+     "label": "trên tàu tốc hành đêm",
+     "target": [
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "instant_hook": true
   },
   {
    "at": "Trên tàu nhốt",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02.png",
    "stickers": []
   },
   {
    "at": "Ngài Rắn Hổ",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "2.500 Hz",
+     "side": "L",
+     "y": 540,
+     "value": "2.500 HZ",
+     "label": "gầm gừ tần số cực thấp",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "at": "Cá Sấu Nước",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "1/2 bộ não,",
+     "side": "R",
+     "y": 540,
+     "value": "NGỦ NỬA NÃO",
+     "label": "một mắt luôn canh chừng",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "at": "Cá Voi Xanh",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
    "stickers": []
   },
   {
    "at": "Rồng Komodo mặc",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
    "stickers": []
   },
   {
    "at": "còn Megalodon sống",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "100 năm",
+     "side": "L",
+     "y": 540,
+     "value": "THỌ 100 NĂM",
+     "label": "chiến từ trong bụng mẹ",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "at": "Cá Mập Trắng",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
-   "stickers": []
+   "stickers": [
+    {
+     "at": "1 phần tỷ",
+     "side": "R",
+     "y": 540,
+     "value": "1 PHẦN TỶ V",
+     "label": "dò nhịp tim từ xa",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ]
   },
   {
    "at": "Tắc Kè Hoa",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S09.png",
    "stickers": []
   },
   {
    "at": "Linh Cẩu Đốm",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S10.png",
    "stickers": []
   },
   {
    "at": "Ai là kẻ",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S11.png",
    "stickers": []
   },
   {
    "at": "Bấm ngay vào",
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S12.png",
    "stickers": []
   }

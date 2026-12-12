@@ -7,7 +7,7 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 51.87,
+ "voice_end_s": 51.78,
  "outro_buffer_s": 1.5,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/mega-05-phong-cap-cuu-tao-hoa_shorts.mp4",
@@ -16,98 +16,111 @@
   835
  ],
  "preview_times": [
-  1.8,
-  8.37,
-  12.39,
-  17.35,
-  20.73,
-  25.85,
-  30.27,
-  34.13,
-  38.72,
-  44.32,
-  49.24
+  1.08,
+  8.07,
+  12.09,
+  17.05,
+  20.43,
+  25.55,
+  29.97,
+  33.83,
+  38.42,
+  44.02,
+  48.94
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 3.91,
+     "side": "R",
+     "y": 540,
+     "value": "10 CA KỲ DỊ",
+     "label": "0h đêm phòng cấp cứu",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 0.48,
+     "t": 0.392,
      "text": "Mười 2 giờ"
     },
     {
-     "t": 0.88,
+     "t": 0.792,
      "text": "đêm tại Phòng"
     },
     {
-     "t": 1.44,
+     "t": 1.352,
      "text": "Cấp Cứu Tạo"
     },
     {
-     "t": 2.08,
+     "t": 1.992,
      "text": "Hóa! Còi báo"
     },
     {
-     "t": 3.06,
+     "t": 2.972,
      "text": "động đỏ réo"
     },
     {
-     "t": 3.62,
+     "t": 3.532,
      "text": "vang khi 10"
     },
     {
-     "t": 4.2,
+     "t": 4.112,
      "text": "ca bệnh kỳ"
     },
     {
-     "t": 4.72,
+     "t": 4.632,
      "text": "dị nhất hành"
     },
     {
-     "t": 5.2,
+     "t": 5.112,
      "text": "tinh cùng lúc"
     },
     {
-     "t": 5.8,
+     "t": 5.712,
      "text": "tràn vào sảnh!"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
    "start_s": 6.57,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 6.82,
+     "t": 6.732,
      "text": "Anh Khỉ Đột"
     },
     {
-     "t": 7.3,
+     "t": 7.212,
      "text": "Lưng Bạc đấm"
     },
     {
-     "t": 7.88,
+     "t": 7.792,
      "text": "bẹp đầu xe"
     },
     {
-     "t": 8.46,
+     "t": 8.372,
      "text": "hơi nhưng đang"
     },
     {
-     "t": 9.02,
+     "t": 8.932,
      "text": "khóc ròng vì"
     },
     {
-     "t": 9.66,
+     "t": 9.572,
      "text": "bụng đầy hơi men!"
     }
    ]
@@ -115,36 +128,48 @@
   {
    "id": "s03",
    "start_s": 10.59,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S03.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 12.53,
+     "side": "L",
+     "y": 560,
+     "value": "LEO RÈM CỬA",
+     "label": "cá đòi sống trên cạn",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 10.84,
+     "t": 10.752,
      "text": "Chú Cá Thòi"
     },
     {
-     "t": 11.32,
+     "t": 11.232,
      "text": "Lòi nhảy chồm"
     },
     {
-     "t": 11.95,
+     "t": 11.862,
      "text": "chồm kiên quyết"
     },
     {
-     "t": 12.62,
+     "t": 12.532,
      "text": "không thở dưới"
     },
     {
-     "t": 13.2,
+     "t": 13.112,
      "text": "nước, dùng vây"
     },
     {
-     "t": 14.16,
+     "t": 14.072,
      "text": "leo tót lên"
     },
     {
-     "t": 14.68,
+     "t": 14.592,
      "text": "rèm cửa!"
     }
    ]
@@ -152,28 +177,28 @@
   {
    "id": "s04",
    "start_s": 15.55,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S04.png",
    "stickers": [],
    "captions": [
     {
-     "t": 15.8,
+     "t": 15.712,
      "text": "Cô Ong Bắp"
     },
     {
-     "t": 16.28,
+     "t": 16.192,
      "text": "Cày Ngọc đòi"
     },
     {
-     "t": 16.84,
+     "t": 16.752,
      "text": "chích nọc thôi"
     },
     {
-     "t": 17.38,
+     "t": 17.292,
      "text": "miên não gián"
     },
     {
-     "t": 18.08,
+     "t": 17.992,
      "text": "thành zombie ngoan ngoãn!"
     }
    ]
@@ -181,36 +206,48 @@
   {
    "id": "s05",
    "start_s": 18.93,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S05.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 19.83,
+     "side": "R",
+     "y": 540,
+     "value": "NẶNG 2 TẤN",
+     "label": "lặn sâu 800m phơi nắng",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 19.18,
+     "t": 19.092,
      "text": "Khối thịt 2"
     },
     {
-     "t": 20.06,
+     "t": 19.972,
      "text": "tấn Cá Mặt"
     },
     {
-     "t": 20.66,
+     "t": 20.572,
      "text": "Trăng nằm bẹp"
     },
     {
-     "t": 21.38,
+     "t": 21.292,
      "text": "dí ngơ ngác,"
     },
     {
-     "t": 22.18,
+     "t": 22.092,
      "text": "chỉ đang tắm"
     },
     {
-     "t": 22.64,
+     "t": 22.552,
      "text": "nắng sau chuyến"
     },
     {
-     "t": 23.08,
+     "t": 22.992,
      "text": "lặn sâu 800 m!"
     }
    ]
@@ -218,32 +255,32 @@
   {
    "id": "s06",
    "start_s": 24.05,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 24.3,
+     "t": 24.212,
      "text": "Vẹt Kakapo béo"
     },
     {
-     "t": 25.16,
+     "t": 25.072,
      "text": "tròn 4 kg"
     },
     {
-     "t": 25.76,
+     "t": 25.672,
      "text": "biểu diễn nhảy"
     },
     {
-     "t": 26.44,
+     "t": 26.352,
      "text": "dù úp bụng"
     },
     {
-     "t": 27.08,
+     "t": 26.992,
      "text": "xuống đống gối"
     },
     {
-     "t": 27.52,
+     "t": 27.432,
      "text": "bông của y tá!"
     }
    ]
@@ -251,28 +288,28 @@
   {
    "id": "s07",
    "start_s": 28.47,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 28.72,
+     "t": 28.632,
      "text": "Lợn Babirusa với"
     },
     {
-     "t": 29.76,
+     "t": 29.672,
      "text": "4 nanh cong"
     },
     {
-     "t": 30.22,
+     "t": 30.132,
      "text": "vút xuyên sống"
     },
     {
-     "t": 30.82,
+     "t": 30.732,
      "text": "mũi uốn ngược"
     },
     {
-     "t": 31.38,
+     "t": 31.292,
      "text": "sát sạt hộp sọ!"
     }
    ]
@@ -280,36 +317,48 @@
   {
    "id": "s08",
    "start_s": 32.33,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S08.png",
-   "stickers": [],
+   "stickers": [
+    {
+     "t": 33.69,
+     "side": "L",
+     "y": 560,
+     "value": "TIM 11 KG",
+     "label": "huyết áp vọt 300 mmHg",
+     "target": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
    "captions": [
     {
-     "t": 32.58,
+     "t": 32.492,
      "text": "Hươu Cao Cổ"
     },
     {
-     "t": 33.06,
+     "t": 32.972,
      "text": "huyết áp vọt"
     },
     {
-     "t": 33.66,
+     "t": 33.572,
      "text": "lên gần 300,"
     },
     {
-     "t": 34.32,
+     "t": 34.232,
      "text": "tim 11 kg"
     },
     {
-     "t": 35.08,
+     "t": 34.992,
      "text": "bơm máu ngược"
     },
     {
-     "t": 35.62,
+     "t": 35.532,
      "text": "trọng lực lên"
     },
     {
-     "t": 36.24,
+     "t": 36.152,
      "text": "chiếc cổ 2 m!"
     }
    ]
@@ -317,36 +366,36 @@
   {
    "id": "s09",
    "start_s": 36.92,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S09.png",
    "stickers": [],
    "captions": [
     {
-     "t": 37.4,
+     "t": 37.312,
      "text": "Nhím Lông Nhọn"
     },
     {
-     "t": 37.98,
+     "t": 37.892,
      "text": "rụng 30.000 chiếc"
     },
     {
-     "t": 38.88,
+     "t": 38.792,
      "text": "gai có ngạnh,"
     },
     {
-     "t": 39.36,
+     "t": 39.272,
      "text": "nhưng tẩm sẵn"
     },
     {
-     "t": 40.28,
+     "t": 40.192,
      "text": "lớp mỡ kháng"
     },
     {
-     "t": 40.88,
+     "t": 40.792,
      "text": "sinh tự chữa"
     },
     {
-     "t": 41.56,
+     "t": 41.472,
      "text": "lành thần tốc!"
     }
    ]
@@ -354,69 +403,82 @@
   {
    "id": "s10",
    "start_s": 42.52,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S10.png",
-   "stickers": [],
-   "captions": []
+   "stickers": [
+    {
+     "t": 45.67,
+     "side": "R",
+     "y": 540,
+     "value": "115 dB",
+     "label": "gõ mỏ vang như súng máy",
+     "target": [
+      0.48,
+      0.48
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 42.572,
+     "text": "Và Cò Mỏ"
+    },
+    {
+     "t": 43.112,
+     "text": "Giày đứng như"
+    },
+    {
+     "t": 43.592,
+     "text": "tượng đá rồi"
+    },
+    {
+     "t": 44.292,
+     "text": "bất thần gõ"
+    },
+    {
+     "t": 44.972,
+     "text": "mỏ súng máy"
+    },
+    {
+     "t": 45.672,
+     "text": "115 dB vang dội!"
+    }
+   ]
   },
   {
    "id": "s11",
    "start_s": 47.44,
-   "draw_s": 1.0,
+   "draw_s": 0.7,
    "image": "assets/shorts/S11.png",
    "stickers": [],
    "captions": [
     {
-     "t": 49.18,
-     "text": "Và Cò Mỏ"
+     "t": 47.392,
+     "text": "Bấm ngay vào"
     },
     {
-     "t": 49.184,
-     "text": "Giày đứng như"
+     "t": 48.052,
+     "text": "video dài để"
     },
     {
-     "t": 49.192,
-     "text": "tượng đá rồi"
+     "t": 48.712,
+     "text": "cùng Bác Sĩ"
     },
     {
-     "t": 49.199,
-     "text": "bất thần gõ"
+     "t": 49.352,
+     "text": "Trưởng Khoa khám"
     },
     {
-     "t": 49.206,
-     "text": "mỏ súng máy"
+     "t": 50.072,
+     "text": "phá ca trực"
     },
     {
-     "t": 49.212,
-     "text": "115 dB vang"
+     "t": 50.672,
+     "text": "đêm kinh hoàng"
     },
     {
-     "t": 49.219,
-     "text": "dội! Bấm ngay"
-    },
-    {
-     "t": 49.226,
-     "text": "vào video dài"
-    },
-    {
-     "t": 49.234,
-     "text": "để cùng Bác"
-    },
-    {
-     "t": 49.24,
-     "text": "Sĩ Trưởng Khoa"
-    },
-    {
-     "t": 49.98,
-     "text": "khám phá ca"
-    },
-    {
-     "t": 50.54,
-     "text": "trực đêm kinh"
-    },
-    {
-     "t": 51.16,
-     "text": "hoàng này nhé!"
+     "t": 51.292,
+     "text": "này nhé!"
     }
    ]
   }

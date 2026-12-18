@@ -1,0 +1,400 @@
+{
+ "episode": "tap-42-ca-thoi-loi",
+ "title_lines": [
+  "CÁ NGẠT THỞ DƯỚI NƯỚC?!",
+  "THỤT MẮT ĐỂ NUỐT MỒI"
+ ],
+ "voice": "audio/shorts.wav",
+ "words": "audio/shorts_words.json",
+ "title_image": "assets/banners/shorts_title.png",
+ "voice_end_s": 40.8,
+ "outro_buffer_s": 1.5,
+ "bgm": "assets/bgm/calm-acoustic.wav",
+ "output": "renders/tap-42-ca-thoi-loi_shorts.mp4",
+ "image_box": [
+  560,
+  835
+ ],
+ "preview_times": [
+  1.08,
+  7.34,
+  13.5,
+  19.54,
+  24.88,
+  30.58,
+  33.06,
+  39.94
+ ],
+ "beats": [
+  {
+   "id": "s01",
+   "start_s": 0.0,
+   "draw_s": 0.28,
+   "image": "assets/shorts/S01.png",
+   "stickers": [
+    {
+     "t": 4.59,
+     "side": "R",
+     "y": 560,
+     "value": "NGẠT NƯỚC",
+     "label": "ở lâu dưới nước là tèo",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 0.493,
+     "text": "Bạn có tin"
+    },
+    {
+     "t": 0.913,
+     "text": "trên đời có"
+    },
+    {
+     "t": 1.453,
+     "text": "một con cá"
+    },
+    {
+     "t": 2.293,
+     "text": "nếu bị ép"
+    },
+    {
+     "t": 2.873,
+     "text": "ở dưới nước"
+    },
+    {
+     "t": 3.353,
+     "text": "quá lâu"
+    },
+    {
+     "t": 4.113,
+     "text": "thì sẽ bị..."
+    },
+    {
+     "t": 4.593,
+     "text": "chết đuối?"
+    }
+   ],
+   "start_progress": 0.85,
+   "instant_hook": true
+  },
+  {
+   "id": "s02",
+   "start_s": 5.84,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S02.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 6.093,
+     "text": "Đây là Cá"
+    },
+    {
+     "t": 6.513,
+     "text": "Thòi Lòi,"
+    },
+    {
+     "t": 7.233,
+     "text": "loài cá chán"
+    },
+    {
+     "t": 7.713,
+     "text": "biển lên cạn"
+    },
+    {
+     "t": 8.253,
+     "text": "sống rải rác"
+    },
+    {
+     "t": 8.893,
+     "text": "khắp các cánh"
+    },
+    {
+     "t": 9.473,
+     "text": "rừng ngập mặn!"
+    },
+    {
+     "t": 10.393,
+     "text": "Mang của gã"
+    },
+    {
+     "t": 11.013,
+     "text": "đã bị thoái"
+    },
+    {
+     "t": 11.513,
+     "text": "hóa nặng,"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start_s": 12.0,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S02b.png",
+   "stickers": [
+    {
+     "t": 16.07,
+     "side": "L",
+     "y": 560,
+     "value": "HƠN 50%",
+     "label": "hô hấp thẳng qua da",
+     "target": [
+      0.52,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 12.253,
+     "text": "nhưng bù lại"
+    },
+    {
+     "t": 12.893,
+     "text": "gã hô hấp"
+    },
+    {
+     "t": 13.333,
+     "text": "trực tiếp qua"
+    },
+    {
+     "t": 13.913,
+     "text": "da và vòm"
+    },
+    {
+     "t": 14.593,
+     "text": "họng ẩm ướt"
+    },
+    {
+     "t": 15.233,
+     "text": "để hấp thụ"
+    },
+    {
+     "t": 15.893,
+     "text": "hơn 50%"
+    },
+    {
+     "t": 16.713,
+     "text": "lượng oxy ngoài trời."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start_s": 18.04,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S03.png",
+   "stickers": [
+    {
+     "t": 21.21,
+     "side": "R",
+     "y": 520,
+     "value": "2 BÌNH OXY",
+     "label": "hớp nước phồng 2 má",
+     "target": [
+      0.48,
+      0.5
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 18.293,
+     "text": "Để không bị"
+    },
+    {
+     "t": 18.753,
+     "text": "khô mang,"
+    },
+    {
+     "t": 19.533,
+     "text": "gã hớp đầy"
+    },
+    {
+     "t": 19.953,
+     "text": "nước vào hai"
+    },
+    {
+     "t": 20.513,
+     "text": "má phồng to"
+    },
+    {
+     "t": 21.033,
+     "text": "như hai bình"
+    },
+    {
+     "t": 21.473,
+     "text": "dưỡng khí di"
+    },
+    {
+     "t": 21.973,
+     "text": "động! Chưa hết,"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start_s": 23.38,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S04.png",
+   "stickers": [
+    {
+     "t": 23.63,
+     "side": "L",
+     "y": 560,
+     "value": "LEO CÂY",
+     "label": "vây ngực có khớp khuỷu",
+     "target": [
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 23.633,
+     "text": "cặp vây ngực"
+    },
+    {
+     "t": 24.133,
+     "text": "của gã biến"
+    },
+    {
+     "t": 24.673,
+     "text": "tính thành hai"
+    },
+    {
+     "t": 25.273,
+     "text": "cánh tay có"
+    },
+    {
+     "t": 25.753,
+     "text": "khớp khuỷu để"
+    },
+    {
+     "t": 26.473,
+     "text": "chống bùn chạy"
+    },
+    {
+     "t": 27.093,
+     "text": "bộ và leo"
+    },
+    {
+     "t": 27.753,
+     "text": "thoăn thoắt lên"
+    },
+    {
+     "t": 28.313,
+     "text": "rễ cây đước."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start_s": 29.08,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S05.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 29.333,
+     "text": "Nhưng dị nhất"
+    },
+    {
+     "t": 30.133,
+     "text": "là đôi mắt"
+    },
+    {
+     "t": 30.673,
+     "text": "lồi trên đỉnh sọ:"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start_s": 31.56,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S06.png",
+   "stickers": [
+    {
+     "t": 34.87,
+     "side": "R",
+     "y": 560,
+     "value": "THỤT MẮT",
+     "label": "kéo mắt làm pit-tông nuốt",
+     "target": [
+      0.52,
+      0.45
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "t": 31.813,
+     "text": "Mỗi khi đớp"
+    },
+    {
+     "t": 32.433,
+     "text": "mồi trên cạn,"
+    },
+    {
+     "t": 33.493,
+     "text": "gã co cơ"
+    },
+    {
+     "t": 34.053,
+     "text": "kéo tụt cả"
+    },
+    {
+     "t": 34.653,
+     "text": "hai nhãn cầu"
+    },
+    {
+     "t": 35.253,
+     "text": "mắt xuống cổ"
+    },
+    {
+     "t": 35.773,
+     "text": "họng để làm"
+    },
+    {
+     "t": 36.673,
+     "text": "chiếc pit-tông ép"
+    },
+    {
+     "t": 37.453,
+     "text": "thức ăn trôi"
+    },
+    {
+     "t": 37.953,
+     "text": "xuống dạ dày,"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start_s": 38.44,
+   "draw_s": 0.7,
+   "image": "assets/shorts/S07.png",
+   "stickers": [],
+   "captions": [
+    {
+     "t": 38.693,
+     "text": "vừa làm ẩm"
+    },
+    {
+     "t": 39.293,
+     "text": "mắt vừa nuốt"
+    },
+    {
+     "t": 39.893,
+     "text": "mồi trong tích tắc!"
+    }
+   ]
+  }
+ ]
+}

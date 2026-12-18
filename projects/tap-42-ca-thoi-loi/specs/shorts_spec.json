@@ -7,23 +7,23 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 40.8,
- "outro_buffer_s": 1.5,
+ "voice_end_s": 37.64,
+ "outro_buffer_s": 0.35,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-42-ca-thoi-loi_shorts.mp4",
  "image_box": [
-  560,
-  835
+  800,
+  920
  ],
  "preview_times": [
-  1.08,
-  7.34,
-  13.5,
-  19.54,
-  24.88,
-  30.58,
-  33.06,
-  39.94
+  0.75,
+  5.65,
+  11.29,
+  16.94,
+  22.58,
+  28.23,
+  33.12,
+  36.13
  ],
  "beats": [
   {
@@ -33,7 +33,7 @@
    "image": "assets/shorts/S01.png",
    "stickers": [
     {
-     "t": 4.59,
+     "t": 4.34,
      "side": "R",
      "y": 560,
      "value": "NGẠT NƯỚC",
@@ -46,35 +46,35 @@
    ],
    "captions": [
     {
-     "t": 0.493,
+     "t": 0.363,
      "text": "Bạn có tin"
     },
     {
-     "t": 0.913,
+     "t": 0.783,
      "text": "trên đời có"
     },
     {
-     "t": 1.453,
+     "t": 1.323,
      "text": "một con cá"
     },
     {
-     "t": 2.293,
+     "t": 2.163,
      "text": "nếu bị ép"
     },
     {
-     "t": 2.873,
+     "t": 2.743,
      "text": "ở dưới nước"
     },
     {
-     "t": 3.353,
+     "t": 3.223,
      "text": "quá lâu"
     },
     {
-     "t": 4.113,
+     "t": 3.885,
      "text": "thì sẽ bị..."
     },
     {
-     "t": 4.593,
+     "t": 4.343,
      "text": "chết đuối?"
     }
    ],
@@ -83,61 +83,61 @@
   },
   {
    "id": "s02",
-   "start_s": 5.84,
-   "draw_s": 0.7,
+   "start_s": 5.35,
+   "draw_s": 0.65,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 6.093,
+     "t": 5.603,
      "text": "Đây là Cá"
     },
     {
-     "t": 6.513,
+     "t": 6.023,
      "text": "Thòi Lòi,"
     },
     {
-     "t": 7.233,
+     "t": 6.743,
      "text": "loài cá chán"
     },
     {
-     "t": 7.713,
+     "t": 7.223,
      "text": "biển lên cạn"
     },
     {
-     "t": 8.253,
+     "t": 7.763,
      "text": "sống rải rác"
     },
     {
-     "t": 8.893,
+     "t": 8.403,
      "text": "khắp các cánh"
     },
     {
-     "t": 9.473,
+     "t": 8.983,
      "text": "rừng ngập mặn!"
     },
     {
-     "t": 10.393,
+     "t": 9.755,
      "text": "Mang của gã"
     },
     {
-     "t": 11.013,
+     "t": 10.323,
      "text": "đã bị thoái"
     },
     {
-     "t": 11.513,
+     "t": 10.823,
      "text": "hóa nặng,"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 12.0,
-   "draw_s": 0.7,
+   "start_s": 11.31,
+   "draw_s": 0.65,
    "image": "assets/shorts/S02b.png",
    "stickers": [
     {
-     "t": 16.07,
+     "t": 15.03,
      "side": "L",
      "y": 560,
      "value": "HƠN 50%",
@@ -150,47 +150,47 @@
    ],
    "captions": [
     {
-     "t": 12.253,
+     "t": 11.345,
      "text": "nhưng bù lại"
     },
     {
-     "t": 12.893,
+     "t": 11.853,
      "text": "gã hô hấp"
     },
     {
-     "t": 13.333,
+     "t": 12.293,
      "text": "trực tiếp qua"
     },
     {
-     "t": 13.913,
+     "t": 12.873,
      "text": "da và vòm"
     },
     {
-     "t": 14.593,
+     "t": 13.553,
      "text": "họng ẩm ướt"
     },
     {
-     "t": 15.233,
+     "t": 14.193,
      "text": "để hấp thụ"
     },
     {
-     "t": 15.893,
+     "t": 14.853,
      "text": "hơn 50%"
     },
     {
-     "t": 16.713,
+     "t": 15.673,
      "text": "lượng oxy ngoài trời."
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 18.04,
-   "draw_s": 0.7,
+   "start_s": 17.0,
+   "draw_s": 0.65,
    "image": "assets/shorts/S03.png",
    "stickers": [
     {
-     "t": 21.21,
+     "t": 19.93,
      "side": "R",
      "y": 520,
      "value": "2 BÌNH OXY",
@@ -203,47 +203,47 @@
    ],
    "captions": [
     {
-     "t": 18.293,
+     "t": 17.025,
      "text": "Để không bị"
     },
     {
-     "t": 18.753,
+     "t": 17.473,
      "text": "khô mang,"
     },
     {
-     "t": 19.533,
+     "t": 18.253,
      "text": "gã hớp đầy"
     },
     {
-     "t": 19.953,
+     "t": 18.673,
      "text": "nước vào hai"
     },
     {
-     "t": 20.513,
+     "t": 19.233,
      "text": "má phồng to"
     },
     {
-     "t": 21.033,
+     "t": 19.753,
      "text": "như hai bình"
     },
     {
-     "t": 21.473,
+     "t": 20.193,
      "text": "dưỡng khí di"
     },
     {
-     "t": 21.973,
+     "t": 20.693,
      "text": "động! Chưa hết,"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 23.38,
-   "draw_s": 0.7,
+   "start_s": 21.485,
+   "draw_s": 0.65,
    "image": "assets/shorts/S04.png",
    "stickers": [
     {
-     "t": 23.63,
+     "t": 21.51,
      "side": "L",
      "y": 560,
      "value": "LEO CÂY",
@@ -256,72 +256,72 @@
    ],
    "captions": [
     {
-     "t": 23.633,
+     "t": 21.513,
      "text": "cặp vây ngực"
     },
     {
-     "t": 24.133,
+     "t": 22.013,
      "text": "của gã biến"
     },
     {
-     "t": 24.673,
+     "t": 22.553,
      "text": "tính thành hai"
     },
     {
-     "t": 25.273,
+     "t": 23.153,
      "text": "cánh tay có"
     },
     {
-     "t": 25.753,
+     "t": 23.633,
      "text": "khớp khuỷu để"
     },
     {
-     "t": 26.473,
+     "t": 24.353,
      "text": "chống bùn chạy"
     },
     {
-     "t": 27.093,
+     "t": 24.973,
      "text": "bộ và leo"
     },
     {
-     "t": 27.753,
+     "t": 25.633,
      "text": "thoăn thoắt lên"
     },
     {
-     "t": 28.313,
+     "t": 26.193,
      "text": "rễ cây đước."
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 29.08,
-   "draw_s": 0.7,
+   "start_s": 26.855,
+   "draw_s": 0.65,
    "image": "assets/shorts/S05.png",
    "stickers": [],
    "captions": [
     {
-     "t": 29.333,
+     "t": 26.855,
      "text": "Nhưng dị nhất"
     },
     {
-     "t": 30.133,
+     "t": 27.533,
      "text": "là đôi mắt"
     },
     {
-     "t": 30.673,
+     "t": 28.073,
      "text": "lồi trên đỉnh sọ:"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 31.56,
-   "draw_s": 0.7,
+   "start_s": 28.96,
+   "draw_s": 0.65,
    "image": "assets/shorts/S06.png",
    "stickers": [
     {
-     "t": 34.87,
+     "t": 31.76,
      "side": "R",
      "y": 560,
      "value": "THỤT MẮT",
@@ -334,64 +334,64 @@
    ],
    "captions": [
     {
-     "t": 31.813,
+     "t": 29.025,
      "text": "Mỗi khi đớp"
     },
     {
-     "t": 32.433,
+     "t": 29.643,
      "text": "mồi trên cạn,"
     },
     {
-     "t": 33.493,
+     "t": 30.383,
      "text": "gã co cơ"
     },
     {
-     "t": 34.053,
+     "t": 30.943,
      "text": "kéo tụt cả"
     },
     {
-     "t": 34.653,
+     "t": 31.543,
      "text": "hai nhãn cầu"
     },
     {
-     "t": 35.253,
+     "t": 32.143,
      "text": "mắt xuống cổ"
     },
     {
-     "t": 35.773,
+     "t": 32.663,
      "text": "họng để làm"
     },
     {
-     "t": 36.673,
+     "t": 33.563,
      "text": "chiếc pit-tông ép"
     },
     {
-     "t": 37.453,
+     "t": 34.343,
      "text": "thức ăn trôi"
     },
     {
-     "t": 37.953,
+     "t": 34.843,
      "text": "xuống dạ dày,"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 38.44,
-   "draw_s": 0.7,
+   "start_s": 35.33,
+   "draw_s": 0.65,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 38.693,
+     "t": 35.583,
      "text": "vừa làm ẩm"
     },
     {
-     "t": 39.293,
+     "t": 36.183,
      "text": "mắt vừa nuốt"
     },
     {
-     "t": 39.893,
+     "t": 36.783,
      "text": "mồi trong tích tắc!"
     }
    ]

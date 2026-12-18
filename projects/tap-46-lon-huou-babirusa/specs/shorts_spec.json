@@ -7,100 +7,101 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 40.74,
- "outro_buffer_s": 1.5,
+ "voice_end_s": 37.37,
+ "outro_buffer_s": 0.35,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-46-lon-huou-babirusa_shorts.mp4",
  "image_box": [
-  560,
-  835
+  800,
+  920
  ],
  "preview_times": [
-  1.8,
-  6.13,
-  10.93,
-  17.33,
-  23.25,
-  27.75,
-  32.79,
-  37.39
+  0.75,
+  5.61,
+  11.21,
+  16.82,
+  22.42,
+  28.03,
+  32.89,
+  35.88
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
    "stickers": [],
    "captions": [
     {
-     "t": 0.6,
+     "t": 0.48,
      "text": "Khi tiến hóa"
     },
     {
-     "t": 1.04,
+     "t": 0.92,
      "text": "chơi khăm tàn"
     },
     {
-     "t": 1.5,
+     "t": 1.38,
      "text": "nhẫn: Loài lợn"
     },
     {
-     "t": 2.46,
+     "t": 2.19,
      "text": "sở hữu cặp"
     },
     {
-     "t": 3.0,
+     "t": 2.73,
      "text": "răng nanh tự"
     },
     {
-     "t": 3.58,
+     "t": 3.31,
      "text": "đâm thủng da mặt"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 4.33,
-   "draw_s": 1.0,
+   "start_s": 4.06,
+   "draw_s": 0.65,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 4.42,
+     "t": 4.15,
      "text": "rồi uốn cong"
     },
     {
-     "t": 5.18,
+     "t": 4.91,
      "text": "cắm thẳng vào"
     },
     {
-     "t": 5.58,
+     "t": 5.31,
      "text": "não của chính"
     },
     {
-     "t": 6.02,
+     "t": 5.75,
      "text": "nó! Đây là"
     },
     {
-     "t": 7.08,
+     "t": 6.5,
      "text": "Lợn Hươu Babirusa,"
     },
     {
-     "t": 8.5,
+     "t": 7.92,
      "text": "loài động vật kỳ"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 9.13,
-   "draw_s": 1.0,
+   "start_s": 8.55,
+   "draw_s": 0.65,
    "image": "assets/shorts/S03.png",
    "stickers": [
     {
-     "t": 14.4,
+     "t": 13.42,
      "side": "L",
      "y": 500,
      "value": "180°",
@@ -113,43 +114,43 @@
    ],
    "captions": [
     {
-     "t": 9.08,
+     "t": 8.5,
      "text": "lạ đặc hữu"
     },
     {
-     "t": 9.66,
+     "t": 9.08,
      "text": "của hòn đảo"
     },
     {
-     "t": 10.08,
+     "t": 9.5,
      "text": "Sulawesi, Indonesia!"
     },
     {
-     "t": 11.36,
+     "t": 10.78,
      "text": "Ở con đực,"
     },
     {
-     "t": 12.78,
+     "t": 11.8,
      "text": "mầm răng nanh"
     },
     {
-     "t": 13.38,
+     "t": 12.4,
      "text": "hàm trên bị"
     },
     {
-     "t": 14.02,
+     "t": 13.04,
      "text": "xoay ngược 180°,"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 15.53,
-   "draw_s": 1.0,
+   "start_s": 14.495,
+   "draw_s": 0.65,
    "image": "assets/shorts/S04.png",
    "stickers": [
     {
-     "t": 18.76,
+     "t": 17.22,
      "side": "R",
      "y": 520,
      "value": "40 CM",
@@ -162,183 +163,183 @@
    ],
    "captions": [
     {
-     "t": 15.78,
+     "t": 14.6,
      "text": "đâm xuyên qua"
     },
     {
-     "t": 16.4,
+     "t": 15.22,
      "text": "thịt mõm chồi"
     },
     {
-     "t": 17.08,
+     "t": 15.9,
      "text": "lên trời."
     },
     {
-     "t": 18.12,
+     "t": 16.58,
      "text": "Chiếc nanh dài"
     },
     {
-     "t": 18.58,
+     "t": 17.04,
      "text": "tới 40 cm"
     },
     {
-     "t": 19.54,
+     "t": 18.0,
      "text": "uốn cong thành"
     },
     {
-     "t": 20.38,
+     "t": 18.84,
      "text": "vòng cung hướng"
     },
     {
-     "t": 21.08,
+     "t": 19.54,
      "text": "thẳng về"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 21.45,
-   "draw_s": 1.0,
+   "start_s": 19.91,
+   "draw_s": 0.65,
    "image": "assets/shorts/S05.png",
    "stickers": [],
    "captions": [
     {
-     "t": 21.44,
+     "t": 19.9,
      "text": "trán, và ở"
     },
     {
-     "t": 22.44,
+     "t": 20.65,
      "text": "những con già,"
     },
     {
-     "t": 23.5,
+     "t": 21.425,
      "text": "mũi nanh nhọn"
     },
     {
-     "t": 24.08,
+     "t": 21.97,
      "text": "hoắt sẽ đâm"
     },
     {
-     "t": 24.6,
+     "t": 22.49,
      "text": "xuyên xương sọ"
     },
     {
-     "t": 25.18,
+     "t": 23.07,
      "text": "cắm vào não"
     },
     {
-     "t": 25.82,
+     "t": 23.71,
      "text": "gây tử"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 25.95,
-   "draw_s": 1.0,
+   "start_s": 23.84,
+   "draw_s": 0.65,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 26.0,
+     "t": 23.89,
      "text": "vong! Kỳ lạ"
     },
     {
-     "t": 26.98,
+     "t": 24.65,
      "text": "thay, gen tự"
     },
     {
-     "t": 27.96,
+     "t": 25.46,
      "text": "sát này vẫn"
     },
     {
-     "t": 28.54,
+     "t": 26.04,
      "text": "tồn tại hàng"
     },
     {
-     "t": 29.08,
+     "t": 26.58,
      "text": "triệu năm vì"
     },
     {
-     "t": 29.96,
+     "t": 27.46,
      "text": "lợn cái mê"
     },
     {
-     "t": 30.54,
+     "t": 28.04,
      "text": "mẩn những con"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 30.99,
-   "draw_s": 1.0,
+   "start_s": 28.49,
+   "draw_s": 0.65,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 31.08,
+     "t": 28.58,
      "text": "đực có nanh"
     },
     {
-     "t": 31.54,
+     "t": 29.04,
      "text": "cong sát trán,"
     },
     {
-     "t": 32.5,
+     "t": 29.79,
      "text": "coi đó là"
     },
     {
-     "t": 33.02,
+     "t": 30.31,
      "text": "biểu tượng sống"
     },
     {
-     "t": 33.56,
+     "t": 30.85,
      "text": "thọ và quyến"
     },
     {
-     "t": 34.12,
+     "t": 31.41,
      "text": "rũ! Chúng phải"
     },
     {
-     "t": 35.24,
+     "t": 32.11,
      "text": "liên tục"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 35.59,
-   "draw_s": 1.0,
+   "start_s": 32.46,
+   "draw_s": 0.65,
    "image": "assets/shorts/S08.png",
    "stickers": [],
    "captions": [
     {
-     "t": 35.58,
+     "t": 32.45,
      "text": "cọ răng vào"
     },
     {
-     "t": 36.28,
+     "t": 33.15,
      "text": "cây để mài"
     },
     {
-     "t": 36.86,
+     "t": 33.73,
      "text": "mòn, tự cứu"
     },
     {
-     "t": 37.94,
+     "t": 34.65,
      "text": "lấy mạng sống"
     },
     {
-     "t": 38.42,
+     "t": 35.13,
      "text": "của mình trước"
     },
     {
-     "t": 38.94,
+     "t": 35.65,
      "text": "món quà chết"
     },
     {
-     "t": 39.58,
+     "t": 36.29,
      "text": "người của tạo hóa!"
     }
    ]

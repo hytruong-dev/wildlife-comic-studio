@@ -504,7 +504,8 @@ def cmd_qa(P: Path, argv: list[str]) -> None:
     # long-form must be >= 8:30 (TASTE-61, owner rule 2026-11-08); mega/special is 60-80m (3600-4800s)
     min_long = v.get("min_long_s", 510)
     max_long = v.get("max_long_s", 5400 if (ep.get("mega") or ep.get("special")) else 660)
-    for kind, lo, hi, lmin, lmax in (("long", min_long, max_long, -15.5, -12.5), ("shorts", 40, 59.5, -20.0, -13.0)):
+    # TASTE-82: High-APV Shorts sweet spot is 25-59.5s (tight pacing boosts APV >= 90-100%)
+    for kind, lo, hi, lmin, lmax in (("long", min_long, max_long, -15.5, -12.5), ("shorts", 25, 59.5, -20.0, -13.0)):
         f = P / "renders" / f"{slug}_{kind}.mp4"
         if not f.exists():
             print(f"[{kind}] MISSING {f}"); ok = False; continue

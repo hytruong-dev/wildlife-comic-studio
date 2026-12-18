@@ -1,6 +1,6 @@
 {
  "_doc": "SINH TỰ ĐỘNG bởi src/episode/publish_schedule.py — đừng sửa tay. Lịch TASTE-68: dài 17:00 ngày D, Shorts 11:30 ngày D+1, mega thứ Bảy 17:00. Giờ = Asia/Ho_Chi_Minh (UTC+7). Khi chủ kênh nói 'đăng' mà không kèm giờ -> dùng đúng mục này.",
- "generated": "2026-12-11 18:10",
+ "generated": "2026-12-18 17:56",
  "items": [
   {
    "key": "ep1",
@@ -564,7 +564,7 @@
    "shorts": "2026-12-18 11:30",
    "long_id": "Y7UyI0UcqXQ",
    "shorts_id": "-XYmjOl4c0U",
-   "related": null,
+   "related": "[TẬP ĐẶC BIỆT] Phi Vụ Thế Kỷ: Biệt Đội Đặc Nhiệm Sinh Học Đột Nhập Pháo Đài Tự Nhiên (saved)",
    "status": "scheduled"
   },
   {
@@ -576,7 +576,7 @@
    "long": "2026-12-19 17:00",
    "shorts": "2026-12-20 11:30",
    "long_id": "7YuPpfgKaQc",
-   "shorts_id": "H2ydyRjgMUM",
+   "shorts_id": "fIfMsxrZcYU",
    "related": null,
    "status": "scheduled"
   },
@@ -589,7 +589,7 @@
    "long": "2026-12-22 17:00",
    "shorts": "2026-12-23 11:30",
    "long_id": "6l-Yn_ubQEc",
-   "shorts_id": "XRcoDcJrjbo",
+   "shorts_id": "Go_FpRRXHOQ",
    "related": null,
    "status": "scheduled"
   },
@@ -602,7 +602,7 @@
    "long": "2026-12-24 17:00",
    "shorts": "2026-12-25 11:30",
    "long_id": "iQdBUQw6jBw",
-   "shorts_id": "g2QB3WDj0aE",
+   "shorts_id": "0tv5_qYd0C0",
    "related": null,
    "status": "scheduled"
   },
@@ -615,7 +615,7 @@
    "long": "2026-12-26 17:00",
    "shorts": "2026-12-27 11:30",
    "long_id": "YHR78d1KozQ",
-   "shorts_id": "jRsPxR_KV3Q",
+   "shorts_id": "RmrLYixbGuU",
    "related": null,
    "status": "scheduled"
   },
@@ -628,7 +628,7 @@
    "long": "2026-12-29 17:00",
    "shorts": "2026-12-30 11:30",
    "long_id": "H41-C8-_j18",
-   "shorts_id": "rCXwkVLvhgI",
+   "shorts_id": "AUgXTbIU1YU",
    "related": null,
    "status": "scheduled"
   },
@@ -641,7 +641,7 @@
    "long": "2026-12-31 17:00",
    "shorts": "2027-01-01 11:30",
    "long_id": "2jJ-Ad-ITaM",
-   "shorts_id": "HNAf7HtKvWU",
+   "shorts_id": "dRbdjWF_Lhc",
    "related": null,
    "status": "scheduled"
   },

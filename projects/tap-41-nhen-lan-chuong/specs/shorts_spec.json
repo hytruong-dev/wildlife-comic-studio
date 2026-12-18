@@ -7,71 +7,72 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 41.94,
- "outro_buffer_s": 1.5,
+ "voice_end_s": 38.11,
+ "outro_buffer_s": 0.35,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-41-nhen-lan-chuong_shorts.mp4",
  "image_box": [
-  560,
-  835
+  800,
+  920
  ],
  "preview_times": [
-  1.8,
-  7.65,
-  13.65,
-  19.25,
-  25.87,
-  28.91,
-  34.45,
-  38.77
+  0.76,
+  5.72,
+  11.43,
+  17.15,
+  22.87,
+  28.58,
+  33.54,
+  36.59
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
    "stickers": [],
    "captions": [
     {
-     "t": 0.64,
+     "t": 0.51,
      "text": "Bạn có tin"
     },
     {
-     "t": 1.12,
+     "t": 0.99,
      "text": "trên đời có"
     },
     {
-     "t": 1.68,
+     "t": 1.55,
      "text": "một loài nhện"
     },
     {
-     "t": 2.26,
+     "t": 2.13,
      "text": "thở bằng phổi"
     },
     {
-     "t": 3.22,
+     "t": 3.09,
      "text": "nhưng cả cuộc"
     },
     {
-     "t": 3.6,
+     "t": 3.47,
      "text": "đời lại sống"
     },
     {
-     "t": 4.22,
+     "t": 4.09,
      "text": "dưới đáy nước?"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 5.85,
-   "draw_s": 1.0,
+   "start_s": 5.09,
+   "draw_s": 0.65,
    "image": "assets/shorts/S02.png",
    "stickers": [
     {
-     "t": 7.64,
+     "t": 6.88,
      "side": "R",
      "y": 520,
      "value": "10-15 MM",
@@ -84,43 +85,43 @@
    ],
    "captions": [
     {
-     "t": 6.1,
+     "t": 5.34,
      "text": "Đây là Nhện"
     },
     {
-     "t": 6.44,
+     "t": 5.68,
      "text": "Lặn Chuông,"
     },
     {
-     "t": 7.2,
+     "t": 6.44,
      "text": "dài chỉ 10-15mm"
     },
     {
-     "t": 8.96,
+     "t": 8.2,
      "text": "nhưng sở hữu"
     },
     {
-     "t": 9.92,
+     "t": 9.0,
      "text": "công nghệ tàu"
     },
     {
-     "t": 10.44,
+     "t": 9.52,
      "text": "ngầm vô tiền"
     },
     {
-     "t": 11.06,
+     "t": 10.14,
      "text": "khoáng hậu!"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 11.85,
-   "draw_s": 1.0,
+   "start_s": 10.695,
+   "draw_s": 0.65,
    "image": "assets/shorts/S03.png",
    "stickers": [
     {
-     "t": 15.0,
+     "t": 13.26,
      "side": "L",
      "y": 560,
      "value": "BỌC BẠC",
@@ -133,96 +134,96 @@
    ],
    "captions": [
     {
-     "t": 12.1,
+     "t": 10.71,
      "text": "Gã ngoi lên"
     },
     {
-     "t": 12.66,
+     "t": 11.27,
      "text": "mặt nước,"
     },
     {
-     "t": 13.58,
+     "t": 11.84,
      "text": "dùng bộ lông"
     },
     {
-     "t": 14.0,
+     "t": 12.26,
      "text": "kỵ nước quặp"
     },
     {
-     "t": 14.64,
+     "t": 12.9,
      "text": "chặt một bọt"
     },
     {
-     "t": 15.24,
+     "t": 13.5,
      "text": "khí bạc quanh"
     },
     {
-     "t": 15.8,
+     "t": 14.06,
      "text": "bụng rồi lặn"
     },
     {
-     "t": 16.62,
+     "t": 14.88,
      "text": "xuống đáy hồ."
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 17.45,
-   "draw_s": 1.0,
+   "start_s": 15.625,
+   "draw_s": 0.65,
    "image": "assets/shorts/S04.png",
    "stickers": [],
    "captions": [
     {
-     "t": 17.7,
+     "t": 15.63,
      "text": "Tại đây,"
     },
     {
-     "t": 18.44,
+     "t": 16.37,
      "text": "gã dệt một"
     },
     {
-     "t": 18.88,
+     "t": 16.81,
      "text": "chiếc vòm tơ"
     },
     {
-     "t": 19.48,
+     "t": 17.41,
      "text": "hình chuông úp"
     },
     {
-     "t": 20.2,
+     "t": 18.13,
      "text": "ngược vào rong"
     },
     {
-     "t": 20.84,
+     "t": 18.77,
      "text": "rêu, bơm đầy"
     },
     {
-     "t": 21.86,
+     "t": 19.63,
      "text": "bọt khí vào"
     },
     {
-     "t": 22.42,
+     "t": 20.19,
      "text": "trong để làm"
     },
     {
-     "t": 23.0,
+     "t": 20.77,
      "text": "trạm không gian"
     },
     {
-     "t": 23.56,
+     "t": 21.33,
      "text": "dưới nước!"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 24.07,
-   "draw_s": 1.0,
+   "start_s": 21.755,
+   "draw_s": 0.65,
    "image": "assets/shorts/S05.png",
    "stickers": [
     {
-     "t": 26.58,
+     "t": 23.88,
      "side": "R",
      "y": 500,
      "value": "MANG TƠ",
@@ -235,35 +236,35 @@
    ],
    "captions": [
     {
-     "t": 24.32,
+     "t": 21.755,
      "text": "Điều chấn động"
     },
     {
-     "t": 25.04,
+     "t": 22.34,
      "text": "là màng tơ"
     },
     {
-     "t": 25.58,
+     "t": 22.88,
      "text": "này hoạt động"
     },
     {
-     "t": 26.1,
+     "t": 23.4,
      "text": "như một chiếc"
     },
     {
-     "t": 26.58,
+     "t": 23.88,
      "text": "mang nhân tạo,"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 27.11,
-   "draw_s": 1.0,
+   "start_s": 24.41,
+   "draw_s": 0.65,
    "image": "assets/shorts/S08.png",
    "stickers": [
     {
-     "t": 30.28,
+     "t": 27.58,
      "side": "L",
      "y": 620,
      "value": "24 GIỜ",
@@ -276,101 +277,101 @@
    ],
    "captions": [
     {
-     "t": 27.36,
+     "t": 24.66,
      "text": "tự hút oxy"
     },
     {
-     "t": 28.12,
+     "t": 25.42,
      "text": "hòa tan từ"
     },
     {
-     "t": 28.66,
+     "t": 25.96,
      "text": "nước xung quanh"
     },
     {
-     "t": 29.52,
+     "t": 26.82,
      "text": "để gã thở"
     },
     {
-     "t": 30.06,
+     "t": 27.36,
      "text": "suốt 24 giờ"
     },
     {
-     "t": 31.0,
+     "t": 28.3,
      "text": "mà không cần"
     },
     {
-     "t": 31.54,
+     "t": 28.84,
      "text": "ngoi lên mặt hồ!"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 32.65,
-   "draw_s": 1.0,
+   "start_s": 29.785,
+   "draw_s": 0.65,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 32.9,
+     "t": 29.8,
      "text": "Từ ăn ngủ,"
     },
     {
-     "t": 33.92,
+     "t": 30.66,
      "text": "săn mồi đến"
     },
     {
-     "t": 34.34,
+     "t": 31.08,
      "text": "đẻ trứng,"
     },
     {
-     "t": 34.94,
+     "t": 31.68,
      "text": "gã làm trọn"
     },
     {
-     "t": 35.4,
+     "t": 32.14,
      "text": "vẹn trong bong"
     },
     {
-     "t": 36.08,
+     "t": 32.82,
      "text": "bóng không khí"
     },
     {
-     "t": 36.58,
+     "t": 33.32,
      "text": "kỳ diệu,"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 36.97,
-   "draw_s": 1.0,
+   "start_s": 33.71,
+   "draw_s": 0.65,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 37.222,
+     "t": 33.855,
      "text": "chứng minh giới"
     },
     {
-     "t": 38.26,
+     "t": 34.52,
      "text": "hạn sinh tồn"
     },
     {
-     "t": 39.04,
+     "t": 35.3,
      "text": "chỉ là chuyện"
     },
     {
-     "t": 39.64,
+     "t": 35.9,
      "text": "nhỏ trước kỹ"
     },
     {
-     "t": 40.32,
+     "t": 36.58,
      "text": "nghệ đỉnh cao"
     },
     {
-     "t": 41.12,
+     "t": 37.38,
      "text": "của thiên nhiên!"
     }
    ]

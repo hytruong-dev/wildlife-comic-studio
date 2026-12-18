@@ -41,11 +41,11 @@ sys.path.insert(0, str(ROOT / "src" / "render"))
 import theme_effects as te  # noqa: E402
 W, H, FPS = 1080, 1920, 30
 
-STAGE_Y0, STAGE_Y1 = 400, 1235
+STAGE_Y0, STAGE_Y1 = 385, 1255
 STAGE_CX = W // 2
 STAGE_CY = (STAGE_Y0 + STAGE_Y1) // 2
-CAPTION_CY = 1405     # low in the 1250-1480 caption zone (TASTE-55)
-CAPTION_SIZE = 56
+CAPTION_CY = 1410     # low in the 1250-1480 caption zone (TASTE-55/82)
+CAPTION_SIZE = 64     # TASTE-82: larger mobile-first kinetic captions
 
 FONT_BOLD = str(ROOT / "assets/fonts/BeVietnamPro-Bold.ttf")
 FONT_HAND = str(ROOT / "assets/fonts/Mali-Bold.ttf")
@@ -101,14 +101,29 @@ def pil_to_rgba_bgr(img: Image.Image) -> np.ndarray:
 
 
 # ----------------------------------------------------------------------------- paper
-def make_paper() -> np.ndarray:
-    paper = np.full((H, W, 3), 255, np.uint8)
+def make_paper(accent_rgb: tuple[int, int, int] | None = None) -> np.ndarray:
+    """TASTE-82: High-contrast studio paper with subtle warm vignette & center spotlight
+    so Shorts stop the scroll on mobile feeds instead of looking like a flat white page."""
+    paper = np.full((H, W, 3), 252, np.uint8)
     rng = np.random.default_rng(7)
     noise = rng.normal(0, 1.2, (H, W, 1))
     paper = np.clip(paper.astype(np.float32) - np.abs(noise), 0, 255).astype(np.uint8)
+    # Subtle radial vignette around the center stage for depth & contrast
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    dx = (xx - W * 0.5) / (W * 0.62)
+    dy = (yy - STAGE_CY) / (H * 0.52)
+    r2 = np.clip(dx * dx + dy * dy, 0.0, 2.2)
+    vig = np.clip(1.0 - 0.085 * r2, 0.84, 1.0)[:, :, None]
+    p_f = paper.astype(np.float32) * vig
+    if accent_rgb is not None:
+        # Very soft theme tint at outer edges only (keeps center bright & crisp for hand-drawn art)
+        edge = np.clip((r2 - 0.55) / 1.4, 0.0, 1.0)[:, :, None] * 0.08
+        tint_bgr = np.array([accent_rgb[2], accent_rgb[1], accent_rgb[0]], dtype=np.float32)
+        p_f = p_f * (1.0 - edge) + tint_bgr * edge
+    paper = np.clip(p_f, 0, 255).astype(np.uint8)
     for y in range(18, H, 36):
         for x in range(18, W, 36):
-            cv2.circle(paper, (x, y), 1, (226, 222, 216), -1, cv2.LINE_AA)
+            cv2.circle(paper, (x, y), 1, (224, 218, 210), -1, cv2.LINE_AA)
     return paper
 
 
@@ -360,7 +375,7 @@ def render_sticker(value: str, label: str, color_rgb: tuple, max_w: int = 300,
 
 
 def render_caption(words: list[str], active: int, pop: float) -> np.ndarray:
-    f = fit_font(FONT_BOLD, " ".join(words).upper(), 900, CAPTION_SIZE, 34)
+    f = fit_font(FONT_BOLD, " ".join(words).upper(), 940, CAPTION_SIZE, 38)
     img = Image.new("RGBA", (W, 220), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     up = [w.upper() for w in words]
@@ -368,16 +383,24 @@ def render_caption(words: list[str], active: int, pop: float) -> np.ndarray:
     total = sum(f.getlength(w) for w in up) + space * (len(up) - 1)
     x = (W - total) / 2
     for i, w in enumerate(up):
-        fill = (255, 214, 10) if i == active else (255, 255, 255)
+        fill = (255, 220, 20) if i == active else (255, 255, 255)
         wf = f
         dy = 0
         if i > active:
-            fill = (255, 255, 255, 150)  # not yet spoken: dimmed
-        if i == active and pop < 1.0:
-            wf = font(FONT_BOLD, int(f.size * (1.0 + 0.10 * (1 - pop))))
-            dy = -4 * (1 - pop)
+            fill = (255, 255, 255, 165)  # not yet spoken: slightly dimmed
+        if i == active:
+            if pop < 1.0:
+                wf = font(FONT_BOLD, int(f.size * (1.0 + 0.14 * (1 - pop))))
+                dy = -6 * (1 - pop)
+            # subtle high-contrast pill behind active word for instant mobile readability
+            w_len = f.getlength(w)
+            px0 = int(x - 10)
+            px1 = int(x + w_len + 10)
+            py0 = int(110 + dy - f.size * 0.62)
+            py1 = int(110 + dy + f.size * 0.62)
+            d.rounded_rectangle([px0, py0, px1, py1], radius=16, fill=(18, 22, 34, 215))
         d.text((x + f.getlength(w) / 2, 110 + dy), w, font=wf, fill=fill, anchor="mm",
-               stroke_width=6, stroke_fill=(10, 10, 10))
+               stroke_width=8, stroke_fill=(10, 10, 10))
         x += f.getlength(w) + space
     return pil_to_rgba_bgr(img)
 
@@ -437,7 +460,9 @@ def build(spec_path: Path, preview: bool = False) -> Path:
     beats = spec["beats"]
     voice = proj / spec["voice"]
     voice_end = float(spec["voice_end_s"])
-    total = voice_end + float(spec.get("outro_buffer_s", 1.5))
+    # TASTE-82: Cut dead silence tail (0.35s max instead of 1.5s) to boost APV & trigger instant replay
+    outro_buf = min(float(spec.get("outro_buffer_s", 0.35)), 0.45)
+    total = voice_end + outro_buf
     out = proj / spec["output"]
     out.parent.mkdir(parents=True, exist_ok=True)
 
@@ -458,7 +483,7 @@ def build(spec_path: Path, preview: bool = False) -> Path:
             assert len(cap["text"].split()) <= 5, f"Caption too long: {cap['text']}"
 
     theme, tpal = te.resolve_theme(proj)
-    paper = te.decorate_paper(make_paper(), theme)
+    paper = te.decorate_paper(make_paper(tpal[0] if tpal else None), theme)
     hand = Hand(spec.get("hand_scale", 0.78))
     if spec.get("title_image") and (proj / spec["title_image"]).exists():
         title, title_body = load_title_image(proj / spec["title_image"])
@@ -469,8 +494,8 @@ def build(spec_path: Path, preview: bool = False) -> Path:
     tyy, txx = np.mgrid[0:title.shape[0], 0:title.shape[1]]
     title_xy = (txx + 0.55 * tyy).astype(np.float32)
     title_body_f = title_body.astype(np.float32) / 255.0
-    bw, bh = spec.get("image_box", [620, 860])
-    box_w, box_h = max(620, bw), max(860, bh)
+    bw, bh = spec.get("image_box", [800, 920])
+    box_w, box_h = max(780, bw), max(900, bh)
     print("Preparing illustrations ...")
     for b in beats:
         b["ill"] = Illustration(proj / b["image"], box_w, box_h)
@@ -545,13 +570,15 @@ def build(spec_path: Path, preview: bool = False) -> Path:
         ill: Illustration = b["ill"]
         el = t - b["start_s"]
         bdur = b["end_s"] - b["start_s"]
-        draw_s = b["draw_s"]
+        # TASTE-82: Snappy ink draw (<=0.28s on beat 1, <=0.65s on others) for zero visual drag
+        is_first = (b is beats[0])
+        draw_s = min(float(b["draw_s"]), 0.28 if is_first else 0.65)
         canvas = paper.copy()
 
         # ---- stage illustration
         exit_u = 0.0
         if b is not beats[-1]:
-            exit_u = ease_out_cubic((el - (bdur - 0.22)) / 0.22) if el > bdur - 0.22 else 0.0
+            exit_u = ease_out_cubic((el - (bdur - 0.15)) / 0.15) if el > bdur - 0.15 else 0.0
         pen = None
         sx = sy = 1.0
         rot = 0.0
@@ -559,31 +586,34 @@ def build(spec_path: Path, preview: bool = False) -> Path:
         if el < draw_s:
             u = b.get("start_progress", 0.0) + (1 - b.get("start_progress", 0.0)) * (el / max(draw_s, 1e-4))
             n = max(1, int(len(ill.path) * u))
-            if b.get("instant_hook", b is beats[0]):
-                # TASTE-78: Frame 0 opens in vibrant full color (zero monochrome delay on Shorts feed!)
+            if b.get("instant_hook", is_first):
+                # TASTE-78/82: Frame 0 opens in vibrant full color with punch-in zoom (1.14 -> 1.0)
                 eu = ease_out_cubic(el / max(draw_s, 1e-4))
                 layer = ill.color.copy()
-                layer[:, :, 3] = np.clip(ill.color[:, :, 3].astype(np.float32) * (0.86 + 0.14 * eu), 0, 255).astype(np.uint8)
-                s_hook = 1.07 - 0.07 * eu
+                layer[:, :, 3] = np.clip(ill.color[:, :, 3].astype(np.float32) * (0.92 + 0.08 * eu), 0, 255).astype(np.uint8)
+                s_hook = 1.14 - 0.14 * eu
                 sx = sy = s_hook
             else:
                 layer = ill.ink_reveal(n)
             pen = ill.path[n - 1]
         else:
-            # TASTE-55: no push-in zoom. Jelly bounce -> shine sweep -> gentle float + sparkles
+            # TASTE-55/82: Jelly bounce -> shine sweep -> dynamic micro zoom-in (1.00 -> 1.055) + gentle float
             pu = el - draw_s
+            hold_dur = max(0.5, bdur - draw_s)
             layer = ill.color
-            if pu < 0.30:  # ink -> colour flood
-                k = ease_out_cubic(pu / 0.30)
+            if pu < 0.24:  # faster ink -> colour flood
+                k = ease_out_cubic(pu / 0.24)
                 inkl = ill.ink_reveal(len(ill.path))
                 layer = ill.color.copy()
                 layer[:, :, 3] = (ill.color[:, :, 3] * k + inkl[:, :, 3] * (1 - k)).astype(np.uint8)
                 layer[:, :, :3] = (ill.color[:, :, :3] * k + inkl[:, :, :3] * (1 - k)).astype(np.uint8)
-            jelly = math.exp(-5.0 * pu) * math.sin(2 * math.pi * 2.6 * pu)
-            sx, sy = 1.0 + 0.045 * jelly, 1.0 - 0.045 * jelly
-            ramp = min(1.0, pu / 0.8)
-            bob = 6.0 * math.sin(2 * math.pi * pu / 2.4) * ramp
-            rot = 1.0 * math.sin(2 * math.pi * pu / 3.1) * ramp
+            jelly = math.exp(-5.5 * pu) * math.sin(2 * math.pi * 2.8 * pu)
+            micro_zoom = 1.0 + 0.055 * min(1.0, pu / hold_dur)
+            sx = micro_zoom * (1.0 + 0.045 * jelly)
+            sy = micro_zoom * (1.0 - 0.045 * jelly)
+            ramp = min(1.0, pu / 0.6)
+            bob = 7.0 * math.sin(2 * math.pi * pu / 2.2) * ramp
+            rot = 1.1 * math.sin(2 * math.pi * pu / 2.9) * ramp
             sh_t = pu - 0.35
             if 0.0 <= sh_t <= 0.75:  # one diagonal light sweep across the artwork
                 if not hasattr(ill, "xy"):
@@ -682,6 +712,15 @@ def build(spec_path: Path, preview: bool = False) -> Path:
         else:
             alpha_paste(canvas, title, 0, title_y)
 
+        # ---- retention progress bar (TASTE-82: goal-gradient cue above captions)
+        pb_x0, pb_x1, pb_y = 110, W - 110, 1272
+        cv2.line(canvas, (pb_x0, pb_y), (pb_x1, pb_y), (210, 210, 215), 8, cv2.LINE_AA)
+        prog_x = int(pb_x0 + (pb_x1 - pb_x0) * min(1.0, t / max(0.1, total)))
+        bar_col = (tpal[0][2], tpal[0][1], tpal[0][0]) if tpal else (30, 140, 255)
+        cv2.line(canvas, (pb_x0, pb_y), (prog_x, pb_y), bar_col, 8, cv2.LINE_AA)
+        cv2.circle(canvas, (prog_x, pb_y), 9, (255, 255, 255), -1, cv2.LINE_AA)
+        cv2.circle(canvas, (pb_x0 if prog_x < pb_x0 else prog_x, pb_y), 6, bar_col, -1, cv2.LINE_AA)
+
         # ---- caption
         cap = next((c for c in caps if c["t"] <= t < c["end"]), None)
         if cap is not None:
@@ -736,9 +775,10 @@ def build(spec_path: Path, preview: bool = False) -> Path:
             f"[{idx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume={vol},adelay={ms}|{ms}[fx{k}]")
         mix.append(f"[fx{k}]")
         idx += 1
+    fade_d = min(0.35, max(0.15, outro_buf))
     filters.append(
         "".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,volume=1.08,alimiter=limit=0.75:attack=5:release=50:asc=1:level=0,"
-        f"afade=t=out:st={total - 1.5:.2f}:d=1.5[aout]")
+        f"afade=t=out:st={max(0.0, total - fade_d):.2f}:d={fade_d:.2f}[aout]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inputs + [
         "-filter_complex", ";".join(filters), "-map", "0:v", "-map", "[aout]",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{total:.2f}", str(out)]

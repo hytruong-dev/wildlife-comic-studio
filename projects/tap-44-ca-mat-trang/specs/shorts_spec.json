@@ -7,33 +7,33 @@
  "voice": "audio/shorts.wav",
  "words": "audio/shorts_words.json",
  "title_image": "assets/banners/shorts_title.png",
- "voice_end_s": 40.85,
- "outro_buffer_s": 1.5,
+ "voice_end_s": 37.7,
+ "outro_buffer_s": 0.35,
  "bgm": "assets/bgm/calm-acoustic.wav",
  "output": "renders/tap-44-ca-mat-trang_shorts.mp4",
  "image_box": [
-  560,
-  835
+  800,
+  920
  ],
  "preview_times": [
-  1.8,
-  6.79,
-  11.65,
-  16.63,
-  21.65,
-  27.23,
-  32.31,
-  37.37
+  0.75,
+  5.66,
+  11.31,
+  16.97,
+  22.62,
+  28.28,
+  33.18,
+  36.19
  ],
  "beats": [
   {
    "id": "s01",
    "start_s": 0.0,
-   "draw_s": 1.0,
+   "draw_s": 0.28,
    "image": "assets/shorts/S01.png",
    "stickers": [
     {
-     "t": 0.92,
+     "t": 0.81,
      "side": "L",
      "y": 500,
      "value": "2 TẤN",
@@ -46,270 +46,271 @@
    ],
    "captions": [
     {
-     "t": 0.6,
+     "t": 0.49,
      "text": "Nặng tới 2"
     },
     {
-     "t": 1.1,
+     "t": 0.99,
      "text": "tấn nhưng hiền"
     },
     {
-     "t": 2.12,
+     "t": 1.79,
      "text": "đến mức bị"
     },
     {
-     "t": 2.66,
+     "t": 2.33,
      "text": "hải cẩu bơi"
     },
     {
-     "t": 3.34,
+     "t": 3.01,
      "text": "lại cắn đứt"
     },
     {
-     "t": 3.92,
+     "t": 3.59,
      "text": "từng mảng vây"
     },
     {
-     "t": 4.8,
+     "t": 4.47,
      "text": "nó cũng"
     }
    ],
-   "start_progress": 0.35
+   "start_progress": 0.85,
+   "instant_hook": true
   },
   {
    "id": "s02",
-   "start_s": 4.99,
-   "draw_s": 1.0,
+   "start_s": 4.66,
+   "draw_s": 0.65,
    "image": "assets/shorts/S02.png",
    "stickers": [],
    "captions": [
     {
-     "t": 5.02,
+     "t": 4.69,
      "text": "chỉ nằm ngửa"
     },
     {
-     "t": 5.72,
+     "t": 5.39,
      "text": "nhìn trời ngơ"
     },
     {
-     "t": 6.44,
+     "t": 6.11,
      "text": "ngác! Đây là"
     },
     {
-     "t": 7.4,
+     "t": 6.7,
      "text": "Cá Mặt Trăng,"
     },
     {
-     "t": 8.32,
+     "t": 7.62,
      "text": "gã khổng lồ"
     },
     {
-     "t": 8.82,
+     "t": 8.12,
      "text": "vô tri nặng"
     },
     {
-     "t": 9.42,
+     "t": 8.72,
      "text": "nhất thế giới"
     }
    ]
   },
   {
    "id": "s03",
-   "start_s": 9.85,
-   "draw_s": 1.0,
+   "start_s": 9.15,
+   "draw_s": 0.65,
    "image": "assets/shorts/S03.png",
    "stickers": [],
    "captions": [
     {
-     "t": 9.92,
+     "t": 9.22,
      "text": "loài cá có"
     },
     {
-     "t": 10.42,
+     "t": 9.72,
      "text": "xương! To xác"
     },
     {
-     "t": 11.66,
+     "t": 10.56,
      "text": "như chiếc ô"
     },
     {
-     "t": 12.1,
+     "t": 11.0,
      "text": "tô tải"
     },
     {
-     "t": 12.64,
+     "t": 11.54,
      "text": "nhưng gã hoàn"
     },
     {
-     "t": 13.18,
+     "t": 12.08,
      "text": "toàn không có"
     },
     {
-     "t": 13.84,
+     "t": 12.74,
      "text": "đuôi cá thật sự,"
     }
    ]
   },
   {
    "id": "s04",
-   "start_s": 14.83,
-   "draw_s": 1.0,
+   "start_s": 13.73,
+   "draw_s": 0.65,
    "image": "assets/shorts/S04.png",
    "stickers": [],
    "captions": [
     {
-     "t": 14.94,
+     "t": 13.84,
      "text": "cơ thể cụt"
     },
     {
-     "t": 15.48,
+     "t": 14.38,
      "text": "lủn chỉ có"
     },
     {
-     "t": 15.98,
+     "t": 14.88,
      "text": "cái đầu tròn"
     },
     {
-     "t": 16.46,
+     "t": 15.36,
      "text": "xoe bơi bằng"
     },
     {
-     "t": 17.36,
+     "t": 16.26,
      "text": "hai cánh vây"
     },
     {
-     "t": 17.94,
+     "t": 16.84,
      "text": "khổng lồ."
     },
     {
-     "t": 19.06,
+     "t": 17.46,
      "text": "Món ăn khoái"
     },
     {
-     "t": 19.58,
+     "t": 17.98,
      "text": "khẩu của"
     }
    ]
   },
   {
    "id": "s05",
-   "start_s": 19.85,
-   "draw_s": 1.0,
+   "start_s": 18.25,
+   "draw_s": 0.65,
    "image": "assets/shorts/S05.png",
    "stickers": [],
    "captions": [
     {
-     "t": 19.9,
+     "t": 18.3,
      "text": "gã là sứa"
     },
     {
-     "t": 20.46,
+     "t": 18.86,
      "text": "biển chứa 99%"
     },
     {
-     "t": 21.68,
+     "t": 20.08,
      "text": "nước, nên gã"
     },
     {
-     "t": 22.88,
+     "t": 21.0,
      "text": "phải ăn cả"
     },
     {
-     "t": 23.34,
+     "t": 21.46,
      "text": "tạ sứa mỗi"
     },
     {
-     "t": 23.86,
+     "t": 21.98,
      "text": "ngày và lặn"
     },
     {
-     "t": 24.56,
+     "t": 22.68,
      "text": "sâu 800 mét dưới"
     }
    ]
   },
   {
    "id": "s06",
-   "start_s": 25.43,
-   "draw_s": 1.0,
+   "start_s": 23.55,
+   "draw_s": 0.65,
    "image": "assets/shorts/S06.png",
    "stickers": [],
    "captions": [
     {
-     "t": 25.68,
+     "t": 23.8,
      "text": "cái lạnh 4°C."
     },
     {
-     "t": 26.44,
+     "t": 24.56,
      "text": "Sau mỗi chuyến"
     },
     {
-     "t": 27.42,
+     "t": 25.31,
      "text": "lặn buốt giá,"
     },
     {
-     "t": 28.5,
+     "t": 26.19,
      "text": "gã ngoi lên"
     },
     {
-     "t": 28.96,
+     "t": 26.65,
      "text": "mặt nước nằm"
     },
     {
-     "t": 29.62,
+     "t": 27.31,
      "text": "nghiêng phơi nắng"
     },
     {
-     "t": 30.2,
+     "t": 27.89,
      "text": "để sưởi"
     }
    ]
   },
   {
    "id": "s07",
-   "start_s": 30.51,
-   "draw_s": 1.0,
+   "start_s": 28.2,
+   "draw_s": 0.65,
    "image": "assets/shorts/S07.png",
    "stickers": [],
    "captions": [
     {
-     "t": 30.56,
+     "t": 28.25,
      "text": "ấm dòng máu"
     },
     {
-     "t": 31.14,
+     "t": 28.83,
      "text": "lạnh và cho"
     },
     {
-     "t": 31.68,
+     "t": 29.37,
      "text": "chim mòng biển"
     },
     {
-     "t": 32.28,
+     "t": 29.97,
      "text": "rỉa sạch ký"
     },
     {
-     "t": 32.98,
+     "t": 30.67,
      "text": "sinh trùng."
     },
     {
-     "t": 33.82,
+     "t": 31.27,
      "text": "Đổi lại sự"
     },
     {
-     "t": 34.3,
+     "t": 31.75,
      "text": "ngơ ngác ấy, cá"
     }
    ]
   },
   {
    "id": "s08",
-   "start_s": 35.57,
-   "draw_s": 1.0,
+   "start_s": 32.67,
+   "draw_s": 0.65,
    "image": "assets/shorts/S08.png",
    "stickers": [
     {
-     "t": 36.14,
+     "t": 33.24,
      "side": "R",
      "y": 520,
      "value": "300 TRIỆU",
@@ -322,35 +323,35 @@
    ],
    "captions": [
     {
-     "t": 35.62,
+     "t": 32.72,
      "text": "mẹ đẻ tới"
     },
     {
-     "t": 36.14,
+     "t": 33.24,
      "text": "300 triệu quả"
     },
     {
-     "t": 37.06,
+     "t": 34.16,
      "text": "trứng mỗi lần,"
     },
     {
-     "t": 38.0,
+     "t": 34.94,
      "text": "một kỷ lục"
     },
     {
-     "t": 38.48,
+     "t": 35.42,
      "text": "vô địch tuyệt"
     },
     {
-     "t": 39.04,
+     "t": 35.98,
      "text": "đối trong giới"
     },
     {
-     "t": 39.66,
+     "t": 36.6,
      "text": "động vật có"
     },
     {
-     "t": 40.16,
+     "t": 37.1,
      "text": "xương sống!"
     }
    ]

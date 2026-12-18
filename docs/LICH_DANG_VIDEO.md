@@ -1,7 +1,7 @@
 # LỊCH ĐĂNG VIDEO — Vẽ Chuyện Hoang Dã
 
 > **SINH TỰ ĐỘNG** từ `python src/episode/publish_schedule.py` (dữ liệu: `config/publish_schedule.json`). Đừng sửa tay — sửa script rồi chạy lại.
-> Cập nhật: 11/12/2026 18:10. Giờ Việt Nam (UTC+7).
+> Cập nhật: 18/12/2026 17:56. Giờ Việt Nam (UTC+7).
 
 ## Quy tắc (TASTE-68, cập nhật 02/12/2026: Thứ 3 - Thứ 5 - Thứ 7)
 
@@ -64,9 +64,9 @@
 | ep36 | Tập 36 — Chim Gõ Kiến [▶](https://youtu.be/3CUEadgb9mY) | Thứ Bảy 05/12/2026 17:00 | Chủ Nhật 06/12/2026 11:30 | ✅ đã lên | `projects/tap-36-chim-go-kien` |
 | ep37 | Tập 37 — Lạc Đà Sa Mạc [▶](https://youtu.be/zSltw9GkVVA) | Thứ Ba 08/12/2026 17:00 | Thứ Tư 09/12/2026 11:30 | ✅ đã lên | `projects/tap-37-lac-da-sa-mac` |
 | ep38 | Tập 38 — Dê Núi Bắc Mỹ [▶](https://youtu.be/X8iDYVBtjyQ) | Thứ Năm 10/12/2026 17:00 | Thứ Sáu 11/12/2026 15:39 | ✅ đã lên | `projects/tap-38-de-nui-bac-my` |
-| ep39 | Tập 39 — Chim Bách Thanh [▶](https://youtu.be/Ad8kE7GLv3A) | Thứ Bảy 12/12/2026 17:00 | Chủ Nhật 13/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-39-chim-bach-thanh` |
-| ep40 | Tập 40 — Kiến Cắt Lá [▶](https://youtu.be/f9o3nIostn0) | Thứ Ba 15/12/2026 17:00 | Thứ Tư 16/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-40-kien-cat-la` |
-| mega-04 | **Mega 04 — tổng hợp Tập 31-40** [▶](https://youtu.be/Y7UyI0UcqXQ) | Thứ Năm 17/12/2026 17:00 | Thứ Sáu 18/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/mega-04-biet-doi-dac-nhiem-sinh-hoc` |
+| ep39 | Tập 39 — Chim Bách Thanh [▶](https://youtu.be/Ad8kE7GLv3A) | Thứ Bảy 12/12/2026 17:00 | Chủ Nhật 13/12/2026 11:30 | ✅ đã lên | `projects/tap-39-chim-bach-thanh` |
+| ep40 | Tập 40 — Kiến Cắt Lá [▶](https://youtu.be/f9o3nIostn0) | Thứ Ba 15/12/2026 17:00 | Thứ Tư 16/12/2026 11:30 | ✅ đã lên | `projects/tap-40-kien-cat-la` |
+| mega-04 | **Mega 04 — tổng hợp Tập 31-40** [▶](https://youtu.be/Y7UyI0UcqXQ) | Thứ Năm 17/12/2026 17:00 | Thứ Sáu 18/12/2026 11:30 | ✅ đã lên | `projects/mega-04-biet-doi-dac-nhiem-sinh-hoc` |
 | ep41 | Tập 41 — Nhện Lặn Chuông [▶](https://youtu.be/7YuPpfgKaQc) | Thứ Bảy 19/12/2026 17:00 | Chủ Nhật 20/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-41-nhen-lan-chuong` |
 | ep42 | Tập 42 — Cá Thoi Loi [▶](https://youtu.be/6l-Yn_ubQEc) | Thứ Ba 22/12/2026 17:00 | Thứ Tư 23/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-42-ca-thoi-loi` |
 | ep43 | Tập 43 — Ong Bắp Cày Ngọc [▶](https://youtu.be/iQdBUQw6jBw) | Thứ Năm 24/12/2026 17:00 | Thứ Sáu 25/12/2026 11:30 | ⏰ đã hẹn giờ | `projects/tap-43-ong-bap-cay-ngoc` |

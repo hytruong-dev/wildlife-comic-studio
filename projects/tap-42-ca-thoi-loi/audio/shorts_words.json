@@ -1,872 +1,872 @@
 [
   {
     "word": "Bạn",
-    "start": 0.493,
-    "end": 0.593
+    "start": 0.363,
+    "end": 0.463
   },
   {
     "word": "có",
-    "start": 0.593,
-    "end": 0.753
+    "start": 0.463,
+    "end": 0.623
   },
   {
     "word": "tin",
-    "start": 0.753,
-    "end": 0.913
+    "start": 0.623,
+    "end": 0.783
   },
   {
     "word": "trên",
-    "start": 0.913,
-    "end": 1.133
+    "start": 0.783,
+    "end": 1.003
   },
   {
     "word": "đời",
-    "start": 1.133,
-    "end": 1.313
+    "start": 1.003,
+    "end": 1.183
   },
   {
     "word": "có",
-    "start": 1.313,
-    "end": 1.453
+    "start": 1.183,
+    "end": 1.323
   },
   {
     "word": "một",
-    "start": 1.453,
-    "end": 1.613
+    "start": 1.323,
+    "end": 1.483
   },
   {
     "word": "con",
-    "start": 1.613,
-    "end": 1.713
+    "start": 1.483,
+    "end": 1.583
   },
   {
     "word": "cá",
-    "start": 1.713,
-    "end": 1.953
+    "start": 1.583,
+    "end": 1.823
   },
   {
     "word": "nếu",
-    "start": 2.293,
-    "end": 2.493
+    "start": 2.163,
+    "end": 2.363
   },
   {
     "word": "bị",
-    "start": 2.493,
-    "end": 2.653
+    "start": 2.363,
+    "end": 2.523
   },
   {
     "word": "ép",
-    "start": 2.653,
-    "end": 2.873
+    "start": 2.523,
+    "end": 2.743
   },
   {
     "word": "ở",
-    "start": 2.873,
-    "end": 3.033
+    "start": 2.743,
+    "end": 2.903
   },
   {
     "word": "dưới",
-    "start": 3.033,
-    "end": 3.193
+    "start": 2.903,
+    "end": 3.063
   },
   {
     "word": "nước",
-    "start": 3.193,
-    "end": 3.353
+    "start": 3.063,
+    "end": 3.223
   },
   {
     "word": "quá",
-    "start": 3.353,
-    "end": 3.593
+    "start": 3.223,
+    "end": 3.463
   },
   {
     "word": "lâu",
-    "start": 3.593,
-    "end": 3.853
+    "start": 3.463,
+    "end": 3.723
   },
   {
     "word": "thì",
-    "start": 4.113,
-    "end": 4.273
+    "start": 3.885,
+    "end": 4.023
   },
   {
     "word": "sẽ",
-    "start": 4.273,
-    "end": 4.433
+    "start": 4.023,
+    "end": 4.183
   },
   {
     "word": "bị...",
-    "start": 4.433,
-    "end": 4.593
+    "start": 4.183,
+    "end": 4.343
   },
   {
     "word": "chết",
-    "start": 4.593,
-    "end": 5.033
+    "start": 4.343,
+    "end": 4.783
   },
   {
     "word": "đuối?",
-    "start": 5.033,
-    "end": 5.273
+    "start": 4.783,
+    "end": 5.023
   },
   {
     "word": "Đây",
-    "start": 6.093,
-    "end": 6.173
+    "start": 5.603,
+    "end": 5.683
   },
   {
     "word": "là",
-    "start": 6.173,
-    "end": 6.333
+    "start": 5.683,
+    "end": 5.843
   },
   {
     "word": "Cá",
-    "start": 6.333,
-    "end": 6.513
+    "start": 5.843,
+    "end": 6.023
   },
   {
     "word": "Thòi",
-    "start": 6.513,
-    "end": 6.753
+    "start": 6.023,
+    "end": 6.263
   },
   {
     "word": "Lòi,",
-    "start": 6.753,
-    "end": 7.013
+    "start": 6.263,
+    "end": 6.523
   },
   {
     "word": "loài",
-    "start": 7.233,
-    "end": 7.353
+    "start": 6.743,
+    "end": 6.863
   },
   {
     "word": "cá",
-    "start": 7.353,
-    "end": 7.513
+    "start": 6.863,
+    "end": 7.023
   },
   {
     "word": "chán",
-    "start": 7.513,
-    "end": 7.713
+    "start": 7.023,
+    "end": 7.223
   },
   {
     "word": "biển",
-    "start": 7.713,
-    "end": 7.913
+    "start": 7.223,
+    "end": 7.423
   },
   {
     "word": "lên",
-    "start": 7.913,
-    "end": 8.053
+    "start": 7.423,
+    "end": 7.563
   },
   {
     "word": "cạn",
-    "start": 8.053,
-    "end": 8.253
+    "start": 7.563,
+    "end": 7.763
   },
   {
     "word": "sống",
-    "start": 8.253,
-    "end": 8.473
+    "start": 7.763,
+    "end": 7.983
   },
   {
     "word": "rải",
-    "start": 8.473,
-    "end": 8.693
+    "start": 7.983,
+    "end": 8.203
   },
   {
     "word": "rác",
-    "start": 8.693,
-    "end": 8.893
+    "start": 8.203,
+    "end": 8.403
   },
   {
     "word": "khắp",
-    "start": 8.893,
-    "end": 9.173
+    "start": 8.403,
+    "end": 8.683
   },
   {
     "word": "các",
-    "start": 9.173,
-    "end": 9.313
+    "start": 8.683,
+    "end": 8.823
   },
   {
     "word": "cánh",
-    "start": 9.313,
-    "end": 9.473
+    "start": 8.823,
+    "end": 8.983
   },
   {
     "word": "rừng",
-    "start": 9.473,
-    "end": 9.693
+    "start": 8.983,
+    "end": 9.203
   },
   {
     "word": "ngập",
-    "start": 9.693,
-    "end": 9.873
+    "start": 9.203,
+    "end": 9.383
   },
   {
     "word": "mặn!",
-    "start": 9.873,
-    "end": 10.153
+    "start": 9.383,
+    "end": 9.663
   },
   {
     "word": "Mang",
-    "start": 10.393,
-    "end": 10.633
+    "start": 9.755,
+    "end": 9.943
   },
   {
     "word": "của",
-    "start": 10.633,
-    "end": 10.793
+    "start": 9.943,
+    "end": 10.103
   },
   {
     "word": "gã",
-    "start": 10.793,
-    "end": 11.013
+    "start": 10.103,
+    "end": 10.323
   },
   {
     "word": "đã",
-    "start": 11.013,
-    "end": 11.153
+    "start": 10.323,
+    "end": 10.463
   },
   {
     "word": "bị",
-    "start": 11.153,
-    "end": 11.273
+    "start": 10.463,
+    "end": 10.583
   },
   {
     "word": "thoái",
-    "start": 11.273,
-    "end": 11.513
+    "start": 10.583,
+    "end": 10.823
   },
   {
     "word": "hóa",
-    "start": 11.513,
-    "end": 11.693
+    "start": 10.823,
+    "end": 11.003
   },
   {
     "word": "nặng,",
-    "start": 11.693,
-    "end": 11.953
+    "start": 11.003,
+    "end": 11.263
   },
   {
     "word": "nhưng",
-    "start": 12.253,
-    "end": 12.553
+    "start": 11.345,
+    "end": 11.513
   },
   {
     "word": "bù",
-    "start": 12.553,
-    "end": 12.713
+    "start": 11.513,
+    "end": 11.673
   },
   {
     "word": "lại",
-    "start": 12.713,
-    "end": 12.893
+    "start": 11.673,
+    "end": 11.853
   },
   {
     "word": "gã",
-    "start": 12.893,
-    "end": 13.093
+    "start": 11.853,
+    "end": 12.053
   },
   {
     "word": "hô",
-    "start": 13.093,
-    "end": 13.213
+    "start": 12.053,
+    "end": 12.173
   },
   {
     "word": "hấp",
-    "start": 13.213,
-    "end": 13.333
+    "start": 12.173,
+    "end": 12.293
   },
   {
     "word": "trực",
-    "start": 13.333,
-    "end": 13.533
+    "start": 12.293,
+    "end": 12.493
   },
   {
     "word": "tiếp",
-    "start": 13.533,
-    "end": 13.693
+    "start": 12.493,
+    "end": 12.653
   },
   {
     "word": "qua",
-    "start": 13.693,
-    "end": 13.913
+    "start": 12.653,
+    "end": 12.873
   },
   {
     "word": "da",
-    "start": 13.913,
-    "end": 14.133
+    "start": 12.873,
+    "end": 13.093
   },
   {
     "word": "và",
-    "start": 14.133,
-    "end": 14.333
+    "start": 13.093,
+    "end": 13.293
   },
   {
     "word": "vòm",
-    "start": 14.333,
-    "end": 14.593
+    "start": 13.293,
+    "end": 13.553
   },
   {
     "word": "họng",
-    "start": 14.593,
-    "end": 14.793
+    "start": 13.553,
+    "end": 13.753
   },
   {
     "word": "ẩm",
-    "start": 14.793,
-    "end": 14.973
+    "start": 13.753,
+    "end": 13.933
   },
   {
     "word": "ướt",
-    "start": 14.973,
-    "end": 15.233
+    "start": 13.933,
+    "end": 14.193
   },
   {
     "word": "để",
-    "start": 15.233,
-    "end": 15.553
+    "start": 14.193,
+    "end": 14.513
   },
   {
     "word": "hấp",
-    "start": 15.553,
-    "end": 15.713
+    "start": 14.513,
+    "end": 14.673
   },
   {
     "word": "thụ",
-    "start": 15.713,
-    "end": 15.893
+    "start": 14.673,
+    "end": 14.853
   },
   {
     "word": "hơn",
-    "start": 15.893,
-    "end": 16.073
+    "start": 14.853,
+    "end": 15.033
   },
   {
     "word": "50%",
-    "start": 16.073,
-    "end": 16.373
+    "start": 15.033,
+    "end": 15.333
   },
   {
     "word": "lượng",
-    "start": 16.713,
-    "end": 16.933
+    "start": 15.673,
+    "end": 15.893
   },
   {
     "word": "oxy",
-    "start": 16.933,
-    "end": 17.333
+    "start": 15.893,
+    "end": 16.293
   },
   {
     "word": "ngoài",
-    "start": 17.333,
-    "end": 17.553
+    "start": 16.293,
+    "end": 16.513
   },
   {
     "word": "trời.",
-    "start": 17.553,
-    "end": 17.873
+    "start": 16.513,
+    "end": 16.833
   },
   {
     "word": "Để",
-    "start": 18.293,
-    "end": 18.473
+    "start": 17.025,
+    "end": 17.193
   },
   {
     "word": "không",
-    "start": 18.473,
-    "end": 18.613
+    "start": 17.193,
+    "end": 17.333
   },
   {
     "word": "bị",
-    "start": 18.613,
-    "end": 18.753
+    "start": 17.333,
+    "end": 17.473
   },
   {
     "word": "khô",
-    "start": 18.753,
-    "end": 18.933
+    "start": 17.473,
+    "end": 17.653
   },
   {
     "word": "mang,",
-    "start": 18.933,
-    "end": 19.133
+    "start": 17.653,
+    "end": 17.853
   },
   {
     "word": "gã",
-    "start": 19.533,
-    "end": 19.633
+    "start": 18.253,
+    "end": 18.353
   },
   {
     "word": "hớp",
-    "start": 19.633,
-    "end": 19.773
+    "start": 18.353,
+    "end": 18.493
   },
   {
     "word": "đầy",
-    "start": 19.773,
-    "end": 19.953
+    "start": 18.493,
+    "end": 18.673
   },
   {
     "word": "nước",
-    "start": 19.953,
-    "end": 20.133
+    "start": 18.673,
+    "end": 18.853
   },
   {
     "word": "vào",
-    "start": 20.133,
-    "end": 20.333
+    "start": 18.853,
+    "end": 19.053
   },
   {
     "word": "hai",
-    "start": 20.333,
-    "end": 20.513
+    "start": 19.053,
+    "end": 19.233
   },
   {
     "word": "má",
-    "start": 20.513,
-    "end": 20.653
+    "start": 19.233,
+    "end": 19.373
   },
   {
     "word": "phồng",
-    "start": 20.653,
-    "end": 20.913
+    "start": 19.373,
+    "end": 19.633
   },
   {
     "word": "to",
-    "start": 20.913,
-    "end": 21.033
+    "start": 19.633,
+    "end": 19.753
   },
   {
     "word": "như",
-    "start": 21.033,
-    "end": 21.213
+    "start": 19.753,
+    "end": 19.933
   },
   {
     "word": "hai",
-    "start": 21.213,
-    "end": 21.353
+    "start": 19.933,
+    "end": 20.073
   },
   {
     "word": "bình",
-    "start": 21.353,
-    "end": 21.473
+    "start": 20.073,
+    "end": 20.193
   },
   {
     "word": "dưỡng",
-    "start": 21.473,
-    "end": 21.693
+    "start": 20.193,
+    "end": 20.413
   },
   {
     "word": "khí",
-    "start": 21.693,
-    "end": 21.833
+    "start": 20.413,
+    "end": 20.553
   },
   {
     "word": "di",
-    "start": 21.833,
-    "end": 21.973
+    "start": 20.553,
+    "end": 20.693
   },
   {
     "word": "động!",
-    "start": 21.973,
-    "end": 22.133
+    "start": 20.693,
+    "end": 20.853
   },
   {
     "word": "Chưa",
-    "start": 22.133,
-    "end": 22.853
+    "start": 20.853,
+    "end": 21.163
   },
   {
     "word": "hết,",
-    "start": 22.853,
-    "end": 23.073
+    "start": 21.163,
+    "end": 21.383
   },
   {
     "word": "cặp",
-    "start": 23.633,
-    "end": 23.793
+    "start": 21.513,
+    "end": 21.673
   },
   {
     "word": "vây",
-    "start": 23.793,
-    "end": 23.953
+    "start": 21.673,
+    "end": 21.833
   },
   {
     "word": "ngực",
-    "start": 23.953,
-    "end": 24.133
+    "start": 21.833,
+    "end": 22.013
   },
   {
     "word": "của",
-    "start": 24.133,
-    "end": 24.253
+    "start": 22.013,
+    "end": 22.133
   },
   {
     "word": "gã",
-    "start": 24.253,
-    "end": 24.473
+    "start": 22.133,
+    "end": 22.353
   },
   {
     "word": "biến",
-    "start": 24.473,
-    "end": 24.673
+    "start": 22.353,
+    "end": 22.553
   },
   {
     "word": "tính",
-    "start": 24.673,
-    "end": 24.893
+    "start": 22.553,
+    "end": 22.773
   },
   {
     "word": "thành",
-    "start": 24.893,
-    "end": 25.053
+    "start": 22.773,
+    "end": 22.933
   },
   {
     "word": "hai",
-    "start": 25.053,
-    "end": 25.273
+    "start": 22.933,
+    "end": 23.153
   },
   {
     "word": "cánh",
-    "start": 25.273,
-    "end": 25.453
+    "start": 23.153,
+    "end": 23.333
   },
   {
     "word": "tay",
-    "start": 25.453,
-    "end": 25.593
+    "start": 23.333,
+    "end": 23.473
   },
   {
     "word": "có",
-    "start": 25.593,
-    "end": 25.753
+    "start": 23.473,
+    "end": 23.633
   },
   {
     "word": "khớp",
-    "start": 25.753,
-    "end": 25.973
+    "start": 23.633,
+    "end": 23.853
   },
   {
     "word": "khuỷu",
-    "start": 25.973,
-    "end": 26.213
+    "start": 23.853,
+    "end": 24.093
   },
   {
     "word": "để",
-    "start": 26.213,
-    "end": 26.473
+    "start": 24.093,
+    "end": 24.353
   },
   {
     "word": "chống",
-    "start": 26.473,
-    "end": 26.673
+    "start": 24.353,
+    "end": 24.553
   },
   {
     "word": "bùn",
-    "start": 26.673,
-    "end": 26.893
+    "start": 24.553,
+    "end": 24.773
   },
   {
     "word": "chạy",
-    "start": 26.893,
-    "end": 27.093
+    "start": 24.773,
+    "end": 24.973
   },
   {
     "word": "bộ",
-    "start": 27.093,
-    "end": 27.293
+    "start": 24.973,
+    "end": 25.173
   },
   {
     "word": "và",
-    "start": 27.293,
-    "end": 27.533
+    "start": 25.173,
+    "end": 25.413
   },
   {
     "word": "leo",
+    "start": 25.413,
+    "end": 25.633
+  },
+  {
+    "word": "thoăn",
+    "start": 25.633,
+    "end": 25.773
+  },
+  {
+    "word": "thoắt",
+    "start": 25.773,
+    "end": 25.993
+  },
+  {
+    "word": "lên",
+    "start": 25.993,
+    "end": 26.193
+  },
+  {
+    "word": "rễ",
+    "start": 26.193,
+    "end": 26.453
+  },
+  {
+    "word": "cây",
+    "start": 26.453,
+    "end": 26.593
+  },
+  {
+    "word": "đước.",
+    "start": 26.593,
+    "end": 26.753
+  },
+  {
+    "word": "Nhưng",
+    "start": 26.855,
+    "end": 27.093
+  },
+  {
+    "word": "dị",
+    "start": 27.093,
+    "end": 27.333
+  },
+  {
+    "word": "nhất",
+    "start": 27.333,
+    "end": 27.533
+  },
+  {
+    "word": "là",
     "start": 27.533,
     "end": 27.753
   },
   {
-    "word": "thoăn",
-    "start": 27.753,
-    "end": 27.893
-  },
-  {
-    "word": "thoắt",
-    "start": 27.893,
-    "end": 28.113
-  },
-  {
-    "word": "lên",
-    "start": 28.113,
-    "end": 28.313
-  },
-  {
-    "word": "rễ",
-    "start": 28.313,
-    "end": 28.573
-  },
-  {
-    "word": "cây",
-    "start": 28.573,
-    "end": 28.713
-  },
-  {
-    "word": "đước.",
-    "start": 28.713,
-    "end": 28.873
-  },
-  {
-    "word": "Nhưng",
-    "start": 29.333,
-    "end": 29.693
-  },
-  {
-    "word": "dị",
-    "start": 29.693,
-    "end": 29.933
-  },
-  {
-    "word": "nhất",
-    "start": 29.933,
-    "end": 30.133
-  },
-  {
-    "word": "là",
-    "start": 30.133,
-    "end": 30.353
-  },
-  {
     "word": "đôi",
-    "start": 30.353,
-    "end": 30.513
+    "start": 27.753,
+    "end": 27.913
   },
   {
     "word": "mắt",
-    "start": 30.513,
-    "end": 30.673
+    "start": 27.913,
+    "end": 28.073
   },
   {
     "word": "lồi",
-    "start": 30.673,
-    "end": 30.893
+    "start": 28.073,
+    "end": 28.293
   },
   {
     "word": "trên",
-    "start": 30.893,
-    "end": 31.053
+    "start": 28.293,
+    "end": 28.453
   },
   {
     "word": "đỉnh",
-    "start": 31.053,
-    "end": 31.273
+    "start": 28.453,
+    "end": 28.673
   },
   {
     "word": "sọ:",
-    "start": 31.273,
-    "end": 31.493
+    "start": 28.673,
+    "end": 28.893
   },
   {
     "word": "Mỗi",
-    "start": 31.813,
-    "end": 31.973
+    "start": 29.025,
+    "end": 29.183
   },
   {
     "word": "khi",
-    "start": 31.973,
-    "end": 32.153
+    "start": 29.183,
+    "end": 29.363
   },
   {
     "word": "đớp",
-    "start": 32.153,
-    "end": 32.433
+    "start": 29.363,
+    "end": 29.643
   },
   {
     "word": "mồi",
-    "start": 32.433,
-    "end": 32.573
+    "start": 29.643,
+    "end": 29.783
   },
   {
     "word": "trên",
-    "start": 32.573,
-    "end": 32.753
+    "start": 29.783,
+    "end": 29.963
   },
   {
     "word": "cạn,",
-    "start": 32.753,
-    "end": 32.993
+    "start": 29.963,
+    "end": 30.203
   },
   {
     "word": "gã",
-    "start": 33.493,
-    "end": 33.653
+    "start": 30.383,
+    "end": 30.543
   },
   {
     "word": "co",
-    "start": 33.653,
-    "end": 33.853
+    "start": 30.543,
+    "end": 30.743
   },
   {
     "word": "cơ",
-    "start": 33.853,
-    "end": 34.053
+    "start": 30.743,
+    "end": 30.943
   },
   {
     "word": "kéo",
-    "start": 34.053,
-    "end": 34.353
+    "start": 30.943,
+    "end": 31.243
   },
   {
     "word": "tụt",
-    "start": 34.353,
-    "end": 34.533
+    "start": 31.243,
+    "end": 31.423
   },
   {
     "word": "cả",
-    "start": 34.533,
-    "end": 34.653
+    "start": 31.423,
+    "end": 31.543
   },
   {
     "word": "hai",
-    "start": 34.653,
-    "end": 34.873
+    "start": 31.543,
+    "end": 31.763
   },
   {
     "word": "nhãn",
-    "start": 34.873,
-    "end": 35.133
+    "start": 31.763,
+    "end": 32.023
   },
   {
     "word": "cầu",
-    "start": 35.133,
-    "end": 35.253
+    "start": 32.023,
+    "end": 32.143
   },
   {
     "word": "mắt",
-    "start": 35.253,
-    "end": 35.453
+    "start": 32.143,
+    "end": 32.343
   },
   {
     "word": "xuống",
-    "start": 35.453,
-    "end": 35.613
+    "start": 32.343,
+    "end": 32.503
   },
   {
     "word": "cổ",
-    "start": 35.613,
-    "end": 35.773
+    "start": 32.503,
+    "end": 32.663
   },
   {
     "word": "họng",
-    "start": 35.773,
-    "end": 36.133
+    "start": 32.663,
+    "end": 33.023
   },
   {
     "word": "để",
-    "start": 36.133,
-    "end": 36.453
+    "start": 33.023,
+    "end": 33.343
   },
   {
     "word": "làm",
-    "start": 36.453,
-    "end": 36.673
+    "start": 33.343,
+    "end": 33.563
   },
   {
     "word": "chiếc",
-    "start": 36.673,
-    "end": 36.893
+    "start": 33.563,
+    "end": 33.783
   },
   {
     "word": "pit-tông",
-    "start": 36.893,
-    "end": 37.253
+    "start": 33.783,
+    "end": 34.143
   },
   {
     "word": "ép",
-    "start": 37.253,
-    "end": 37.453
+    "start": 34.143,
+    "end": 34.343
   },
   {
     "word": "thức",
-    "start": 37.453,
-    "end": 37.613
+    "start": 34.343,
+    "end": 34.503
   },
   {
     "word": "ăn",
-    "start": 37.613,
-    "end": 37.773
+    "start": 34.503,
+    "end": 34.663
   },
   {
     "word": "trôi",
-    "start": 37.773,
-    "end": 37.953
+    "start": 34.663,
+    "end": 34.843
   },
   {
     "word": "xuống",
-    "start": 37.953,
-    "end": 38.133
+    "start": 34.843,
+    "end": 35.023
   },
   {
     "word": "dạ",
-    "start": 38.133,
-    "end": 38.273
+    "start": 35.023,
+    "end": 35.163
   },
   {
     "word": "dày,",
-    "start": 38.273,
-    "end": 38.513
+    "start": 35.163,
+    "end": 35.403
   },
   {
     "word": "vừa",
-    "start": 38.693,
-    "end": 38.933
+    "start": 35.583,
+    "end": 35.823
   },
   {
     "word": "làm",
-    "start": 38.933,
-    "end": 39.093
+    "start": 35.823,
+    "end": 35.983
   },
   {
     "word": "ẩm",
-    "start": 39.093,
-    "end": 39.293
+    "start": 35.983,
+    "end": 36.183
   },
   {
     "word": "mắt",
-    "start": 39.293,
-    "end": 39.473
+    "start": 36.183,
+    "end": 36.363
   },
   {
     "word": "vừa",
-    "start": 39.473,
-    "end": 39.713
+    "start": 36.363,
+    "end": 36.603
   },
   {
     "word": "nuốt",
-    "start": 39.713,
-    "end": 39.893
+    "start": 36.603,
+    "end": 36.783
   },
   {
     "word": "mồi",
-    "start": 39.893,
-    "end": 40.133
+    "start": 36.783,
+    "end": 37.023
   },
   {
     "word": "trong",
-    "start": 40.133,
-    "end": 40.293
+    "start": 37.023,
+    "end": 37.183
   },
   {
     "word": "tích",
-    "start": 40.293,
-    "end": 40.453
+    "start": 37.183,
+    "end": 37.343
   },
   {
     "word": "tắc!",
-    "start": 40.453,
-    "end": 40.673
+    "start": 37.343,
+    "end": 37.563
   }
 ]

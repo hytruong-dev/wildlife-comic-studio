@@ -1,0 +1,190 @@
+{
+ "series": "NHỆN LẶN CHUÔNG / 41",
+ "targets": {
+  "long": 544,
+  "short": 42
+ },
+ "long": [
+  [
+   "Bọt khí trên bụng nhện",
+   2,
+   46.01,
+   50.34
+  ],
+  [
+   "",
+   3,
+   4.63,
+   30.39
+  ],
+  [
+   {
+    "question": "Thứ gì giữ được bọt khí?",
+    "answer": "Lớp lông kỵ nước trên bụng!"
+   },
+   3,
+   17,
+   22.8
+  ],
+  [
+   "Thuyền trưởng tí hon",
+   1,
+   13.48,
+   47.43
+  ],
+  [
+   "",
+   1,
+   51.61,
+   83.92
+  ],
+  [
+   {
+    "question": "Nếu bọt khí cứ nổi lên?",
+    "answer": "Nhện cần một chiếc neo bằng tơ."
+   },
+   1,
+   69,
+   74.8
+  ],
+  [
+   "Dệt chuông giữa rong",
+   2,
+   0.18,
+   45.96
+  ],
+  [
+   "",
+   2,
+   50.42,
+   95.46
+  ],
+  [
+   {
+    "question": "Chuông có kín hoàn toàn?",
+    "answer": "Oxy vẫn có thể khuếch tán vào."
+   },
+   2,
+   37,
+   42.8
+  ],
+  [
+   "Oxy đến từ đâu?",
+   3,
+   30.42,
+   102.66
+  ],
+  [
+   "",
+   3,
+   103.65,
+   107.4
+  ],
+  [
+   {
+    "question": "Vì sao chuông nhỏ dần?",
+    "answer": "Khí nitơ dần thoát ra nước."
+   },
+   3,
+   90,
+   95.8
+  ],
+  [
+   "Hàng xóm dưới nước",
+   4,
+   0.18,
+   98.43
+  ],
+  [
+   {
+    "question": "Hai chiếc chuông nối bằng gì?",
+    "answer": "Một đường hầm bằng tơ!"
+   },
+   4,
+   58,
+   63.8
+  ],
+  [
+   "Khi sợi tơ rung lên",
+   5,
+   0.16,
+   29.65
+  ],
+  [
+   {
+    "question": "Nhện cần nhìn thấy mồi?",
+    "answer": "Chỉ cần sợi tơ rung lên…"
+   },
+   5,
+   14,
+   19.833333333333332
+  ],
+  [
+   "Nhện săn mồi và trú đông",
+   5,
+   30.88,
+   88.36
+  ],
+  [
+   {
+    "question": "Chuông bị rách thì sao?",
+    "answer": "Nhện có thể dệt lại vòm tơ."
+   },
+   5,
+   8,
+   13.833333333333332
+  ],
+  [
+   "Bầu trời dưới đáy hồ",
+   6,
+   0.18,
+   52.78
+  ],
+  [
+   "",
+   6,
+   58.54,
+   60.8
+  ]
+ ],
+ "short": [
+  [
+   "Nhện biết lặn?",
+   1.66,
+   5.5
+  ],
+  [
+   "Thuyền trưởng tí hon",
+   5.97,
+   11.82
+  ],
+  [
+   {
+    "question": "Mang khí bằng gì?",
+    "answer": "Bằng bụng!"
+   },
+   2,
+   4.4
+  ],
+  [
+   "Bọt khí trên bụng",
+   11.96,
+   17.58
+  ],
+  [
+   "Dệt nhà bằng tơ",
+   17.61,
+   24.2
+  ],
+  [
+   "Oxy đến từ đâu?",
+   24.21,
+   32.78
+  ],
+  [
+   "Cả nhà cùng lặn",
+   32.81,
+   41.93
+  ]
+ ]
+}

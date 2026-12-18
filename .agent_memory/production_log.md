@@ -901,3 +901,13 @@
 ### Video: tap-61-su-tu-chau-phi - "38:02" (2026-12-10 11:19)
 - **Thời lượng:** 100.0s | **Độ phân giải:** 1920x1080 @ 30fps
 - **Bài học rút ra:** Phim Tài Liệu Toàn Tập #01: Sư Tử Châu Phi — Hybrid Pop-Up 3D Savanna Book (9 clips 1080p) + 2D Whiteboard (234 beats, 8 chapters) + Shorts (00:54, 12 beats), QA PASS (-15.3 LUFS, TP -2.0, 0% frozen)
+
+### Video tap-41-nhen-lan-chuong/studio_v4 (17/12/2026)
+- Dài 09:04 1920×1080, Short 00:42 1080×1920, 30 fps. Chưa đăng.
+- long -14.9 LUFS, đỉnh -4.9 dBTP, 0 đoạn đứng hình từ 3 giây. short -14.9 LUFS, đỉnh -5.2 dBTP, 0 đoạn đứng hình từ 3 giây.
+- Khi thay giọng, căn theo từng tranh và nghe lại từ Whisper báo lệch. Giữ riêng WAV để phối lại âm lượng mà không cần vẽ lại. Dùng banner Gemini và thẻ chú thích có từ kích hoạt, tọa độ tương đối và mũi tên trên nền trắng.
+
+### tap-41-nhen-lan-chuong/studio_v5 (18/12/2026)
+- short 40.03s, 9 khoảng nghỉ được rút ngắn, -14.8 LUFS, -5.2 dBTP
+- long 443.50s, 103 khoảng nghỉ được rút ngắn, -14.8 LUFS, -4.4 dBTP
+- Đo trên giọng riêng để tiếng bút không làm sai thời gian ngắt. Giữ nguyên nhịp nói. Thời lượng ngắn hơn mốc 8:30 do bỏ khoảng chờ, bản v4 giữ nguyên.

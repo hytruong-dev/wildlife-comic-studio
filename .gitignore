@@ -24,6 +24,8 @@ projects/**/audio/**/*.mp3
 projects/**/audio/vs/
 projects/**/*.mp4
 projects/**/*.wav
+projects/**/*.mp3
+projects/**/*.npy
 projects/**/*.png
 projects/**/*.jpg
 projects/**/*.jpeg
